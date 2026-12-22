@@ -1,0 +1,500 @@
+{
+ "number_system": [
+  "Place value and number lines",
+  "Whole numbers and integers",
+  "Factors and multiples",
+  "Prime factorization",
+  "Divisibility tests",
+  "Remainders and modular intuition",
+  "Last digit and cyclicity",
+  "Recurring decimals",
+  "Digit and number relationship problems"
+ ],
+ "simplification": [
+  "Order of operations",
+  "Fractions and equivalent fractions",
+  "Decimal notation and operations",
+  "Fraction–decimal conversion",
+  "Squares and square roots",
+  "Powers and exponent laws",
+  "Cubes and cube roots",
+  "Surds and rationalization",
+  "Approximation and rounding"
+ ],
+ "lcm_hcf": [
+  "Factors and multiples",
+  "Prime factorization",
+  "HCF and LCM"
+ ],
+ "ratio": [
+  "Ratios and equivalent ratios",
+  "Direct and inverse proportion",
+  "Unitary method and unit rate",
+  "Partnership and capital-time shares",
+  "Successive ratio changes"
+ ],
+ "percentage": [
+  "Percentage meaning and conversions",
+  "Percentage of a quantity",
+  "Finding the original base",
+  "Percentage increase and decrease",
+  "Successive percentage change",
+  "Percentage points versus percent change",
+  "Comparing populations and quantities"
+ ],
+ "average": [
+  "Simple averages",
+  "Weighted averages",
+  "Changes to an average"
+ ],
+ "ages": [
+  "Age relationships"
+ ],
+ "mixtures": [
+  "Mixture concentration",
+  "Alligation",
+  "Replacement and dilution"
+ ],
+ "profit_loss": [
+  "Cost price and selling price",
+  "Profit and loss percentage",
+  "Marked price and discount",
+  "Successive discounts"
+ ],
+ "interest": [
+  "Simple interest",
+  "Compound interest and compounding frequency",
+  "Comparing simple and compound interest",
+  "Depreciation and growth",
+  "Installment problems and present-value intuition"
+ ],
+ "time_work": [
+  "Work rates and efficiency",
+  "Combined work",
+  "Work and wages",
+  "Pipes and cisterns"
+ ],
+ "time_distance": [
+  "Speed distance and time",
+  "Average speed",
+  "Relative speed",
+  "Train crossing",
+  "Boats and streams",
+  "Races and circular tracks"
+ ],
+ "algebra": [
+  "Expressions and substitution",
+  "Linear equations in one variable",
+  "Simultaneous linear equations",
+  "Graphs of linear equations",
+  "Algebraic identities and factorization",
+  "Inequalities"
+ ],
+ "quadratic": [
+  "Quadratic equations and roots",
+  "Comparing roots and quantities"
+ ],
+ "number_series": [
+  "Arithmetic progressions",
+  "Geometric progressions"
+ ],
+ "geometry": [
+  "Lines and angle relationships",
+  "Triangles and angle properties",
+  "Congruence",
+  "Similarity and scale",
+  "Pythagoras theorem",
+  "Median altitude and angle bisector",
+  "Centroid incenter circumcenter and orthocenter",
+  "Quadrilaterals and their properties",
+  "Regular polygons",
+  "Circle arc chord and sector",
+  "Angles subtended by chords",
+  "Cyclic quadrilaterals",
+  "Tangents to a circle",
+  "Common tangents"
+ ],
+ "mensuration": [
+  "Perimeter and area of triangles and quadrilaterals",
+  "Regular polygon area",
+  "Circle circumference and area",
+  "Arc length and sector area",
+  "Composite plane figures",
+  "Cuboid and cube",
+  "Right prisms",
+  "Right circular cylinder",
+  "Right circular cone",
+  "Sphere and hemisphere",
+  "Right pyramids with triangular or square bases",
+  "Surface area versus volume",
+  "Scaling and unit conversion",
+  "Unit conversions and dimensional consistency"
+ ],
+ "trigonometry": [
+  "Degree and radian measures",
+  "Trigonometric ratios",
+  "Standard angle values",
+  "Complementary angles",
+  "Basic trigonometric identities",
+  "Heights and distances"
+ ],
+ "di_stats": [
+  "Mean median and mode",
+  "Range variance and standard deviation",
+  "Weighted averages from data",
+  "Index values and base periods"
+ ],
+ "probability": [
+  "Counting principle",
+  "Permutations and combinations",
+  "Sample spaces and events",
+  "Probability and complements",
+  "Mutually exclusive versus independent events",
+  "With versus without replacement",
+  "Conditional probability basics"
+ ],
+ "di_tables": [
+  "Tables and row-column totals",
+  "Incomplete tables and missing values",
+  "Absolute versus relative comparisons",
+  "Aggregation and disaggregation",
+  "Rank and compare across groups"
+ ],
+ "di_bars": [
+  "Bar and stacked bar charts",
+  "Line charts and trends",
+  "Histograms and class intervals",
+  "Frequency polygons",
+  "Scatter plots and association",
+  "Pictographs and infographic legends",
+  "Units scales and baselines",
+  "Growth and change across periods",
+  "Estimating from a chart",
+  "Misleading axes and chart interpretation"
+ ],
+ "di_pie": [
+  "Pie charts and shares",
+  "Ratios and percent shares in data"
+ ],
+ "di_caselet": [
+  "Mixed source sets",
+  "Caselet data without a chart",
+  "Insufficient or inconsistent data"
+ ],
+ "analogy": [
+  "Semantic analogies",
+  "Number and symbol analogies",
+  "Figural analogies",
+  "Semantic classification",
+  "Number and symbol classification",
+  "Figural classification"
+ ],
+ "series": [
+  "Number series",
+  "Alphabet and word series",
+  "Figural series",
+  "Missing terms and trends",
+  "Alphanumeric sequences"
+ ],
+ "coding": [
+  "Word building",
+  "Dictionary order",
+  "Coding and decoding",
+  "Symbol substitution and operations",
+  "Jumbled words and ordering"
+ ],
+ "direction": [
+  "Directions and displacement",
+  "Map reasoning"
+ ],
+ "blood_relation": [
+  "Blood relations and family trees"
+ ],
+ "ranking": [
+  "Order and ranking"
+ ],
+ "puzzles": [
+  "Linear seating",
+  "Circular seating",
+  "Parallel rows and facing directions",
+  "Floor and building puzzles",
+  "Box and stack puzzles",
+  "Calendar and scheduling puzzles",
+  "Grouping and assignment puzzles",
+  "Analytical grouping matrices"
+ ],
+ "input_output": [
+  "Input-output sequences"
+ ],
+ "calendar": [
+  "Clocks and calendars"
+ ],
+ "venn": [
+  "Sets and Venn diagrams"
+ ],
+ "syllogism": [
+  "Syllogisms"
+ ],
+ "inequality": [
+  "Coded inequalities"
+ ],
+ "sentence": [
+  "Parts of speech",
+  "Conjunctions and connectors",
+  "Phrases and clauses",
+  "Parallelism",
+  "Modifiers",
+  "Negation and question forms",
+  "Punctuation and mechanics",
+  "Sentence error detection",
+  "Sentence improvement",
+  "Single and multiple blanks",
+  "Sentence and paragraph ordering"
+ ],
+ "articles_nouns": [
+  "Nouns and countability",
+  "Articles and determiners"
+ ],
+ "pronouns": [
+  "Pronouns and reference"
+ ],
+ "comparison": [
+  "Adjectives and comparison",
+  "Adverbs and placement"
+ ],
+ "prepositions": [
+  "Prepositions",
+  "Phrasal verbs"
+ ],
+ "tenses": [
+  "Verb forms and auxiliaries",
+  "Tense and aspect"
+ ],
+ "agreement": [
+  "Subject–verb agreement"
+ ],
+ "modals_voice": [
+  "Modals",
+  "Active and passive voice",
+  "Direct and indirect speech"
+ ],
+ "verbals": [
+  "Gerunds infinitives and participles"
+ ],
+ "conditionals": [
+  "Conditionals"
+ ],
+ "vocabulary": [
+  "Roots prefixes and suffixes",
+  "Word families",
+  "Synonyms",
+  "Antonyms",
+  "Homonyms and homophones",
+  "Confusable words",
+  "Spelling",
+  "Collocations",
+  "Word meaning in context",
+  "Register and tone"
+ ],
+ "idioms": [
+  "Idioms and phrases",
+  "One-word substitution"
+ ],
+ "reading": [
+  "Cloze passages",
+  "Main idea and title",
+  "Supporting details",
+  "Inference and implication",
+  "Author purpose and tone",
+  "Fact versus opinion",
+  "Reference and cohesion",
+  "Argument structure",
+  "Editorial and report comprehension",
+  "Vocabulary in passages"
+ ],
+ "history_culture": [
+  "Prehistory and early settlements",
+  "Indus Valley civilization",
+  "Vedic society and polity",
+  "Mahajanapadas and Magadha",
+  "Buddhism and Jainism",
+  "Mauryan state and Ashoka",
+  "Post-Mauryan kingdoms",
+  "Guptas",
+  "Sangam age",
+  "South Indian dynasties",
+  "Delhi Sultanate",
+  "Vijayanagara and Bahmani kingdoms",
+  "Mughal polity and administration",
+  "Marathas and regional powers",
+  "Bhakti and Sufi movements",
+  "European trading companies",
+  "Expansion of Company rule",
+  "Colonial administration and revenue",
+  "Revolt of 1857",
+  "Social and religious reform movements",
+  "Early nationalism and Congress",
+  "Swadeshi and revolutionary movements",
+  "Gandhian movements",
+  "Constitutional developments under British rule",
+  "Freedom struggle and independence",
+  "Partition and integration of princely states",
+  "Architectural styles and monument geography",
+  "Sculpture iconography and painting traditions",
+  "Classical dances",
+  "Folk dances and traditions",
+  "Classical music and instruments",
+  "Literature and languages",
+  "Festivals and cultural institutions",
+  "Heritage sites and conservation basics"
+ ],
+ "geography": [
+  "Earth structure and plate movement",
+  "Latitude longitude and time zones",
+  "Maps and scales",
+  "Weather and climate",
+  "Atmospheric circulation",
+  "Oceans and currents",
+  "World continents and regions",
+  "Neighbouring countries and physical features",
+  "Indian physiographic divisions",
+  "Rivers drainage and water resources",
+  "Indian monsoon",
+  "Soils and agriculture",
+  "Minerals and energy",
+  "Natural vegetation and biodiversity regions",
+  "Population settlement and migration",
+  "Transport and economic geography",
+  "Indian states union territories and administrative geography",
+  "National parks and protected areas",
+  "Flora fauna and biogeographic regions"
+ ],
+ "polity": [
+  "Constitution making and Preamble",
+  "Citizenship",
+  "Fundamental Rights",
+  "Directive Principles",
+  "Fundamental Duties",
+  "Union executive",
+  "Parliament and lawmaking",
+  "Judiciary and judicial review",
+  "State executive and legislature",
+  "Federalism and Centre–State relations",
+  "Local government and Panchayati Raj",
+  "Elections and Election Commission",
+  "Constitutional and statutory bodies",
+  "Emergency provisions",
+  "Constitutional amendments",
+  "Public accountability and audit"
+ ],
+ "economy": [
+  "Scarcity and opportunity cost",
+  "Demand supply and price",
+  "Market structures",
+  "Production factors and sectors",
+  "GDP and national income",
+  "Inflation and price indices",
+  "Poverty and unemployment",
+  "Budgets taxation and public spending",
+  "Fiscal and monetary policy",
+  "Money and credit",
+  "Balance of payments and exchange rates",
+  "Indian economic reforms",
+  "Agriculture industry and services",
+  "Infrastructure and development indicators",
+  "Economic Survey and Union Budget reading",
+  "Interpreting economy indicators"
+ ],
+ "physics_units": [
+  "Units and measurement",
+  "Motion and forces",
+  "Work power and energy",
+  "Gravitation and pressure",
+  "Heat and temperature",
+  "Sound and waves",
+  "Light reflection and refraction",
+  "Electric circuits and power",
+  "Magnetism"
+ ],
+ "chemistry": [
+  "States of matter",
+  "Atoms elements and compounds",
+  "Periodic table basics",
+  "Chemical reactions",
+  "Acids bases and salts",
+  "Metals and non-metals",
+  "Carbon compounds and everyday chemistry"
+ ],
+ "biology": [
+  "Cells and tissues",
+  "Nutrition and digestion",
+  "Respiration and circulation",
+  "Excretion and coordination",
+  "Reproduction and heredity",
+  "Plant photosynthesis and transport",
+  "Microorganisms",
+  "Disease immunity and public health",
+  "Ecosystems and food chains",
+  "Biodiversity and conservation",
+  "Air water and soil pollution",
+  "Climate change and resource management",
+  "Scientific institutions and research literacy"
+ ],
+ "current_affairs": [
+  "International organizations and their roles",
+  "National institutions and their roles",
+  "Sports formats and major events",
+  "Awards and honours categories",
+  "Books authors and genres",
+  "Major infrastructure institutions and networks",
+  "National policy and legislation developments",
+  "International affairs and organizations updates",
+  "Economic and market developments",
+  "RBI regulatory and policy updates",
+  "Banking and financial industry updates",
+  "Union and state budget developments",
+  "Science technology and space developments",
+  "Environment and climate developments",
+  "Sports results and appointments",
+  "Awards and books updates",
+  "Reports indexes and rankings",
+  "State and regional developments",
+  "World and Indian notable personalities",
+  "Common institutions and abbreviations",
+  "Indian public sector and transport institutions"
+ ],
+ "banking_awareness": [
+  "Banking system and bank types",
+  "RBI and its functions",
+  "Monetary policy instruments and transmission",
+  "Commercial banking products",
+  "Deposits and interest",
+  "Loans credit appraisal and collateral",
+  "NPAs and provisioning concepts",
+  "Priority sector lending",
+  "Financial inclusion",
+  "NBFCs and microfinance",
+  "Deposit insurance",
+  "Negotiable instruments and cheques",
+  "KYC AML and customer due diligence concepts",
+  "Customer protection and grievance redressal",
+  "Financial markets and instruments",
+  "Money markets versus capital markets",
+  "Bonds and yields",
+  "Mutual funds and risk",
+  "Insurance and pensions",
+  "Banking regulators and institutions",
+  "Electronic fund transfers",
+  "UPI and payment rails",
+  "Digital wallets and cards",
+  "Digital banking safety",
+  "Financial statements basics",
+  "Reading an RBI circular and effective date"
+ ],
+ "schemes": [
+  "Government schemes and eligibility changes"
+ ],
+ "space": [
+  "Indian space and nuclear programmes"
+ ]
+}

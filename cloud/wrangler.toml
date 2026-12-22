@@ -1,0 +1,43 @@
+name = "zeustudy"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+# Owner dashboard (installable web app) at /admin/
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/v1/*", "/admin/api/*", "/studio/*", "/health", "/"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "zeustudy"
+# Replace with the id printed by `npx wrangler d1 create zeustudy` before the first deploy.
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "PACKS"
+bucket_name = "zeustudy-packs"
+
+# Automatic pack generation runs in the background as a Workflow, one job at a time (free AI limits are per minute).
+[[workflows]]
+name = "zeustudy-gen"
+binding = "GEN_WORKFLOW"
+class_name = "GenWorkflow"
+[workflows.concurrency]
+limit = 1
+
+[triggers]
+crons = ["30 0 * * *"]   # 06:00 IST
+
+[observability]
+enabled = true
+
+# Secrets (set with `npx wrangler secret put NAME`; local values live in .dev.vars):
+#   ADMIN_PASSWORD_HASH  owner password hash (npm run setup prints it)
+#   PACK_SIGNING_KEY     ECDSA P-256 private JWK that signs content manifests
+#   STUDIO_KEY           shared key for the local content studio
+#   FCM_PROJECT_ID, FCM_CLIENT_EMAIL, FCM_PRIVATE_KEY   optional Firebase push
+#   Automatic pack generation (optional; each service is used only when set):
+#     GEMINI_API_KEY, GROQ_API_KEY, OPENROUTER_API_KEY + OPENROUTER_MODEL (var), Workers AI via an [ai] binding named AI
+#     vars: AI_ORDER (default gemini,workersai,groq,openrouter), GEMINI_MODEL, GROQ_MODEL, WORKERS_AI_MODEL

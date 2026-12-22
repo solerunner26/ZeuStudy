@@ -1,0 +1,1105 @@
+{
+ "format": 2,
+ "version": 1,
+ "exams": [
+  {
+   "id": "banking",
+   "en": "Banking",
+   "hi": "बैंकिंग",
+   "detail_en": "SBI and IBPS PO and Clerk",
+   "detail_hi": "SBI और IBPS PO व क्लर्क",
+   "mock": {
+    "questions": 25,
+    "minutes": 15,
+    "plus": 1,
+    "minus": 0.25
+   },
+   "order": 1,
+   "subjects": [
+    "quant",
+    "di",
+    "english",
+    "reasoning",
+    "ga",
+    "gk"
+   ]
+  },
+  {
+   "id": "ssc",
+   "en": "SSC",
+   "hi": "SSC",
+   "detail_en": "CHSL, MTS, GD and Selection Posts",
+   "detail_hi": "CHSL, MTS, GD और सिलेक्शन पोस्ट",
+   "mock": {
+    "questions": 25,
+    "minutes": 15,
+    "plus": 2,
+    "minus": 0.5
+   },
+   "order": 2,
+   "subjects": [
+    "quant",
+    "english",
+    "reasoning",
+    "ga",
+    "gk"
+   ]
+  },
+  {
+   "id": "ssc_cgl",
+   "en": "SSC CGL",
+   "hi": "SSC CGL",
+   "detail_en": "Combined Graduate Level, Tier 1 and 2",
+   "detail_hi": "कंबाइंड ग्रेजुएट लेवल, टियर 1 और 2",
+   "mock": {
+    "questions": 25,
+    "minutes": 15,
+    "plus": 2,
+    "minus": 0.5
+   },
+   "order": 3,
+   "subjects": [
+    "quant",
+    "di",
+    "english",
+    "reasoning",
+    "ga",
+    "gk"
+   ]
+  },
+  {
+   "id": "icar_pg",
+   "en": "ICAR (PG)",
+   "hi": "ICAR (PG)",
+   "detail_en": "AIEEA PG agricultural sciences",
+   "detail_hi": "AIEEA PG कृषि विज्ञान",
+   "mock": {
+    "questions": 25,
+    "minutes": 25,
+    "plus": 4,
+    "minus": 1
+   },
+   "order": 4,
+   "subjects": [
+    "icar_crop",
+    "icar_protect",
+    "icar_soil",
+    "icar_hort",
+    "icar_social",
+    "icar_basic"
+   ]
+  }
+ ],
+ "subjects": [
+  {
+   "id": "english",
+   "en": "English",
+   "hi": "अंग्रेज़ी",
+   "glyph": "Aa",
+   "tone": "pink",
+   "order": 1
+  },
+  {
+   "id": "quant",
+   "en": "Quant",
+   "hi": "गणित",
+   "glyph": "%",
+   "tone": "teal",
+   "order": 2
+  },
+  {
+   "id": "di",
+   "en": "Data Interpretation",
+   "hi": "डेटा विश्लेषण",
+   "glyph": "▥",
+   "tone": "teal",
+   "order": 3
+  },
+  {
+   "id": "reasoning",
+   "en": "Reasoning",
+   "hi": "तर्कशक्ति",
+   "glyph": "⇄",
+   "tone": "amber",
+   "order": 4
+  },
+  {
+   "id": "ga",
+   "en": "General Awareness",
+   "hi": "सामान्य जागरूकता",
+   "glyph": "◎",
+   "tone": "blue",
+   "order": 5
+  },
+  {
+   "id": "gk",
+   "en": "General Knowledge",
+   "hi": "सामान्य ज्ञान",
+   "glyph": "✦",
+   "tone": "blue",
+   "order": 6
+  },
+  {
+   "id": "icar_crop",
+   "en": "Crop Science",
+   "hi": "फसल विज्ञान",
+   "glyph": "❀",
+   "tone": "green",
+   "order": 7
+  },
+  {
+   "id": "icar_protect",
+   "en": "Plant Protection",
+   "hi": "पौध संरक्षण",
+   "glyph": "✚",
+   "tone": "green",
+   "order": 8
+  },
+  {
+   "id": "icar_soil",
+   "en": "Soil Science",
+   "hi": "मृदा विज्ञान",
+   "glyph": "◒",
+   "tone": "amber",
+   "order": 9
+  },
+  {
+   "id": "icar_hort",
+   "en": "Horticulture",
+   "hi": "बागवानी",
+   "glyph": "✿",
+   "tone": "pink",
+   "order": 10
+  },
+  {
+   "id": "icar_social",
+   "en": "Agri Economics & Extension",
+   "hi": "कृषि अर्थशास्त्र व प्रसार",
+   "glyph": "₹",
+   "tone": "blue",
+   "order": 11
+  },
+  {
+   "id": "icar_basic",
+   "en": "Basic Sciences",
+   "hi": "मूल विज्ञान",
+   "glyph": "⚗",
+   "tone": "teal",
+   "order": 12
+  }
+ ],
+ "chapters": [
+  {
+   "id": "number_system",
+   "subject": "quant",
+   "en": "Number system",
+   "hi": "संख्या पद्धति",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 1
+  },
+  {
+   "id": "simplification",
+   "subject": "quant",
+   "en": "Simplification and approximation",
+   "hi": "सरलीकरण और सन्निकटन",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 2
+  },
+  {
+   "id": "percentage",
+   "subject": "quant",
+   "en": "Percentage",
+   "hi": "प्रतिशत",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 3
+  },
+  {
+   "id": "profit_loss",
+   "subject": "quant",
+   "en": "Profit, loss and discount",
+   "hi": "लाभ, हानि और छूट",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 4
+  },
+  {
+   "id": "ratio",
+   "subject": "quant",
+   "en": "Ratio and proportion",
+   "hi": "अनुपात और समानुपात",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 5
+  },
+  {
+   "id": "average",
+   "subject": "quant",
+   "en": "Average",
+   "hi": "औसत",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 6
+  },
+  {
+   "id": "interest",
+   "subject": "quant",
+   "en": "Simple and compound interest",
+   "hi": "साधारण और चक्रवृद्धि ब्याज",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 7
+  },
+  {
+   "id": "time_distance",
+   "subject": "quant",
+   "en": "Speed, time and distance",
+   "hi": "चाल, समय और दूरी",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 8
+  },
+  {
+   "id": "time_work",
+   "subject": "quant",
+   "en": "Time and work",
+   "hi": "समय और कार्य",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 9
+  },
+  {
+   "id": "mixtures",
+   "subject": "quant",
+   "en": "Mixtures and alligation",
+   "hi": "मिश्रण और एलिगेशन",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 10
+  },
+  {
+   "id": "mensuration",
+   "subject": "quant",
+   "en": "Mensuration",
+   "hi": "क्षेत्रमिति",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 11
+  },
+  {
+   "id": "lcm_hcf",
+   "subject": "quant",
+   "en": "LCM and HCF",
+   "hi": "लघुत्तम और महत्तम",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 12
+  },
+  {
+   "id": "partnership",
+   "subject": "quant",
+   "en": "Partnership",
+   "hi": "साझेदारी",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 13
+  },
+  {
+   "id": "permutation",
+   "subject": "quant",
+   "en": "Permutation and combination",
+   "hi": "क्रमचय और संचय",
+   "exams": [
+    "banking",
+    "ssc_cgl"
+   ],
+   "order": 14
+  },
+  {
+   "id": "probability",
+   "subject": "quant",
+   "en": "Probability",
+   "hi": "प्रायिकता",
+   "exams": [
+    "banking",
+    "ssc_cgl"
+   ],
+   "order": 15
+  },
+  {
+   "id": "ages",
+   "subject": "quant",
+   "en": "Problems on ages",
+   "hi": "आयु संबंधी प्रश्न",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 16
+  },
+  {
+   "id": "quadratic",
+   "subject": "quant",
+   "en": "Quadratic equations",
+   "hi": "द्विघात समीकरण",
+   "exams": [
+    "banking"
+   ],
+   "order": 17
+  },
+  {
+   "id": "number_series",
+   "subject": "quant",
+   "en": "Number series",
+   "hi": "संख्या श्रृंखला",
+   "exams": [
+    "banking"
+   ],
+   "order": 18
+  },
+  {
+   "id": "algebra",
+   "subject": "quant",
+   "en": "Algebra",
+   "hi": "बीजगणित",
+   "exams": [
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 19
+  },
+  {
+   "id": "geometry",
+   "subject": "quant",
+   "en": "Geometry",
+   "hi": "ज्यामिति",
+   "exams": [
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 20
+  },
+  {
+   "id": "trigonometry",
+   "subject": "quant",
+   "en": "Trigonometry",
+   "hi": "त्रिकोणमिति",
+   "exams": [
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 21
+  },
+  {
+   "id": "di_tables",
+   "subject": "di",
+   "en": "Tables",
+   "hi": "तालिका",
+   "exams": [
+    "banking",
+    "ssc_cgl"
+   ],
+   "order": 22
+  },
+  {
+   "id": "di_bars",
+   "subject": "di",
+   "en": "Bar and line graphs",
+   "hi": "बार और रेखा ग्राफ़",
+   "exams": [
+    "banking",
+    "ssc_cgl"
+   ],
+   "order": 23
+  },
+  {
+   "id": "di_pie",
+   "subject": "di",
+   "en": "Pie charts",
+   "hi": "पाई चार्ट",
+   "exams": [
+    "banking",
+    "ssc_cgl"
+   ],
+   "order": 24
+  },
+  {
+   "id": "di_stats",
+   "subject": "di",
+   "en": "Statistics",
+   "hi": "सांख्यिकी",
+   "exams": [
+    "ssc_cgl"
+   ],
+   "order": 25
+  },
+  {
+   "id": "di_caselet",
+   "subject": "di",
+   "en": "Caselets",
+   "hi": "केसलेट",
+   "exams": [
+    "banking"
+   ],
+   "order": 26
+  },
+  {
+   "id": "data_sufficiency",
+   "subject": "di",
+   "en": "Data sufficiency",
+   "hi": "डेटा पर्याप्तता",
+   "exams": [
+    "banking"
+   ],
+   "order": 27
+  },
+  {
+   "id": "agreement",
+   "subject": "english",
+   "en": "Subject-verb agreement",
+   "hi": "कर्ता-क्रिया सामंजस्य",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 28
+  },
+  {
+   "id": "articles_nouns",
+   "subject": "english",
+   "en": "Articles and nouns",
+   "hi": "आर्टिकल और संज्ञा",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 29
+  },
+  {
+   "id": "tenses",
+   "subject": "english",
+   "en": "Tenses",
+   "hi": "काल",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 30
+  },
+  {
+   "id": "modals_voice",
+   "subject": "english",
+   "en": "Modals and voice",
+   "hi": "मोडल और वाच्य",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 31
+  },
+  {
+   "id": "pronouns",
+   "subject": "english",
+   "en": "Pronouns",
+   "hi": "सर्वनाम",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 32
+  },
+  {
+   "id": "comparison",
+   "subject": "english",
+   "en": "Adjectives, adverbs and comparison",
+   "hi": "विशेषण, क्रियाविशेषण और तुलना",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 33
+  },
+  {
+   "id": "verbals",
+   "subject": "english",
+   "en": "Gerunds and infinitives",
+   "hi": "गेरुन्ड और इनफिनिटिव",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 34
+  },
+  {
+   "id": "prepositions",
+   "subject": "english",
+   "en": "Prepositions and phrasal verbs",
+   "hi": "प्रीपोज़िशन और फ्रेज़ल वर्ब",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 35
+  },
+  {
+   "id": "conditionals",
+   "subject": "english",
+   "en": "Conditionals",
+   "hi": "शर्तवाचक वाक्य",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 36
+  },
+  {
+   "id": "vocabulary",
+   "subject": "english",
+   "en": "Vocabulary in context",
+   "hi": "संदर्भ में शब्दावली",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 37
+  },
+  {
+   "id": "sentence",
+   "subject": "english",
+   "en": "Sentence structure",
+   "hi": "वाक्य संरचना",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 38
+  },
+  {
+   "id": "reading",
+   "subject": "english",
+   "en": "Reading comprehension",
+   "hi": "अपठित गद्यांश",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 39
+  },
+  {
+   "id": "idioms",
+   "subject": "english",
+   "en": "Idioms and one-word substitution",
+   "hi": "मुहावरे और एक शब्द",
+   "exams": [
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 40
+  },
+  {
+   "id": "series",
+   "subject": "reasoning",
+   "en": "Series",
+   "hi": "श्रृंखला",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 41
+  },
+  {
+   "id": "ranking",
+   "subject": "reasoning",
+   "en": "Order and ranking",
+   "hi": "क्रम और रैंकिंग",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 42
+  },
+  {
+   "id": "direction",
+   "subject": "reasoning",
+   "en": "Direction sense",
+   "hi": "दिशा ज्ञान",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 43
+  },
+  {
+   "id": "calendar",
+   "subject": "reasoning",
+   "en": "Calendar and clock",
+   "hi": "कैलेंडर और घड़ी",
+   "exams": [
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 44
+  },
+  {
+   "id": "coding",
+   "subject": "reasoning",
+   "en": "Coding-decoding",
+   "hi": "कोडिंग-डिकोडिंग",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 45
+  },
+  {
+   "id": "venn",
+   "subject": "reasoning",
+   "en": "Venn diagrams and sets",
+   "hi": "वेन आरेख",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 46
+  },
+  {
+   "id": "input_output",
+   "subject": "reasoning",
+   "en": "Input-output",
+   "hi": "इनपुट-आउटपुट",
+   "exams": [
+    "banking"
+   ],
+   "order": 47
+  },
+  {
+   "id": "puzzles",
+   "subject": "reasoning",
+   "en": "Puzzles and seating",
+   "hi": "पहेली और बैठक व्यवस्था",
+   "exams": [
+    "banking"
+   ],
+   "order": 48
+  },
+  {
+   "id": "syllogism",
+   "subject": "reasoning",
+   "en": "Syllogism",
+   "hi": "न्याय निगमन",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 49
+  },
+  {
+   "id": "inequality",
+   "subject": "reasoning",
+   "en": "Inequality",
+   "hi": "असमानता",
+   "exams": [
+    "banking"
+   ],
+   "order": 50
+  },
+  {
+   "id": "blood_relation",
+   "subject": "reasoning",
+   "en": "Blood relations",
+   "hi": "रक्त संबंध",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 51
+  },
+  {
+   "id": "analogy",
+   "subject": "reasoning",
+   "en": "Analogy and classification",
+   "hi": "सादृश्य और वर्गीकरण",
+   "exams": [
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 52
+  },
+  {
+   "id": "polity",
+   "subject": "ga",
+   "en": "Indian polity",
+   "hi": "भारतीय राजव्यवस्था",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 53
+  },
+  {
+   "id": "economy",
+   "subject": "ga",
+   "en": "Economy and budget",
+   "hi": "अर्थव्यवस्था और बजट",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 54
+  },
+  {
+   "id": "banking_awareness",
+   "subject": "ga",
+   "en": "Banking and financial awareness",
+   "hi": "बैंकिंग और वित्तीय जागरूकता",
+   "exams": [
+    "banking"
+   ],
+   "order": 55
+  },
+  {
+   "id": "current_affairs",
+   "subject": "ga",
+   "en": "Current affairs",
+   "hi": "समसामयिकी",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 56
+  },
+  {
+   "id": "schemes",
+   "subject": "ga",
+   "en": "Government schemes",
+   "hi": "सरकारी योजनाएँ",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 57
+  },
+  {
+   "id": "geography",
+   "subject": "gk",
+   "en": "Geography of India",
+   "hi": "भारत का भूगोल",
+   "exams": [
+    "banking",
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 58
+  },
+  {
+   "id": "history_culture",
+   "subject": "gk",
+   "en": "History, art and culture",
+   "hi": "इतिहास, कला और संस्कृति",
+   "exams": [
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 59
+  },
+  {
+   "id": "space",
+   "subject": "gk",
+   "en": "Solar system and space",
+   "hi": "सौरमंडल और अंतरिक्ष",
+   "exams": [
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 60
+  },
+  {
+   "id": "chemistry",
+   "subject": "gk",
+   "en": "Everyday chemistry",
+   "hi": "दैनिक रसायन",
+   "exams": [
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 61
+  },
+  {
+   "id": "physics_units",
+   "subject": "gk",
+   "en": "Physics and SI units",
+   "hi": "भौतिकी और SI मात्रक",
+   "exams": [
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 62
+  },
+  {
+   "id": "biology",
+   "subject": "gk",
+   "en": "Biology",
+   "hi": "जीव विज्ञान",
+   "exams": [
+    "ssc",
+    "ssc_cgl"
+   ],
+   "order": 63
+  },
+  {
+   "id": "agronomy",
+   "subject": "icar_crop",
+   "en": "Agronomy",
+   "hi": "सस्य विज्ञान",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 64
+  },
+  {
+   "id": "genetics_breeding",
+   "subject": "icar_crop",
+   "en": "Genetics and plant breeding",
+   "hi": "आनुवंशिकी और पादप प्रजनन",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 65
+  },
+  {
+   "id": "crop_physiology",
+   "subject": "icar_crop",
+   "en": "Crop physiology",
+   "hi": "फसल शरीर क्रिया विज्ञान",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 66
+  },
+  {
+   "id": "seed_science",
+   "subject": "icar_crop",
+   "en": "Seed science and technology",
+   "hi": "बीज विज्ञान",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 67
+  },
+  {
+   "id": "entomology",
+   "subject": "icar_protect",
+   "en": "Entomology",
+   "hi": "कीट विज्ञान",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 68
+  },
+  {
+   "id": "plant_pathology",
+   "subject": "icar_protect",
+   "en": "Plant pathology",
+   "hi": "पादप रोग विज्ञान",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 69
+  },
+  {
+   "id": "nematology",
+   "subject": "icar_protect",
+   "en": "Nematology",
+   "hi": "सूत्रकृमि विज्ञान",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 70
+  },
+  {
+   "id": "soil_fertility",
+   "subject": "icar_soil",
+   "en": "Soil fertility and nutrient management",
+   "hi": "मृदा उर्वरता",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 71
+  },
+  {
+   "id": "soil_physics_chem",
+   "subject": "icar_soil",
+   "en": "Soil physics and chemistry",
+   "hi": "मृदा भौतिकी व रसायन",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 72
+  },
+  {
+   "id": "water_management",
+   "subject": "icar_soil",
+   "en": "Irrigation and water management",
+   "hi": "सिंचाई और जल प्रबंधन",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 73
+  },
+  {
+   "id": "fruit_science",
+   "subject": "icar_hort",
+   "en": "Fruit science",
+   "hi": "फल विज्ञान",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 74
+  },
+  {
+   "id": "vegetable_science",
+   "subject": "icar_hort",
+   "en": "Vegetable science",
+   "hi": "सब्ज़ी विज्ञान",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 75
+  },
+  {
+   "id": "floriculture",
+   "subject": "icar_hort",
+   "en": "Floriculture and landscaping",
+   "hi": "पुष्प विज्ञान",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 76
+  },
+  {
+   "id": "agri_economics",
+   "subject": "icar_social",
+   "en": "Agricultural economics",
+   "hi": "कृषि अर्थशास्त्र",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 77
+  },
+  {
+   "id": "agri_extension",
+   "subject": "icar_social",
+   "en": "Agricultural extension",
+   "hi": "कृषि प्रसार",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 78
+  },
+  {
+   "id": "agri_statistics",
+   "subject": "icar_social",
+   "en": "Agricultural statistics",
+   "hi": "कृषि सांख्यिकी",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 79
+  },
+  {
+   "id": "biochemistry",
+   "subject": "icar_basic",
+   "en": "Biochemistry",
+   "hi": "जैव रसायन",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 80
+  },
+  {
+   "id": "microbiology",
+   "subject": "icar_basic",
+   "en": "Agricultural microbiology",
+   "hi": "कृषि सूक्ष्मजीव विज्ञान",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 81
+  },
+  {
+   "id": "plant_biotech",
+   "subject": "icar_basic",
+   "en": "Plant biotechnology",
+   "hi": "पादप जैव प्रौद्योगिकी",
+   "exams": [
+    "icar_pg"
+   ],
+   "order": 82
+  }
+ ]
+}

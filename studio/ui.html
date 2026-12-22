@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZeuStudy Content Studio</title>
+<style>
+  :root { --bg:#f4f5fb; --card:#fff; --ink:#1b1e27; --muted:#5d6273; --line:#dfe2ec; --accent:#4b3fd6; --soft:#e7e5fd;
+          --ok:#145c36; --oksoft:#ddf4e6; --bad:#a3251c; --badsoft:#fde3e0; --warn:#7a4a00; --warnsoft:#fff1d3; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#12141c; --card:#1b1e27; --ink:#eceef4; --muted:#a3a8b8; --line:#343949;
+          --accent:#8f86ff; --soft:#2a2760; --ok:#8fe5b9; --oksoft:#173826; --bad:#ffb1a8; --badsoft:#4a1e1a; --warn:#ffd58c; --warnsoft:#3a2c12; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 60px; }
+  h1 { font-size: 26px; margin: 0 0 4px; } h2 { font-size: 17px; margin: 0 0 12px; }
+  .grid { display:grid; gap:16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:18px; }
+  label { display:block; font-weight:600; font-size:13px; margin:10px 0 4px; color:var(--muted); }
+  input, select { width:100%; padding:10px 12px; border-radius:12px; border:1px solid var(--line); background:var(--bg); color:var(--ink); font:inherit; }
+  button { margin-top:14px; padding:11px 16px; border:0; border-radius:12px; background:var(--accent); color:#fff; font-weight:700; cursor:pointer; }
+  button.ghost { background:var(--soft); color:var(--accent); }
+  button:disabled { opacity:.5; cursor:wait; }
+  .stats { display:flex; gap:10px; flex-wrap:wrap; margin: 12px 0 18px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:10px 14px; min-width:110px; }
+  .stat b { display:block; font-size:22px; font-variant-numeric: tabular-nums; }
+  .pill { display:inline-block; padding:2px 9px; border-radius:99px; font-size:12px; font-weight:700; }
+  .done { background:var(--oksoft); color:var(--ok); } .failed { background:var(--badsoft); color:var(--bad); }
+  .queued, .waiting { background:var(--warnsoft); color:var(--warn); } .running { background:var(--soft); color:var(--accent); }
+  table { width:100%; border-collapse: collapse; font-size:14px; }
+  td, th { text-align:left; padding:8px 6px; border-top:1px solid var(--line); vertical-align: top; }
+  th { color:var(--muted); font-size:12px; text-transform: uppercase; letter-spacing:.04em; border-top:0; }
+  .muted { color:var(--muted); } .msg { margin-top:10px; font-weight:600; }
+  .tablewrap { overflow-x:auto; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ZeuStudy Content Studio</h1>
+  <div class="muted" id="model">Checking the local models…</div>
+  <div class="stats" id="stats"></div>
+
+  <div class="grid">
+    <form class="card" id="pdf">
+      <h2>Add a book (PDF)</h2>
+      <label>PDF file</label><input type="file" name="file" accept="application/pdf" required>
+      <label>Title</label><input name="title" required placeholder="e.g. Quantitative Aptitude">
+      <label>Subject</label><select name="subject" id="subject"></select>
+      <label>Exams</label><input name="exams" value="banking,ssc,ssc_cgl">
+      <label>Rights</label>
+      <select name="rights"><option value="reference">Reference only (lessons written fresh)</option><option value="own">Our own</option>
+        <option value="licensed">Licensed</option><option value="open">Open licence</option></select>
+      <label>Only one chapter (optional)</label><select name="chapter" id="chapter"><option value="">All chapters from the outline</option></select>
+      <label>Pages (with one chapter)</label><input name="pages" placeholder="e.g. 120-158">
+      <button>Queue for the agents</button><div class="msg" id="pdfmsg"></div>
+    </form>
+
+    <form class="card" id="video">
+      <h2>Add a YouTube video</h2>
+      <label>Link</label><input name="url" required placeholder="https://youtu.be/…">
+      <p class="muted">The agents read its captions, find the syllabus topic and link the matching pack or write a new one.</p>
+      <button>Queue the video</button><div class="msg" id="vidmsg"></div>
+    </form>
+
+    <div class="card">
+      <h2>Queue</h2>
+      <p class="muted">Hermes keeps the worker running every 30 minutes. Lessons from untrusted sources wait for review in the owner dashboard.</p>
+      <button class="ghost" id="retry">Retry failed</button>
+      <button class="ghost" id="publish">Publish to phones now</button>
+      <div class="msg" id="qmsg"></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h2>Recent work</h2>
+    <div class="tablewrap"><table><thead><tr><th>State</th><th>Kind</th><th>Chapter</th><th>Source</th><th>Detail</th></tr></thead>
+      <tbody id="rows"></tbody></table></div>
+  </div>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+async function api(path, opts) {
+  const r = await fetch(path, opts); const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.error || r.statusText); return j;
+}
+async function loadCatalog() {
+  try {
+    const { catalog } = await api('/api/catalog');
+    $('subject').innerHTML = catalog.subjects.map((s) => `<option value="${esc(s.id)}">${esc(s.en)}</option>`).join('');
+    const fill = () => {
+      const sub = $('subject').value;
+      $('chapter').innerHTML = '<option value="">All chapters from the outline</option>' + catalog.chapters
+        .filter((c) => c.subject === sub).map((c) => `<option value="${esc(c.id)}">${esc(c.en)}</option>`).join('');
+    };
+    $('subject').onchange = fill; fill();
+  } catch (e) { $('model').textContent = e.message; }
+}
+async function loadQueue() {
+  try {
+    const q = await api('/api/queue');
+    $('model').textContent = (q.model.ready ? 'Models ready: ' : 'Models not ready: ') + q.model.detail;
+    const totals = {};
+    q.counts.forEach((c) => { totals[c.state] = (totals[c.state] || 0) + c.n; });
+    $('stats').innerHTML = ['queued', 'waiting', 'done', 'failed'].map((k) =>
+      `<div class="stat"><span class="muted">${k}</span><b>${totals[k] || 0}</b></div>`).join('');
+    $('rows').innerHTML = q.tasks.slice(0, 80).map((t) => {
+      const p = JSON.parse(t.payload || '{}');
+      return `<tr><td><span class="pill ${esc(t.state)}">${esc(t.state)}</span></td><td>${esc(t.kind)}</td>
+        <td>${esc(t.chapter)}${p.concept ? ' · ' + esc(p.concept) : ''}</td><td class="muted">${esc(t.title)}</td><td>${esc(t.detail)}</td></tr>`;
+    }).join('');
+  } catch (e) { $('model').textContent = e.message; }
+}
+$('pdf').onsubmit = async (ev) => {
+  ev.preventDefault(); const f = new FormData(ev.target); const btn = ev.target.querySelector('button');
+  const file = f.get('file'); if (!file || !file.size) return;
+  const q = new URLSearchParams({ title: f.get('title'), subject: f.get('subject'), exams: f.get('exams'), rights: f.get('rights') });
+  if (f.get('chapter')) {
+    q.set('chapter', f.get('chapter'));
+    const m = String(f.get('pages') || '').match(/(\d+)\s*-\s*(\d+)/); if (m) { q.set('first', m[1]); q.set('last', m[2]); }
+  }
+  btn.disabled = true; $('pdfmsg').textContent = 'Uploading and reading the outline…';
+  try { $('pdfmsg').textContent = (await api('/api/upload?' + q, { method: 'POST', body: file })).message; loadQueue(); }
+  catch (e) { $('pdfmsg').textContent = e.message; } finally { btn.disabled = false; }
+};
+$('video').onsubmit = async (ev) => {
+  ev.preventDefault(); const url = new FormData(ev.target).get('url');
+  try { $('vidmsg').textContent = (await api('/api/video?' + new URLSearchParams({ url }), { method: 'POST' })).message; loadQueue(); }
+  catch (e) { $('vidmsg').textContent = e.message; }
+};
+$('retry').onclick = async () => { await api('/api/retry', { method: 'POST' }); $('qmsg').textContent = 'Failed tasks queued again.'; loadQueue(); };
+$('publish').onclick = async (ev) => {
+  ev.target.disabled = true;
+  try { $('qmsg').textContent = (await api('/api/publish', { method: 'POST' })).message; } catch (e) { $('qmsg').textContent = e.message; }
+  finally { ev.target.disabled = false; }
+};
+loadCatalog(); loadQueue(); setInterval(loadQueue, 10000);
+</script>
+</body>
+</html>

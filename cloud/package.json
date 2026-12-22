@@ -1,0 +1,16 @@
+{
+  "name": "zeustudy-cloud",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "migrate:local": "wrangler d1 migrations apply zeustudy --local",
+    "dev": "wrangler dev --ip 0.0.0.0 --port 8788",
+    "deploy:live": "wrangler deploy -c wrangler.live.toml",
+    "migrate:live": "wrangler d1 migrations apply zeustudy --remote -c wrangler.live.toml",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.170.0"
+  }
+}

@@ -1,0 +1,52 @@
+{
+ "history": [
+  [
+   "queued",
+   1797771953
+  ],
+  [
+   "generated",
+   1797771953
+  ],
+  [
+   "checks-failed",
+   1797771954
+  ],
+  [
+   "saved",
+   1797772017
+  ],
+  [
+   "saved",
+   1797772119
+  ],
+  [
+   "live-on-staging",
+   1797772512
+  ],
+  [
+   "live-on-staging",
+   1797772547
+  ],
+  [
+   "saved",
+   1797774657
+  ],
+  [
+   "live-on-staging",
+   1797774836
+  ],
+  [
+   "waiting-for-owner",
+   1797776141
+  ]
+ ],
+ "title": "Monuments of India",
+ "state": "waiting-for-owner",
+ "updated": 1797776141,
+ "generator": "Claude Code session (Claude Opus 5.5), standing in for the GPU batch model",
+ "sha256": "2815976eb3bd3429c45be4c1b79bbd4096ee90ed8318199b4da691ab0cf5c1ef",
+ "bytes": 232434,
+ "manifest": 2,
+ "test_only": true
+}

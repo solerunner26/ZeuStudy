@@ -1,0 +1,40 @@
+# ---- build output and caches ----
+build/
+.gradle/
+.kotlin/
+**/node_modules/
+**/.wrangler/
+__pycache__/
+*.pyc
+*.log
+local.properties
+
+# ---- secrets: never commit ----
+.dev.vars
+.dev.vars*
+*.env
+.studio.env
+secrets*.json
+*.keystore
+*.jks
+*.pem
+google-services.json
+tools/weekpack-demo/.staging/
+
+# ---- built apps and handoff zips (APKs go to GitHub Releases) ----
+deliverables/
+*.apk
+*.aab
+
+# ---- licensed source material (author's permission covers the class, not public sharing) ----
+studio/library/
+studio/weekpacks/wk02-percentages/
+studio/weekpacks/**/*.zip
+studio/weekpacks/**/gpu-batch/
+tools/colab/analogy-job.json
+tools/colab/job.json
+content/plan/
+content/inbox/
+*.pdf
+!studio/samples/monuments-of-india.pdf
+studio/.state/

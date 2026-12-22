@@ -1,0 +1,488 @@
+﻿concept_id,subject,topic_family,concept,entry_type,status
+Q-001,Maths / Quant,Number foundations,Place value and number lines,lesson_candidate,proposed_not_approved
+Q-002,Maths / Quant,Number foundations,Whole numbers and integers,lesson_candidate,proposed_not_approved
+Q-003,Maths / Quant,Number foundations,Order of operations,lesson_candidate,proposed_not_approved
+Q-004,Maths / Quant,Number foundations,Factors and multiples,lesson_candidate,proposed_not_approved
+Q-005,Maths / Quant,Number foundations,Prime factorization,lesson_candidate,proposed_not_approved
+Q-006,Maths / Quant,Number foundations,Divisibility tests,lesson_candidate,proposed_not_approved
+Q-007,Maths / Quant,Number foundations,HCF and LCM,lesson_candidate,proposed_not_approved
+Q-008,Maths / Quant,Number foundations,Remainders and modular intuition,lesson_candidate,proposed_not_approved
+Q-009,Maths / Quant,Number foundations,Last digit and cyclicity,lesson_candidate,proposed_not_approved
+Q-010,Maths / Quant,Number foundations,Fractions and equivalent fractions,lesson_candidate,proposed_not_approved
+Q-011,Maths / Quant,Number foundations,Decimal notation and operations,lesson_candidate,proposed_not_approved
+Q-012,Maths / Quant,Number foundations,Fraction–decimal conversion,lesson_candidate,proposed_not_approved
+Q-013,Maths / Quant,Number foundations,Recurring decimals,lesson_candidate,proposed_not_approved
+Q-014,Maths / Quant,Number foundations,Squares and square roots,lesson_candidate,proposed_not_approved
+Q-015,Maths / Quant,Number foundations,Powers and exponent laws,lesson_candidate,proposed_not_approved
+Q-016,Maths / Quant,Number foundations,Cubes and cube roots,lesson_candidate,proposed_not_approved
+Q-017,Maths / Quant,Number foundations,Surds and rationalization,lesson_candidate,proposed_not_approved
+Q-018,Maths / Quant,Number foundations,Approximation and rounding,lesson_candidate,proposed_not_approved
+Q-019,Maths / Quant,Proportional arithmetic,Ratios and equivalent ratios,lesson_candidate,proposed_not_approved
+Q-020,Maths / Quant,Proportional arithmetic,Direct and inverse proportion,lesson_candidate,proposed_not_approved
+Q-021,Maths / Quant,Proportional arithmetic,Unitary method and unit rate,lesson_candidate,proposed_not_approved
+Q-022,Maths / Quant,Proportional arithmetic,Percentage meaning and conversions,lesson_candidate,proposed_not_approved
+Q-023,Maths / Quant,Proportional arithmetic,Percentage of a quantity,lesson_candidate,proposed_not_approved
+Q-024,Maths / Quant,Proportional arithmetic,Finding the original base,lesson_candidate,proposed_not_approved
+Q-025,Maths / Quant,Proportional arithmetic,Percentage increase and decrease,lesson_candidate,proposed_not_approved
+Q-026,Maths / Quant,Proportional arithmetic,Successive percentage change,lesson_candidate,proposed_not_approved
+Q-027,Maths / Quant,Proportional arithmetic,Percentage points versus percent change,lesson_candidate,proposed_not_approved
+Q-028,Maths / Quant,Proportional arithmetic,Comparing populations and quantities,lesson_candidate,proposed_not_approved
+Q-029,Maths / Quant,Proportional arithmetic,Simple averages,lesson_candidate,proposed_not_approved
+Q-030,Maths / Quant,Proportional arithmetic,Weighted averages,lesson_candidate,proposed_not_approved
+Q-031,Maths / Quant,Proportional arithmetic,Changes to an average,lesson_candidate,proposed_not_approved
+Q-032,Maths / Quant,Proportional arithmetic,Age relationships,lesson_candidate,proposed_not_approved
+Q-033,Maths / Quant,Proportional arithmetic,Partnership and capital-time shares,lesson_candidate,proposed_not_approved
+Q-034,Maths / Quant,Proportional arithmetic,Mixture concentration,lesson_candidate,proposed_not_approved
+Q-035,Maths / Quant,Proportional arithmetic,Alligation,lesson_candidate,proposed_not_approved
+Q-036,Maths / Quant,Proportional arithmetic,Replacement and dilution,lesson_candidate,proposed_not_approved
+Q-037,Maths / Quant,Commercial arithmetic,Cost price and selling price,lesson_candidate,proposed_not_approved
+Q-038,Maths / Quant,Commercial arithmetic,Profit and loss percentage,lesson_candidate,proposed_not_approved
+Q-039,Maths / Quant,Commercial arithmetic,Marked price and discount,lesson_candidate,proposed_not_approved
+Q-040,Maths / Quant,Commercial arithmetic,Successive discounts,lesson_candidate,proposed_not_approved
+Q-041,Maths / Quant,Commercial arithmetic,Simple interest,lesson_candidate,proposed_not_approved
+Q-042,Maths / Quant,Commercial arithmetic,Compound interest and compounding frequency,lesson_candidate,proposed_not_approved
+Q-043,Maths / Quant,Commercial arithmetic,Comparing simple and compound interest,lesson_candidate,proposed_not_approved
+Q-044,Maths / Quant,Commercial arithmetic,Depreciation and growth,lesson_candidate,proposed_not_approved
+Q-045,Maths / Quant,Commercial arithmetic,Installment problems and present-value intuition,lesson_candidate,proposed_not_approved
+Q-046,Maths / Quant,Work and motion,Work rates and efficiency,lesson_candidate,proposed_not_approved
+Q-047,Maths / Quant,Work and motion,Combined work,lesson_candidate,proposed_not_approved
+Q-048,Maths / Quant,Work and motion,Work and wages,lesson_candidate,proposed_not_approved
+Q-049,Maths / Quant,Work and motion,Pipes and cisterns,lesson_candidate,proposed_not_approved
+Q-050,Maths / Quant,Work and motion,Speed distance and time,lesson_candidate,proposed_not_approved
+Q-051,Maths / Quant,Work and motion,Average speed,lesson_candidate,proposed_not_approved
+Q-052,Maths / Quant,Work and motion,Relative speed,lesson_candidate,proposed_not_approved
+Q-053,Maths / Quant,Work and motion,Train crossing,lesson_candidate,proposed_not_approved
+Q-054,Maths / Quant,Work and motion,Boats and streams,lesson_candidate,proposed_not_approved
+Q-055,Maths / Quant,Work and motion,Races and circular tracks,lesson_candidate,proposed_not_approved
+Q-056,Maths / Quant,Algebra,Expressions and substitution,lesson_candidate,proposed_not_approved
+Q-057,Maths / Quant,Algebra,Linear equations in one variable,lesson_candidate,proposed_not_approved
+Q-058,Maths / Quant,Algebra,Simultaneous linear equations,lesson_candidate,proposed_not_approved
+Q-059,Maths / Quant,Algebra,Graphs of linear equations,lesson_candidate,proposed_not_approved
+Q-060,Maths / Quant,Algebra,Algebraic identities and factorization,lesson_candidate,proposed_not_approved
+Q-061,Maths / Quant,Algebra,Quadratic equations and roots,lesson_candidate,proposed_not_approved
+Q-062,Maths / Quant,Algebra,Comparing roots and quantities,lesson_candidate,proposed_not_approved
+Q-063,Maths / Quant,Algebra,Inequalities,lesson_candidate,proposed_not_approved
+Q-064,Maths / Quant,Algebra,Arithmetic progressions,lesson_candidate,proposed_not_approved
+Q-065,Maths / Quant,Algebra,Geometric progressions,lesson_candidate,proposed_not_approved
+Q-066,Maths / Quant,Geometry,Lines and angle relationships,lesson_candidate,proposed_not_approved
+Q-067,Maths / Quant,Geometry,Triangles and angle properties,lesson_candidate,proposed_not_approved
+Q-068,Maths / Quant,Geometry,Congruence,lesson_candidate,proposed_not_approved
+Q-069,Maths / Quant,Geometry,Similarity and scale,lesson_candidate,proposed_not_approved
+Q-070,Maths / Quant,Geometry,Pythagoras theorem,lesson_candidate,proposed_not_approved
+Q-071,Maths / Quant,Geometry,Median altitude and angle bisector,lesson_candidate,proposed_not_approved
+Q-072,Maths / Quant,Geometry,Centroid incenter circumcenter and orthocenter,lesson_candidate,proposed_not_approved
+Q-073,Maths / Quant,Geometry,Quadrilaterals and their properties,lesson_candidate,proposed_not_approved
+Q-074,Maths / Quant,Geometry,Regular polygons,lesson_candidate,proposed_not_approved
+Q-075,Maths / Quant,Geometry,Circle arc chord and sector,lesson_candidate,proposed_not_approved
+Q-076,Maths / Quant,Geometry,Angles subtended by chords,lesson_candidate,proposed_not_approved
+Q-077,Maths / Quant,Geometry,Cyclic quadrilaterals,lesson_candidate,proposed_not_approved
+Q-078,Maths / Quant,Geometry,Tangents to a circle,lesson_candidate,proposed_not_approved
+Q-079,Maths / Quant,Geometry,Common tangents,lesson_candidate,proposed_not_approved
+Q-080,Maths / Quant,Mensuration,Perimeter and area of triangles and quadrilaterals,lesson_candidate,proposed_not_approved
+Q-081,Maths / Quant,Mensuration,Regular polygon area,lesson_candidate,proposed_not_approved
+Q-082,Maths / Quant,Mensuration,Circle circumference and area,lesson_candidate,proposed_not_approved
+Q-083,Maths / Quant,Mensuration,Arc length and sector area,lesson_candidate,proposed_not_approved
+Q-084,Maths / Quant,Mensuration,Composite plane figures,lesson_candidate,proposed_not_approved
+Q-085,Maths / Quant,Mensuration,Cuboid and cube,lesson_candidate,proposed_not_approved
+Q-086,Maths / Quant,Mensuration,Right prisms,lesson_candidate,proposed_not_approved
+Q-087,Maths / Quant,Mensuration,Right circular cylinder,lesson_candidate,proposed_not_approved
+Q-088,Maths / Quant,Mensuration,Right circular cone,lesson_candidate,proposed_not_approved
+Q-089,Maths / Quant,Mensuration,Sphere and hemisphere,lesson_candidate,proposed_not_approved
+Q-090,Maths / Quant,Mensuration,Right pyramids with triangular or square bases,lesson_candidate,proposed_not_approved
+Q-091,Maths / Quant,Mensuration,Surface area versus volume,lesson_candidate,proposed_not_approved
+Q-092,Maths / Quant,Mensuration,Scaling and unit conversion,lesson_candidate,proposed_not_approved
+Q-093,Maths / Quant,Trigonometry,Degree and radian measures,lesson_candidate,proposed_not_approved
+Q-094,Maths / Quant,Trigonometry,Trigonometric ratios,lesson_candidate,proposed_not_approved
+Q-095,Maths / Quant,Trigonometry,Standard angle values,lesson_candidate,proposed_not_approved
+Q-096,Maths / Quant,Trigonometry,Complementary angles,lesson_candidate,proposed_not_approved
+Q-097,Maths / Quant,Trigonometry,Basic trigonometric identities,lesson_candidate,proposed_not_approved
+Q-098,Maths / Quant,Trigonometry,Heights and distances,lesson_candidate,proposed_not_approved
+Q-099,Maths / Quant,Elementary statistics and probability,Mean median and mode,lesson_candidate,proposed_not_approved
+Q-100,Maths / Quant,Elementary statistics and probability,Range variance and standard deviation,lesson_candidate,proposed_not_approved
+Q-101,Maths / Quant,Elementary statistics and probability,Counting principle,lesson_candidate,proposed_not_approved
+Q-102,Maths / Quant,Elementary statistics and probability,Permutations and combinations,lesson_candidate,proposed_not_approved
+Q-103,Maths / Quant,Elementary statistics and probability,Sample spaces and events,lesson_candidate,proposed_not_approved
+Q-104,Maths / Quant,Elementary statistics and probability,Probability and complements,lesson_candidate,proposed_not_approved
+Q-105,Maths / Quant,Elementary statistics and probability,Mutually exclusive versus independent events,lesson_candidate,proposed_not_approved
+Q-106,Maths / Quant,Elementary statistics and probability,With versus without replacement,lesson_candidate,proposed_not_approved
+Q-107,Maths / Quant,Elementary statistics and probability,Conditional probability basics,lesson_candidate,proposed_not_approved
+D-001,Data Interpretation,Reading representations,Tables and row-column totals,lesson_candidate,proposed_not_approved
+D-002,Data Interpretation,Reading representations,Bar and stacked bar charts,lesson_candidate,proposed_not_approved
+D-003,Data Interpretation,Reading representations,Line charts and trends,lesson_candidate,proposed_not_approved
+D-004,Data Interpretation,Reading representations,Pie charts and shares,lesson_candidate,proposed_not_approved
+D-005,Data Interpretation,Reading representations,Histograms and class intervals,lesson_candidate,proposed_not_approved
+D-006,Data Interpretation,Reading representations,Frequency polygons,lesson_candidate,proposed_not_approved
+D-007,Data Interpretation,Reading representations,Scatter plots and association,lesson_candidate,proposed_not_approved
+D-008,Data Interpretation,Reading representations,Pictographs and infographic legends,lesson_candidate,proposed_not_approved
+D-009,Data Interpretation,Reading representations,Mixed source sets,lesson_candidate,proposed_not_approved
+D-010,Data Interpretation,Reading representations,Caselet data without a chart,lesson_candidate,proposed_not_approved
+D-011,Data Interpretation,Reading representations,Incomplete tables and missing values,lesson_candidate,proposed_not_approved
+D-012,Data Interpretation,Drawing quantitative conclusions,Units scales and baselines,lesson_candidate,proposed_not_approved
+D-013,Data Interpretation,Drawing quantitative conclusions,Absolute versus relative comparisons,lesson_candidate,proposed_not_approved
+D-014,Data Interpretation,Drawing quantitative conclusions,Ratios and percent shares in data,lesson_candidate,proposed_not_approved
+D-015,Data Interpretation,Drawing quantitative conclusions,Growth and change across periods,lesson_candidate,proposed_not_approved
+D-016,Data Interpretation,Drawing quantitative conclusions,Weighted averages from data,lesson_candidate,proposed_not_approved
+D-017,Data Interpretation,Drawing quantitative conclusions,Aggregation and disaggregation,lesson_candidate,proposed_not_approved
+D-018,Data Interpretation,Drawing quantitative conclusions,Index values and base periods,lesson_candidate,proposed_not_approved
+D-019,Data Interpretation,Drawing quantitative conclusions,Rank and compare across groups,lesson_candidate,proposed_not_approved
+D-020,Data Interpretation,Drawing quantitative conclusions,Estimating from a chart,lesson_candidate,proposed_not_approved
+D-021,Data Interpretation,Drawing quantitative conclusions,Insufficient or inconsistent data,lesson_candidate,proposed_not_approved
+D-022,Data Interpretation,Drawing quantitative conclusions,Misleading axes and chart interpretation,lesson_candidate,proposed_not_approved
+R-001,Reasoning,Classification and patterns,Semantic analogies,lesson_candidate,proposed_not_approved
+R-002,Reasoning,Classification and patterns,Number and symbol analogies,lesson_candidate,proposed_not_approved
+R-003,Reasoning,Classification and patterns,Figural analogies,lesson_candidate,proposed_not_approved
+R-004,Reasoning,Classification and patterns,Semantic classification,lesson_candidate,proposed_not_approved
+R-005,Reasoning,Classification and patterns,Number and symbol classification,lesson_candidate,proposed_not_approved
+R-006,Reasoning,Classification and patterns,Figural classification,lesson_candidate,proposed_not_approved
+R-007,Reasoning,Classification and patterns,Number series,lesson_candidate,proposed_not_approved
+R-008,Reasoning,Classification and patterns,Alphabet and word series,lesson_candidate,proposed_not_approved
+R-009,Reasoning,Classification and patterns,Figural series,lesson_candidate,proposed_not_approved
+R-010,Reasoning,Classification and patterns,Missing terms and trends,lesson_candidate,proposed_not_approved
+R-011,Reasoning,Classification and patterns,Word building,lesson_candidate,proposed_not_approved
+R-012,Reasoning,Classification and patterns,Dictionary order,lesson_candidate,proposed_not_approved
+R-013,Reasoning,Classification and patterns,Coding and decoding,lesson_candidate,proposed_not_approved
+R-014,Reasoning,Classification and patterns,Symbol substitution and operations,lesson_candidate,proposed_not_approved
+R-015,Reasoning,Relationships and constraints,Directions and displacement,lesson_candidate,proposed_not_approved
+R-016,Reasoning,Relationships and constraints,Map reasoning,lesson_candidate,proposed_not_approved
+R-017,Reasoning,Relationships and constraints,Blood relations and family trees,lesson_candidate,proposed_not_approved
+R-018,Reasoning,Relationships and constraints,Order and ranking,lesson_candidate,proposed_not_approved
+R-019,Reasoning,Relationships and constraints,Linear seating,lesson_candidate,proposed_not_approved
+R-020,Reasoning,Relationships and constraints,Circular seating,lesson_candidate,proposed_not_approved
+R-021,Reasoning,Relationships and constraints,Parallel rows and facing directions,lesson_candidate,proposed_not_approved
+R-022,Reasoning,Relationships and constraints,Floor and building puzzles,lesson_candidate,proposed_not_approved
+R-023,Reasoning,Relationships and constraints,Box and stack puzzles,lesson_candidate,proposed_not_approved
+R-024,Reasoning,Relationships and constraints,Calendar and scheduling puzzles,lesson_candidate,proposed_not_approved
+R-025,Reasoning,Relationships and constraints,Grouping and assignment puzzles,lesson_candidate,proposed_not_approved
+R-026,Reasoning,Relationships and constraints,Input-output sequences,lesson_candidate,proposed_not_approved
+R-027,Reasoning,Relationships and constraints,Clocks and calendars,lesson_candidate,proposed_not_approved
+R-028,Reasoning,Deduction and judgment,Sets and Venn diagrams,lesson_candidate,proposed_not_approved
+R-029,Reasoning,Deduction and judgment,Syllogisms,lesson_candidate,proposed_not_approved
+R-030,Reasoning,Deduction and judgment,Coded inequalities,lesson_candidate,proposed_not_approved
+R-031,Reasoning,Deduction and judgment,Statements and conclusions,lesson_candidate,proposed_not_approved
+R-032,Reasoning,Deduction and judgment,Assumptions,lesson_candidate,proposed_not_approved
+R-033,Reasoning,Deduction and judgment,Inference versus conclusion,lesson_candidate,proposed_not_approved
+R-034,Reasoning,Deduction and judgment,Strong and weak arguments,lesson_candidate,proposed_not_approved
+R-035,Reasoning,Deduction and judgment,Course of action,lesson_candidate,proposed_not_approved
+R-036,Reasoning,Deduction and judgment,Cause versus effect,lesson_candidate,proposed_not_approved
+R-037,Reasoning,Deduction and judgment,Decision making,lesson_candidate,proposed_not_approved
+R-038,Reasoning,Deduction and judgment,Data sufficiency,lesson_candidate,proposed_not_approved
+R-039,Reasoning,Deduction and judgment,Problem solving and critical thinking,lesson_candidate,proposed_not_approved
+R-040,Reasoning,Deduction and judgment,Social and emotional reasoning,lesson_candidate,proposed_not_approved
+R-041,Reasoning,Spatial reasoning,Mirror and water images,lesson_candidate,proposed_not_approved
+R-042,Reasoning,Spatial reasoning,Paper folding and cutting,lesson_candidate,proposed_not_approved
+R-043,Reasoning,Spatial reasoning,Punched-hole patterns,lesson_candidate,proposed_not_approved
+R-044,Reasoning,Spatial reasoning,Embedded figures,lesson_candidate,proposed_not_approved
+R-045,Reasoning,Spatial reasoning,Figure completion,lesson_candidate,proposed_not_approved
+R-046,Reasoning,Spatial reasoning,Figure counting,lesson_candidate,proposed_not_approved
+R-047,Reasoning,Spatial reasoning,Rotation and spatial orientation,lesson_candidate,proposed_not_approved
+R-048,Reasoning,Spatial reasoning,Cubes and dice,lesson_candidate,proposed_not_approved
+R-049,Reasoning,Spatial reasoning,Nets and unfolding,lesson_candidate,proposed_not_approved
+E-001,English,Grammar,Parts of speech,lesson_candidate,proposed_not_approved
+E-002,English,Grammar,Nouns and countability,lesson_candidate,proposed_not_approved
+E-003,English,Grammar,Pronouns and reference,lesson_candidate,proposed_not_approved
+E-004,English,Grammar,Articles and determiners,lesson_candidate,proposed_not_approved
+E-005,English,Grammar,Adjectives and comparison,lesson_candidate,proposed_not_approved
+E-006,English,Grammar,Adverbs and placement,lesson_candidate,proposed_not_approved
+E-007,English,Grammar,Prepositions,lesson_candidate,proposed_not_approved
+E-008,English,Grammar,Conjunctions and connectors,lesson_candidate,proposed_not_approved
+E-009,English,Grammar,Verb forms and auxiliaries,lesson_candidate,proposed_not_approved
+E-010,English,Grammar,Tense and aspect,lesson_candidate,proposed_not_approved
+E-011,English,Grammar,Subject–verb agreement,lesson_candidate,proposed_not_approved
+E-012,English,Grammar,Modals,lesson_candidate,proposed_not_approved
+E-013,English,Grammar,Gerunds infinitives and participles,lesson_candidate,proposed_not_approved
+E-014,English,Grammar,Phrases and clauses,lesson_candidate,proposed_not_approved
+E-015,English,Grammar,Conditionals,lesson_candidate,proposed_not_approved
+E-016,English,Grammar,Parallelism,lesson_candidate,proposed_not_approved
+E-017,English,Grammar,Modifiers,lesson_candidate,proposed_not_approved
+E-018,English,Grammar,Negation and question forms,lesson_candidate,proposed_not_approved
+E-019,English,Grammar,Active and passive voice,lesson_candidate,proposed_not_approved
+E-020,English,Grammar,Direct and indirect speech,lesson_candidate,proposed_not_approved
+E-021,English,Grammar,Punctuation and mechanics,lesson_candidate,proposed_not_approved
+E-022,English,Vocabulary and usage,Roots prefixes and suffixes,lesson_candidate,proposed_not_approved
+E-023,English,Vocabulary and usage,Word families,lesson_candidate,proposed_not_approved
+E-024,English,Vocabulary and usage,Synonyms,lesson_candidate,proposed_not_approved
+E-025,English,Vocabulary and usage,Antonyms,lesson_candidate,proposed_not_approved
+E-026,English,Vocabulary and usage,Homonyms and homophones,lesson_candidate,proposed_not_approved
+E-027,English,Vocabulary and usage,Confusable words,lesson_candidate,proposed_not_approved
+E-028,English,Vocabulary and usage,Spelling,lesson_candidate,proposed_not_approved
+E-029,English,Vocabulary and usage,Idioms and phrases,lesson_candidate,proposed_not_approved
+E-030,English,Vocabulary and usage,Phrasal verbs,lesson_candidate,proposed_not_approved
+E-031,English,Vocabulary and usage,Collocations,lesson_candidate,proposed_not_approved
+E-032,English,Vocabulary and usage,One-word substitution,lesson_candidate,proposed_not_approved
+E-033,English,Vocabulary and usage,Word meaning in context,lesson_candidate,proposed_not_approved
+E-034,English,Vocabulary and usage,Register and tone,lesson_candidate,proposed_not_approved
+E-035,English,Reading and editing,Sentence error detection,lesson_candidate,proposed_not_approved
+E-036,English,Reading and editing,Sentence improvement,lesson_candidate,proposed_not_approved
+E-037,English,Reading and editing,Single and multiple blanks,lesson_candidate,proposed_not_approved
+E-038,English,Reading and editing,Cloze passages,lesson_candidate,proposed_not_approved
+E-039,English,Reading and editing,Sentence and paragraph ordering,lesson_candidate,proposed_not_approved
+E-040,English,Reading and editing,Main idea and title,lesson_candidate,proposed_not_approved
+E-041,English,Reading and editing,Supporting details,lesson_candidate,proposed_not_approved
+E-042,English,Reading and editing,Inference and implication,lesson_candidate,proposed_not_approved
+E-043,English,Reading and editing,Author purpose and tone,lesson_candidate,proposed_not_approved
+E-044,English,Reading and editing,Fact versus opinion,lesson_candidate,proposed_not_approved
+E-045,English,Reading and editing,Reference and cohesion,lesson_candidate,proposed_not_approved
+E-046,English,Reading and editing,Argument structure,lesson_candidate,proposed_not_approved
+E-047,English,Reading and editing,Editorial and report comprehension,lesson_candidate,proposed_not_approved
+E-048,English,Reading and editing,Vocabulary in passages,lesson_candidate,proposed_not_approved
+E-049,English,Written expression,Paragraph structure,lesson_candidate,proposed_not_approved
+E-050,English,Written expression,Summary and précis skills,lesson_candidate,proposed_not_approved
+E-051,English,Written expression,Essay structure and argument,lesson_candidate,proposed_not_approved
+E-052,English,Written expression,Grammar and coherence editing,lesson_candidate,proposed_not_approved
+K-001,General Knowledge,Ancient and medieval India,Prehistory and early settlements,lesson_candidate,proposed_not_approved
+K-002,General Knowledge,Ancient and medieval India,Indus Valley civilization,lesson_candidate,proposed_not_approved
+K-003,General Knowledge,Ancient and medieval India,Vedic society and polity,lesson_candidate,proposed_not_approved
+K-004,General Knowledge,Ancient and medieval India,Mahajanapadas and Magadha,lesson_candidate,proposed_not_approved
+K-005,General Knowledge,Ancient and medieval India,Buddhism and Jainism,lesson_candidate,proposed_not_approved
+K-006,General Knowledge,Ancient and medieval India,Mauryan state and Ashoka,lesson_candidate,proposed_not_approved
+K-007,General Knowledge,Ancient and medieval India,Post-Mauryan kingdoms,lesson_candidate,proposed_not_approved
+K-008,General Knowledge,Ancient and medieval India,Guptas,lesson_candidate,proposed_not_approved
+K-009,General Knowledge,Ancient and medieval India,Sangam age,lesson_candidate,proposed_not_approved
+K-010,General Knowledge,Ancient and medieval India,South Indian dynasties,lesson_candidate,proposed_not_approved
+K-011,General Knowledge,Ancient and medieval India,Delhi Sultanate,lesson_candidate,proposed_not_approved
+K-012,General Knowledge,Ancient and medieval India,Vijayanagara and Bahmani kingdoms,lesson_candidate,proposed_not_approved
+K-013,General Knowledge,Ancient and medieval India,Mughal polity and administration,lesson_candidate,proposed_not_approved
+K-014,General Knowledge,Ancient and medieval India,Marathas and regional powers,lesson_candidate,proposed_not_approved
+K-015,General Knowledge,Ancient and medieval India,Bhakti and Sufi movements,lesson_candidate,proposed_not_approved
+K-016,General Knowledge,Modern India,European trading companies,lesson_candidate,proposed_not_approved
+K-017,General Knowledge,Modern India,Expansion of Company rule,lesson_candidate,proposed_not_approved
+K-018,General Knowledge,Modern India,Colonial administration and revenue,lesson_candidate,proposed_not_approved
+K-019,General Knowledge,Modern India,Revolt of 1857,lesson_candidate,proposed_not_approved
+K-020,General Knowledge,Modern India,Social and religious reform movements,lesson_candidate,proposed_not_approved
+K-021,General Knowledge,Modern India,Early nationalism and Congress,lesson_candidate,proposed_not_approved
+K-022,General Knowledge,Modern India,Swadeshi and revolutionary movements,lesson_candidate,proposed_not_approved
+K-023,General Knowledge,Modern India,Gandhian movements,lesson_candidate,proposed_not_approved
+K-024,General Knowledge,Modern India,Constitutional developments under British rule,lesson_candidate,proposed_not_approved
+K-025,General Knowledge,Modern India,Freedom struggle and independence,lesson_candidate,proposed_not_approved
+K-026,General Knowledge,Modern India,Partition and integration of princely states,lesson_candidate,proposed_not_approved
+K-027,General Knowledge,Art and culture,Architectural styles and monument geography,lesson_candidate,proposed_not_approved
+K-028,General Knowledge,Art and culture,Sculpture iconography and painting traditions,lesson_candidate,proposed_not_approved
+K-029,General Knowledge,Art and culture,Classical dances,lesson_candidate,proposed_not_approved
+K-030,General Knowledge,Art and culture,Folk dances and traditions,lesson_candidate,proposed_not_approved
+K-031,General Knowledge,Art and culture,Classical music and instruments,lesson_candidate,proposed_not_approved
+K-032,General Knowledge,Art and culture,Literature and languages,lesson_candidate,proposed_not_approved
+K-033,General Knowledge,Art and culture,Festivals and cultural institutions,lesson_candidate,proposed_not_approved
+K-034,General Knowledge,Art and culture,Heritage sites and conservation basics,lesson_candidate,proposed_not_approved
+K-035,General Knowledge,Geography,Earth structure and plate movement,lesson_candidate,proposed_not_approved
+K-036,General Knowledge,Geography,Latitude longitude and time zones,lesson_candidate,proposed_not_approved
+K-037,General Knowledge,Geography,Maps and scales,lesson_candidate,proposed_not_approved
+K-038,General Knowledge,Geography,Weather and climate,lesson_candidate,proposed_not_approved
+K-039,General Knowledge,Geography,Atmospheric circulation,lesson_candidate,proposed_not_approved
+K-040,General Knowledge,Geography,Oceans and currents,lesson_candidate,proposed_not_approved
+K-041,General Knowledge,Geography,World continents and regions,lesson_candidate,proposed_not_approved
+K-042,General Knowledge,Geography,Neighbouring countries and physical features,lesson_candidate,proposed_not_approved
+K-043,General Knowledge,Geography,Indian physiographic divisions,lesson_candidate,proposed_not_approved
+K-044,General Knowledge,Geography,Rivers drainage and water resources,lesson_candidate,proposed_not_approved
+K-045,General Knowledge,Geography,Indian monsoon,lesson_candidate,proposed_not_approved
+K-046,General Knowledge,Geography,Soils and agriculture,lesson_candidate,proposed_not_approved
+K-047,General Knowledge,Geography,Minerals and energy,lesson_candidate,proposed_not_approved
+K-048,General Knowledge,Geography,Natural vegetation and biodiversity regions,lesson_candidate,proposed_not_approved
+K-049,General Knowledge,Geography,Population settlement and migration,lesson_candidate,proposed_not_approved
+K-050,General Knowledge,Geography,Transport and economic geography,lesson_candidate,proposed_not_approved
+K-051,General Knowledge,Polity and governance,Constitution making and Preamble,lesson_candidate,proposed_not_approved
+K-052,General Knowledge,Polity and governance,Citizenship,lesson_candidate,proposed_not_approved
+K-053,General Knowledge,Polity and governance,Fundamental Rights,lesson_candidate,proposed_not_approved
+K-054,General Knowledge,Polity and governance,Directive Principles,lesson_candidate,proposed_not_approved
+K-055,General Knowledge,Polity and governance,Fundamental Duties,lesson_candidate,proposed_not_approved
+K-056,General Knowledge,Polity and governance,Union executive,lesson_candidate,proposed_not_approved
+K-057,General Knowledge,Polity and governance,Parliament and lawmaking,lesson_candidate,proposed_not_approved
+K-058,General Knowledge,Polity and governance,Judiciary and judicial review,lesson_candidate,proposed_not_approved
+K-059,General Knowledge,Polity and governance,State executive and legislature,lesson_candidate,proposed_not_approved
+K-060,General Knowledge,Polity and governance,Federalism and Centre–State relations,lesson_candidate,proposed_not_approved
+K-061,General Knowledge,Polity and governance,Local government and Panchayati Raj,lesson_candidate,proposed_not_approved
+K-062,General Knowledge,Polity and governance,Elections and Election Commission,lesson_candidate,proposed_not_approved
+K-063,General Knowledge,Polity and governance,Constitutional and statutory bodies,lesson_candidate,proposed_not_approved
+K-064,General Knowledge,Polity and governance,Emergency provisions,lesson_candidate,proposed_not_approved
+K-065,General Knowledge,Polity and governance,Constitutional amendments,lesson_candidate,proposed_not_approved
+K-066,General Knowledge,Polity and governance,Public accountability and audit,lesson_candidate,proposed_not_approved
+K-067,General Knowledge,Economics foundations,Scarcity and opportunity cost,lesson_candidate,proposed_not_approved
+K-068,General Knowledge,Economics foundations,Demand supply and price,lesson_candidate,proposed_not_approved
+K-069,General Knowledge,Economics foundations,Market structures,lesson_candidate,proposed_not_approved
+K-070,General Knowledge,Economics foundations,Production factors and sectors,lesson_candidate,proposed_not_approved
+K-071,General Knowledge,Economics foundations,GDP and national income,lesson_candidate,proposed_not_approved
+K-072,General Knowledge,Economics foundations,Inflation and price indices,lesson_candidate,proposed_not_approved
+K-073,General Knowledge,Economics foundations,Poverty and unemployment,lesson_candidate,proposed_not_approved
+K-074,General Knowledge,Economics foundations,Budgets taxation and public spending,lesson_candidate,proposed_not_approved
+K-075,General Knowledge,Economics foundations,Fiscal and monetary policy,lesson_candidate,proposed_not_approved
+K-076,General Knowledge,Economics foundations,Money and credit,lesson_candidate,proposed_not_approved
+K-077,General Knowledge,Economics foundations,Balance of payments and exchange rates,lesson_candidate,proposed_not_approved
+K-078,General Knowledge,Economics foundations,Indian economic reforms,lesson_candidate,proposed_not_approved
+K-079,General Knowledge,Economics foundations,Agriculture industry and services,lesson_candidate,proposed_not_approved
+K-080,General Knowledge,Economics foundations,Infrastructure and development indicators,lesson_candidate,proposed_not_approved
+K-081,General Knowledge,Physics and chemistry,Units and measurement,lesson_candidate,proposed_not_approved
+K-082,General Knowledge,Physics and chemistry,Motion and forces,lesson_candidate,proposed_not_approved
+K-083,General Knowledge,Physics and chemistry,Work power and energy,lesson_candidate,proposed_not_approved
+K-084,General Knowledge,Physics and chemistry,Gravitation and pressure,lesson_candidate,proposed_not_approved
+K-085,General Knowledge,Physics and chemistry,Heat and temperature,lesson_candidate,proposed_not_approved
+K-086,General Knowledge,Physics and chemistry,Sound and waves,lesson_candidate,proposed_not_approved
+K-087,General Knowledge,Physics and chemistry,Light reflection and refraction,lesson_candidate,proposed_not_approved
+K-088,General Knowledge,Physics and chemistry,Electric circuits and power,lesson_candidate,proposed_not_approved
+K-089,General Knowledge,Physics and chemistry,Magnetism,lesson_candidate,proposed_not_approved
+K-090,General Knowledge,Physics and chemistry,States of matter,lesson_candidate,proposed_not_approved
+K-091,General Knowledge,Physics and chemistry,Atoms elements and compounds,lesson_candidate,proposed_not_approved
+K-092,General Knowledge,Physics and chemistry,Periodic table basics,lesson_candidate,proposed_not_approved
+K-093,General Knowledge,Physics and chemistry,Chemical reactions,lesson_candidate,proposed_not_approved
+K-094,General Knowledge,Physics and chemistry,Acids bases and salts,lesson_candidate,proposed_not_approved
+K-095,General Knowledge,Physics and chemistry,Metals and non-metals,lesson_candidate,proposed_not_approved
+K-096,General Knowledge,Physics and chemistry,Carbon compounds and everyday chemistry,lesson_candidate,proposed_not_approved
+K-097,General Knowledge,Biology and environment,Cells and tissues,lesson_candidate,proposed_not_approved
+K-098,General Knowledge,Biology and environment,Nutrition and digestion,lesson_candidate,proposed_not_approved
+K-099,General Knowledge,Biology and environment,Respiration and circulation,lesson_candidate,proposed_not_approved
+K-100,General Knowledge,Biology and environment,Excretion and coordination,lesson_candidate,proposed_not_approved
+K-101,General Knowledge,Biology and environment,Reproduction and heredity,lesson_candidate,proposed_not_approved
+K-102,General Knowledge,Biology and environment,Plant photosynthesis and transport,lesson_candidate,proposed_not_approved
+K-103,General Knowledge,Biology and environment,Microorganisms,lesson_candidate,proposed_not_approved
+K-104,General Knowledge,Biology and environment,Disease immunity and public health,lesson_candidate,proposed_not_approved
+K-105,General Knowledge,Biology and environment,Ecosystems and food chains,lesson_candidate,proposed_not_approved
+K-106,General Knowledge,Biology and environment,Biodiversity and conservation,lesson_candidate,proposed_not_approved
+K-107,General Knowledge,Biology and environment,Air water and soil pollution,lesson_candidate,proposed_not_approved
+K-108,General Knowledge,Biology and environment,Climate change and resource management,lesson_candidate,proposed_not_approved
+K-109,General Knowledge,Biology and environment,Scientific institutions and research literacy,lesson_candidate,proposed_not_approved
+K-110,General Knowledge,Static reference literacy,International organizations and their roles,lesson_candidate,proposed_not_approved
+K-111,General Knowledge,Static reference literacy,National institutions and their roles,lesson_candidate,proposed_not_approved
+K-112,General Knowledge,Static reference literacy,Sports formats and major events,lesson_candidate,proposed_not_approved
+K-113,General Knowledge,Static reference literacy,Awards and honours categories,lesson_candidate,proposed_not_approved
+K-114,General Knowledge,Static reference literacy,Books authors and genres,lesson_candidate,proposed_not_approved
+K-115,General Knowledge,Static reference literacy,Major infrastructure institutions and networks,lesson_candidate,proposed_not_approved
+A-001,General Awareness,Banking foundations,Banking system and bank types,lesson_candidate,proposed_not_approved
+A-002,General Awareness,Banking foundations,RBI and its functions,lesson_candidate,proposed_not_approved
+A-003,General Awareness,Banking foundations,Monetary policy instruments and transmission,lesson_candidate,proposed_not_approved
+A-004,General Awareness,Banking foundations,Commercial banking products,lesson_candidate,proposed_not_approved
+A-005,General Awareness,Banking foundations,Deposits and interest,lesson_candidate,proposed_not_approved
+A-006,General Awareness,Banking foundations,Loans credit appraisal and collateral,lesson_candidate,proposed_not_approved
+A-007,General Awareness,Banking foundations,NPAs and provisioning concepts,lesson_candidate,proposed_not_approved
+A-008,General Awareness,Banking foundations,Priority sector lending,lesson_candidate,proposed_not_approved
+A-009,General Awareness,Banking foundations,Financial inclusion,lesson_candidate,proposed_not_approved
+A-010,General Awareness,Banking foundations,NBFCs and microfinance,lesson_candidate,proposed_not_approved
+A-011,General Awareness,Banking foundations,Deposit insurance,lesson_candidate,proposed_not_approved
+A-012,General Awareness,Banking foundations,Negotiable instruments and cheques,lesson_candidate,proposed_not_approved
+A-013,General Awareness,Banking foundations,KYC AML and customer due diligence concepts,lesson_candidate,proposed_not_approved
+A-014,General Awareness,Banking foundations,Customer protection and grievance redressal,lesson_candidate,proposed_not_approved
+A-015,General Awareness,Financial and payments literacy,Financial markets and instruments,lesson_candidate,proposed_not_approved
+A-016,General Awareness,Financial and payments literacy,Money markets versus capital markets,lesson_candidate,proposed_not_approved
+A-017,General Awareness,Financial and payments literacy,Bonds and yields,lesson_candidate,proposed_not_approved
+A-018,General Awareness,Financial and payments literacy,Mutual funds and risk,lesson_candidate,proposed_not_approved
+A-019,General Awareness,Financial and payments literacy,Insurance and pensions,lesson_candidate,proposed_not_approved
+A-020,General Awareness,Financial and payments literacy,Banking regulators and institutions,lesson_candidate,proposed_not_approved
+A-021,General Awareness,Financial and payments literacy,Electronic fund transfers,lesson_candidate,proposed_not_approved
+A-022,General Awareness,Financial and payments literacy,UPI and payment rails,lesson_candidate,proposed_not_approved
+A-023,General Awareness,Financial and payments literacy,Digital wallets and cards,lesson_candidate,proposed_not_approved
+A-024,General Awareness,Financial and payments literacy,Digital banking safety,lesson_candidate,proposed_not_approved
+A-025,General Awareness,Financial and payments literacy,Financial statements basics,lesson_candidate,proposed_not_approved
+A-026,General Awareness,Financial and payments literacy,Reading an RBI circular and effective date,lesson_candidate,proposed_not_approved
+A-027,General Awareness,Financial and payments literacy,Economic Survey and Union Budget reading,lesson_candidate,proposed_not_approved
+A-028,General Awareness,Financial and payments literacy,Interpreting economy indicators,lesson_candidate,proposed_not_approved
+A-029,General Awareness,Dated awareness feeds,National policy and legislation developments,dated_feed,proposed_not_approved
+A-030,General Awareness,Dated awareness feeds,Government schemes and eligibility changes,dated_feed,proposed_not_approved
+A-031,General Awareness,Dated awareness feeds,International affairs and organizations updates,dated_feed,proposed_not_approved
+A-032,General Awareness,Dated awareness feeds,Economic and market developments,dated_feed,proposed_not_approved
+A-033,General Awareness,Dated awareness feeds,RBI regulatory and policy updates,dated_feed,proposed_not_approved
+A-034,General Awareness,Dated awareness feeds,Banking and financial industry updates,dated_feed,proposed_not_approved
+A-035,General Awareness,Dated awareness feeds,Union and state budget developments,dated_feed,proposed_not_approved
+A-036,General Awareness,Dated awareness feeds,Science technology and space developments,dated_feed,proposed_not_approved
+A-037,General Awareness,Dated awareness feeds,Environment and climate developments,dated_feed,proposed_not_approved
+A-038,General Awareness,Dated awareness feeds,Sports results and appointments,dated_feed,proposed_not_approved
+A-039,General Awareness,Dated awareness feeds,Awards and books updates,dated_feed,proposed_not_approved
+A-040,General Awareness,Dated awareness feeds,Reports indexes and rankings,dated_feed,proposed_not_approved
+A-041,General Awareness,Dated awareness feeds,State and regional developments,dated_feed,proposed_not_approved
+C-001,Computer Awareness,Computer fundamentals,Computer organization and data flow,lesson_candidate,proposed_not_approved
+C-002,Computer Awareness,Computer fundamentals,CPU and instruction cycle,lesson_candidate,proposed_not_approved
+C-003,Computer Awareness,Computer fundamentals,Input and output devices,lesson_candidate,proposed_not_approved
+C-004,Computer Awareness,Computer fundamentals,Ports and peripherals,lesson_candidate,proposed_not_approved
+C-005,Computer Awareness,Computer fundamentals,Bits bytes and storage units,lesson_candidate,proposed_not_approved
+C-006,Computer Awareness,Computer fundamentals,Memory hierarchy,lesson_candidate,proposed_not_approved
+C-007,Computer Awareness,Computer fundamentals,Registers and cache,lesson_candidate,proposed_not_approved
+C-008,Computer Awareness,Computer fundamentals,RAM and ROM,lesson_candidate,proposed_not_approved
+C-009,Computer Awareness,Computer fundamentals,Secondary storage,lesson_candidate,proposed_not_approved
+C-010,Computer Awareness,Computer fundamentals,Backups and restore concepts,lesson_candidate,proposed_not_approved
+C-011,Computer Awareness,Computer fundamentals,Binary and decimal representation,lesson_candidate,proposed_not_approved
+C-012,Computer Awareness,Computer fundamentals,Octal and hexadecimal basics,lesson_candidate,proposed_not_approved
+C-013,Computer Awareness,Computer fundamentals,Number-base conversions,lesson_candidate,proposed_not_approved
+C-014,Computer Awareness,Computer fundamentals,Character encoding basics,lesson_candidate,proposed_not_approved
+C-015,Computer Awareness,Computer fundamentals,Computer generations and types,lesson_candidate,proposed_not_approved
+C-016,Computer Awareness,Operating systems and productivity,System versus application software,lesson_candidate,proposed_not_approved
+C-017,Computer Awareness,Operating systems and productivity,Operating system responsibilities,lesson_candidate,proposed_not_approved
+C-018,Computer Awareness,Operating systems and productivity,Files folders and extensions,lesson_candidate,proposed_not_approved
+C-019,Computer Awareness,Operating systems and productivity,Windows File Explorer,lesson_candidate,proposed_not_approved
+C-020,Computer Awareness,Operating systems and productivity,Keyboard shortcuts and clipboard,lesson_candidate,proposed_not_approved
+C-021,Computer Awareness,Operating systems and productivity,Installing and updating software,lesson_candidate,proposed_not_approved
+C-022,Computer Awareness,Operating systems and productivity,Word processing and formatting,lesson_candidate,proposed_not_approved
+C-023,Computer Awareness,Operating systems and productivity,Tables and page layout,lesson_candidate,proposed_not_approved
+C-024,Computer Awareness,Operating systems and productivity,Mail merge,lesson_candidate,proposed_not_approved
+C-025,Computer Awareness,Operating systems and productivity,Spreadsheet cells and ranges,lesson_candidate,proposed_not_approved
+C-026,Computer Awareness,Operating systems and productivity,Relative and absolute references,lesson_candidate,proposed_not_approved
+C-027,Computer Awareness,Operating systems and productivity,Basic spreadsheet formulas,lesson_candidate,proposed_not_approved
+C-028,Computer Awareness,Operating systems and productivity,Sorting filtering and spreadsheet charts,lesson_candidate,proposed_not_approved
+C-029,Computer Awareness,Operating systems and productivity,Presentation slides and layouts,lesson_candidate,proposed_not_approved
+C-030,Computer Awareness,Operating systems and productivity,Export printing and file formats,lesson_candidate,proposed_not_approved
+C-031,Computer Awareness,Internet networks and safety,LAN WAN and network devices,lesson_candidate,proposed_not_approved
+C-032,Computer Awareness,Internet networks and safety,Internet versus web,lesson_candidate,proposed_not_approved
+C-033,Computer Awareness,Internet networks and safety,Browsers search and URLs,lesson_candidate,proposed_not_approved
+C-034,Computer Awareness,Internet networks and safety,IP address and domain name basics,lesson_candidate,proposed_not_approved
+C-035,Computer Awareness,Internet networks and safety,HTTP and HTTPS concepts,lesson_candidate,proposed_not_approved
+C-036,Computer Awareness,Internet networks and safety,Email addressing and attachments,lesson_candidate,proposed_not_approved
+C-037,Computer Awareness,Internet networks and safety,Email sending and management,lesson_candidate,proposed_not_approved
+C-038,Computer Awareness,Internet networks and safety,Cloud storage and collaboration,lesson_candidate,proposed_not_approved
+C-039,Computer Awareness,Internet networks and safety,Malware and phishing recognition,lesson_candidate,proposed_not_approved
+C-040,Computer Awareness,Internet networks and safety,Passwords and multifactor authentication,lesson_candidate,proposed_not_approved
+C-041,Computer Awareness,Internet networks and safety,Antivirus firewalls and updates,lesson_candidate,proposed_not_approved
+C-042,Computer Awareness,Internet networks and safety,Backup and safe recovery,lesson_candidate,proposed_not_approved
+C-043,Computer Awareness,Internet networks and safety,Digital privacy and basic security hygiene,lesson_candidate,proposed_not_approved
+C-044,Computer Awareness,Optional future extensions,Database tables and keys,optional_extension,proposed_not_approved
+C-045,Computer Awareness,Optional future extensions,Basic algorithms and flowcharts,optional_extension,proposed_not_approved
+C-046,Computer Awareness,Optional future extensions,Programming language concepts,optional_extension,proposed_not_approved
+C-047,Computer Awareness,Optional future extensions,Digital government services and electronic signatures,optional_extension,proposed_not_approved
+X-001,Post-specific extensions,SSC post-specific statistics,Data collection and presentation,specialist_extension,proposed_not_approved
+X-002,Post-specific extensions,SSC post-specific statistics,Measures of dispersion,specialist_extension,proposed_not_approved
+X-003,Post-specific extensions,SSC post-specific statistics,Moments skewness and kurtosis,specialist_extension,proposed_not_approved
+X-004,Post-specific extensions,SSC post-specific statistics,Correlation and simple regression,specialist_extension,proposed_not_approved
+X-005,Post-specific extensions,SSC post-specific statistics,Rank correlation and association of attributes,specialist_extension,proposed_not_approved
+X-006,Post-specific extensions,SSC post-specific statistics,Multiple and partial correlation,specialist_extension,proposed_not_approved
+X-007,Post-specific extensions,SSC post-specific statistics,Conditional probability and Bayes theorem,specialist_extension,proposed_not_approved
+X-008,Post-specific extensions,SSC post-specific statistics,Random variables and expectation,specialist_extension,proposed_not_approved
+X-009,Post-specific extensions,SSC post-specific statistics,Binomial and Poisson distributions,specialist_extension,proposed_not_approved
+X-010,Post-specific extensions,SSC post-specific statistics,Normal and exponential distributions,specialist_extension,proposed_not_approved
+X-011,Post-specific extensions,SSC post-specific statistics,Joint discrete distributions,specialist_extension,proposed_not_approved
+X-012,Post-specific extensions,SSC post-specific statistics,Sampling methods and sampling errors,specialist_extension,proposed_not_approved
+X-013,Post-specific extensions,SSC post-specific statistics,Sampling distributions and sample size,specialist_extension,proposed_not_approved
+X-014,Post-specific extensions,SSC post-specific statistics,Point and interval estimation,specialist_extension,proposed_not_approved
+X-015,Post-specific extensions,SSC post-specific statistics,Methods and quality of estimators,specialist_extension,proposed_not_approved
+X-016,Post-specific extensions,SSC post-specific statistics,Hypothesis testing and confidence intervals,specialist_extension,proposed_not_approved
+X-017,Post-specific extensions,SSC post-specific statistics,Z t chi-square and F tests,specialist_extension,proposed_not_approved
+X-018,Post-specific extensions,SSC post-specific statistics,One-way and two-way ANOVA,specialist_extension,proposed_not_approved
+X-019,Post-specific extensions,SSC post-specific statistics,Time series trend and seasonality,specialist_extension,proposed_not_approved
+X-020,Post-specific extensions,SSC post-specific statistics,Index numbers construction and uses,specialist_extension,proposed_not_approved
+X-021,Post-specific extensions,SSC post-specific finance and economics,Accounting principles and concepts,specialist_extension,proposed_not_approved
+X-022,Post-specific extensions,SSC post-specific finance and economics,Double entry and books of original entry,specialist_extension,proposed_not_approved
+X-023,Post-specific extensions,SSC post-specific finance and economics,Journal ledger and trial balance,specialist_extension,proposed_not_approved
+X-024,Post-specific extensions,SSC post-specific finance and economics,Bank reconciliation,specialist_extension,proposed_not_approved
+X-025,Post-specific extensions,SSC post-specific finance and economics,Rectification of errors,specialist_extension,proposed_not_approved
+X-026,Post-specific extensions,SSC post-specific finance and economics,Manufacturing trading and profit-and-loss accounts,specialist_extension,proposed_not_approved
+X-027,Post-specific extensions,SSC post-specific finance and economics,Appropriation accounts and balance sheet,specialist_extension,proposed_not_approved
+X-028,Post-specific extensions,SSC post-specific finance and economics,Capital versus revenue expenditure,specialist_extension,proposed_not_approved
+X-029,Post-specific extensions,SSC post-specific finance and economics,Depreciation accounting,specialist_extension,proposed_not_approved
+X-030,Post-specific extensions,SSC post-specific finance and economics,Inventory valuation,specialist_extension,proposed_not_approved
+X-031,Post-specific extensions,SSC post-specific finance and economics,Nonprofit organization accounts,specialist_extension,proposed_not_approved
+X-032,Post-specific extensions,SSC post-specific finance and economics,Bills of exchange and self-balancing ledgers,specialist_extension,proposed_not_approved
+X-033,Post-specific extensions,SSC post-specific finance and economics,Production possibility curve,specialist_extension,proposed_not_approved
+X-034,Post-specific extensions,SSC post-specific finance and economics,Elasticity and consumer behaviour,specialist_extension,proposed_not_approved
+X-035,Post-specific extensions,SSC post-specific finance and economics,Production costs and returns to scale,specialist_extension,proposed_not_approved
+X-036,Post-specific extensions,SSC post-specific finance and economics,Market structures and price determination,specialist_extension,proposed_not_approved
+X-037,Post-specific extensions,SSC post-specific finance and economics,CAG and Finance Commission roles,specialist_extension,proposed_not_approved
+X-038,Post-specific extensions,SSC post-specific finance and economics,Economic reforms and sectoral change,specialist_extension,proposed_not_approved
+X-039,Post-specific extensions,SSC post-specific finance and economics,Fiscal deficits and FRBM,specialist_extension,proposed_not_approved
+X-040,Post-specific extensions,SSC post-specific finance and economics,Balance of payments and banking governance,specialist_extension,proposed_not_approved
+X-041,Post-specific extensions,SSC post-specific finance and economics,IT in governance,specialist_extension,proposed_not_approved
+K-116,General Knowledge,Additional static reference,Indian states union territories and administrative geography,lesson_candidate,proposed_not_approved
+K-117,General Knowledge,Additional static reference,World and Indian notable personalities,lesson_candidate,proposed_not_approved
+K-118,General Knowledge,Additional static reference,Common institutions and abbreviations,lesson_candidate,proposed_not_approved
+K-119,General Knowledge,Additional static reference,Indian space and nuclear programmes,lesson_candidate,proposed_not_approved
+K-120,General Knowledge,Additional static reference,Indian public sector and transport institutions,lesson_candidate,proposed_not_approved
+K-121,General Knowledge,Additional static reference,National parks and protected areas,lesson_candidate,proposed_not_approved
+K-122,General Knowledge,Additional static reference,Flora fauna and biogeographic regions,lesson_candidate,proposed_not_approved
+Q-108,Maths / Quant,Arithmetic extensions,Digit and number relationship problems,lesson_candidate,proposed_not_approved
+Q-109,Maths / Quant,Arithmetic extensions,Unit conversions and dimensional consistency,lesson_candidate,proposed_not_approved
+Q-110,Maths / Quant,Arithmetic extensions,Successive ratio changes,lesson_candidate,proposed_not_approved
+R-050,Reasoning,Additional reasoning patterns,Alphanumeric sequences,lesson_candidate,proposed_not_approved
+R-051,Reasoning,Additional reasoning patterns,Jumbled words and ordering,lesson_candidate,proposed_not_approved
+R-052,Reasoning,Additional reasoning patterns,Analytical grouping matrices,lesson_candidate,proposed_not_approved

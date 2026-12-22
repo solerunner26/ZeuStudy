@@ -1,0 +1,55 @@
+# The LIVE server. Deploy with: npm run deploy:live   (wrangler.toml is only for the local server.)
+name = "zeustudy"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+# The app on phones uses the workers.dev address, so keep both.
+workers_dev = true
+routes = [{ pattern = "zeustudy.specifly.in", custom_domain = true }]
+preview_urls = false
+
+# Owner dashboard (installable web app) at /admin/
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/v1/*", "/admin/api/*", "/studio/*", "/health", "/"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "zeustudy"
+database_id = "ba1216fc-f41b-4baa-8d9e-0045a5b3c7f5"
+migrations_dir = "migrations"
+
+[[kv_namespaces]]
+binding = "PACKS_KV"
+id = "39cc6a49a3ab4d6bbdfbb7c5631e7244"
+
+# Automatic pack generation runs in the background as a Workflow, one job at a time (free AI limits are per minute).
+[[workflows]]
+name = "zeustudy-gen"
+binding = "GEN_WORKFLOW"
+class_name = "GenWorkflow"
+[workflows.concurrency]
+limit = 1
+
+# Workers AI (free daily allowance of 10,000 Neurons): the fallback when Gemini is out of quota.
+[ai]
+binding = "AI"
+
+# Gemini models tried in turn (each has its own free quota); the list comes from "Test AI services" on 2026-12-21.
+[vars]
+GEMINI_MODEL = "gemini-flash-latest,gemini-3.5-flash,gemini-2.5-flash,gemini-flash-lite-latest"
+
+[triggers]
+crons = ["30 0 * * *"]   # 06:00 IST
+
+[observability]
+enabled = true
+
+# Secrets (set with `npx wrangler secret put NAME`; local values live in .dev.vars):
+#   ADMIN_PASSWORD_HASH  owner password hash (npm run setup prints it)
+#   PACK_SIGNING_KEY     ECDSA P-256 private JWK that signs content manifests
+#   STUDIO_KEY           shared key for the local content studio
+#   FCM_PROJECT_ID, FCM_CLIENT_EMAIL, FCM_PRIVATE_KEY   optional Firebase push
+#   Automatic pack generation (optional; each service is used only when set):
+#     GEMINI_API_KEY, GROQ_API_KEY, OPENROUTER_API_KEY + OPENROUTER_MODEL (var), Workers AI via an [ai] binding named AI
+#     vars: AI_ORDER (default gemini,workersai,groq,openrouter), GEMINI_MODEL, GROQ_MODEL, WORKERS_AI_MODEL

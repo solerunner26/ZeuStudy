@@ -1,0 +1,2076 @@
+{
+ "job": "wk01-monuments",
+ "generator": "Claude Code session (Claude Opus 5.5), standing in for the GPU batch model",
+ "days": [
+  {
+   "day": 1,
+   "title": [
+    "Four anchors on the map",
+    "मानचित्र के चार लंगर"
+   ],
+   "idea": [
+    "Think of India as a big wall and these four monuments as the nails that hold the picture up. Once the nails are in, every other monument can hang near one of them.\n\nNorth: the Taj Mahal in Agra. Shah Jahan built this white marble tomb for his wife Mumtaz Mahal, beside the Yamuna.\n\nWest: the Gateway of India in Mumbai. It is an arch facing the sea, built to mark a royal visit. Years later the last British troops left through the same arch. An arch of welcome became an arch of goodbye.\n\nSouth: the Charminar in Hyderabad. The name is the answer: char means four, minar means tower.\n\nEast: the Victoria Memorial in Kolkata. It is also white marble, so people confuse it with the Taj. The difference is simple: the Taj is a tomb, the Memorial is a museum.",
+    "भारत को एक बड़ी दीवार मानिए और इन चार स्मारकों को वे कीलें, जिन पर पूरी तस्वीर टिकी है। कीलें लग गईं, तो हर दूसरा स्मारक इनमें से किसी एक के पास टाँगा जा सकता है।\n\nउत्तर: आगरा का ताजमहल। शाहजहाँ ने यमुना किनारे सफ़ेद संगमरमर का यह मक़बरा अपनी पत्नी मुमताज़ महल के लिए बनवाया।\n\nपश्चिम: मुंबई का गेटवे ऑफ़ इंडिया। समुद्र की ओर देखता यह मेहराब एक शाही यात्रा की याद में बना। बरसों बाद आख़िरी ब्रिटिश सैनिक इसी से होकर लौटे। स्वागत का द्वार विदाई का द्वार बन गया।\n\nदक्षिण: हैदराबाद का चारमीनार। नाम में ही उत्तर है: चार मीनारें।\n\nपूर्व: कोलकाता का विक्टोरिया मेमोरियल। यह भी सफ़ेद संगमरमर का है, इसलिए लोग इसे ताज से मिला देते हैं। फ़र्क आसान है: ताज मक़बरा है, मेमोरियल संग्रहालय है।"
+   ],
+   "idea_src": [
+    [
+     1,
+     "fix four of them on the map"
+    ],
+    [
+     1,
+     "The last British troops to leave independent India passed through it in 1948"
+    ],
+    [
+     1,
+     "The Taj Mahal is a tomb in Agra. The Victoria Memorial is a museum in Kolkata"
+    ]
+   ],
+   "example": [
+    [
+     "Clue: white marble, on a river bank, built for a queen. Which monument?",
+     "संकेत: सफ़ेद संगमरमर, नदी का किनारा, रानी के लिए बना। कौन-सा स्मारक?"
+    ],
+    [
+     "White marble leaves two choices: the Taj Mahal and the Victoria Memorial.",
+     "सफ़ेद संगमरमर से दो नाम बचते हैं: ताजमहल और विक्टोरिया मेमोरियल।"
+    ],
+    [
+     "Both honour a queen, so that word does not help yet.",
+     "दोनों रानी की याद में हैं, इसलिए यह शब्द अभी मदद नहीं करता।"
+    ],
+    [
+     "River bank: the Taj Mahal stands beside the Yamuna.",
+     "नदी का किनारा: ताजमहल यमुना के पास है।"
+    ],
+    [
+     "Answer: the Taj Mahal, Agra.",
+     "उत्तर: ताजमहल, आगरा।"
+    ]
+   ],
+   "summary": [
+    [
+     "North: Taj Mahal, Agra.",
+     "उत्तर: ताजमहल, आगरा।"
+    ],
+    [
+     "West: Gateway of India, Mumbai.",
+     "पश्चिम: गेटवे ऑफ़ इंडिया, मुंबई।"
+    ],
+    [
+     "South: Charminar, Hyderabad.",
+     "दक्षिण: चारमीनार, हैदराबाद।"
+    ],
+    [
+     "East: Victoria Memorial, Kolkata.",
+     "पूर्व: विक्टोरिया मेमोरियल, कोलकाता।"
+    ]
+   ],
+   "tricks": [
+    {
+     "name": [
+      "Four corners, four cities",
+      "चार कोने, चार शहर"
+     ],
+     "steps": [
+      "Say it as you point: up Agra, left Mumbai, down Hyderabad, right Kolkata.",
+      "इशारा करते हुए बोलिए: ऊपर आगरा, बाएँ मुंबई, नीचे हैदराबाद, दाएँ कोलकाता।"
+     ],
+     "why": [
+      "Your hand remembers the direction even when the name slips away.",
+      "नाम भूलने पर भी हाथ को दिशा याद रहती है।"
+     ],
+     "fails": [
+      "Hyderabad is in the south, but it is not the southern tip. Other monuments lie further south.",
+      "हैदराबाद दक्षिण में है, पर सबसे दक्षिणी सिरा नहीं। कुछ स्मारक उससे भी नीचे हैं।"
+     ]
+    }
+   ],
+   "entities": [
+    {
+     "id": "taj",
+     "name": [
+      "the Taj Mahal",
+      "ताजमहल"
+     ],
+     "facts": {
+      "state": [
+       "Uttar Pradesh",
+       "उत्तर प्रदेश",
+       1,
+       "The Taj Mahal stands in Agra, Uttar Pradesh"
+      ],
+      "maker": [
+       "Shah Jahan",
+       "शाहजहाँ",
+       1,
+       "The Mughal emperor Shah Jahan built it"
+      ],
+      "known": [
+       "a white marble tomb built for Mumtaz Mahal",
+       "मुमताज़ महल के लिए बना सफ़ेद संगमरमर का मक़बरा",
+       1,
+       "in memory of his wife Mumtaz Mahal"
+      ],
+      "when": [
+       "begun about 1632",
+       "लगभग 1632 में शुरू",
+       1,
+       "Work began about 1632"
+      ],
+      "unesco": [
+       "1983",
+       "1983",
+       1,
+       "It joined the UNESCO World Heritage List in 1983"
+      ]
+     }
+    },
+    {
+     "id": "gateway",
+     "name": [
+      "the Gateway of India",
+      "गेटवे ऑफ़ इंडिया"
+     ],
+     "facts": {
+      "state": [
+       "Maharashtra",
+       "महाराष्ट्र",
+       1,
+       "on the seafront of Mumbai, Maharashtra"
+      ],
+      "known": [
+       "an arch on the Mumbai seafront marking a royal visit",
+       "मुंबई के समुद्र तट पर शाही यात्रा की याद में बना मेहराब",
+       1,
+       "It is an arch built to mark the visit of King George V and Queen Mary"
+      ],
+      "when": [
+       "completed in 1924",
+       "1924 में पूरा",
+       1,
+       "It was completed in 1924"
+      ]
+     }
+    },
+    {
+     "id": "charminar",
+     "name": [
+      "the Charminar",
+      "चारमीनार"
+     ],
+     "facts": {
+      "state": [
+       "Telangana",
+       "तेलंगाना",
+       1,
+       "The Charminar stands in Hyderabad, Telangana"
+      ],
+      "maker": [
+       "Muhammad Quli Qutb Shah",
+       "मुहम्मद क़ुली क़ुतुब शाह",
+       1,
+       "Muhammad Quli Qutb Shah built it in 1591"
+      ],
+      "known": [
+       "four minarets, one at each corner",
+       "चारों कोनों पर एक-एक मीनार",
+       1,
+       "four minarets, one at each corner"
+      ],
+      "when": [
+       "built in 1591",
+       "1591 में बना",
+       1,
+       "built it in 1591"
+      ]
+     }
+    },
+    {
+     "id": "victoria",
+     "name": [
+      "the Victoria Memorial",
+      "विक्टोरिया मेमोरियल"
+     ],
+     "facts": {
+      "state": [
+       "West Bengal",
+       "पश्चिम बंगाल",
+       1,
+       "stands in Kolkata, West Bengal"
+      ],
+      "known": [
+       "a white marble hall that is now a museum",
+       "सफ़ेद संगमरमर का भवन, जो अब संग्रहालय है",
+       1,
+       "It is now a museum"
+      ],
+      "when": [
+       "opened in 1921",
+       "1921 में खुला",
+       1,
+       "it opened in 1921"
+      ]
+     }
+    }
+   ],
+   "activity": {
+    "board": "india",
+    "title": [
+     "Pin the four anchors",
+     "चार लंगर लगाइए"
+    ],
+    "targets": [
+     {
+      "e": "taj",
+      "clue": [
+       "North, beside the Yamuna",
+       "उत्तर में, यमुना के पास"
+      ],
+      "y": 27.2,
+      "x": 78.0,
+      "src": [
+       8,
+       "Taj Mahal: 27.2 N, 78.0 E"
+      ]
+     },
+     {
+      "e": "gateway",
+      "clue": [
+       "West coast, on the sea",
+       "पश्चिमी तट, समुद्र पर"
+      ],
+      "y": 18.9,
+      "x": 72.8,
+      "src": [
+       8,
+       "Gateway of India: 18.9 N, 72.8 E"
+      ]
+     },
+     {
+      "e": "charminar",
+      "clue": [
+       "Middle of the southern plateau",
+       "दक्षिणी पठार के बीच"
+      ],
+      "y": 17.4,
+      "x": 78.5,
+      "src": [
+       8,
+       "Charminar: 17.4 N, 78.5 E"
+      ]
+     },
+     {
+      "e": "victoria",
+      "clue": [
+       "Far east, near the delta",
+       "दूर पूर्व, डेल्टा के पास"
+      ],
+      "y": 22.5,
+      "x": 88.3,
+      "src": [
+       8,
+       "Victoria Memorial: 22.5 N, 88.3 E"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "day": 2,
+   "title": [
+    "Delhi and Agra in order of time",
+    "दिल्ली और आगरा, समय के क्रम में"
+   ],
+   "idea": [
+    "Four monuments, two cities, one line of time. Learn the order and the dates become easy.\n\nFirst comes the Qutub Minar in Delhi. Qutb-ud-din Aibak started it and Iltutmish raised it higher. It is the only tower in this group.\n\nMore than three centuries later Akbar rebuilt Agra Fort in red sandstone, with palaces and audience halls inside its walls.\n\nNext is Humayun's Tomb in Delhi, the first great garden tomb on the Indian subcontinent. Look at it and you can see the Taj Mahal coming.\n\nLast is the Red Fort in Delhi. Shah Jahan moved his capital to a new city, Shahjahanabad, and this was its palace fort. The Prime Minister raises the flag here every Independence Day.\n\nTwo of these are red sandstone forts, so use the city to separate them: Agra Fort belongs to Akbar's Agra, the Red Fort to Shah Jahan's Delhi.",
+    "चार स्मारक, दो शहर और समय की एक रेखा। क्रम याद कर लें, तो तारीख़ें आसान हो जाती हैं।\n\nसबसे पहले दिल्ली की क़ुतुब मीनार। क़ुतुबुद्दीन ऐबक ने इसे शुरू किया और इल्तुतमिश ने इसे और ऊँचा किया। इस समूह में मीनार बस यही है।\n\nतीन सदी से ज़्यादा समय बाद अकबर ने आगरा क़िले को लाल बलुआ पत्थर से फिर बनवाया। इसकी दीवारों के भीतर महल और दरबार हैं।\n\nफिर दिल्ली का हुमायूँ का मक़बरा, भारतीय उपमहाद्वीप का पहला बड़ा बाग़ वाला मक़बरा। इसे देखकर ताजमहल की झलक मिलती है।\n\nआख़िर में दिल्ली का लाल क़िला। शाहजहाँ अपनी राजधानी नए शहर शाहजहानाबाद ले गए और यह उसका महल-क़िला था। हर स्वतंत्रता दिवस पर प्रधानमंत्री यहीं झंडा फहराते हैं।\n\nदो क़िले लाल बलुआ पत्थर के हैं, इसलिए शहर से पहचानिए: आगरा क़िला अकबर के आगरा का, लाल क़िला शाहजहाँ की दिल्ली का।"
+   ],
+   "idea_src": [
+    [
+     2,
+     "Qutb-ud-din Aibak began it about 1199 and Iltutmish added more storeys"
+    ],
+    [
+     2,
+     "Its walls enclose palaces and audience halls"
+    ],
+    [
+     2,
+     "the first great garden tomb on the Indian subcontinent"
+    ],
+    [
+     2,
+     "the palace fort of Shahjahanabad"
+    ]
+   ],
+   "example": [
+    [
+     "Put these in order: Red Fort, Qutub Minar, Agra Fort.",
+     "इन्हें क्रम में लगाइए: लाल क़िला, क़ुतुब मीनार, आगरा क़िला।"
+    ],
+    [
+     "Qutub Minar began about 1199, long before the Mughals.",
+     "क़ुतुब मीनार लगभग 1199 में शुरू हुई, मुग़लों से बहुत पहले।"
+    ],
+    [
+     "Akbar began rebuilding Agra Fort in 1565.",
+     "अकबर ने आगरा क़िला 1565 में फिर बनवाना शुरू किया।"
+    ],
+    [
+     "Shah Jahan came after Akbar. His Red Fort began in 1638.",
+     "शाहजहाँ अकबर के बाद आए। उनका लाल क़िला 1638 में शुरू हुआ।"
+    ],
+    [
+     "Order: Qutub Minar, Agra Fort, Red Fort.",
+     "क्रम: क़ुतुब मीनार, आगरा क़िला, लाल क़िला।"
+    ]
+   ],
+   "summary": [
+    [
+     "Qutub Minar: a tower, begun by Aibak.",
+     "क़ुतुब मीनार: एक मीनार, ऐबक ने शुरू की।"
+    ],
+    [
+     "Agra Fort: red sandstone, Akbar.",
+     "आगरा क़िला: लाल बलुआ पत्थर, अकबर।"
+    ],
+    [
+     "Humayun's Tomb: first great garden tomb.",
+     "हुमायूँ का मक़बरा: पहला बड़ा बाग़ वाला मक़बरा।"
+    ],
+    [
+     "Red Fort: palace fort of Shah Jahan's new capital.",
+     "लाल क़िला: शाहजहाँ की नई राजधानी का महल-क़िला।"
+    ]
+   ],
+   "tricks": [
+    {
+     "name": [
+      "Tower, fort, tomb, fort",
+      "मीनार, क़िला, मक़बरा, क़िला"
+     ],
+     "steps": [
+      "Chant the four shapes in order. Then add the cities: Delhi, Agra, Delhi, Delhi.",
+      "चारों आकार क्रम से बोलिए। फिर शहर जोड़िए: दिल्ली, आगरा, दिल्ली, दिल्ली।"
+     ],
+     "why": [
+      "Shapes are easier to picture than dates, and the order gives you the dates.",
+      "तारीख़ों से आकार याद रखना आसान है और क्रम से तारीख़ें निकल आती हैं।"
+     ],
+     "fails": [
+      "It covers only these four. The Taj Mahal comes between Humayun's Tomb and the Red Fort.",
+      "यह केवल इन चार के लिए है। ताजमहल हुमायूँ के मक़बरे और लाल क़िले के बीच आता है।"
+     ]
+    }
+   ],
+   "entities": [
+    {
+     "id": "qutub",
+     "name": [
+      "the Qutub Minar",
+      "क़ुतुब मीनार"
+     ],
+     "facts": {
+      "state": [
+       "Delhi",
+       "दिल्ली",
+       2,
+       "a tall tapering tower at Mehrauli in Delhi"
+      ],
+      "maker": [
+       "Qutb-ud-din Aibak",
+       "क़ुतुबुद्दीन ऐबक",
+       2,
+       "Qutb-ud-din Aibak began it"
+      ],
+      "known": [
+       "a tall tapering tower at Mehrauli",
+       "महरौली में ऊपर की ओर पतली होती ऊँची मीनार",
+       2,
+       "a tall tapering tower at Mehrauli"
+      ],
+      "when": [
+       "begun about 1199",
+       "लगभग 1199 में शुरू",
+       2,
+       "began it about 1199"
+      ],
+      "unesco": [
+       "1993",
+       "1993",
+       2,
+       "It is 72.5 metres high. It joined the UNESCO World Heritage List in 1993"
+      ]
+     }
+    },
+    {
+     "id": "agrafort",
+     "name": [
+      "Agra Fort",
+      "आगरा क़िला"
+     ],
+     "facts": {
+      "state": [
+       "Uttar Pradesh",
+       "उत्तर प्रदेश",
+       2,
+       "a red sandstone fort in Agra, Uttar Pradesh"
+      ],
+      "maker": [
+       "Akbar",
+       "अकबर",
+       2,
+       "Akbar began rebuilding it in 1565"
+      ],
+      "known": [
+       "a red sandstone fort in Agra with palaces inside",
+       "आगरा में लाल बलुआ पत्थर का क़िला, जिसके भीतर महल हैं",
+       2,
+       "Its walls enclose palaces"
+      ],
+      "when": [
+       "rebuilding begun in 1565",
+       "1565 में पुनर्निर्माण शुरू",
+       2,
+       "Akbar began rebuilding it in 1565"
+      ],
+      "unesco": [
+       "1983",
+       "1983",
+       2,
+       "audience halls. It joined the UNESCO World Heritage List in 1983"
+      ]
+     },
+     "avoid": [
+      "Shah Jahan"
+     ]
+    },
+    {
+     "id": "humayun",
+     "name": [
+      "Humayun's Tomb",
+      "हुमायूँ का मक़बरा"
+     ],
+     "facts": {
+      "state": [
+       "Delhi",
+       "दिल्ली",
+       2,
+       "Humayun's Tomb in Delhi"
+      ],
+      "known": [
+       "the first great garden tomb on the Indian subcontinent",
+       "भारतीय उपमहाद्वीप का पहला बड़ा बाग़ वाला मक़बरा",
+       2,
+       "the first great garden tomb on the Indian subcontinent"
+      ],
+      "when": [
+       "completed about 1570",
+       "लगभग 1570 में पूरा",
+       2,
+       "was completed about 1570"
+      ],
+      "unesco": [
+       "1993",
+       "1993",
+       2,
+       "such as the Taj Mahal. It joined the UNESCO World Heritage List in 1993"
+      ]
+     }
+    },
+    {
+     "id": "redfort",
+     "name": [
+      "the Red Fort",
+      "लाल क़िला"
+     ],
+     "facts": {
+      "state": [
+       "Delhi",
+       "दिल्ली",
+       2,
+       "The Red Fort in Delhi"
+      ],
+      "maker": [
+       "Shah Jahan",
+       "शाहजहाँ",
+       2,
+       "the new capital of Shah Jahan"
+      ],
+      "known": [
+       "the fort where the flag is raised on Independence Day",
+       "वह क़िला जहाँ स्वतंत्रता दिवस पर झंडा फहराया जाता है",
+       2,
+       "raises the national flag here on Independence Day"
+      ],
+      "when": [
+       "begun in 1638",
+       "1638 में शुरू",
+       2,
+       "Work began in 1638"
+      ],
+      "unesco": [
+       "2007",
+       "2007",
+       2,
+       "It joined the UNESCO World Heritage List in 2007"
+      ]
+     }
+    }
+   ],
+   "activity": {
+    "board": "scale",
+    "bounds": [
+     1150,
+     1700
+    ],
+    "ticks": [
+     1200,
+     1300,
+     1400,
+     1500,
+     1600,
+     1700
+    ],
+    "unit": [
+     "Year",
+     "वर्ष"
+    ],
+    "title": [
+     "Place them on the time line",
+     "समय रेखा पर रखिए"
+    ],
+    "targets": [
+     {
+      "e": "qutub",
+      "clue": [
+       "Long before the Mughals",
+       "मुग़लों से बहुत पहले"
+      ],
+      "x": 1199,
+      "src": [
+       2,
+       "began it about 1199"
+      ]
+     },
+     {
+      "e": "agrafort",
+      "clue": [
+       "Akbar's time",
+       "अकबर का समय"
+      ],
+      "x": 1565,
+      "src": [
+       2,
+       "rebuilding it in 1565"
+      ]
+     },
+     {
+      "e": "redfort",
+      "clue": [
+       "Shah Jahan's new capital",
+       "शाहजहाँ की नई राजधानी"
+      ],
+      "x": 1638,
+      "src": [
+       2,
+       "Work began in 1638"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "day": 3,
+   "title": [
+    "On the trail of the Buddha",
+    "बुद्ध की राह पर"
+   ],
+   "idea": [
+    "Follow one life story and four sites fall into place.\n\nScene one, Bodh Gaya in Bihar: the Buddha attains enlightenment. The Mahabodhi Temple marks the place.\n\nScene two, Sarnath near Varanasi: he shares what he found and gives his first sermon. Much later Ashoka set up a pillar here. Its Lion Capital became the source of our national emblem, so you carry Sarnath on every coin.\n\nScene three, Sanchi near Bhopal: Ashoka honours the Buddha with a great stupa. A stupa is a solid dome that holds relics. You walk around it, not into it. The carved gateways are called toranas.\n\nScene four, Nalanda in Bihar: the teaching becomes a great centre of learning, and scholars travel from other parts of Asia to study.\n\nFind it, teach it, honour it, study it: Bodh Gaya, Sarnath, Sanchi, Nalanda.",
+    "एक जीवन-कथा के साथ चलिए और चार स्थल अपने आप याद हो जाएँगे।\n\nपहला दृश्य, बिहार का बोधगया: बुद्ध को ज्ञान प्राप्त होता है। महाबोधि मंदिर उसी जगह की पहचान है।\n\nदूसरा दृश्य, वाराणसी के पास सारनाथ: वे अपना ज्ञान बाँटते हैं और पहला उपदेश देते हैं। बहुत बाद में अशोक ने यहाँ स्तंभ लगवाया। उसका सिंह शीर्ष हमारे राष्ट्रीय चिह्न का स्रोत बना, यानी सारनाथ हर सिक्के पर आपके साथ है।\n\nतीसरा दृश्य, भोपाल के पास साँची: अशोक बड़े स्तूप से बुद्ध का सम्मान करते हैं। स्तूप ठोस गुंबद है जिसमें अवशेष रखे जाते हैं। लोग उसके चारों ओर चलते हैं, भीतर नहीं जाते। नक्काशीदार द्वार तोरण कहलाते हैं।\n\nचौथा दृश्य, बिहार का नालंदा: शिक्षा एक बड़े केंद्र का रूप लेती है और एशिया के दूसरे हिस्सों से विद्वान पढ़ने आते हैं।\n\nपाया, सिखाया, सम्मान दिया, पढ़ा: बोधगया, सारनाथ, साँची, नालंदा।"
+   ],
+   "idea_src": [
+    [
+     3,
+     "The Buddha attained enlightenment here"
+    ],
+    [
+     3,
+     "The Buddha gave his first sermon here"
+    ],
+    [
+     3,
+     "A stupa is a solid dome that holds relics"
+    ],
+    [
+     3,
+     "Scholars came from other parts of Asia to study here"
+    ]
+   ],
+   "example": [
+    [
+     "Clue: our national emblem comes from here. Which site?",
+     "संकेत: हमारा राष्ट्रीय चिह्न यहीं से आया। कौन-सा स्थल?"
+    ],
+    [
+     "The emblem shows lions, from the Lion Capital of Ashoka.",
+     "चिह्न में सिंह हैं, जो अशोक के सिंह शीर्ष से लिए गए।"
+    ],
+    [
+     "Sanchi is also linked to Ashoka, so be careful here.",
+     "साँची का संबंध भी अशोक से है, इसलिए यहाँ सावधान रहें।"
+    ],
+    [
+     "The Lion Capital in the emblem was found at Sarnath.",
+     "चिह्न वाला सिंह शीर्ष सारनाथ में मिला था।"
+    ],
+    [
+     "Answer: Sarnath, near Varanasi.",
+     "उत्तर: सारनाथ, वाराणसी के पास।"
+    ]
+   ],
+   "summary": [
+    [
+     "Bodh Gaya: enlightenment.",
+     "बोधगया: ज्ञान प्राप्ति।"
+    ],
+    [
+     "Sarnath: first sermon and the Lion Capital.",
+     "सारनाथ: पहला उपदेश और सिंह शीर्ष।"
+    ],
+    [
+     "Sanchi: Great Stupa and toranas.",
+     "साँची: बड़ा स्तूप और तोरण।"
+    ],
+    [
+     "Nalanda: great centre of learning.",
+     "नालंदा: शिक्षा का बड़ा केंद्र।"
+    ]
+   ],
+   "tricks": [
+    {
+     "name": [
+      "Gaya gained, Sarnath said",
+      "गया में पाया, सारनाथ में सुनाया"
+     ],
+     "steps": [
+      "Link the first letters: Gaya and gained, Sarnath and said, Sanchi and stupa, Nalanda and notebooks.",
+      "जोड़कर याद रखिए: गया में ज्ञान पाया, सारनाथ में सुनाया, साँची में स्तूप, नालंदा में पढ़ाई।"
+     ],
+     "why": [
+      "Sarnath and Sanchi sound alike. One verb for each keeps them apart.",
+      "सारनाथ और साँची मिलते-जुलते नाम हैं। हर एक के साथ एक काम जोड़ने से गड़बड़ी नहीं होती।"
+     ],
+     "fails": [
+      "Ashoka is linked to both Sarnath and Sanchi, so his name alone does not give the answer.",
+      "अशोक का संबंध सारनाथ और साँची दोनों से है, इसलिए केवल उनके नाम से उत्तर तय नहीं होता।"
+     ]
+    }
+   ],
+   "entities": [
+    {
+     "id": "bodhgaya",
+     "name": [
+      "Bodh Gaya",
+      "बोधगया"
+     ],
+     "facts": {
+      "state": [
+       "Bihar",
+       "बिहार",
+       3,
+       "Bodh Gaya is in Bihar"
+      ],
+      "known": [
+       "the place of the Buddha's enlightenment",
+       "बुद्ध की ज्ञान प्राप्ति का स्थान",
+       3,
+       "The Buddha attained enlightenment here"
+      ],
+      "unesco": [
+       "2002",
+       "2002",
+       3,
+       "Mahabodhi Temple joined the UNESCO World Heritage List in 2002"
+      ]
+     }
+    },
+    {
+     "id": "sarnath",
+     "name": [
+      "Sarnath",
+      "सारनाथ"
+     ],
+     "facts": {
+      "state": [
+       "Uttar Pradesh",
+       "उत्तर प्रदेश",
+       3,
+       "Sarnath is near Varanasi in Uttar Pradesh"
+      ],
+      "known": [
+       "the Buddha's first sermon and the Lion Capital",
+       "बुद्ध का पहला उपदेश और सिंह शीर्ष",
+       3,
+       "The Lion Capital of Ashoka found at Sarnath"
+      ]
+     }
+    },
+    {
+     "id": "sanchi",
+     "name": [
+      "Sanchi",
+      "साँची"
+     ],
+     "facts": {
+      "state": [
+       "Madhya Pradesh",
+       "मध्य प्रदेश",
+       3,
+       "Sanchi is in Madhya Pradesh"
+      ],
+      "maker": [
+       "Ashoka",
+       "अशोक",
+       3,
+       "first commissioned by Ashoka"
+      ],
+      "known": [
+       "the Great Stupa and its carved stone gateways",
+       "बड़ा स्तूप और उसके नक्काशीदार पत्थर के द्वार",
+       3,
+       "carved stone gateways, called toranas"
+      ],
+      "when": [
+       "begun in the 3rd century BCE",
+       "ईसा पूर्व 3री सदी में शुरू",
+       3,
+       "Ashoka in the 3rd century BCE"
+      ],
+      "unesco": [
+       "1989",
+       "1989",
+       3,
+       "It joined the UNESCO World Heritage List in 1989"
+      ]
+     }
+    },
+    {
+     "id": "nalanda",
+     "name": [
+      "Nalanda",
+      "नालंदा"
+     ],
+     "facts": {
+      "state": [
+       "Bihar",
+       "बिहार",
+       3,
+       "Nalanda is in Bihar"
+      ],
+      "known": [
+       "a great monastery where scholars from Asia studied",
+       "बड़ा विहार जहाँ एशिया के विद्वान पढ़ते थे",
+       3,
+       "a great monastery and centre of learning"
+      ],
+      "when": [
+       "flourished from the 5th century CE",
+       "5वीं सदी ईस्वी से फला-फूला",
+       3,
+       "flourished from the 5th century CE"
+      ],
+      "unesco": [
+       "2016",
+       "2016",
+       3,
+       "It joined the UNESCO World Heritage List in 2016"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": [
+      "What do visitors do at a stupa?",
+      "स्तूप पर आने वाले लोग क्या करते हैं?"
+     ],
+     "o": [
+      [
+       "Walk around it",
+       "उसके चारों ओर चलते हैं"
+      ],
+      [
+       "Climb to a prayer room on top",
+       "ऊपर बने प्रार्थना कक्ष में चढ़ते हैं"
+      ],
+      [
+       "Enter a large hall inside it",
+       "उसके भीतर बड़े कक्ष में जाते हैं"
+      ],
+      [
+       "Cross it by boat",
+       "नाव से पार करते हैं"
+      ]
+     ],
+     "why": [
+      "A stupa is a solid dome, so there is no room to enter. People walk around it.",
+      "स्तूप ठोस गुंबद है, इसलिए भीतर जाने की जगह नहीं होती। लोग उसके चारों ओर चलते हैं।"
+     ],
+     "hint": [
+      "Is a stupa hollow or solid?",
+      "स्तूप खोखला होता है या ठोस?"
+     ],
+     "src": [
+      3,
+      "People walk around it; they do not go inside"
+     ]
+    }
+   ],
+   "activity": {
+    "board": "india",
+    "zoom": [
+     74,
+     19,
+     88,
+     29
+    ],
+    "title": [
+     "Follow the Buddha's trail",
+     "बुद्ध की राह पर चलिए"
+    ],
+    "targets": [
+     {
+      "e": "bodhgaya",
+      "clue": [
+       "Enlightenment, in Bihar",
+       "ज्ञान प्राप्ति, बिहार में"
+      ],
+      "y": 24.7,
+      "x": 85.0,
+      "src": [
+       8,
+       "Bodh Gaya: 24.7 N, 85.0 E"
+      ]
+     },
+     {
+      "e": "sarnath",
+      "clue": [
+       "First sermon, just west of Bihar",
+       "पहला उपदेश, बिहार से थोड़ा पश्चिम"
+      ],
+      "y": 25.4,
+      "x": 83.0,
+      "src": [
+       8,
+       "Sarnath: 25.4 N, 83.0 E"
+      ]
+     },
+     {
+      "e": "sanchi",
+      "clue": [
+       "Great Stupa, centre of India",
+       "बड़ा स्तूप, भारत के बीच"
+      ],
+      "y": 23.5,
+      "x": 77.7,
+      "src": [
+       8,
+       "Sanchi: 23.5 N, 77.7 E"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "day": 4,
+   "title": [
+    "Temples cut from living rock",
+    "चट्टान काटकर बने मंदिर"
+   ],
+   "idea": [
+    "How do you build a temple without bringing a single stone? You start with a hill and take away everything that is not the temple.\n\nThat is rock-cut architecture. A built temple grows upward, stone on stone. A rock-cut temple is uncovered as workers remove rock. One wrong blow cannot be undone.\n\nThree names in Maharashtra matter most.\n\nAjanta is Buddhist and famous for wall paintings of the Jataka tales.\n\nEllora is the meeting point: Buddhist, Hindu and Jain caves stand side by side. Its star is the Kailasa Temple, carved from a single rock from the top down under the Rashtrakuta king Krishna I.\n\nElephanta is on an island near Mumbai. Its great treasure is a huge three-headed sculpture of Shiva.\n\nPaintings, three religions, island: Ajanta, Ellora, Elephanta.",
+    "एक भी पत्थर लाए बिना मंदिर कैसे बनेगा? एक पहाड़ी लीजिए और जो हिस्सा मंदिर नहीं है, उसे हटा दीजिए।\n\nयही शैलकृत वास्तुकला है। सामान्य मंदिर पत्थर पर पत्थर रखकर ऊपर उठता है। शैलकृत मंदिर चट्टान हटाने से सामने आता है। एक ग़लत चोट वापस नहीं ली जा सकती।\n\nमहाराष्ट्र के तीन नाम सबसे ज़रूरी हैं।\n\nअजंता बौद्ध है और जातक कथाओं के भित्ति चित्रों के लिए प्रसिद्ध है।\n\nएलोरा संगम है: बौद्ध, हिंदू और जैन गुफाएँ साथ-साथ हैं। इसका सितारा कैलाश मंदिर है, जो राष्ट्रकूट राजा कृष्ण प्रथम के समय एक ही चट्टान से ऊपर से नीचे तराशा गया।\n\nएलीफ़ेंटा मुंबई के पास एक द्वीप पर है। इसका ख़ज़ाना शिव की विशाल तीन सिर वाली मूर्ति है।\n\nचित्र, तीन धर्म, द्वीप: अजंता, एलोरा, एलीफ़ेंटा।"
+   ],
+   "idea_src": [
+    [
+     4,
+     "workers remove rock until the temple is left behind"
+    ],
+    [
+     4,
+     "carved from a single rock, from the top down"
+    ],
+    [
+     4,
+     "paintings point to Ajanta, three religions point to Ellora"
+    ]
+   ],
+   "example": [
+    [
+     "Clue: a Hindu temple carved from the top down. Which cave site?",
+     "संकेत: ऊपर से नीचे तराशा गया हिंदू मंदिर। कौन-सा गुफा स्थल?"
+    ],
+    [
+     "Ajanta is Buddhist, so it is out.",
+     "अजंता बौद्ध है, इसलिए वह नहीं।"
+    ],
+    [
+     "Elephanta is known for a sculpture of Shiva, not for a temple cut from the top down.",
+     "एलीफ़ेंटा शिव की मूर्ति के लिए जाना जाता है, ऊपर से नीचे तराशे मंदिर के लिए नहीं।"
+    ],
+    [
+     "The Kailasa Temple was carved from the top down at Ellora.",
+     "कैलाश मंदिर एलोरा में ऊपर से नीचे तराशा गया।"
+    ],
+    [
+     "Answer: Ellora.",
+     "उत्तर: एलोरा।"
+    ]
+   ],
+   "summary": [
+    [
+     "Rock-cut means removing rock, not adding stone.",
+     "शैलकृत यानी पत्थर जोड़ना नहीं, चट्टान हटाना।"
+    ],
+    [
+     "Ajanta: Buddhist paintings.",
+     "अजंता: बौद्ध चित्र।"
+    ],
+    [
+     "Ellora: three religions and Kailasa.",
+     "एलोरा: तीन धर्म और कैलाश मंदिर।"
+    ],
+    [
+     "Elephanta: island and three-headed Shiva.",
+     "एलीफ़ेंटा: द्वीप और तीन सिर वाले शिव।"
+    ]
+   ],
+   "tricks": [
+    {
+     "name": [
+      "A for art, L for lots",
+      "अजंता में चित्र, एलोरा में संगम"
+     ],
+     "steps": [
+      "Ajanta begins with A, like art. Ellora has a double L, like a lot of faiths living together.",
+      "अजंता का अ और आकृति का आ साथ रखिए। एलोरा को मेल से जोड़िए: कई धर्मों का मेल।"
+     ],
+     "why": [
+      "Examiners love to swap Ajanta and Ellora. One picture for each stops the swap.",
+      "परीक्षा में अजंता और एलोरा को अदल-बदल कर पूछा जाता है। हर एक की एक छवि इससे बचाती है।"
+     ],
+     "fails": [
+      "All three sites are in Maharashtra, so the state alone cannot separate them.",
+      "तीनों स्थल महाराष्ट्र में हैं, इसलिए केवल राज्य से इन्हें अलग नहीं कर सकते।"
+     ]
+    }
+   ],
+   "entities": [
+    {
+     "id": "ajanta",
+     "name": [
+      "the Ajanta Caves",
+      "अजंता की गुफाएँ"
+     ],
+     "facts": {
+      "state": [
+       "Maharashtra",
+       "महाराष्ट्र",
+       4,
+       "The Ajanta Caves are in Maharashtra"
+      ],
+      "known": [
+       "Buddhist wall paintings of the Jataka tales",
+       "जातक कथाओं के बौद्ध भित्ति चित्र",
+       4,
+       "famous for wall paintings of the Jataka tales"
+      ],
+      "when": [
+       "oldest caves from the 2nd century BCE",
+       "सबसे पुरानी गुफाएँ ईसा पूर्व 2री सदी की",
+       4,
+       "The oldest date from the 2nd century BCE"
+      ],
+      "unesco": [
+       "1983",
+       "1983",
+       4,
+       "They joined the UNESCO World Heritage List in 1983"
+      ]
+     }
+    },
+    {
+     "id": "ellora",
+     "name": [
+      "the Ellora Caves",
+      "एलोरा की गुफाएँ"
+     ],
+     "facts": {
+      "state": [
+       "Maharashtra",
+       "महाराष्ट्र",
+       4,
+       "The Ellora Caves are in Maharashtra"
+      ],
+      "maker": [
+       "Krishna I of the Rashtrakutas (Kailasa Temple)",
+       "राष्ट्रकूट राजा कृष्ण प्रथम (कैलाश मंदिर)",
+       4,
+       "under the Rashtrakuta king Krishna I"
+      ],
+      "known": [
+       "Buddhist, Hindu and Jain caves side by side",
+       "साथ-साथ बनी बौद्ध, हिंदू और जैन गुफाएँ",
+       4,
+       "Buddhist, Hindu and Jain caves stand side by side"
+      ],
+      "unesco": [
+       "1983",
+       "1983",
+       4,
+       "Ellora joined the UNESCO World Heritage List in 1983"
+      ]
+     }
+    },
+    {
+     "id": "elephanta",
+     "name": [
+      "the Elephanta Caves",
+      "एलीफ़ेंटा की गुफाएँ"
+     ],
+     "facts": {
+      "state": [
+       "Maharashtra",
+       "महाराष्ट्र",
+       4,
+       "on an island near Mumbai, Maharashtra"
+      ],
+      "known": [
+       "a huge three-headed Shiva on an island",
+       "द्वीप पर शिव की विशाल तीन सिर वाली मूर्ति",
+       4,
+       "a huge three-headed sculpture of Shiva"
+      ],
+      "unesco": [
+       "1987",
+       "1987",
+       4,
+       "They joined the UNESCO World Heritage List in 1987"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": [
+      "What makes a rock-cut temple different from a built temple?",
+      "शैलकृत मंदिर सामान्य मंदिर से कैसे अलग है?"
+     ],
+     "o": [
+      [
+       "Rock is removed until the temple is left",
+       "चट्टान हटाई जाती है और मंदिर बच जाता है"
+      ],
+      [
+       "It is made only of bricks",
+       "यह केवल ईंटों से बनता है"
+      ],
+      [
+       "It floats on water",
+       "यह पानी पर तैरता है"
+      ],
+      [
+       "It is made of wood first",
+       "यह पहले लकड़ी से बनता है"
+      ]
+     ],
+     "why": [
+      "Workers remove rock. They do not stack stones.",
+      "कारीगर चट्टान हटाते हैं। वे पत्थर एक पर एक नहीं रखते।"
+     ],
+     "hint": [
+      "Is stone added or taken away?",
+      "पत्थर जोड़ा जाता है या हटाया जाता है?"
+     ],
+     "src": [
+      4,
+      "workers remove rock until the temple is left behind"
+     ]
+    },
+    {
+     "q": [
+      "In which direction was the Kailasa Temple carved?",
+      "कैलाश मंदिर किस दिशा में तराशा गया?"
+     ],
+     "o": [
+      [
+       "From the top down",
+       "ऊपर से नीचे"
+      ],
+      [
+       "From the bottom up",
+       "नीचे से ऊपर"
+      ],
+      [
+       "From the inside out",
+       "भीतर से बाहर"
+      ],
+      [
+       "From left to right",
+       "बाएँ से दाएँ"
+      ]
+     ],
+     "why": [
+      "It was cut out of one rock from the top down.",
+      "इसे एक ही चट्टान से ऊपर से नीचे काटा गया।"
+     ],
+     "hint": [
+      "Workers stood on the hill when they began.",
+      "काम शुरू करते समय कारीगर पहाड़ी के ऊपर थे।"
+     ],
+     "src": [
+      4,
+      "carved from a single rock, from the top down"
+     ]
+    },
+    {
+     "q": [
+      "A site has Jain caves next to Hindu ones. Which site is it?",
+      "एक स्थल पर जैन गुफाएँ हिंदू गुफाओं के पास हैं। वह कौन-सा स्थल है?"
+     ],
+     "o": [
+      [
+       "Ellora",
+       "एलोरा"
+      ],
+      [
+       "Ajanta",
+       "अजंता"
+      ],
+      [
+       "Elephanta",
+       "एलीफ़ेंटा"
+      ],
+      [
+       "Sanchi",
+       "साँची"
+      ]
+     ],
+     "why": [
+      "Only Ellora in this lesson has caves of three religions together.",
+      "इस पाठ में केवल एलोरा में तीन धर्मों की गुफाएँ साथ हैं।"
+     ],
+     "hint": [
+      "Look for the meeting point of faiths.",
+      "धर्मों के संगम को खोजिए।"
+     ],
+     "src": [
+      4,
+      "Buddhist, Hindu and Jain caves stand side by side here"
+     ]
+    }
+   ],
+   "activity": {
+    "board": "india",
+    "zoom": [
+     71.5,
+     17.5,
+     78,
+     23
+    ],
+    "title": [
+     "Zoom into Maharashtra",
+     "महाराष्ट्र को पास से देखिए"
+    ],
+    "targets": [
+     {
+      "e": "ajanta",
+      "clue": [
+       "Furthest north of the three",
+       "तीनों में सबसे उत्तर"
+      ],
+      "y": 20.6,
+      "x": 75.7,
+      "src": [
+       8,
+       "Ajanta Caves: 20.6 N, 75.7 E"
+      ]
+     },
+     {
+      "e": "ellora",
+      "clue": [
+       "Just south-west of Ajanta",
+       "अजंता से थोड़ा दक्षिण-पश्चिम"
+      ],
+      "y": 20.0,
+      "x": 75.2,
+      "src": [
+       8,
+       "Ellora Caves: 20.0 N, 75.2 E"
+      ]
+     },
+     {
+      "e": "elephanta",
+      "clue": [
+       "An island off the west coast",
+       "पश्चिमी तट के पास द्वीप"
+      ],
+      "y": 19.0,
+      "x": 72.9,
+      "src": [
+       8,
+       "Elephanta Caves: 19.0 N, 72.9 E"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "day": 5,
+   "title": [
+    "Stone builders of the south",
+    "दक्षिण के पत्थर शिल्पी"
+   ],
+   "idea": [
+    "Three kingdoms, three signatures in stone.\n\nThe Pallavas chose the seashore. At Mahabalipuram in Tamil Nadu they carved rathas, temples shaped like chariots, each from a single rock. The Shore Temple faces the waves.\n\nThe Cholas went for height. At Thanjavur, Rajaraja I finished the Brihadisvara Temple about the year 1010, with a very tall tower above the main shrine.\n\nThe Vijayanagara rulers built a whole capital. Hampi, on the bank of the Tungabhadra in Karnataka, is now a city of ruins. Its best-known picture is the stone chariot at the Vittala Temple.\n\nNow the trap. The word chariot fits three places. Many small rathas means Mahabalipuram. One stone chariot shrine in a ruined city means Hampi. A whole temple shaped as a chariot means Konark in Odisha, which you meet tomorrow.",
+    "तीन राज्य, पत्थर पर तीन हस्ताक्षर।\n\nपल्लवों ने समुद्र तट चुना। तमिलनाडु के महाबलीपुरम में उन्होंने रथ तराशे, यानी रथ के आकार के मंदिर, हर एक एक ही चट्टान से। शोर मंदिर लहरों के सामने खड़ा है।\n\nचोलों ने ऊँचाई चुनी। तंजावुर में राजराज प्रथम ने लगभग सन 1010 में बृहदीश्वर मंदिर पूरा किया, जिसके मुख्य गर्भगृह पर बहुत ऊँचा शिखर है।\n\nविजयनगर के शासकों ने पूरी राजधानी बसाई। कर्नाटक में तुंगभद्रा के किनारे हम्पी अब खंडहरों का शहर है। विट्ठल मंदिर का पत्थर का रथ इसकी सबसे जानी-मानी तस्वीर है।\n\nअब फंदा। रथ शब्द तीन जगहों पर बैठता है। कई छोटे रथ यानी महाबलीपुरम। खंडहर शहर में पत्थर का एक रथ यानी हम्पी। पूरा मंदिर ही रथ जैसा यानी ओडिशा का कोणार्क, जो कल मिलेगा।"
+   ],
+   "idea_src": [
+    [
+     5,
+     "temples shaped like chariots, each cut from a single rock"
+    ],
+    [
+     5,
+     "The Chola king Rajaraja I completed it about 1010"
+    ],
+    [
+     5,
+     "Be careful with the word chariot"
+    ]
+   ],
+   "example": [
+    [
+     "Clue: a stone chariot in a ruined capital. Which site?",
+     "संकेत: उजड़ी राजधानी में पत्थर का रथ। कौन-सा स्थल?"
+    ],
+    [
+     "Chariot gives three choices: Mahabalipuram, Hampi and Konark.",
+     "रथ से तीन नाम आते हैं: महाबलीपुरम, हम्पी और कोणार्क।"
+    ],
+    [
+     "Capital is the key word. Hampi was the capital of Vijayanagara.",
+     "राजधानी मुख्य शब्द है। हम्पी विजयनगर की राजधानी थी।"
+    ],
+    [
+     "Answer: Hampi, Karnataka.",
+     "उत्तर: हम्पी, कर्नाटक।"
+    ]
+   ],
+   "summary": [
+    [
+     "Pallava: Mahabalipuram, Shore Temple and rathas.",
+     "पल्लव: महाबलीपुरम, शोर मंदिर और रथ।"
+    ],
+    [
+     "Chola: Brihadisvara Temple, Thanjavur.",
+     "चोल: बृहदीश्वर मंदिर, तंजावुर।"
+    ],
+    [
+     "Vijayanagara: Hampi on the Tungabhadra.",
+     "विजयनगर: तुंगभद्रा पर हम्पी।"
+    ]
+   ],
+   "tricks": [
+    {
+     "name": [
+      "Shore, tower, ruins",
+      "तट, शिखर, खंडहर"
+     ],
+     "steps": [
+      "Pallava is the shore, Chola is the tower, Vijayanagara is the ruined city.",
+      "पल्लव यानी तट, चोल यानी शिखर, विजयनगर यानी उजड़ा शहर।"
+     ],
+     "why": [
+      "Each kingdom keeps one picture, so the ruler and the place come together.",
+      "हर राज्य की एक तस्वीर रहती है, इसलिए शासक और जगह साथ याद आते हैं।"
+     ],
+     "fails": [
+      "Two of the three sites are in Tamil Nadu. Use the picture, not the state.",
+      "तीन में से दो स्थल तमिलनाडु में हैं। राज्य नहीं, तस्वीर का सहारा लें।"
+     ]
+    }
+   ],
+   "entities": [
+    {
+     "id": "mahabalipuram",
+     "name": [
+      "Mahabalipuram",
+      "महाबलीपुरम"
+     ],
+     "facts": {
+      "state": [
+       "Tamil Nadu",
+       "तमिलनाडु",
+       5,
+       "Mahabalipuram is on the coast of Tamil Nadu"
+      ],
+      "maker": [
+       "the Pallava kings",
+       "पल्लव राजा",
+       5,
+       "The Pallava kings built here"
+      ],
+      "known": [
+       "the Shore Temple and single-rock rathas",
+       "शोर मंदिर और एक ही चट्टान से बने रथ",
+       5,
+       "known for the Shore Temple and for rathas"
+      ],
+      "when": [
+       "built in the 7th and 8th centuries",
+       "7वीं और 8वीं सदी में बना",
+       5,
+       "in the 7th and 8th centuries"
+      ],
+      "unesco": [
+       "1984",
+       "1984",
+       5,
+       "It joined the UNESCO World Heritage List in 1984"
+      ]
+     }
+    },
+    {
+     "id": "brihadisvara",
+     "name": [
+      "the Brihadisvara Temple",
+      "बृहदीश्वर मंदिर"
+     ],
+     "facts": {
+      "state": [
+       "Tamil Nadu",
+       "तमिलनाडु",
+       5,
+       "in Thanjavur, Tamil Nadu"
+      ],
+      "maker": [
+       "Rajaraja I of the Cholas",
+       "चोल राजा राजराज प्रथम",
+       5,
+       "The Chola king Rajaraja I"
+      ],
+      "known": [
+       "a very tall tower over its main shrine at Thanjavur",
+       "तंजावुर में मुख्य गर्भगृह पर बहुत ऊँचा शिखर",
+       5,
+       "its very tall tower over the main shrine"
+      ],
+      "when": [
+       "completed about 1010",
+       "लगभग 1010 में पूरा",
+       5,
+       "completed it about 1010"
+      ],
+      "unesco": [
+       "1987",
+       "1987",
+       5,
+       "It joined the UNESCO World Heritage List in 1987"
+      ]
+     }
+    },
+    {
+     "id": "hampi",
+     "name": [
+      "Hampi",
+      "हम्पी"
+     ],
+     "facts": {
+      "state": [
+       "Karnataka",
+       "कर्नाटक",
+       5,
+       "Hampi is in Karnataka"
+      ],
+      "maker": [
+       "the Vijayanagara Empire",
+       "विजयनगर साम्राज्य",
+       5,
+       "the capital of the Vijayanagara Empire"
+      ],
+      "known": [
+       "the stone chariot at the Vittala Temple",
+       "विट्ठल मंदिर का पत्थर का रथ",
+       5,
+       "the stone chariot at the Vittala Temple"
+      ],
+      "unesco": [
+       "1986",
+       "1986",
+       5,
+       "It joined the UNESCO World Heritage List in 1986"
+      ]
+     }
+    }
+   ],
+   "questions": [
+    {
+     "q": [
+      "Which river flows past Hampi?",
+      "हम्पी किस नदी के किनारे है?"
+     ],
+     "o": [
+      [
+       "Tungabhadra",
+       "तुंगभद्रा"
+      ],
+      [
+       "Yamuna",
+       "यमुना"
+      ],
+      [
+       "Ganga",
+       "गंगा"
+      ],
+      [
+       "Narmada",
+       "नर्मदा"
+      ]
+     ],
+     "why": [
+      "Hampi stands on the bank of the Tungabhadra in Karnataka.",
+      "हम्पी कर्नाटक में तुंगभद्रा के किनारे है।"
+     ],
+     "hint": [
+      "It is a river of the south.",
+      "यह दक्षिण की नदी है।"
+     ],
+     "src": [
+      5,
+      "on the bank of the Tungabhadra"
+     ]
+    }
+   ],
+   "activity": {
+    "board": "india",
+    "zoom": [
+     72,
+     7,
+     86,
+     21
+    ],
+    "title": [
+     "Pin the south",
+     "दक्षिण में पिन लगाइए"
+    ],
+    "targets": [
+     {
+      "e": "mahabalipuram",
+      "clue": [
+       "On the south-east coast",
+       "दक्षिण-पूर्वी तट पर"
+      ],
+      "y": 12.6,
+      "x": 80.2,
+      "src": [
+       8,
+       "Mahabalipuram: 12.6 N, 80.2 E"
+      ]
+     },
+     {
+      "e": "brihadisvara",
+      "clue": [
+       "Inland, further south",
+       "तट से भीतर, और दक्षिण"
+      ],
+      "y": 10.8,
+      "x": 79.1,
+      "src": [
+       8,
+       "Brihadisvara Temple: 10.8 N, 79.1 E"
+      ]
+     },
+     {
+      "e": "hampi",
+      "clue": [
+       "On the Tungabhadra, in Karnataka",
+       "तुंगभद्रा पर, कर्नाटक में"
+      ],
+      "y": 15.3,
+      "x": 76.5,
+      "src": [
+       8,
+       "Hampi: 15.3 N, 76.5 E"
+      ]
+     },
+     {
+      "e": "charminar",
+      "clue": [
+       "Review: an anchor from day one",
+       "दोहराव: पहले दिन का लंगर"
+      ],
+      "y": 17.4,
+      "x": 78.5,
+      "src": [
+       8,
+       "Charminar: 17.4 N, 78.5 E"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "day": 6,
+   "title": [
+    "Sun, sculpture and water",
+    "सूर्य, शिल्प और पानी"
+   ],
+   "idea": [
+    "Imagine a temple that looks ready to drive away. At Konark in Odisha the whole Sun Temple is shaped as the chariot of the Sun god, with 24 carved wheels. The king was Narasimhadeva I of the Eastern Gangas.\n\nNow cross India to the west. Modhera in Gujarat also has a Sun temple, with a large stepped tank in front. Two Sun temples, two ends of the country: Konark in the east, Modhera in the west.\n\nNear it, at Patan, is a building that goes down instead of up. Rani ki Vav is a stepwell designed like an upside-down temple. Usually a king builds for a queen. Here Queen Udayamati built it in memory of King Bhima I.\n\nIn the middle of the map, in Madhya Pradesh, the Chandela dynasty built the Khajuraho Temples, known for the fine sculpture on their outer walls.",
+    "एक ऐसा मंदिर सोचिए जो मानो अभी चल पड़ेगा। ओडिशा के कोणार्क में पूरा सूर्य मंदिर सूर्य देव के रथ जैसा है, जिसमें 24 नक्काशीदार पहिए हैं। इसे पूर्वी गंग राजा नरसिंहदेव प्रथम ने बनवाया।\n\nअब भारत के पश्चिम में चलिए। गुजरात के मोढेरा में भी सूर्य मंदिर है, जिसके सामने सीढ़ीदार बड़ा कुंड है। दो सूर्य मंदिर, देश के दो छोर: पूर्व में कोणार्क, पश्चिम में मोढेरा।\n\nपास ही पाटन में एक इमारत ऊपर नहीं, नीचे जाती है। रानी की वाव एक बावड़ी है, जो उल्टे मंदिर जैसी बनी है। अक्सर राजा रानी के लिए बनवाता है। यहाँ रानी उदयमती ने राजा भीम प्रथम की याद में बनवाया।\n\nमानचित्र के बीच, मध्य प्रदेश में, चंदेल वंश ने खजुराहो के मंदिर बनवाए, जो बाहरी दीवारों के सुंदर शिल्प के लिए जाने जाते हैं।"
+   ],
+   "idea_src": [
+    [
+     6,
+     "shaped as the chariot of the Sun god, with 24 carved wheels"
+    ],
+    [
+     6,
+     "Konark in the east and Modhera in the west"
+    ],
+    [
+     6,
+     "It is designed like an upside-down temple"
+    ]
+   ],
+   "example": [
+    [
+     "Clue: a Sun temple in western India. Which one?",
+     "संकेत: पश्चिमी भारत का सूर्य मंदिर। कौन-सा?"
+    ],
+    [
+     "There are two Sun temples in this lesson.",
+     "इस पाठ में दो सूर्य मंदिर हैं।"
+    ],
+    [
+     "Konark is in Odisha, on the eastern side.",
+     "कोणार्क ओडिशा में, पूर्वी ओर है।"
+    ],
+    [
+     "Modhera is in Gujarat, on the western side.",
+     "मोढेरा गुजरात में, पश्चिमी ओर है।"
+    ],
+    [
+     "Answer: Modhera.",
+     "उत्तर: मोढेरा।"
+    ]
+   ],
+   "summary": [
+    [
+     "Konark: Sun chariot with 24 wheels, Odisha.",
+     "कोणार्क: 24 पहियों वाला सूर्य रथ, ओडिशा।"
+    ],
+    [
+     "Modhera: Sun temple with a stepped tank, Gujarat.",
+     "मोढेरा: सीढ़ीदार कुंड वाला सूर्य मंदिर, गुजरात।"
+    ],
+    [
+     "Rani ki Vav: stepwell built by a queen.",
+     "रानी की वाव: रानी की बनवाई बावड़ी।"
+    ],
+    [
+     "Khajuraho: Chandela sculpture.",
+     "खजुराहो: चंदेल शिल्प।"
+    ]
+   ],
+   "tricks": [
+    {
+     "name": [
+      "Sunrise and sunset temples",
+      "सूर्योदय और सूर्यास्त के मंदिर"
+     ],
+     "steps": [
+      "The sun rises in the east over Konark and sets in the west over Modhera.",
+      "सूरज पूर्व में कोणार्क पर उगता है और पश्चिम में मोढेरा पर ढलता है।"
+     ],
+     "why": [
+      "Both are Sun temples, so the path of the sun gives the side of the map.",
+      "दोनों सूर्य मंदिर हैं, इसलिए सूरज की चाल से मानचित्र की दिशा मिल जाती है।"
+     ],
+     "fails": [
+      "It gives the direction only. You still need the states: Odisha and Gujarat.",
+      "इससे केवल दिशा मिलती है। राज्य अलग से याद रखें: ओडिशा और गुजरात।"
+     ]
+    }
+   ],
+   "entities": [
+    {
+     "id": "konark",
+     "name": [
+      "the Konark Sun Temple",
+      "कोणार्क सूर्य मंदिर"
+     ],
+     "facts": {
+      "state": [
+       "Odisha",
+       "ओडिशा",
+       6,
+       "The Konark Sun Temple is in Odisha"
+      ],
+      "maker": [
+       "Narasimhadeva I of the Eastern Gangas",
+       "पूर्वी गंग राजा नरसिंहदेव प्रथम",
+       6,
+       "The Eastern Ganga king Narasimhadeva I built it"
+      ],
+      "known": [
+       "a temple shaped as the Sun god's chariot",
+       "सूर्य देव के रथ के आकार का मंदिर",
+       6,
+       "shaped as the chariot of the Sun god"
+      ],
+      "when": [
+       "built in the 13th century",
+       "13वीं सदी में बना",
+       6,
+       "built it in the 13th century"
+      ],
+      "unesco": [
+       "1984",
+       "1984",
+       6,
+       "It joined the UNESCO World Heritage List in 1984"
+      ]
+     }
+    },
+    {
+     "id": "khajuraho",
+     "name": [
+      "the Khajuraho Temples",
+      "खजुराहो के मंदिर"
+     ],
+     "facts": {
+      "state": [
+       "Madhya Pradesh",
+       "मध्य प्रदेश",
+       6,
+       "The Khajuraho Temples are in Madhya Pradesh"
+      ],
+      "maker": [
+       "the Chandela dynasty",
+       "चंदेल वंश",
+       6,
+       "The Chandela dynasty built them"
+      ],
+      "known": [
+       "fine sculpture on their outer walls",
+       "बाहरी दीवारों का सुंदर शिल्प",
+       6,
+       "fine sculpture on their outer walls"
+      ],
+      "when": [
+       "built mostly between 950 and 1050",
+       "ज़्यादातर 950 से 1050 के बीच बने",
+       6,
+       "mostly between 950 and 1050"
+      ],
+      "unesco": [
+       "1986",
+       "1986",
+       6,
+       "They joined the UNESCO World Heritage List in 1986"
+      ]
+     }
+    },
+    {
+     "id": "vav",
+     "name": [
+      "Rani ki Vav",
+      "रानी की वाव"
+     ],
+     "facts": {
+      "state": [
+       "Gujarat",
+       "गुजरात",
+       6,
+       "a stepwell at Patan in Gujarat"
+      ],
+      "maker": [
+       "Queen Udayamati",
+       "रानी उदयमती",
+       6,
+       "Queen Udayamati built it"
+      ],
+      "known": [
+       "a stepwell like an upside-down temple",
+       "उल्टे मंदिर जैसी बावड़ी",
+       6,
+       "designed like an upside-down temple"
+      ],
+      "unesco": [
+       "2014",
+       "2014",
+       6,
+       "It joined the UNESCO World Heritage List in 2014"
+      ]
+     }
+    },
+    {
+     "id": "modhera",
+     "name": [
+      "the Modhera Sun Temple",
+      "मोढेरा सूर्य मंदिर"
+     ],
+     "facts": {
+      "state": [
+       "Gujarat",
+       "गुजरात",
+       6,
+       "The Modhera Sun Temple is also in Gujarat"
+      ],
+      "known": [
+       "a Sun temple with a large stepped tank in front",
+       "सामने बड़े सीढ़ीदार कुंड वाला सूर्य मंदिर",
+       6,
+       "It has a large stepped tank in front of it"
+      ]
+     }
+    }
+   ],
+   "activity": {
+    "board": "india",
+    "title": [
+     "East, centre, west",
+     "पूर्व, बीच, पश्चिम"
+    ],
+    "targets": [
+     {
+      "e": "konark",
+      "clue": [
+       "East coast, Odisha",
+       "पूर्वी तट, ओडिशा"
+      ],
+      "y": 19.9,
+      "x": 86.1,
+      "src": [
+       8,
+       "Konark Sun Temple: 19.9 N, 86.1 E"
+      ]
+     },
+     {
+      "e": "khajuraho",
+      "clue": [
+       "Central India",
+       "मध्य भारत"
+      ],
+      "y": 24.9,
+      "x": 79.9,
+      "src": [
+       8,
+       "Khajuraho Temples: 24.9 N, 79.9 E"
+      ]
+     },
+     {
+      "e": "vav",
+      "clue": [
+       "Western India, Gujarat",
+       "पश्चिमी भारत, गुजरात"
+      ],
+      "y": 23.9,
+      "x": 72.1,
+      "src": [
+       8,
+       "Rani ki Vav: 23.9 N, 72.1 E"
+      ]
+     },
+     {
+      "e": "hampi",
+      "clue": [
+       "Review: the ruined capital",
+       "दोहराव: उजड़ी राजधानी"
+      ],
+      "y": 15.3,
+      "x": 76.5,
+      "src": [
+       8,
+       "Hampi: 15.3 N, 76.5 E"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "day": 7,
+   "title": [
+    "Rajasthan and the whole map",
+    "राजस्थान और पूरा मानचित्र"
+   ],
+   "idea": [
+    "Last three names, then the big test.\n\nIn Jaipur, Sawai Jai Singh II filled a courtyard with giant stone instruments for watching the sky. This is the Jantar Mantar, and one of its instruments is a giant sundial.\n\nAlso in Jaipur is the Hawa Mahal, the palace of breeze. Sawai Pratap Singh gave its front 953 small windows so that air could pass through.\n\nChittorgarh Fort adds a story of victory. Its Vijay Stambha, the Tower of Victory, was built by Rana Kumbha. The fort is one of six Hill Forts of Rajasthan on the UNESCO list.\n\nNow bring the week together with three questions for any monument. Where is it? Who made it? What is the one thing nobody else has? If you can answer all three, you know it. If one is missing, that is the card to revise today.",
+    "आख़िरी तीन नाम, फिर बड़ी परीक्षा।\n\nजयपुर में सवाई जय सिंह द्वितीय ने एक आँगन को आसमान देखने वाले पत्थर के विशाल यंत्रों से भर दिया। यही जंतर मंतर है और इसके यंत्रों में एक विशाल धूपघड़ी भी है।\n\nजयपुर में ही हवा महल है, यानी हवा का महल। सवाई प्रताप सिंह ने इसके सामने के हिस्से में 953 छोटी खिड़कियाँ बनवाईं, ताकि हवा आती-जाती रहे।\n\nचित्तौड़गढ़ क़िला विजय की कहानी जोड़ता है। इसका विजय स्तंभ राणा कुंभा ने बनवाया। यह यूनेस्को सूची में शामिल राजस्थान के छह पहाड़ी क़िलों में से एक है।\n\nअब पूरे हफ़्ते को तीन सवालों से जोड़िए। यह कहाँ है? किसने बनवाया? इसकी वह कौन-सी बात है जो किसी और में नहीं? तीनों के उत्तर आते हैं, तो स्मारक पक्का है। एक छूटे, तो आज वही कार्ड दोहराइए।"
+   ],
+   "idea_src": [
+    [
+     7,
+     "a collection of large stone instruments for watching the sky"
+    ],
+    [
+     7,
+     "Its front has 953 small windows"
+    ],
+    [
+     7,
+     "To revise a monument, ask three questions"
+    ]
+   ],
+   "example": [
+    [
+     "Use the three questions on the Hawa Mahal.",
+     "हवा महल पर तीनों सवाल लगाइए।"
+    ],
+    [
+     "Where? Jaipur, Rajasthan.",
+     "कहाँ? जयपुर, राजस्थान।"
+    ],
+    [
+     "Who? Sawai Pratap Singh, in 1799.",
+     "किसने? सवाई प्रताप सिंह ने, 1799 में।"
+    ],
+    [
+     "What is special? A front with 953 small windows.",
+     "ख़ास क्या? सामने 953 छोटी खिड़कियाँ।"
+    ]
+   ],
+   "summary": [
+    [
+     "Jantar Mantar: instruments for the sky.",
+     "जंतर मंतर: आसमान देखने के यंत्र।"
+    ],
+    [
+     "Hawa Mahal: a front full of small windows.",
+     "हवा महल: छोटी खिड़कियों से भरा सामने का हिस्सा।"
+    ],
+    [
+     "Chittorgarh: Rana Kumbha's Tower of Victory.",
+     "चित्तौड़गढ़: राणा कुंभा का विजय स्तंभ।"
+    ],
+    [
+     "Ask: where, who, what is special?",
+     "पूछिए: कहाँ, किसने, ख़ास क्या?"
+    ]
+   ],
+   "tricks": [
+    {
+     "name": [
+      "Jai for the sky, Pratap for the breeze",
+      "जय का आसमान, प्रताप की हवा"
+     ],
+     "steps": [
+      "Jai Singh looked up at the sky. Pratap Singh let the breeze in.",
+      "जय सिंह ने आसमान देखा। प्रताप सिंह ने हवा आने दी।"
+     ],
+     "why": [
+      "Both men ruled Jaipur, so the job is what separates them.",
+      "दोनों जयपुर के शासक थे, इसलिए काम से ही फ़र्क पता चलता है।"
+     ],
+     "fails": [
+      "There are other Jantar Mantars in India. This lesson is about the one in Jaipur.",
+      "भारत में और भी जंतर मंतर हैं। यह पाठ जयपुर वाले का है।"
+     ]
+    }
+   ],
+   "entities": [
+    {
+     "id": "jantar",
+     "name": [
+      "the Jantar Mantar at Jaipur",
+      "जंतर मंतर, जयपुर"
+     ],
+     "facts": {
+      "state": [
+       "Rajasthan",
+       "राजस्थान",
+       7,
+       "The Jantar Mantar in Jaipur, Rajasthan"
+      ],
+      "maker": [
+       "Sawai Jai Singh II",
+       "सवाई जय सिंह द्वितीय",
+       7,
+       "Sawai Jai Singh II completed it"
+      ],
+      "known": [
+       "large stone instruments for watching the sky",
+       "आसमान देखने के पत्थर के बड़े यंत्र",
+       7,
+       "large stone instruments for watching the sky"
+      ],
+      "when": [
+       "completed about 1734",
+       "लगभग 1734 में पूरा",
+       7,
+       "completed it about 1734"
+      ],
+      "unesco": [
+       "2010",
+       "2010",
+       7,
+       "It joined the UNESCO World Heritage List in 2010"
+      ]
+     }
+    },
+    {
+     "id": "hawa",
+     "name": [
+      "the Hawa Mahal",
+      "हवा महल"
+     ],
+     "facts": {
+      "state": [
+       "Rajasthan",
+       "राजस्थान",
+       7,
+       "The Hawa Mahal is in Jaipur, Rajasthan"
+      ],
+      "maker": [
+       "Sawai Pratap Singh",
+       "सवाई प्रताप सिंह",
+       7,
+       "Sawai Pratap Singh built it in 1799"
+      ],
+      "known": [
+       "a front with 953 small windows",
+       "सामने 953 छोटी खिड़कियाँ",
+       7,
+       "Its front has 953 small windows"
+      ],
+      "when": [
+       "built in 1799",
+       "1799 में बना",
+       7,
+       "built it in 1799"
+      ]
+     }
+    },
+    {
+     "id": "chittor",
+     "name": [
+      "Chittorgarh Fort",
+      "चित्तौड़गढ़ क़िला"
+     ],
+     "facts": {
+      "state": [
+       "Rajasthan",
+       "राजस्थान",
+       7,
+       "Chittorgarh Fort is in Rajasthan"
+      ],
+      "known": [
+       "the Tower of Victory built by Rana Kumbha",
+       "राणा कुंभा का बनवाया विजय स्तंभ",
+       7,
+       "Tower of Victory, was built by Rana Kumbha"
+      ],
+      "unesco": [
+       "2013",
+       "2013",
+       7,
+       "joined the UNESCO World Heritage List in 2013"
+      ]
+     }
+    }
+   ],
+   "activity": {
+    "board": "india",
+    "title": [
+     "The whole week on one map",
+     "पूरा हफ़्ता एक मानचित्र पर"
+    ],
+    "targets": [
+     {
+      "e": "jantar",
+      "clue": [
+       "Jaipur, Rajasthan",
+       "जयपुर, राजस्थान"
+      ],
+      "y": 26.9,
+      "x": 75.8,
+      "src": [
+       8,
+       "Jantar Mantar: 26.9 N, 75.8 E"
+      ]
+     },
+     {
+      "e": "konark",
+      "clue": [
+       "The Sun's chariot",
+       "सूर्य का रथ"
+      ],
+      "y": 19.9,
+      "x": 86.1,
+      "src": [
+       8,
+       "Konark Sun Temple: 19.9 N, 86.1 E"
+      ]
+     },
+     {
+      "e": "sanchi",
+      "clue": [
+       "The Great Stupa",
+       "बड़ा स्तूप"
+      ],
+      "y": 23.5,
+      "x": 77.7,
+      "src": [
+       8,
+       "Sanchi: 23.5 N, 77.7 E"
+      ]
+     },
+     {
+      "e": "ajanta",
+      "clue": [
+       "Jataka paintings",
+       "जातक चित्र"
+      ],
+      "y": 20.6,
+      "x": 75.7,
+      "src": [
+       8,
+       "Ajanta Caves: 20.6 N, 75.7 E"
+      ]
+     },
+     {
+      "e": "hampi",
+      "clue": [
+       "The stone chariot",
+       "पत्थर का रथ"
+      ],
+      "y": 15.3,
+      "x": 76.5,
+      "src": [
+       8,
+       "Hampi: 15.3 N, 76.5 E"
+      ]
+     },
+     {
+      "e": "brihadisvara",
+      "clue": [
+       "Rajaraja's tall tower",
+       "राजराज का ऊँचा शिखर"
+      ],
+      "y": 10.8,
+      "x": 79.1,
+      "src": [
+       8,
+       "Brihadisvara Temple: 10.8 N, 79.1 E"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

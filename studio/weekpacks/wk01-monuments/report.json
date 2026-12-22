@@ -1,0 +1,146 @@
+{
+ "days": [
+  {
+   "day": 1,
+   "title": "Four anchors on the map",
+   "minutes": 34,
+   "parts": {
+    "read": 3.5,
+    "cards": 5.0,
+    "games": 3.7,
+    "activity": 2.0,
+    "quiz": 12.0,
+    "mock": 7.8
+   },
+   "questions": 16,
+   "cards": 12,
+   "pairs": 4,
+   "truths": 8,
+   "places": 4,
+   "problems": []
+  },
+  {
+   "day": 2,
+   "title": "Delhi and Agra in order of time",
+   "minutes": 34,
+   "parts": {
+    "read": 3.7,
+    "cards": 5.0,
+    "games": 3.7,
+    "activity": 1.5,
+    "quiz": 12.0,
+    "mock": 7.8
+   },
+   "questions": 16,
+   "cards": 12,
+   "pairs": 4,
+   "truths": 8,
+   "places": 3,
+   "problems": []
+  },
+  {
+   "day": 3,
+   "title": "On the trail of the Buddha",
+   "minutes": 33,
+   "parts": {
+    "read": 3.5,
+    "cards": 5.0,
+    "games": 3.7,
+    "activity": 1.5,
+    "quiz": 12.0,
+    "mock": 7.8
+   },
+   "questions": 16,
+   "cards": 12,
+   "pairs": 4,
+   "truths": 8,
+   "places": 3,
+   "problems": []
+  },
+  {
+   "day": 4,
+   "title": "Temples cut from living rock",
+   "minutes": 33,
+   "parts": {
+    "read": 3.5,
+    "cards": 4.6,
+    "games": 3.4,
+    "activity": 1.5,
+    "quiz": 12.0,
+    "mock": 7.8
+   },
+   "questions": 16,
+   "cards": 11,
+   "pairs": 3,
+   "truths": 8,
+   "places": 3,
+   "problems": []
+  },
+  {
+   "day": 5,
+   "title": "Stone builders of the south",
+   "minutes": 33,
+   "parts": {
+    "read": 3.0,
+    "cards": 5.0,
+    "games": 3.4,
+    "activity": 2.0,
+    "quiz": 12.0,
+    "mock": 7.8
+   },
+   "questions": 16,
+   "cards": 12,
+   "pairs": 3,
+   "truths": 8,
+   "places": 4,
+   "problems": []
+  },
+  {
+   "day": 6,
+   "title": "Sun, sculpture and water",
+   "minutes": 34,
+   "parts": {
+    "read": 3.5,
+    "cards": 5.0,
+    "games": 3.7,
+    "activity": 2.0,
+    "quiz": 12.0,
+    "mock": 7.8
+   },
+   "questions": 16,
+   "cards": 12,
+   "pairs": 4,
+   "truths": 8,
+   "places": 4,
+   "problems": []
+  },
+  {
+   "day": 7,
+   "title": "Rajasthan and the whole map",
+   "minutes": 33,
+   "parts": {
+    "read": 3.2,
+    "cards": 5.0,
+    "games": 3.4,
+    "activity": 3.0,
+    "quiz": 11.2,
+    "mock": 7.3
+   },
+   "questions": 15,
+   "cards": 12,
+   "pairs": 3,
+   "truths": 8,
+   "places": 6,
+   "problems": []
+  }
+ ],
+ "problems": [],
+ "quotes_matched": 156,
+ "answer_positions": [
+  30,
+  25,
+  28,
+  28
+ ],
+ "generator": "Claude Code session (Claude Opus 5.5), standing in for the GPU batch model"
+}
