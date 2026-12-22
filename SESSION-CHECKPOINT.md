@@ -162,3 +162,4 @@ The owner makes content with any AI tool using `studio/CONTENT-PROMPT.md` (attac
 - 130 lessons (English 30, GK 30, GA 30, Quant 15, DI 15, Reasoning 10) rewritten concept-first (tools/upgrade/out), checked, published via Content → Upgrades. Live content manifest v6; live D1 shows every live unit has a concept.
 - No app/server code changed, so no new app release (1.3.0 stays current).
 - Pending: Colab Analogy days (licensed PDF — keep out of git) need the v2 rewrite before sending; owner to check DICGC limit and Hindi transliterations (आनैमलाई, कोटली/पाटली दून).
+- Later the same day: the Colab Analogy run produced nothing usable (day 1 had 42 check problems and copied the PDF; days 2–7 had no valid JSON). Instead, 4 Analogy lessons were written from the licensed PDF in v2 format (word relations, letter groups, number pairs, number groups; 34 questions) and published as content v7, chapter `analogy`. Source files are kept OUTSIDE git (licensed).
