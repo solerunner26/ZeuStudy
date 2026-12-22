@@ -1,0 +1,435 @@
+{
+ "id": "u-ga-ownership-or-lending",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Equity shares and bonds: owner or lender",
+  "idea": "A company that needs money can raise it in two basic ways: sell a part of its ownership, or borrow it.\n\nEquity share: the buyer becomes a part-owner (shareholder). If a company has 1,000 shares and you hold 10, you own 1% of it. Shareholders usually get voting rights on company decisions and may receive a dividend – a share of profit that the company is not bound to pay. The share price rises and falls with the company's fortunes. The company does not repay equity money while it runs; if it closes, shareholders are paid last, from whatever is left.\n\nCorporate bond or debenture: the buyer lends money to the company. The company promises a fixed interest, called the coupon, and repayment of the principal on a set date (maturity), whether it makes a profit or not. Bondholders do not own the company and normally have no vote, but if the company is wound up they are paid before shareholders.\n\nMethod: 1) Does the investor own a part of the company? → equity. 2) Does the company owe the investor a fixed interest and repayment? → bond or debenture. 3) Owner = more risk and more possible reward; lender = fixed return and less risk. Illustration: a ₹1,000 bond with an 8% coupon pays ₹80 every year and returns ₹1,000 at maturity.",
+  "example": [
+   "An investor wants a vote in the company's decisions. Should she buy equity shares or bonds?",
+   "Voting rights come with ownership.",
+   "Bondholders are lenders and normally have no vote.",
+   "Equity shares."
+  ]
+ },
+ "hi": {
+  "title": "इक्विटी शेयर और बॉन्ड: मालिक या उधारदाता",
+  "idea": "जिस कंपनी को पैसा चाहिए, वह दो बुनियादी तरीक़ों से जुटा सकती है: अपने स्वामित्व का हिस्सा बेचे, या उधार ले।\n\nइक्विटी शेयर (equity share): ख़रीदने वाला आंशिक मालिक (shareholder) बन जाता है। अगर कंपनी के 1,000 शेयर हैं और आपके पास 10 हैं, तो आप उसके 1% के मालिक हैं। शेयरधारकों को आमतौर पर कंपनी के फ़ैसलों पर वोट का अधिकार मिलता है और लाभांश (dividend) मिल सकता है – लाभ का हिस्सा, जिसे देना कंपनी के लिए ज़रूरी नहीं। शेयर का दाम कंपनी की हालत के साथ ऊपर-नीचे होता है। चलती कंपनी इक्विटी का पैसा नहीं लौटाती; बंद होने पर शेयरधारकों को सबसे अंत में, जो बचे उसमें से मिलता है।\n\nकॉरपोरेट बॉन्ड या डिबेंचर (debenture): ख़रीदने वाला कंपनी को पैसा उधार देता है। कंपनी तय ब्याज, जिसे कूपन (coupon) कहते हैं, और तय तारीख़ (परिपक्वता, maturity) पर मूलधन लौटाने का वादा करती है, चाहे उसे लाभ हो या न हो। बॉन्डधारक कंपनी के मालिक नहीं होते और आमतौर पर वोट नहीं देते, पर कंपनी बंद होने पर उन्हें शेयरधारकों से पहले पैसा मिलता है।\n\nतरीका: 1) क्या निवेशक कंपनी के हिस्से का मालिक है? → इक्विटी। 2) क्या कंपनी पर निवेशक का तय ब्याज और वापसी बकाया है? → बॉन्ड या डिबेंचर। 3) मालिक = ज़्यादा जोखिम, ज़्यादा संभावित लाभ; उधारदाता = तय आय, कम जोखिम। उदाहरण: 8% कूपन वाला ₹1,000 का बॉन्ड हर साल ₹80 देता है और परिपक्वता पर ₹1,000 लौटाता है।",
+  "example": [
+   "एक निवेशक कंपनी के फ़ैसलों में वोट चाहती है। उसे इक्विटी शेयर ख़रीदने चाहिए या बॉन्ड?",
+   "वोट का अधिकार स्वामित्व के साथ आता है।",
+   "बॉन्डधारक उधारदाता हैं और आमतौर पर वोट नहीं देते।",
+   "इक्विटी शेयर।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_22_1",
+   "answer": 0,
+   "en": {
+    "stem": "An investor owns a fraction of a company through which instrument?",
+    "options": [
+     "Equity share",
+     "Corporate bond"
+    ],
+    "why": "An equity share is a unit of ownership, so the holder owns a fraction of the company.",
+    "alternate": "A corporate bond makes the investor a lender, not an owner.",
+    "hint": "'Share' – a share of what?"
+   },
+   "hi": {
+    "stem": "किस साधन से निवेशक कंपनी का आंशिक मालिक बनता है?",
+    "options": [
+     "इक्विटी शेयर",
+     "कॉरपोरेट बॉन्ड"
+    ],
+    "why": "इक्विटी शेयर स्वामित्व की इकाई है, इसलिए धारक कंपनी के एक हिस्से का मालिक होता है।",
+    "alternate": "कॉरपोरेट बॉन्ड निवेशक को उधारदाता बनाता है, मालिक नहीं।",
+    "hint": "'शेयर' – किस चीज़ का हिस्सा?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_22_2",
+   "answer": 1,
+   "en": {
+    "stem": "A company promises repayment of borrowed principal at maturity. Which debt security fits?",
+    "options": [
+     "Equity share",
+     "Corporate bond"
+    ],
+    "why": "Promising to repay borrowed principal at maturity is the mark of a debt security – a corporate bond.",
+    "alternate": "Equity is never repaid on a fixed date; only debt has a maturity.",
+    "hint": "Who has a maturity date: an owner or a lender?"
+   },
+   "hi": {
+    "stem": "कंपनी परिपक्वता पर उधार की मूल राशि चुकाने का वादा करती है। कौन सा ऋण साधन है?",
+    "options": [
+     "इक्विटी शेयर",
+     "कॉरपोरेट बॉन्ड"
+    ],
+    "why": "परिपक्वता पर उधार का मूलधन लौटाने का वादा ऋण प्रतिभूति – कॉरपोरेट बॉन्ड – की पहचान है।",
+    "alternate": "इक्विटी तय तारीख़ पर कभी नहीं लौटती; परिपक्वता केवल ऋण की होती है।",
+    "hint": "परिपक्वता तारीख़ किसकी होती है: मालिक की या उधारदाता की?"
+   },
+   "level": 2
+  },
+  {
+   "id": "GA_22_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "A shareholder of a company is its:",
+    "options": [
+     "Creditor",
+     "Part-owner",
+     "Auditor",
+     "Guarantor"
+    ],
+    "why": "Each share is a piece of ownership, so a shareholder is a part-owner.",
+    "alternate": "A creditor is a lender, such as a bondholder – the opposite role.",
+    "hint": "Owning shares means owning what?"
+   },
+   "hi": {
+    "stem": "किसी कंपनी का शेयरधारक उसका क्या होता है?",
+    "options": [
+     "लेनदार",
+     "आंशिक मालिक",
+     "लेखा परीक्षक",
+     "गारंटर"
+    ],
+    "why": "हर शेयर स्वामित्व का टुकड़ा है, इसलिए शेयरधारक आंशिक मालिक है।",
+    "alternate": "लेनदार उधारदाता होता है, जैसे बॉन्डधारक – उल्टी भूमिका।",
+    "hint": "शेयर रखने का मतलब किसका मालिक होना?"
+   }
+  },
+  {
+   "id": "GA_22_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The fixed interest paid on a bond is called its:",
+    "options": [
+     "Dividend",
+     "Premium",
+     "Bonus",
+     "Coupon"
+    ],
+    "why": "Bond interest is called the coupon; it is fixed when the bond is issued.",
+    "alternate": "A dividend is paid to shareholders and is not fixed.",
+    "hint": "Dividend goes to owners; what goes to lenders?"
+   },
+   "hi": {
+    "stem": "बॉन्ड पर दिया जाने वाला तय ब्याज क्या कहलाता है?",
+    "options": [
+     "लाभांश",
+     "प्रीमियम",
+     "बोनस",
+     "कूपन"
+    ],
+    "why": "बॉन्ड के ब्याज को कूपन कहते हैं; यह बॉन्ड जारी होते समय तय होता है।",
+    "alternate": "लाभांश शेयरधारकों को मिलता है और तय नहीं होता।",
+    "hint": "लाभांश मालिकों को; उधारदाताओं को क्या मिलता है?"
+   }
+  },
+  {
+   "id": "GA_22_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A ₹5,000 bond has a coupon rate of 6% a year. What is the yearly interest?",
+    "options": [
+     "₹30",
+     "₹300",
+     "₹600",
+     "₹3,000"
+    ],
+    "why": "5,000 × 6 ÷ 100 = 300.",
+    "alternate": "1% of 5,000 is 50, so 6% is 6 × 50 = 300.",
+    "hint": "Find 1% first, then multiply."
+   },
+   "hi": {
+    "stem": "₹5,000 के बॉन्ड की कूपन दर 6% वार्षिक है। सालाना ब्याज कितना है?",
+    "options": [
+     "₹30",
+     "₹300",
+     "₹600",
+     "₹3,000"
+    ],
+    "why": "5,000 × 6 ÷ 100 = 300।",
+    "alternate": "5,000 का 1% = 50, तो 6% = 6 × 50 = 300।",
+    "hint": "पहले 1% निकालें, फिर गुणा करें।"
+   }
+  },
+  {
+   "id": "GA_22_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "When a company is wound up, who among these is paid first from its remaining assets?",
+    "options": [
+     "Equity shareholders",
+     "Preference shareholders",
+     "All three equally, together",
+     "Bondholders"
+    ],
+    "why": "Bondholders are creditors, and creditors are paid before any owner. Preference shareholders come next, equity shareholders last.",
+    "alternate": "Remember: debts are settled before owners share what is left.",
+    "hint": "Lenders before owners."
+   },
+   "hi": {
+    "stem": "कंपनी बंद होने पर बची संपत्ति से इनमें से पहले किसे भुगतान मिलता है?",
+    "options": [
+     "इक्विटी शेयरधारक",
+     "वरीयता शेयरधारक",
+     "तीनों को एक साथ बराबर",
+     "बॉन्डधारक"
+    ],
+    "why": "बॉन्डधारक लेनदार हैं, और लेनदारों को किसी भी मालिक से पहले भुगतान मिलता है। फिर वरीयता शेयरधारक, अंत में इक्विटी शेयरधारक।",
+    "alternate": "याद रखें: पहले कर्ज़ चुकते हैं, फिर बचा हुआ मालिक बाँटते हैं।",
+    "hint": "मालिकों से पहले उधारदाता।"
+   }
+  },
+  {
+   "id": "GA_22_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Which statement is correct?",
+    "options": [
+     "A company must pay a dividend every year",
+     "Bond interest is payable even if the company makes a loss",
+     "Bondholders usually have voting rights",
+     "Equity capital is repaid on a fixed maturity date"
+    ],
+    "why": "Bond interest is a promised debt, so it is due whether or not there is profit.",
+    "alternate": "Dividends are optional, bondholders normally do not vote, and equity has no maturity date.",
+    "hint": "Which payment is a promise, not a choice?"
+   },
+   "hi": {
+    "stem": "कौन सा कथन सही है?",
+    "options": [
+     "कंपनी को हर साल लाभांश देना ही होता है",
+     "कंपनी को घाटा हो तब भी बॉन्ड का ब्याज देना होता है",
+     "बॉन्डधारकों को आमतौर पर वोट का अधिकार होता है",
+     "इक्विटी पूँजी तय परिपक्वता तारीख़ पर लौटाई जाती है"
+    ],
+    "why": "बॉन्ड का ब्याज वादा किया हुआ कर्ज़ है, इसलिए लाभ हो या न हो, देना होता है।",
+    "alternate": "लाभांश ज़रूरी नहीं, बॉन्डधारक आमतौर पर वोट नहीं देते, और इक्विटी की कोई परिपक्वता तारीख़ नहीं होती।",
+    "hint": "कौन सा भुगतान वादा है, विकल्प नहीं?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Shares and bonds are how companies raise money and how millions of Indians invest their savings, through demat accounts and mutual funds. Knowing who is an owner and who is a lender explains risk, dividends and interest. SSC banking awareness asks the difference between equity and debt, dividend and coupon, and who is paid first.",
+   "examples": [
+    {
+     "text": "Buying 100 shares of a company",
+     "note": "You become a part-owner of the company."
+    },
+    {
+     "text": "Buying a company's debenture",
+     "note": "You lend money to the company and earn interest."
+    },
+    {
+     "text": "Receiving a dividend",
+     "note": "A share of profit paid to shareholders – it is not guaranteed."
+    },
+    {
+     "text": "Receiving a coupon payment",
+     "note": "Interest paid to a bondholder, as promised."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Preference shares are a middle case.",
+     "note": "They usually carry a fixed dividend and are paid before equity shareholders, but they are still share capital, not a loan."
+    },
+    {
+     "text": "A dividend is not a promise; bond interest is.",
+     "note": "A company may skip a dividend in a bad year, but it must still pay its bondholders."
+    },
+    {
+     "text": "Buying a government security is also lending.",
+     "note": "The government is the borrower; the holder is a creditor, not an owner."
+    }
+   ]
+  },
+  "hi": {
+   "why": "शेयर और बॉन्ड से कंपनियाँ पैसा जुटाती हैं और लाखों भारतीय डीमैट खातों व म्यूचुअल फ़ंड से अपनी बचत लगाते हैं। कौन मालिक है और कौन उधारदाता, यह समझने से जोखिम, लाभांश और ब्याज समझ आते हैं। SSC बैंकिंग जागरूकता में इक्विटी और ऋण, लाभांश और कूपन का अंतर और पहले भुगतान किसे मिलता है, यह पूछा जाता है।",
+   "examples": [
+    {
+     "text": "किसी कंपनी के 100 शेयर ख़रीदना",
+     "note": "आप कंपनी के आंशिक मालिक बनते हैं।"
+    },
+    {
+     "text": "किसी कंपनी का डिबेंचर ख़रीदना",
+     "note": "आप कंपनी को पैसा उधार देते हैं और ब्याज कमाते हैं।"
+    },
+    {
+     "text": "लाभांश मिलना",
+     "note": "शेयरधारकों को दिया गया लाभ का हिस्सा – यह पक्का नहीं है।"
+    },
+    {
+     "text": "कूपन भुगतान मिलना",
+     "note": "वादे के अनुसार बॉन्डधारक को दिया गया ब्याज।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "वरीयता शेयर (preference shares) बीच का मामला हैं।",
+     "note": "इन पर आमतौर पर तय लाभांश होता है और इन्हें इक्विटी शेयरधारकों से पहले भुगतान मिलता है, फिर भी ये शेयर पूँजी हैं, ऋण नहीं।"
+    },
+    {
+     "text": "लाभांश वादा नहीं है; बॉन्ड का ब्याज वादा है।",
+     "note": "बुरे साल में कंपनी लाभांश छोड़ सकती है, पर बॉन्डधारकों को भुगतान करना ही होगा।"
+    },
+    {
+     "text": "सरकारी प्रतिभूति ख़रीदना भी उधार देना है।",
+     "note": "सरकार उधार लेने वाली है; धारक लेनदार है, मालिक नहीं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Owner or lender?",
+    "left": {
+     "title": "Equity share",
+     "items": [
+      "Holder is a part-owner",
+      "Dividend – not fixed, not guaranteed",
+      "Usually has voting rights",
+      "Paid last if the company closes"
+     ]
+    },
+    "right": {
+     "title": "Bond / debenture",
+     "items": [
+      "Holder is a lender (creditor)",
+      "Fixed interest – the coupon",
+      "Normally no vote",
+      "Principal repaid at maturity; paid before shareholders"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "मालिक या उधारदाता?",
+    "left": {
+     "title": "इक्विटी शेयर",
+     "items": [
+      "धारक आंशिक मालिक",
+      "लाभांश – न तय, न पक्का",
+      "आमतौर पर वोट का अधिकार",
+      "कंपनी बंद होने पर सबसे अंत में भुगतान"
+     ]
+    },
+    "right": {
+     "title": "बॉन्ड / डिबेंचर",
+     "items": [
+      "धारक उधारदाता (लेनदार)",
+      "तय ब्याज – कूपन",
+      "आमतौर पर वोट नहीं",
+      "परिपक्वता पर मूलधन वापस; शेयरधारकों से पहले भुगतान"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "An investor wants a vote in the company's decisions. Should she buy equity shares or bonds?",
+    "steps": [
+     "Voting rights come with ownership.",
+     "Bondholders are lenders and normally have no vote."
+    ],
+    "answer": "Equity shares."
+   },
+   "hi": {
+    "problem": "एक निवेशक कंपनी के फ़ैसलों में वोट चाहती है। उसे इक्विटी शेयर ख़रीदने चाहिए या बॉन्ड?",
+    "steps": [
+     "वोट का अधिकार स्वामित्व के साथ आता है।",
+     "बॉन्डधारक उधारदाता हैं और आमतौर पर वोट नहीं देते।"
+    ],
+    "answer": "इक्विटी शेयर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A company has 50,000 shares. Ravi holds 5,000. What part of the company does he own?",
+    "steps": [
+     "Ownership = shares held ÷ total shares.",
+     "5,000 ÷ 50,000 = 0.1."
+    ],
+    "answer": "10% of the company."
+   },
+   "hi": {
+    "problem": "एक कंपनी के 50,000 शेयर हैं। रवि के पास 5,000 हैं। वह कंपनी के कितने हिस्से का मालिक है?",
+    "steps": [
+     "स्वामित्व = अपने शेयर ÷ कुल शेयर।",
+     "5,000 ÷ 50,000 = 0.1।"
+    ],
+    "answer": "कंपनी का 10%।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A bond has a face value of ₹10,000 and a coupon of 7% a year. What is the yearly interest?",
+    "steps": [
+     "Coupon = rate × face value.",
+     "10,000 × 7 ÷ 100 = 700."
+    ],
+    "answer": "₹700 a year, plus ₹10,000 back at maturity."
+   },
+   "hi": {
+    "problem": "एक बॉन्ड का अंकित मूल्य ₹10,000 और कूपन 7% वार्षिक है। सालाना ब्याज कितना है?",
+    "steps": [
+     "कूपन = दर × अंकित मूल्य।",
+     "10,000 × 7 ÷ 100 = 700।"
+    ],
+    "answer": "₹700 हर साल, और परिपक्वता पर ₹10,000 वापस।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A company makes a loss this year. Whom must it still pay: shareholders or bondholders?",
+    "steps": [
+     "Dividend depends on profit and the board's choice.",
+     "Bond interest is a debt the company has promised."
+    ],
+    "answer": "Bondholders – their interest is owed even in a loss."
+   },
+   "hi": {
+    "problem": "एक कंपनी को इस साल घाटा हुआ। उसे किसे भुगतान करना ही होगा: शेयरधारकों को या बॉन्डधारकों को?",
+    "steps": [
+     "लाभांश लाभ और बोर्ड के फ़ैसले पर निर्भर है।",
+     "बॉन्ड का ब्याज कंपनी का वादा किया हुआ कर्ज़ है।"
+    ],
+    "answer": "बॉन्डधारकों को – घाटे में भी उनका ब्याज बकाया है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A company is wound up. Put in order of payment: equity shareholders, bondholders, preference shareholders.",
+    "steps": [
+     "Lenders (creditors) come before any owner.",
+     "Among owners, preference shares come before equity."
+    ],
+    "answer": "Bondholders → preference shareholders → equity shareholders."
+   },
+   "hi": {
+    "problem": "एक कंपनी बंद होती है। भुगतान का क्रम लगाएँ: इक्विटी शेयरधारक, बॉन्डधारक, वरीयता शेयरधारक।",
+    "steps": [
+     "उधारदाता (लेनदार) किसी भी मालिक से पहले आते हैं।",
+     "मालिकों में वरीयता शेयर इक्विटी से पहले आते हैं।"
+    ],
+    "answer": "बॉन्डधारक → वरीयता शेयरधारक → इक्विटी शेयरधारक।"
+   }
+  }
+ ]
+}

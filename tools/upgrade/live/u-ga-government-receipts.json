@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-government-receipts",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Government receipts",
+  "idea": "Revenue receipt → no new liability or reduction in assets. Capital receipt → a liability is created or an asset falls.",
+  "example": [
+   "Clue: a liability is created or an asset falls. Match: Capital receipt. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "सरकारी प्राप्तियाँ",
+  "idea": "राजस्व प्राप्ति → नया दायित्व नहीं बनता और संपत्ति नहीं घटती। पूँजीगत प्राप्ति → दायित्व बढ़ता है या संपत्ति घटती है।",
+  "example": [
+   "संकेत: दायित्व बढ़ता है या संपत्ति घटती है। सही जोड़ी: पूँजीगत प्राप्ति। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_24_1",
+   "answer": 1,
+   "en": {
+    "stem": "Income tax enters which broad government receipt category?",
+    "options": [
+     "Capital receipt",
+     "Revenue receipt"
+    ],
+    "why": "Revenue receipt fits the clue: no new liability or reduction in assets. Compare Capital receipt: a liability is created or an asset falls.",
+    "alternate": "Swap the clue. If the question were about a liability is created or an asset falls, choose Capital receipt. Here look for no new liability or reduction in assets.",
+    "hint": "Revenue receipt → no new liability or reduction in assets. Capital receipt → a liability is created or an asset falls."
+   },
+   "hi": {
+    "stem": "आयकर किस व्यापक सरकारी प्राप्ति श्रेणी में आता है?",
+    "options": [
+     "पूँजीगत प्राप्ति",
+     "राजस्व प्राप्ति"
+    ],
+    "why": "राजस्व प्राप्ति का संकेत है: नया दायित्व नहीं बनता और संपत्ति नहीं घटती। तुलना करें: पूँजीगत प्राप्ति — दायित्व बढ़ता है या संपत्ति घटती है।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘दायित्व बढ़ता है या संपत्ति घटती है’ की, तो उत्तर होता पूँजीगत प्राप्ति। यहाँ देखें: नया दायित्व नहीं बनता और संपत्ति नहीं घटती।",
+    "hint": "राजस्व प्राप्ति → नया दायित्व नहीं बनता और संपत्ति नहीं घटती। पूँजीगत प्राप्ति → दायित्व बढ़ता है या संपत्ति घटती है।"
+   }
+  },
+  {
+   "id": "GA_24_2",
+   "answer": 0,
+   "en": {
+    "stem": "A government borrows funds through securities. Classify the receipt.",
+    "options": [
+     "Capital receipt",
+     "Revenue receipt"
+    ],
+    "why": "Capital receipt fits the clue: a liability is created or an asset falls. Compare Revenue receipt: no new liability or reduction in assets.",
+    "alternate": "Swap the clue. If the question were about no new liability or reduction in assets, choose Revenue receipt. Here look for a liability is created or an asset falls.",
+    "hint": "Revenue receipt → no new liability or reduction in assets. Capital receipt → a liability is created or an asset falls."
+   },
+   "hi": {
+    "stem": "सरकार प्रतिभूतियों से ऋण लेती है। प्राप्ति वर्गीकृत करें।",
+    "options": [
+     "पूँजीगत प्राप्ति",
+     "राजस्व प्राप्ति"
+    ],
+    "why": "पूँजीगत प्राप्ति का संकेत है: दायित्व बढ़ता है या संपत्ति घटती है। तुलना करें: राजस्व प्राप्ति — नया दायित्व नहीं बनता और संपत्ति नहीं घटती।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘नया दायित्व नहीं बनता और संपत्ति नहीं घटती’ की, तो उत्तर होता राजस्व प्राप्ति। यहाँ देखें: दायित्व बढ़ता है या संपत्ति घटती है।",
+    "hint": "राजस्व प्राप्ति → नया दायित्व नहीं बनता और संपत्ति नहीं घटती। पूँजीगत प्राप्ति → दायित्व बढ़ता है या संपत्ति घटती है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

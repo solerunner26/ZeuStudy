@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-tax-incidence",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Tax incidence",
+  "idea": "Direct tax → levy directly on income or profits. Indirect tax → levy on supplies such as taxed purchases.",
+  "example": [
+   "Clue: levy on supplies such as taxed purchases. Match: Indirect tax. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "कर का भार",
+  "idea": "प्रत्यक्ष कर → आय या लाभ पर सीधा कर। अप्रत्यक्ष कर → कर योग्य खरीद जैसी आपूर्ति पर कर।",
+  "example": [
+   "संकेत: कर योग्य खरीद जैसी आपूर्ति पर कर। सही जोड़ी: अप्रत्यक्ष कर। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_26_1",
+   "answer": 1,
+   "en": {
+    "stem": "How is individual income tax classified by incidence?",
+    "options": [
+     "Indirect tax",
+     "Direct tax"
+    ],
+    "why": "Direct tax fits the clue: levy directly on income or profits. Compare Indirect tax: levy on supplies such as taxed purchases.",
+    "alternate": "Swap the clue. If the question were about levy on supplies such as taxed purchases, choose Indirect tax. Here look for levy directly on income or profits.",
+    "hint": "Direct tax → levy directly on income or profits. Indirect tax → levy on supplies such as taxed purchases."
+   },
+   "hi": {
+    "stem": "भार के आधार पर व्यक्तिगत आयकर का प्रकार क्या है?",
+    "options": [
+     "अप्रत्यक्ष कर",
+     "प्रत्यक्ष कर"
+    ],
+    "why": "प्रत्यक्ष कर का संकेत है: आय या लाभ पर सीधा कर। तुलना करें: अप्रत्यक्ष कर — कर योग्य खरीद जैसी आपूर्ति पर कर।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘कर योग्य खरीद जैसी आपूर्ति पर कर’ की, तो उत्तर होता अप्रत्यक्ष कर। यहाँ देखें: आय या लाभ पर सीधा कर।",
+    "hint": "प्रत्यक्ष कर → आय या लाभ पर सीधा कर। अप्रत्यक्ष कर → कर योग्य खरीद जैसी आपूर्ति पर कर।"
+   }
+  },
+  {
+   "id": "GA_26_2",
+   "answer": 0,
+   "en": {
+    "stem": "A customer sees GST charged on a taxable purchase. Which broad type applies?",
+    "options": [
+     "Indirect tax",
+     "Direct tax"
+    ],
+    "why": "Indirect tax fits the clue: levy on supplies such as taxed purchases. Compare Direct tax: levy directly on income or profits.",
+    "alternate": "Swap the clue. If the question were about levy directly on income or profits, choose Direct tax. Here look for levy on supplies such as taxed purchases.",
+    "hint": "Direct tax → levy directly on income or profits. Indirect tax → levy on supplies such as taxed purchases."
+   },
+   "hi": {
+    "stem": "कर योग्य खरीद पर ग्राहक को जीएसटी दिखता है। यह किस प्रकार का कर है?",
+    "options": [
+     "अप्रत्यक्ष कर",
+     "प्रत्यक्ष कर"
+    ],
+    "why": "अप्रत्यक्ष कर का संकेत है: कर योग्य खरीद जैसी आपूर्ति पर कर। तुलना करें: प्रत्यक्ष कर — आय या लाभ पर सीधा कर।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘आय या लाभ पर सीधा कर’ की, तो उत्तर होता प्रत्यक्ष कर। यहाँ देखें: कर योग्य खरीद जैसी आपूर्ति पर कर।",
+    "hint": "प्रत्यक्ष कर → आय या लाभ पर सीधा कर। अप्रत्यक्ष कर → कर योग्य खरीद जैसी आपूर्ति पर कर।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

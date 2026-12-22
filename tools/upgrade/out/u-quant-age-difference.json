@@ -1,0 +1,456 @@
+{
+ "id": "u-quant-age-difference",
+ "subject": "quant",
+ "chapter": "ages",
+ "en": {
+  "title": "Age problems: the fixed age difference",
+  "idea": "Age problems talk about two people now, in the past or in the future. Two facts make them easy. First, the difference between two people's ages never changes: if Mina is 5 years older than Tara today, she was 5 years older 10 years ago and will still be 5 years older 20 years from now, because both get one year older every year. Second, the sum of their ages does change: after n years each person adds n years, so the sum grows by 2 × n.\n\nWhy splitting works: if you know the sum S and the difference D of two ages, take the gap D away from the sum. What is left is two equal ages, so the younger = (S − D) ÷ 2 and the elder = younger + D (or (S + D) ÷ 2).\n\nMethod: 1) Note the time each fact refers to: now, n years ago or n years later. 2) Bring every sum to the same time: subtract 2 × n to go back n years, add 2 × n to go forward. 3) Younger = (sum − difference) ÷ 2. 4) Elder = younger + difference. 5) Check both facts.\n\nIllustration: Mina is 11 years older than Tara, and in 4 years their ages will add to 57. Today the sum is 57 − 2 × 4 = 49. Tara = (49 − 11) ÷ 2 = 19, Mina = 19 + 11 = 30. Check: in 4 years, 23 + 34 = 57.",
+  "example": [
+   "Mina is 11 years older than Tara. In 4 years their ages will total 57. How old is Tara now?",
+   "Sum now = 57 − 2 × 4 = 49.",
+   "Remove the gap: 49 − 11 = 38.",
+   "Split equally: 38 ÷ 2 = 19.",
+   "Tara is 19 (Mina is 30; in 4 years 23 + 34 = 57)."
+  ]
+ },
+ "hi": {
+  "title": "आयु के प्रश्न: स्थिर आयु-अंतर (Age difference)",
+  "idea": "आयु के प्रश्न दो लोगों की उम्र अभी, पहले या आगे के बारे में पूछते हैं। दो बातें इन्हें आसान बनाती हैं। पहली, दो लोगों की उम्र का अंतर कभी नहीं बदलता: अगर मीना आज तारा से 5 वर्ष बड़ी है, तो 10 वर्ष पहले भी 5 वर्ष बड़ी थी और 20 वर्ष बाद भी 5 वर्ष बड़ी रहेगी, क्योंकि दोनों हर साल एक-एक वर्ष बड़े होते हैं। दूसरी, उम्र का योग बदलता है: n वर्ष बाद दोनों में n-n वर्ष जुड़ते हैं, इसलिए योग 2 × n बढ़ता है।\n\nबाँटना क्यों काम करता है: अगर दो उम्रों का योग S और अंतर D पता है, तो योग में से अंतर D हटा दें। जो बचता है वह दो बराबर उम्रें हैं, इसलिए छोटे की उम्र = (S − D) ÷ 2 और बड़े की उम्र = छोटे की उम्र + D (या (S + D) ÷ 2)।\n\nतरीका: 1) देखें हर बात किस समय की है: अभी, n वर्ष पहले या n वर्ष बाद। 2) हर योग को एक ही समय पर लाएँ: n वर्ष पीछे जाने के लिए 2 × n घटाएँ, आगे जाने के लिए 2 × n जोड़ें। 3) छोटा = (योग − अंतर) ÷ 2। 4) बड़ा = छोटा + अंतर। 5) दोनों बातें जाँच लें।\n\nउदाहरण: मीना तारा से 11 वर्ष बड़ी है और 4 वर्ष बाद दोनों की उम्र का योग 57 होगा। आज का योग = 57 − 2 × 4 = 49। तारा = (49 − 11) ÷ 2 = 19, मीना = 19 + 11 = 30। जाँच: 4 वर्ष बाद 23 + 34 = 57।",
+  "example": [
+   "मीना तारा से 11 वर्ष बड़ी है। 4 वर्ष बाद दोनों की उम्र का योग 57 होगा। तारा की अभी उम्र कितनी है?",
+   "अभी का योग = 57 − 2 × 4 = 49।",
+   "अंतर हटाएँ: 49 − 11 = 38।",
+   "बराबर बाँटें: 38 ÷ 2 = 19।",
+   "तारा 19 वर्ष की है (मीना 30; 4 वर्ष बाद 23 + 34 = 57)।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-15-1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Mina is 5 years older than Tara. In 4 years their ages will total 39. How old is Tara now?",
+    "options": [
+     "22",
+     "13",
+     "17",
+     "18"
+    ],
+    "why": "Sum now = 39 − 2 × 4 = 31. Remove the gap: 31 − 5 = 26. Split equally: 26 ÷ 2 = 13.",
+    "alternate": "Work in the future first: Tara in 4 years = (39 − 5) ÷ 2 = 17; today she is 17 − 4 = 13.",
+    "hint": "Both people age, so the sum changes by 2 for every year; the difference never changes."
+   },
+   "hi": {
+    "stem": "मीना तारा से 5 वर्ष बड़ी है। 4 वर्ष बाद दोनों की उम्र का योग 39 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "22",
+     "13",
+     "17",
+     "18"
+    ],
+    "why": "अभी का योग = 39 − 2 × 4 = 31। अंतर हटाएँ: 31 − 5 = 26। बराबर बाँटें: 26 ÷ 2 = 13।",
+    "alternate": "पहले भविष्य में हल करें: 4 वर्ष बाद तारा = (39 − 5) ÷ 2 = 17; आज वह 17 − 4 = 13 की है।",
+    "hint": "दोनों बड़े होते हैं, इसलिए हर वर्ष योग 2 बदलता है; अंतर कभी नहीं बदलता।"
+   }
+  },
+  {
+   "id": "Maths-15-2",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "Mina is 6 years older than Tara. In 5 years their ages will total 44. How old is Tara now?",
+    "options": [
+     "20",
+     "19",
+     "14",
+     "25"
+    ],
+    "why": "Sum now = 44 − 2 × 5 = 34. Remove the gap: 34 − 6 = 28. Split equally: 28 ÷ 2 = 14.",
+    "alternate": "Work in the future first: Tara in 5 years = (44 − 6) ÷ 2 = 19; today she is 19 − 5 = 14.",
+    "hint": "Both people age, so the sum changes by 2 for every year; the difference never changes."
+   },
+   "hi": {
+    "stem": "मीना तारा से 6 वर्ष बड़ी है। 5 वर्ष बाद दोनों की उम्र का योग 44 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "20",
+     "19",
+     "14",
+     "25"
+    ],
+    "why": "अभी का योग = 44 − 2 × 5 = 34। अंतर हटाएँ: 34 − 6 = 28। बराबर बाँटें: 28 ÷ 2 = 14।",
+    "alternate": "पहले भविष्य में हल करें: 5 वर्ष बाद तारा = (44 − 6) ÷ 2 = 19; आज वह 19 − 5 = 14 की है।",
+    "hint": "दोनों बड़े होते हैं, इसलिए हर वर्ष योग 2 बदलता है; अंतर कभी नहीं बदलता।"
+   }
+  },
+  {
+   "id": "Maths-15-3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Mina is 7 years older than Tara. In 3 years their ages will total 43. How old is Tara now?",
+    "options": [
+     "25",
+     "18",
+     "22",
+     "15"
+    ],
+    "why": "Sum now = 43 − 2 × 3 = 37. Remove the gap: 37 − 7 = 30. Split equally: 30 ÷ 2 = 15.",
+    "alternate": "Work in the future first: Tara in 3 years = (43 − 7) ÷ 2 = 18; today she is 18 − 3 = 15.",
+    "hint": "Both people age, so the sum changes by 2 for every year; the difference never changes."
+   },
+   "hi": {
+    "stem": "मीना तारा से 7 वर्ष बड़ी है। 3 वर्ष बाद दोनों की उम्र का योग 43 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "25",
+     "18",
+     "22",
+     "15"
+    ],
+    "why": "अभी का योग = 43 − 2 × 3 = 37। अंतर हटाएँ: 37 − 7 = 30। बराबर बाँटें: 30 ÷ 2 = 15।",
+    "alternate": "पहले भविष्य में हल करें: 3 वर्ष बाद तारा = (43 − 7) ÷ 2 = 18; आज वह 18 − 3 = 15 की है।",
+    "hint": "दोनों बड़े होते हैं, इसलिए हर वर्ष योग 2 बदलता है; अंतर कभी नहीं बदलता।"
+   }
+  },
+  {
+   "id": "Maths-30-1",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Mina is 8 years older than Tara. In 4 years their ages will total 48. How old is Tara now?",
+    "options": [
+     "24",
+     "20",
+     "16",
+     "28"
+    ],
+    "why": "Sum now = 48 − 2 × 4 = 40. Remove the gap: 40 − 8 = 32. Split equally: 32 ÷ 2 = 16.",
+    "alternate": "Work in the future first: Tara in 4 years = (48 − 8) ÷ 2 = 20; today she is 20 − 4 = 16.",
+    "hint": "Both people age, so the sum changes by 2 for every year; the difference never changes."
+   },
+   "hi": {
+    "stem": "मीना तारा से 8 वर्ष बड़ी है। 4 वर्ष बाद दोनों की उम्र का योग 48 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "24",
+     "20",
+     "16",
+     "28"
+    ],
+    "why": "अभी का योग = 48 − 2 × 4 = 40। अंतर हटाएँ: 40 − 8 = 32। बराबर बाँटें: 32 ÷ 2 = 16।",
+    "alternate": "पहले भविष्य में हल करें: 4 वर्ष बाद तारा = (48 − 8) ÷ 2 = 20; आज वह 20 − 4 = 16 की है।",
+    "hint": "दोनों बड़े होते हैं, इसलिए हर वर्ष योग 2 बदलता है; अंतर कभी नहीं बदलता।"
+   }
+  },
+  {
+   "id": "Maths-30-2",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Mina is 9 years older than Tara. In 5 years their ages will total 53. How old is Tara now?",
+    "options": [
+     "31",
+     "22",
+     "26",
+     "17"
+    ],
+    "why": "Sum now = 53 − 2 × 5 = 43. Remove the gap: 43 − 9 = 34. Split equally: 34 ÷ 2 = 17.",
+    "alternate": "Work in the future first: Tara in 5 years = (53 − 9) ÷ 2 = 22; today she is 22 − 5 = 17.",
+    "hint": "Both people age, so the sum changes by 2 for every year; the difference never changes."
+   },
+   "hi": {
+    "stem": "मीना तारा से 9 वर्ष बड़ी है। 5 वर्ष बाद दोनों की उम्र का योग 53 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "31",
+     "22",
+     "26",
+     "17"
+    ],
+    "why": "अभी का योग = 53 − 2 × 5 = 43। अंतर हटाएँ: 43 − 9 = 34। बराबर बाँटें: 34 ÷ 2 = 17।",
+    "alternate": "पहले भविष्य में हल करें: 5 वर्ष बाद तारा = (53 − 9) ÷ 2 = 22; आज वह 22 − 5 = 17 की है।",
+    "hint": "दोनों बड़े होते हैं, इसलिए हर वर्ष योग 2 बदलता है; अंतर कभी नहीं बदलता।"
+   }
+  },
+  {
+   "id": "Maths-30-3",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Mina is 10 years older than Tara. In 3 years their ages will total 52. How old is Tara now?",
+    "options": [
+     "18",
+     "28",
+     "21",
+     "31"
+    ],
+    "why": "Sum now = 52 − 2 × 3 = 46. Remove the gap: 46 − 10 = 36. Split equally: 36 ÷ 2 = 18.",
+    "alternate": "Work in the future first: Tara in 3 years = (52 − 10) ÷ 2 = 21; today she is 21 − 3 = 18.",
+    "hint": "Both people age, so the sum changes by 2 for every year; the difference never changes."
+   },
+   "hi": {
+    "stem": "मीना तारा से 10 वर्ष बड़ी है। 3 वर्ष बाद दोनों की उम्र का योग 52 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "18",
+     "28",
+     "21",
+     "31"
+    ],
+    "why": "अभी का योग = 52 − 2 × 3 = 46। अंतर हटाएँ: 46 − 10 = 36। बराबर बाँटें: 36 ÷ 2 = 18।",
+    "alternate": "पहले भविष्य में हल करें: 3 वर्ष बाद तारा = (52 − 10) ÷ 2 = 21; आज वह 21 − 3 = 18 की है।",
+    "hint": "दोनों बड़े होते हैं, इसलिए हर वर्ष योग 2 बदलता है; अंतर कभी नहीं बदलता।"
+   }
+  },
+  {
+   "id": "Maths-30-4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A is 7 years older than B. 3 years ago the sum of their ages was 37. What is A’s present age?",
+    "options": [
+     "22",
+     "25",
+     "18",
+     "28"
+    ],
+    "why": "Sum now = 37 + 2 × 3 = 43. A = (43 + 7) ÷ 2 = 25 (B = 18).",
+    "alternate": "Find B first: (43 − 7) ÷ 2 = 18, then A = 18 + 7 = 25.",
+    "hint": "Move the sum from 3 years ago to today: both people have aged 3 years."
+   },
+   "hi": {
+    "stem": "A, B से 7 वर्ष बड़ा है। 3 वर्ष पहले उनकी उम्र का योग 37 था। A की अभी उम्र कितनी है?",
+    "options": [
+     "22",
+     "25",
+     "18",
+     "28"
+    ],
+    "why": "अभी का योग = 37 + 2 × 3 = 43। A = (43 + 7) ÷ 2 = 25 (B = 18)।",
+    "alternate": "पहले B निकालें: (43 − 7) ÷ 2 = 18, फिर A = 18 + 7 = 25।",
+    "hint": "3 वर्ष पहले के योग को आज पर लाएँ: दोनों में से हर एक 3 वर्ष बड़ा हुआ है।"
+   }
+  },
+  {
+   "id": "Maths-30-5",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "The sum of the present ages of a mother and her daughter is 50 years. 5 years ago, the mother was 4 times as old as the daughter. What is the daughter’s present age?",
+    "options": [
+     "10",
+     "8",
+     "15",
+     "13"
+    ],
+    "why": "5 years ago the sum was 50 − 2 × 5 = 40. Then mother : daughter = 4 : 1, so the daughter was 40 ÷ 5 = 8. Today she is 8 + 5 = 13.",
+    "alternate": "Check: daughter 13, mother 37; 5 years ago 8 and 32, and 32 = 4 × 8.",
+    "hint": "First take the sum back 5 years, then split it in the ratio 4 : 1."
+   },
+   "hi": {
+    "stem": "माँ और बेटी की वर्तमान उम्र का योग 50 वर्ष है। 5 वर्ष पहले माँ की उम्र बेटी की 4 गुना थी। बेटी की वर्तमान उम्र कितनी है?",
+    "options": [
+     "10",
+     "8",
+     "15",
+     "13"
+    ],
+    "why": "5 वर्ष पहले योग 50 − 2 × 5 = 40 था। तब माँ : बेटी = 4 : 1, इसलिए बेटी 40 ÷ 5 = 8 की थी। आज वह 8 + 5 = 13 की है।",
+    "alternate": "जाँच: बेटी 13, माँ 37; 5 वर्ष पहले 8 और 32, और 32 = 4 × 8।",
+    "hint": "पहले योग को 5 वर्ष पीछे ले जाएँ, फिर 4 : 1 में बाँटें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Ages is a regular SSC CGL and CHSL topic, usually one question in a paper. The questions are short, but students lose marks by forgetting that the sum changes with time while the difference does not. The same idea — remove the fixed gap, then split equally — also solves any 'sum and difference of two numbers' question, such as two salaries or two lengths.",
+   "examples": [
+    {
+     "text": "Ravi is 30, Sita is 24. In 10 years they will be 40 and 34.",
+     "note": "The difference is 6 both times; the gap never changes."
+    },
+    {
+     "text": "Sum of two ages now is 50. Sum 5 years later = 50 + 2 × 5 = 60.",
+     "note": "Each of the two people adds 5 years, so the sum adds 10."
+    },
+    {
+     "text": "Sum 40, difference 8: younger = (40 − 8) ÷ 2 = 16, elder = 24.",
+     "note": "Removing the 8-year gap makes the two ages equal; check 16 + 24 = 40."
+    },
+    {
+     "text": "A father is 36 and his son 12. In 12 years they will be 48 and 24.",
+     "note": "The father goes from 3 times to 2 times the son’s age, but the difference stays 24."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Sum 5 years ago was 30, so the sum now is 30 + 2 × 5 = 40, not 35.",
+     "note": "A common mistake is to add the years only once; both people have aged."
+    },
+    {
+     "text": "The ratio of ages changes with time.",
+     "note": "If ages are 2 : 1 now, they will not stay 2 : 1 later. Only the difference is fixed."
+    }
+   ]
+  },
+  "hi": {
+   "why": "आयु (Ages) SSC CGL और CHSL का नियमित विषय है, आम तौर पर पेपर में एक प्रश्न। प्रश्न छोटे होते हैं, पर छात्र यह भूलकर अंक गँवाते हैं कि समय के साथ योग बदलता है जबकि अंतर नहीं बदलता। यही तरीका — स्थिर अंतर हटाओ, फिर बराबर बाँटो — 'दो संख्याओं का योग और अंतर' वाले हर प्रश्न में काम आता है, जैसे दो वेतन या दो लंबाइयाँ।",
+   "examples": [
+    {
+     "text": "रवि 30 का है, सीता 24 की। 10 वर्ष बाद वे 40 और 34 के होंगे।",
+     "note": "दोनों समय अंतर 6 है; अंतर कभी नहीं बदलता।"
+    },
+    {
+     "text": "अभी दो उम्रों का योग 50 है। 5 वर्ष बाद योग = 50 + 2 × 5 = 60।",
+     "note": "दोनों में से हर एक में 5 वर्ष जुड़ते हैं, इसलिए योग में 10 जुड़ते हैं।"
+    },
+    {
+     "text": "योग 40, अंतर 8: छोटा = (40 − 8) ÷ 2 = 16, बड़ा = 24।",
+     "note": "8 वर्ष का अंतर हटाने पर दोनों उम्रें बराबर हो जाती हैं; जाँच 16 + 24 = 40।"
+    },
+    {
+     "text": "पिता 36 के हैं और पुत्र 12 का। 12 वर्ष बाद वे 48 और 24 के होंगे।",
+     "note": "पिता पुत्र से 3 गुना से 2 गुना रह जाते हैं, पर अंतर 24 ही रहता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "5 वर्ष पहले योग 30 था, तो अभी योग 30 + 2 × 5 = 40 है, 35 नहीं।",
+     "note": "आम गलती है वर्षों को एक ही बार जोड़ना; दोनों लोग बड़े हुए हैं।"
+    },
+    {
+     "text": "उम्रों का अनुपात समय के साथ बदलता है।",
+     "note": "अगर अभी उम्रें 2 : 1 हैं, तो बाद में 2 : 1 नहीं रहेंगी। केवल अंतर स्थिर है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Solving an age problem",
+    "steps": [
+     "Note when each fact happens: now, past or future",
+     "Move the sum to now: subtract or add 2 × years",
+     "Remove the gap: sum − difference",
+     "Split equally: ÷ 2 gives the younger age",
+     "Add the gap for the elder, then check"
+    ]
+   },
+   "hi": {
+    "caption": "आयु का प्रश्न हल करना",
+    "steps": [
+     "देखें हर बात कब की है: अभी, पहले या बाद में",
+     "योग को अभी पर लाएँ: 2 × वर्ष घटाएँ या जोड़ें",
+     "अंतर हटाएँ: योग − अंतर",
+     "बराबर बाँटें: ÷ 2 से छोटे की उम्र",
+     "बड़े के लिए अंतर जोड़ें, फिर जाँचें"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Mina is 11 years older than Tara. In 4 years their ages will total 57. How old is Tara now?",
+    "steps": [
+     "Sum now = 57 − 2 × 4 = 49.",
+     "Remove the gap: 49 − 11 = 38.",
+     "Split equally: 38 ÷ 2 = 19."
+    ],
+    "answer": "Tara is 19 (Mina is 30; in 4 years 23 + 34 = 57)."
+   },
+   "hi": {
+    "problem": "मीना तारा से 11 वर्ष बड़ी है। 4 वर्ष बाद दोनों की उम्र का योग 57 होगा। तारा की अभी उम्र कितनी है?",
+    "steps": [
+     "अभी का योग = 57 − 2 × 4 = 49।",
+     "अंतर हटाएँ: 49 − 11 = 38।",
+     "बराबर बाँटें: 38 ÷ 2 = 19।"
+    ],
+    "answer": "तारा 19 वर्ष की है (मीना 30; 4 वर्ष बाद 23 + 34 = 57)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The sum of two brothers’ ages is 46 and the elder is 6 years older. Find both ages.",
+    "steps": [
+     "46 − 6 = 40.",
+     "Younger = 40 ÷ 2 = 20.",
+     "Elder = 20 + 6 = 26."
+    ],
+    "answer": "20 and 26 years — check 20 + 26 = 46."
+   },
+   "hi": {
+    "problem": "दो भाइयों की उम्र का योग 46 है और बड़ा भाई 6 वर्ष बड़ा है। दोनों की उम्र बताइए।",
+    "steps": [
+     "46 − 6 = 40।",
+     "छोटा = 40 ÷ 2 = 20।",
+     "बड़ा = 20 + 6 = 26।"
+    ],
+    "answer": "20 और 26 वर्ष — जाँच 20 + 26 = 46।"
+   }
+  },
+  {
+   "en": {
+    "problem": "6 years ago the sum of the ages of A and B was 30. What is the sum of their ages now?",
+    "steps": [
+     "Each of the two has aged 6 years.",
+     "The sum grows by 2 × 6 = 12.",
+     "30 + 12 = 42."
+    ],
+    "answer": "42 years — add the years once for each person."
+   },
+   "hi": {
+    "problem": "6 वर्ष पहले A और B की उम्र का योग 30 था। अभी उनकी उम्र का योग कितना है?",
+    "steps": [
+     "दोनों में से हर एक 6 वर्ष बड़ा हुआ है।",
+     "योग 2 × 6 = 12 बढ़ता है।",
+     "30 + 12 = 42।"
+    ],
+    "answer": "42 वर्ष — हर व्यक्ति के लिए वर्ष एक बार जोड़ें।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A father is 4 times as old as his son and 27 years older than him. Find the son’s age.",
+    "steps": [
+     "Father = 4 parts, son = 1 part.",
+     "Difference = 4 − 1 = 3 parts = 27 years.",
+     "1 part = 27 ÷ 3 = 9."
+    ],
+    "answer": "The son is 9 (father 36; 36 − 9 = 27)."
+   },
+   "hi": {
+    "problem": "पिता की उम्र पुत्र की 4 गुना है और वे पुत्र से 27 वर्ष बड़े हैं। पुत्र की उम्र बताइए।",
+    "steps": [
+     "पिता = 4 भाग, पुत्र = 1 भाग।",
+     "अंतर = 4 − 1 = 3 भाग = 27 वर्ष।",
+     "1 भाग = 27 ÷ 3 = 9।"
+    ],
+    "answer": "पुत्र 9 वर्ष का है (पिता 36; 36 − 9 = 27)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The ages of P and Q are in the ratio 3 : 5. After 6 years the ratio will be 2 : 3. Find P’s present age.",
+    "steps": [
+     "Let the ages be 3x and 5x.",
+     "After 6 years: (3x + 6) : (5x + 6) = 2 : 3.",
+     "Cross-multiply: 3(3x + 6) = 2(5x + 6), so 9x + 18 = 10x + 12.",
+     "x = 6, so P = 3 × 6 = 18 (Q = 30)."
+    ],
+    "answer": "18 years — check: 24 : 36 = 2 : 3."
+   },
+   "hi": {
+    "problem": "P और Q की उम्र का अनुपात 3 : 5 है। 6 वर्ष बाद अनुपात 2 : 3 होगा। P की अभी उम्र बताइए।",
+    "steps": [
+     "उम्रें 3x और 5x मानें।",
+     "6 वर्ष बाद: (3x + 6) : (5x + 6) = 2 : 3।",
+     "तिरछा गुणा: 3(3x + 6) = 2(5x + 6), यानी 9x + 18 = 10x + 12।",
+     "x = 6, तो P = 3 × 6 = 18 (Q = 30)।"
+    ],
+    "answer": "18 वर्ष — जाँच: 24 : 36 = 2 : 3।"
+   }
+  }
+ ]
+}

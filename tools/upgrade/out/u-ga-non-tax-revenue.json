@@ -1,0 +1,416 @@
+{
+ "id": "u-ga-non-tax-revenue",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Tax revenue and non-tax revenue",
+  "idea": "The government needs money every year to run the country. Receipts that neither create a debt for the government nor reduce its assets are called revenue receipts. They come in two kinds.\n\nTax revenue is money that people and companies must pay by law, with no direct service promised in return. Examples: income tax, corporation tax (tax on company profits), GST, customs duty and excise duty.\n\nNon-tax revenue is what the government earns in other ways without borrowing or selling assets: interest it receives on loans it has given (for example to states or public enterprises), dividends and profits from public sector companies, the surplus the RBI transfers to the government, fees (passport, licence), and fines and penalties.\n\nMethod: 1) Is it borrowing, or the sale or return of an asset? Then it is a capital receipt, not revenue. 2) Is it a compulsory levy on income, profit or a purchase? → tax revenue. 3) Is it earned from lending, owning, a service or a penalty? → non-tax revenue. Illustration: the government lends ₹100 crore to a state at 10% interest. The ₹10 crore of interest each year is non-tax revenue; when the ₹100 crore itself is paid back, that is a capital receipt (recovery of loans).",
+  "example": [
+   "GST collected on sales – tax or non-tax revenue?",
+   "GST is a compulsory levy on supplies.",
+   "No specific service is given in return.",
+   "Tax revenue."
+  ]
+ },
+ "hi": {
+  "title": "कर राजस्व और गैर-कर राजस्व (Non-tax revenue)",
+  "idea": "देश चलाने के लिए सरकार को हर साल पैसा चाहिए। जो प्राप्तियाँ न सरकार पर कर्ज़ बनाती हैं और न उसकी संपत्ति घटाती हैं, उन्हें राजस्व प्राप्तियाँ (revenue receipts) कहते हैं। ये दो तरह की होती हैं।\n\nकर राजस्व (tax revenue) वह पैसा है जो लोगों और कंपनियों को क़ानून के अनुसार देना ही पड़ता है, बदले में कोई सीधी सेवा का वादा नहीं होता। उदाहरण: आयकर, निगम कर (corporation tax, कंपनियों के लाभ पर कर), GST, सीमा शुल्क (customs duty) और उत्पाद शुल्क (excise duty)।\n\nगैर-कर राजस्व (non-tax revenue) वह कमाई है जो सरकार उधार लिए या संपत्ति बेचे बिना दूसरे तरीकों से करती है: अपने दिए ऋणों पर मिलने वाला ब्याज (जैसे राज्यों या सार्वजनिक उद्यमों को दिए ऋण), सार्वजनिक क्षेत्र की कंपनियों से लाभांश (dividend) और लाभ, RBI द्वारा सरकार को भेजा गया अधिशेष (surplus), शुल्क (fees – पासपोर्ट, लाइसेंस), और जुर्माने व दंड।\n\nतरीका: 1) क्या यह उधार है, या किसी संपत्ति की बिक्री या वापसी? तो यह पूँजी प्राप्ति (capital receipt) है, राजस्व नहीं। 2) क्या यह आय, लाभ या ख़रीद पर अनिवार्य वसूली है? → कर राजस्व। 3) क्या यह ऋण देने, मालिकाना हक़, किसी सेवा या दंड से कमाई है? → गैर-कर राजस्व। उदाहरण: सरकार किसी राज्य को 10% ब्याज पर ₹100 करोड़ उधार देती है। हर साल मिलने वाला ₹10 करोड़ ब्याज गैर-कर राजस्व है; जब ₹100 करोड़ ख़ुद लौटाए जाते हैं, तो वह पूँजी प्राप्ति (ऋण की वसूली) है।",
+  "example": [
+   "बिक्री पर वसूला गया GST – कर राजस्व या गैर-कर?",
+   "GST आपूर्ति पर अनिवार्य वसूली है।",
+   "बदले में कोई ख़ास सेवा नहीं मिलती।",
+   "कर राजस्व।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_30_1",
+   "answer": 1,
+   "en": {
+    "stem": "Which revenue category includes corporation tax?",
+    "options": [
+     "Non-tax revenue",
+     "Tax revenue"
+    ],
+    "why": "Corporation tax is a compulsory tax on company profits, so it is tax revenue.",
+    "alternate": "If the name has 'tax' or 'duty' and the payer gets no specific service, it is tax revenue.",
+    "hint": "Is it a compulsory levy?"
+   },
+   "hi": {
+    "stem": "निगम कर किस राजस्व श्रेणी में आता है?",
+    "options": [
+     "गैर-कर राजस्व",
+     "कर राजस्व"
+    ],
+    "why": "निगम कर कंपनियों के लाभ पर अनिवार्य कर है, इसलिए यह कर राजस्व है।",
+    "alternate": "नाम में 'कर' या 'शुल्क (duty)' हो और देने वाले को कोई ख़ास सेवा न मिले, तो वह कर राजस्व है।",
+    "hint": "क्या यह अनिवार्य वसूली है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_30_2",
+   "answer": 0,
+   "en": {
+    "stem": "A government earns interest on its loan to a public enterprise. Which revenue category applies?",
+    "options": [
+     "Non-tax revenue",
+     "Tax revenue"
+    ],
+    "why": "Interest earned on loans the government has given is non-tax revenue: it is income, but not a tax.",
+    "alternate": "Only the interest is revenue; if the enterprise repays the loan amount, that is a capital receipt.",
+    "hint": "Was anyone taxed here, or did the government earn as a lender?"
+   },
+   "hi": {
+    "stem": "सरकार को सार्वजनिक उद्यम को दिए ऋण पर ब्याज मिलता है। यह किस तरह का राजस्व है?",
+    "options": [
+     "गैर-कर राजस्व",
+     "कर राजस्व"
+    ],
+    "why": "सरकार के दिए ऋणों पर मिला ब्याज गैर-कर राजस्व है: यह आय है, पर कर नहीं।",
+    "alternate": "केवल ब्याज राजस्व है; अगर उद्यम ऋण की राशि लौटाए, तो वह पूँजी प्राप्ति है।",
+    "hint": "क्या किसी पर कर लगा, या सरकार ने उधारदाता के रूप में कमाया?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_30_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Which of these is non-tax revenue of the government?",
+    "options": [
+     "Goods and Services Tax",
+     "Dividend from a public sector company",
+     "Customs duty",
+     "Income tax"
+    ],
+    "why": "A dividend is earned as an owner of the company, not collected as a tax.",
+    "alternate": "GST, customs duty and income tax are all compulsory levies – tax revenue.",
+    "hint": "Three are taxes; find the odd one."
+   },
+   "hi": {
+    "stem": "इनमें से सरकार का गैर-कर राजस्व कौन सा है?",
+    "options": [
+     "वस्तु एवं सेवा कर (GST)",
+     "सार्वजनिक क्षेत्र की कंपनी से लाभांश",
+     "सीमा शुल्क",
+     "आयकर"
+    ],
+    "why": "लाभांश कंपनी के मालिक के रूप में कमाया जाता है, कर के रूप में नहीं वसूला जाता।",
+    "alternate": "GST, सीमा शुल्क और आयकर सभी अनिवार्य वसूलियाँ हैं – कर राजस्व।",
+    "hint": "तीन कर हैं; अलग वाला खोजें।"
+   }
+  },
+  {
+   "id": "GA_30_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Money received by the government by selling its shares in a public sector company is:",
+    "options": [
+     "Non-tax revenue",
+     "Tax revenue",
+     "Revenue expenditure",
+     "A capital receipt"
+    ],
+    "why": "Disinvestment reduces the government's assets, so it is a capital receipt.",
+    "alternate": "A dividend from those shares would be non-tax revenue; selling the shares themselves is capital.",
+    "hint": "Does the sale reduce what the government owns?"
+   },
+   "hi": {
+    "stem": "सार्वजनिक क्षेत्र की कंपनी में अपने शेयर बेचकर सरकार को मिला पैसा क्या है?",
+    "options": [
+     "गैर-कर राजस्व",
+     "कर राजस्व",
+     "राजस्व व्यय",
+     "पूँजी प्राप्ति"
+    ],
+    "why": "विनिवेश सरकार की संपत्ति घटाता है, इसलिए यह पूँजी प्राप्ति है।",
+    "alternate": "उन शेयरों से लाभांश गैर-कर राजस्व होता; शेयर ही बेचना पूँजी प्राप्ति है।",
+    "hint": "क्या बिक्री से सरकार की संपत्ति घटती है?"
+   }
+  },
+  {
+   "id": "GA_30_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Revenue receipts of the government are those that:",
+    "options": [
+     "Create a liability for the government",
+     "Neither create a liability nor reduce assets",
+     "Reduce the government's assets",
+     "Come only from borrowing"
+    ],
+    "why": "Taxes and non-tax revenue neither have to be repaid nor reduce assets – that defines revenue receipts.",
+    "alternate": "Receipts that create a liability (borrowing) or reduce assets (disinvestment) are capital receipts.",
+    "hint": "Think of what makes a receipt 'capital', and choose the opposite."
+   },
+   "hi": {
+    "stem": "सरकार की राजस्व प्राप्तियाँ वे हैं जो:",
+    "options": [
+     "सरकार पर देनदारी बनाती हैं",
+     "न देनदारी बनाती हैं, न संपत्ति घटाती हैं",
+     "सरकार की संपत्ति घटाती हैं",
+     "केवल उधार से आती हैं"
+    ],
+    "why": "कर और गैर-कर राजस्व न लौटाने पड़ते हैं, न संपत्ति घटाते हैं – यही राजस्व प्राप्ति की परिभाषा है।",
+    "alternate": "देनदारी बनाने वाली (उधार) या संपत्ति घटाने वाली (विनिवेश) प्राप्तियाँ पूँजी प्राप्तियाँ हैं।",
+    "hint": "सोचें कि प्राप्ति 'पूँजी' क्यों बनती है, फिर उल्टा चुनें।"
+   }
+  },
+  {
+   "id": "GA_30_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "The government lent ₹300 crore to a state at 9% a year. In one year the state pays the full year's interest and also returns ₹50 crore of the loan. How much of this is non-tax revenue?",
+    "options": [
+     "₹77 crore",
+     "₹50 crore",
+     "₹327 crore",
+     "₹27 crore"
+    ],
+    "why": "Interest = 9% of 300 = 27, which is non-tax revenue. The ₹50 crore returned is recovery of a loan – a capital receipt.",
+    "alternate": "₹77 crore wrongly adds the principal (27 + 50) to the interest.",
+    "hint": "Separate interest from principal."
+   },
+   "hi": {
+    "stem": "सरकार ने एक राज्य को ₹300 करोड़ 9% वार्षिक ब्याज पर उधार दिए। एक साल में राज्य पूरे साल का ब्याज देता है और ऋण के ₹50 करोड़ भी लौटाता है। इसमें से गैर-कर राजस्व कितना है?",
+    "options": [
+     "₹77 करोड़",
+     "₹50 करोड़",
+     "₹327 करोड़",
+     "₹27 करोड़"
+    ],
+    "why": "ब्याज = 300 का 9% = 27, जो गैर-कर राजस्व है। लौटाए गए ₹50 करोड़ ऋण की वसूली हैं – पूँजी प्राप्ति।",
+    "alternate": "₹77 करोड़ में ग़लती से मूलधन (27 + 50) ब्याज में जोड़ा गया है।",
+    "hint": "ब्याज और मूलधन को अलग करें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "The Budget shows where the government's money comes from, and every news report on the Budget uses these terms. Knowing the difference helps you read the Budget and avoid easy mistakes. SSC asks you to classify receipts – a tax, a dividend, a fee, interest or disinvestment – into the right category.",
+   "examples": [
+    {
+     "text": "Corporation tax paid by a company",
+     "note": "A compulsory levy on profit – tax revenue."
+    },
+    {
+     "text": "Dividend from a public sector company",
+     "note": "Earned as an owner – non-tax revenue."
+    },
+    {
+     "text": "Surplus transferred by the RBI to the government",
+     "note": "The government owns the RBI, so this is non-tax revenue."
+    },
+    {
+     "text": "Passport fee",
+     "note": "Paid for a specific service – a fee, so non-tax revenue."
+    },
+    {
+     "text": "Interest received on a loan given to a state",
+     "note": "Earned from lending – non-tax revenue."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Disinvestment money is not non-tax revenue.",
+     "note": "Selling government shares in a company reduces assets, so it is a capital receipt."
+    },
+    {
+     "text": "A fee is not a tax.",
+     "note": "A fee is paid for a specific service; a tax is paid with no direct service in return."
+    },
+    {
+     "text": "Getting back the loan amount is not interest income.",
+     "note": "Interest → non-tax revenue; principal returned → capital receipt (recovery of loans)."
+    }
+   ]
+  },
+  "hi": {
+   "why": "बजट बताता है कि सरकार का पैसा कहाँ से आता है, और बजट की हर ख़बर इन्हीं शब्दों का उपयोग करती है। यह अंतर समझने से बजट पढ़ना आसान होता है और आसान ग़लतियाँ नहीं होतीं। SSC प्राप्तियों – कर, लाभांश, शुल्क, ब्याज या विनिवेश – को सही श्रेणी में रखने के प्रश्न पूछता है।",
+   "examples": [
+    {
+     "text": "किसी कंपनी द्वारा दिया गया निगम कर",
+     "note": "लाभ पर अनिवार्य वसूली – कर राजस्व।"
+    },
+    {
+     "text": "सार्वजनिक क्षेत्र की कंपनी से लाभांश",
+     "note": "मालिक के रूप में कमाई – गैर-कर राजस्व।"
+    },
+    {
+     "text": "RBI द्वारा सरकार को भेजा गया अधिशेष",
+     "note": "RBI सरकार का है, इसलिए यह गैर-कर राजस्व है।"
+    },
+    {
+     "text": "पासपोर्ट शुल्क",
+     "note": "एक ख़ास सेवा के बदले – शुल्क, इसलिए गैर-कर राजस्व।"
+    },
+    {
+     "text": "राज्य को दिए ऋण पर मिला ब्याज",
+     "note": "उधार देने से कमाई – गैर-कर राजस्व।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "विनिवेश (disinvestment) का पैसा गैर-कर राजस्व नहीं है।",
+     "note": "कंपनी में सरकारी शेयर बेचने से संपत्ति घटती है, इसलिए यह पूँजी प्राप्ति है।"
+    },
+    {
+     "text": "शुल्क (fee) कर नहीं है।",
+     "note": "शुल्क किसी ख़ास सेवा के बदले दिया जाता है; कर बिना किसी सीधी सेवा के।"
+    },
+    {
+     "text": "ऋण की मूल राशि वापस मिलना ब्याज की आय नहीं है।",
+     "note": "ब्याज → गैर-कर राजस्व; मूलधन की वापसी → पूँजी प्राप्ति (ऋण की वसूली)।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two kinds of revenue receipts",
+    "left": {
+     "title": "Tax revenue",
+     "items": [
+      "Income tax",
+      "Corporation tax",
+      "GST",
+      "Customs and excise duty"
+     ]
+    },
+    "right": {
+     "title": "Non-tax revenue",
+     "items": [
+      "Interest on loans given",
+      "Dividends and profits of public companies",
+      "RBI surplus transfer",
+      "Fees, fines and penalties"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "राजस्व प्राप्तियों के दो प्रकार",
+    "left": {
+     "title": "कर राजस्व",
+     "items": [
+      "आयकर",
+      "निगम कर",
+      "GST",
+      "सीमा शुल्क और उत्पाद शुल्क"
+     ]
+    },
+    "right": {
+     "title": "गैर-कर राजस्व",
+     "items": [
+      "दिए गए ऋणों पर ब्याज",
+      "सार्वजनिक कंपनियों का लाभांश और लाभ",
+      "RBI का अधिशेष",
+      "शुल्क, जुर्माने और दंड"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "GST collected on sales – tax or non-tax revenue?",
+    "steps": [
+     "GST is a compulsory levy on supplies.",
+     "No specific service is given in return."
+    ],
+    "answer": "Tax revenue."
+   },
+   "hi": {
+    "problem": "बिक्री पर वसूला गया GST – कर राजस्व या गैर-कर?",
+    "steps": [
+     "GST आपूर्ति पर अनिवार्य वसूली है।",
+     "बदले में कोई ख़ास सेवा नहीं मिलती।"
+    ],
+    "answer": "कर राजस्व।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The government earns interest on a loan to a public enterprise. Which category?",
+    "steps": [
+     "It is not borrowing and no asset is sold.",
+     "It is earned from lending, not a tax."
+    ],
+    "answer": "Non-tax revenue."
+   },
+   "hi": {
+    "problem": "सरकार को सार्वजनिक उद्यम को दिए ऋण पर ब्याज मिलता है। कौन सी श्रेणी?",
+    "steps": [
+     "यह उधार नहीं है और कोई संपत्ति नहीं बिकी।",
+     "यह उधार देने से कमाई है, कर नहीं।"
+    ],
+    "answer": "गैर-कर राजस्व।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The government sells part of its shares in a public sector company. Is this non-tax revenue?",
+    "steps": [
+     "Selling shares reduces the government's assets.",
+     "Receipts that reduce assets are capital receipts."
+    ],
+    "answer": "No – it is a capital receipt (disinvestment)."
+   },
+   "hi": {
+    "problem": "सरकार सार्वजनिक क्षेत्र की कंपनी में अपने कुछ शेयर बेचती है। क्या यह गैर-कर राजस्व है?",
+    "steps": [
+     "शेयर बेचने से सरकार की संपत्ति घटती है।",
+     "संपत्ति घटाने वाली प्राप्तियाँ पूँजी प्राप्तियाँ हैं।"
+    ],
+    "answer": "नहीं – यह पूँजी प्राप्ति (विनिवेश) है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The government lends ₹200 crore at 8% a year. How much non-tax revenue does it earn in one year?",
+    "steps": [
+     "Interest = 8% of 200.",
+     "200 × 8 ÷ 100 = 16.",
+     "The ₹200 crore itself, when repaid, is a capital receipt."
+    ],
+    "answer": "₹16 crore – only the interest is non-tax revenue."
+   },
+   "hi": {
+    "problem": "सरकार ₹200 करोड़ 8% वार्षिक ब्याज पर उधार देती है। एक साल में कितना गैर-कर राजस्व मिलेगा?",
+    "steps": [
+     "ब्याज = 200 का 8%।",
+     "200 × 8 ÷ 100 = 16।",
+     "₹200 करोड़ ख़ुद लौटने पर पूँजी प्राप्ति है।"
+    ],
+    "answer": "₹16 करोड़ – केवल ब्याज गैर-कर राजस्व है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Sort: income tax, dividend from a PSU, passport fee, customs duty.",
+    "steps": [
+     "Compulsory levies: income tax, customs duty.",
+     "From owning or a service: dividend, passport fee."
+    ],
+    "answer": "Tax: income tax, customs duty. Non-tax: dividend, passport fee."
+   },
+   "hi": {
+    "problem": "छाँटें: आयकर, PSU से लाभांश, पासपोर्ट शुल्क, सीमा शुल्क।",
+    "steps": [
+     "अनिवार्य वसूली: आयकर, सीमा शुल्क।",
+     "मालिकाना हक़ या सेवा से: लाभांश, पासपोर्ट शुल्क।"
+    ],
+    "answer": "कर: आयकर, सीमा शुल्क। गैर-कर: लाभांश, पासपोर्ट शुल्क।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "id": "u-gk-base-measurements",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "SI base units: metre and kilogram",
+  "idea": "To measure anything we compare it with a fixed amount called a unit. The world uses one shared system, the SI (International System of Units), so that a metre in India is the same as a metre everywhere.\n\nSI has exactly 7 base units, from which every other unit is built: metre (m) for length, kilogram (kg) for mass, second (s) for time, ampere (A) for electric current, kelvin (K) for temperature, mole (mol) for amount of substance, and candela (cd) for luminous intensity. All other units are derived units made by combining these, for example speed in m/s, area in m², and force in newton (N = kg·m/s²).\n\nThe two most used are the metre and the kilogram. The metre measures length or distance: a running track, a room, a road. The kilogram measures mass, the amount of matter in a body: a parcel, a bag of rice. Mass is not weight. Weight is the force with which the Earth pulls a body, so it is measured in newton. Your mass is the same on the Moon, but your weight there is much less.\n\nHow to choose the unit: 1) Ask what quantity is being measured (how long? how much matter? how long a time?). 2) Match the quantity to its base unit. 3) If the quantity is a combination (like speed = length ÷ time), it is a derived unit.\n\nMemory aid for the 7: 'Metre Kilo Second Ampere Kelvin Mole Candela' – think 'My Kind Sister Always Keeps Mangoes Cool'.",
+  "example": [
+   "Which SI base unit measures the height of a building?",
+   "Height is a length.",
+   "Base unit of length = metre.",
+   "metre (m)."
+  ]
+ },
+ "hi": {
+  "title": "एसआई मूल मात्रक: मीटर और किलोग्राम",
+  "idea": "किसी भी चीज़ को मापने के लिए हम उसकी तुलना एक तय मात्रा से करते हैं जिसे मात्रक (unit) कहते हैं। पूरी दुनिया एक साझा प्रणाली, SI (अंतरराष्ट्रीय मात्रक प्रणाली) इस्तेमाल करती है, ताकि भारत का एक मीटर हर जगह के मीटर जितना ही हो।\n\nSI में ठीक 7 मूल मात्रक (base units) हैं, जिनसे बाकी हर मात्रक बनता है: लंबाई का मीटर (m), द्रव्यमान (mass) का किलोग्राम (kg), समय का सेकंड (s), विद्युत धारा का ऐम्पियर (A), ताप का केल्विन (K), पदार्थ की मात्रा का मोल (mol), और ज्योति तीव्रता (luminous intensity) का कैंडेला (cd)। बाकी सब व्युत्पन्न मात्रक (derived units) हैं जो इन्हें मिलाकर बनते हैं, जैसे चाल m/s में, क्षेत्रफल m² में, और बल न्यूटन में (N = kg·m/s²)।\n\nसबसे ज़्यादा काम आने वाले दो हैं मीटर और किलोग्राम। मीटर लंबाई या दूरी मापता है: दौड़ पथ, कमरा, सड़क। किलोग्राम द्रव्यमान मापता है, यानी किसी वस्तु में पदार्थ की मात्रा: पार्सल, चावल का थैला। द्रव्यमान भार (weight) नहीं है। भार वह बल है जिससे पृथ्वी वस्तु को खींचती है, इसलिए वह न्यूटन में मापा जाता है। चंद्रमा पर आपका द्रव्यमान वही रहता है, पर भार बहुत कम हो जाता है।\n\nमात्रक कैसे चुनें: 1) पूछें कि कौन-सी राशि मापी जा रही है (कितना लंबा? कितना पदार्थ? कितना समय?)। 2) उस राशि को उसके मूल मात्रक से मिलाएँ। 3) अगर राशि मेल से बनी है (जैसे चाल = लंबाई ÷ समय), तो वह व्युत्पन्न मात्रक है।\n\n7 याद रखने का तरीका: 'Metre Kilo Second Ampere Kelvin Mole Candela' – सोचें 'My Kind Sister Always Keeps Mangoes Cool'।",
+  "example": [
+   "इमारत की ऊँचाई किस SI मूल मात्रक में मापेंगे?",
+   "ऊँचाई एक लंबाई है।",
+   "लंबाई का मूल मात्रक = मीटर।",
+   "मीटर (m)।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_21_1",
+   "answer": 1,
+   "en": {
+    "stem": "Which SI base unit measures the length of a running track?",
+    "options": [
+     "kilogram",
+     "metre",
+     "tesla",
+     "ampere"
+    ],
+    "why": "The length of a track is a distance, and the SI base unit of length is the metre.",
+    "alternate": "kilogram is mass, tesla is magnetic field and ampere is current; none of them measures length.",
+    "hint": "Ask: how long is it?"
+   },
+   "hi": {
+    "stem": "दौड़ पथ की लंबाई किस मूल एसआई मात्रक में मापेंगे?",
+    "options": [
+     "किलोग्राम",
+     "मीटर",
+     "टेस्ला",
+     "ऐम्पियर"
+    ],
+    "why": "दौड़ पथ की लंबाई एक दूरी है, और लंबाई का SI मूल मात्रक मीटर है।",
+    "alternate": "किलोग्राम द्रव्यमान, टेस्ला चुंबकीय क्षेत्र और ऐम्पियर धारा है; इनमें से कोई लंबाई नहीं मापता।",
+    "hint": "पूछें: कितना लंबा है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_21_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which SI base unit describes a parcel's mass?",
+    "options": [
+     "metre",
+     "joule",
+     "becquerel",
+     "kilogram"
+    ],
+    "why": "Mass is the amount of matter, and the SI base unit of mass is the kilogram.",
+    "alternate": "metre is length, joule is energy and becquerel is radioactivity; only kilogram is mass.",
+    "hint": "Ask: how much matter is in it?"
+   },
+   "hi": {
+    "stem": "पार्सल का द्रव्यमान किस मूल एसआई मात्रक में लिखेंगे?",
+    "options": [
+     "मीटर",
+     "जूल",
+     "बेकरेल",
+     "किलोग्राम"
+    ],
+    "why": "द्रव्यमान पदार्थ की मात्रा है, और द्रव्यमान का SI मूल मात्रक किलोग्राम है।",
+    "alternate": "मीटर लंबाई, जूल ऊर्जा और बेकरेल रेडियोधर्मिता है; द्रव्यमान सिर्फ़ किलोग्राम है।",
+    "hint": "पूछें: इसमें कितना पदार्थ है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_21_3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "How many base units are there in the SI system?",
+    "options": [
+     "5",
+     "6",
+     "7",
+     "9"
+    ],
+    "why": "The 7 base units are metre, kilogram, second, ampere, kelvin, mole and candela.",
+    "alternate": "Use the memory line \"My Kind Sister Always Keeps Mangoes Cool\" and count the words.",
+    "hint": "Count: m, kg, s, A, K, mol, cd."
+   },
+   "hi": {
+    "stem": "SI प्रणाली में कितने मूल मात्रक हैं?",
+    "options": [
+     "5",
+     "6",
+     "7",
+     "9"
+    ],
+    "why": "7 मूल मात्रक हैं: मीटर, किलोग्राम, सेकंड, ऐम्पियर, केल्विन, मोल और कैंडेला।",
+    "alternate": "याद वाली पंक्ति \"My Kind Sister Always Keeps Mangoes Cool\" के शब्द गिनें।",
+    "hint": "गिनें: m, kg, s, A, K, mol, cd।"
+   }
+  },
+  {
+   "id": "GK_21_4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "What is the SI base unit of temperature?",
+    "options": [
+     "Kelvin",
+     "Degree Celsius",
+     "Degree Fahrenheit",
+     "Joule"
+    ],
+    "why": "Kelvin (K) is the SI base unit of temperature. Celsius and Fahrenheit are scales in daily use, and the joule is energy.",
+    "alternate": "Remember the 7 base units: kelvin is the only one about temperature.",
+    "hint": "It is written without the word \"degree\"."
+   },
+   "hi": {
+    "stem": "ताप का SI मूल मात्रक क्या है?",
+    "options": [
+     "केल्विन",
+     "डिग्री सेल्सियस",
+     "डिग्री फ़ारेनहाइट",
+     "जूल"
+    ],
+    "why": "केल्विन (K) ताप का SI मूल मात्रक है। सेल्सियस और फ़ारेनहाइट रोज़ के पैमाने हैं, और जूल ऊर्जा है।",
+    "alternate": "7 मूल मात्रक याद करें: ताप वाला सिर्फ़ केल्विन है।",
+    "hint": "इसके साथ \"डिग्री\" शब्द नहीं लगता।"
+   }
+  },
+  {
+   "id": "GK_21_5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "In physics, the weight of a body is measured in:",
+    "options": [
+     "Kilogram",
+     "Metre",
+     "Newton",
+     "Gram"
+    ],
+    "why": "Weight is the force of gravity on a body, and force is measured in newton. Kilogram and gram measure mass.",
+    "alternate": "Weight changes on the Moon but mass does not, so they cannot share the same unit.",
+    "hint": "Weight is a force."
+   },
+   "hi": {
+    "stem": "भौतिकी में किसी वस्तु का भार किसमें मापा जाता है?",
+    "options": [
+     "किलोग्राम",
+     "मीटर",
+     "न्यूटन",
+     "ग्राम"
+    ],
+    "why": "भार वस्तु पर गुरुत्व का बल है, और बल न्यूटन में मापा जाता है। किलोग्राम और ग्राम द्रव्यमान मापते हैं।",
+    "alternate": "चंद्रमा पर भार बदलता है पर द्रव्यमान नहीं, इसलिए दोनों का मात्रक एक नहीं हो सकता।",
+    "hint": "भार एक बल है।"
+   }
+  },
+  {
+   "id": "GK_21_6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Which of these is an SI base unit, not a derived unit?",
+    "options": [
+     "Mole",
+     "Newton",
+     "Joule",
+     "Watt"
+    ],
+    "why": "The mole (amount of substance) is one of the 7 base units. Newton, joule and watt are derived from kilogram, metre and second.",
+    "alternate": "Units named after scientists like Newton, Joule and Watt are mostly derived; check each against the list of 7.",
+    "hint": "Which one appears in the list of 7?"
+   },
+   "hi": {
+    "stem": "इनमें से कौन SI मूल मात्रक है, व्युत्पन्न नहीं?",
+    "options": [
+     "मोल",
+     "न्यूटन",
+     "जूल",
+     "वाट"
+    ],
+    "why": "मोल (पदार्थ की मात्रा) 7 मूल मात्रकों में से एक है। न्यूटन, जूल और वाट किलोग्राम, मीटर और सेकंड से बने हैं।",
+    "alternate": "Newton, Joule, Watt जैसे वैज्ञानिकों के नाम वाले मात्रक ज़्यादातर व्युत्पन्न हैं; हर एक को 7 की सूची से मिलाएँ।",
+    "hint": "7 की सूची में कौन-सा है?"
+   }
+  },
+  {
+   "id": "GK_21_7",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Which SI base unit already contains a prefix in its name?",
+    "options": [
+     "Metre",
+     "Candela",
+     "Kilogram",
+     "Second"
+    ],
+    "why": "Kilo- means 1000, so kilogram = 1000 gram. It is the only base unit whose name carries a prefix.",
+    "alternate": "Look for a known prefix such as kilo, centi or milli at the start of the name.",
+    "hint": "kilo = 1000."
+   },
+   "hi": {
+    "stem": "किस SI मूल मात्रक के नाम में पहले से उपसर्ग (prefix) है?",
+    "options": [
+     "मीटर",
+     "कैंडेला",
+     "किलोग्राम",
+     "सेकंड"
+    ],
+    "why": "Kilo- का अर्थ 1000 है, तो किलोग्राम = 1000 ग्राम। यह अकेला मूल मात्रक है जिसके नाम में उपसर्ग है।",
+    "alternate": "नाम की शुरुआत में kilo, centi या milli जैसा जाना-पहचाना उपसर्ग खोजें।",
+    "hint": "kilo = 1000।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Every measurement in shops, hospitals, construction and science uses SI units, and every physics formula depends on them. SSC asks which quantity a unit measures, how many base units there are, the base unit of temperature or current, and the classic trap of mass versus weight. A clear list of the 7 base units answers most of these in seconds.",
+   "examples": [
+    {
+     "text": "A 400 m running track",
+     "note": "Distance is a length, so its SI base unit is the metre."
+    },
+    {
+     "text": "A 5 kg bag of rice",
+     "note": "The amount of matter is mass, measured in kilogram."
+    },
+    {
+     "text": "Water freezes at about 273 K.",
+     "note": "Kelvin is the SI base unit of temperature, not degree Celsius."
+    },
+    {
+     "text": "Speed 20 m/s",
+     "note": "Metre divided by second: a derived unit built from two base units."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "A weighing scale says 60 kg, but weight is a force.",
+     "note": "In everyday speech we say weight in kg, but in physics weight is measured in newton; kg is for mass."
+    },
+    {
+     "text": "The kilogram already has a prefix.",
+     "note": "It is the only SI base unit whose name contains a prefix (kilo = 1000); the gram is not the base unit."
+    }
+   ]
+  },
+  "hi": {
+   "why": "दुकानों, अस्पतालों, निर्माण और विज्ञान में हर माप SI मात्रकों में होता है, और भौतिकी का हर सूत्र इन्हीं पर टिका है। SSC पूछता है कि कोई मात्रक कौन-सी राशि मापता है, मूल मात्रक कितने हैं, ताप या धारा का मूल मात्रक क्या है, और द्रव्यमान बनाम भार का पुराना जाल। 7 मूल मात्रकों की साफ़ सूची इनमें से ज़्यादातर प्रश्न सेकंडों में हल कर देती है।",
+   "examples": [
+    {
+     "text": "400 m का दौड़ पथ",
+     "note": "दूरी एक लंबाई है, इसलिए उसका SI मूल मात्रक मीटर है।"
+    },
+    {
+     "text": "5 kg का चावल का थैला",
+     "note": "पदार्थ की मात्रा द्रव्यमान है, जो किलोग्राम में मापा जाता है।"
+    },
+    {
+     "text": "पानी लगभग 273 K पर जमता है।",
+     "note": "ताप का SI मूल मात्रक केल्विन है, डिग्री सेल्सियस नहीं।"
+    },
+    {
+     "text": "चाल 20 m/s",
+     "note": "मीटर भाग सेकंड: दो मूल मात्रकों से बना व्युत्पन्न मात्रक।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "तराज़ू 60 kg दिखाता है, पर भार एक बल है।",
+     "note": "बोलचाल में हम भार kg में कहते हैं, पर भौतिकी में भार न्यूटन में मापा जाता है; kg द्रव्यमान के लिए है।"
+    },
+    {
+     "text": "किलोग्राम में पहले से उपसर्ग (prefix) है।",
+     "note": "यह अकेला SI मूल मात्रक है जिसके नाम में उपसर्ग है (kilo = 1000); ग्राम मूल मात्रक नहीं है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "How to pick the right unit",
+    "steps": [
+     "Ask: what is being measured?",
+     "How long or how far? → metre (m)",
+     "How much matter? → kilogram (kg)",
+     "Made of two quantities (like m/s)? → derived unit"
+    ]
+   },
+   "hi": {
+    "caption": "सही मात्रक कैसे चुनें",
+    "steps": [
+     "पूछें: क्या मापा जा रहा है?",
+     "कितना लंबा या कितनी दूर? → मीटर (m)",
+     "कितना पदार्थ? → किलोग्राम (kg)",
+     "दो राशियों से बना (जैसे m/s)? → व्युत्पन्न मात्रक"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which SI base unit measures the height of a building?",
+    "steps": [
+     "Height is a length.",
+     "Base unit of length = metre."
+    ],
+    "answer": "metre (m)."
+   },
+   "hi": {
+    "problem": "इमारत की ऊँचाई किस SI मूल मात्रक में मापेंगे?",
+    "steps": [
+     "ऊँचाई एक लंबाई है।",
+     "लंबाई का मूल मात्रक = मीटर।"
+    ],
+    "answer": "मीटर (m)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "How many base units does the SI system have?",
+    "steps": [
+     "List them: metre, kilogram, second, ampere, kelvin, mole, candela.",
+     "Count the list."
+    ],
+    "answer": "7 base units."
+   },
+   "hi": {
+    "problem": "SI प्रणाली में कितने मूल मात्रक हैं?",
+    "steps": [
+     "गिनें: मीटर, किलोग्राम, सेकंड, ऐम्पियर, केल्विन, मोल, कैंडेला।",
+     "सूची गिनें।"
+    ],
+    "answer": "7 मूल मात्रक।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Is the newton a base unit or a derived unit?",
+    "steps": [
+     "Check the list of 7: the newton is not in it.",
+     "1 N = 1 kg·m/s², built from kilogram, metre and second."
+    ],
+    "answer": "Derived unit."
+   },
+   "hi": {
+    "problem": "न्यूटन मूल मात्रक है या व्युत्पन्न?",
+    "steps": [
+     "7 की सूची देखें: न्यूटन उसमें नहीं है।",
+     "1 N = 1 kg·m/s², किलोग्राम, मीटर और सेकंड से बना।"
+    ],
+    "answer": "व्युत्पन्न मात्रक।"
+   }
+  },
+  {
+   "en": {
+    "problem": "An astronaut has a mass of 70 kg on Earth. What is the mass on the Moon?",
+    "steps": [
+     "Mass is the amount of matter in the body.",
+     "Going to the Moon does not change the matter.",
+     "Only weight (the pull of gravity) becomes less."
+    ],
+    "answer": "Still 70 kg; only the weight changes."
+   },
+   "hi": {
+    "problem": "एक अंतरिक्ष यात्री का पृथ्वी पर द्रव्यमान 70 kg है। चंद्रमा पर द्रव्यमान कितना होगा?",
+    "steps": [
+     "द्रव्यमान शरीर में पदार्थ की मात्रा है।",
+     "चंद्रमा पर जाने से पदार्थ नहीं बदलता।",
+     "सिर्फ़ भार (गुरुत्व का खिंचाव) कम होता है।"
+    ],
+    "answer": "अब भी 70 kg; सिर्फ़ भार बदलता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Pick the SI base unit of temperature: degree Celsius, kelvin, joule.",
+    "steps": [
+     "Joule is energy, not temperature.",
+     "Celsius is common in daily life but is not an SI base unit."
+    ],
+    "answer": "kelvin (K)."
+   },
+   "hi": {
+    "problem": "ताप का SI मूल मात्रक चुनें: डिग्री सेल्सियस, केल्विन, जूल।",
+    "steps": [
+     "जूल ऊर्जा है, ताप नहीं।",
+     "सेल्सियस रोज़ इस्तेमाल होता है पर SI मूल मात्रक नहीं है।"
+    ],
+    "answer": "केल्विन (K)।"
+   }
+  }
+ ]
+}

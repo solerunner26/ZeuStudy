@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-religious-freedom",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Religious freedom",
+  "idea": "Article 25 → freedom of conscience and individual religious practice. Article 26 → management of religious affairs by denominations.",
+  "example": [
+   "Clue: management of religious affairs by denominations. Match: Article 26. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "धार्मिक स्वतंत्रता",
+  "idea": "अनुच्छेद 25 → अंतःकरण और व्यक्तिगत धार्मिक आचरण की स्वतंत्रता। अनुच्छेद 26 → धार्मिक संप्रदायों द्वारा अपने धार्मिक कार्यों का प्रबंधन।",
+  "example": [
+   "संकेत: धार्मिक संप्रदायों द्वारा अपने धार्मिक कार्यों का प्रबंधन। सही जोड़ी: अनुच्छेद 26। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_04_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which provision expressly protects a person's freedom of conscience?",
+    "options": [
+     "Article 25",
+     "Article 26",
+     "Article 226",
+     "Article 19"
+    ],
+    "why": "Article 25 fits the clue: freedom of conscience and individual religious practice. Compare Article 26: management of religious affairs by denominations.",
+    "alternate": "Swap the clue. If the question were about management of religious affairs by denominations, choose Article 26. Here look for freedom of conscience and individual religious practice.",
+    "hint": "Article 25 → freedom of conscience and individual religious practice. Article 26 → management of religious affairs by denominations."
+   },
+   "hi": {
+    "stem": "व्यक्ति की अंतःकरण की स्वतंत्रता किसमें स्पष्ट है?",
+    "options": [
+     "अनुच्छेद 25",
+     "अनुच्छेद 26",
+     "अनुच्छेद 226",
+     "अनुच्छेद 19"
+    ],
+    "why": "अनुच्छेद 25 का संकेत है: अंतःकरण और व्यक्तिगत धार्मिक आचरण की स्वतंत्रता। तुलना करें: अनुच्छेद 26 — धार्मिक संप्रदायों द्वारा अपने धार्मिक कार्यों का प्रबंधन।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘धार्मिक संप्रदायों द्वारा अपने धार्मिक कार्यों का प्रबंधन’ की, तो उत्तर होता अनुच्छेद 26। यहाँ देखें: अंतःकरण और व्यक्तिगत धार्मिक आचरण की स्वतंत्रता।",
+    "hint": "अनुच्छेद 25 → अंतःकरण और व्यक्तिगत धार्मिक आचरण की स्वतंत्रता। अनुच्छेद 26 → धार्मिक संप्रदायों द्वारा अपने धार्मिक कार्यों का प्रबंधन।"
+   }
+  },
+  {
+   "id": "GA_04_2",
+   "answer": 2,
+   "en": {
+    "stem": "A denomination wants to manage its own affairs in religion.",
+    "options": [
+     "Article 25",
+     "Article 21A",
+     "Article 26",
+     "Article 19"
+    ],
+    "why": "Article 26 fits the clue: management of religious affairs by denominations. Compare Article 25: freedom of conscience and individual religious practice.",
+    "alternate": "Swap the clue. If the question were about freedom of conscience and individual religious practice, choose Article 25. Here look for management of religious affairs by denominations.",
+    "hint": "Article 25 → freedom of conscience and individual religious practice. Article 26 → management of religious affairs by denominations."
+   },
+   "hi": {
+    "stem": "एक संप्रदाय अपने धार्मिक मामलों का प्रबंधन करना चाहता है।",
+    "options": [
+     "अनुच्छेद 25",
+     "अनुच्छेद 21A",
+     "अनुच्छेद 26",
+     "अनुच्छेद 19"
+    ],
+    "why": "अनुच्छेद 26 का संकेत है: धार्मिक संप्रदायों द्वारा अपने धार्मिक कार्यों का प्रबंधन। तुलना करें: अनुच्छेद 25 — अंतःकरण और व्यक्तिगत धार्मिक आचरण की स्वतंत्रता।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘अंतःकरण और व्यक्तिगत धार्मिक आचरण की स्वतंत्रता’ की, तो उत्तर होता अनुच्छेद 25। यहाँ देखें: धार्मिक संप्रदायों द्वारा अपने धार्मिक कार्यों का प्रबंधन।",
+    "hint": "अनुच्छेद 25 → अंतःकरण और व्यक्तिगत धार्मिक आचरण की स्वतंत्रता। अनुच्छेद 26 → धार्मिक संप्रदायों द्वारा अपने धार्मिक कार्यों का प्रबंधन।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

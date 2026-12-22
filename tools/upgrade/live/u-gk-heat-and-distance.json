@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-heat-and-distance",
+ "subject": "gk",
+ "chapter": "space",
+ "en": {
+  "title": "Heat and distance",
+  "idea": "Mercury → the closest planet to the Sun. Venus → the hottest planetary surface due to a strong greenhouse effect.",
+  "example": [
+   "Clue: the hottest planetary surface due to a strong greenhouse effect. Match: Venus. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "ताप और दूरी",
+  "idea": "बुध → सूर्य के सबसे निकट ग्रह। शुक्र → प्रबल ग्रीनहाउस प्रभाव से सबसे गर्म ग्रहीय सतह।",
+  "example": [
+   "संकेत: प्रबल ग्रीनहाउस प्रभाव से सबसे गर्म ग्रहीय सतह। सही जोड़ी: शुक्र। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_12_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which planet has the shortest orbital year around the Sun?",
+    "options": [
+     "Neptune",
+     "Venus",
+     "Mars",
+     "Mercury"
+    ],
+    "why": "Mercury fits the clue: the closest planet to the Sun. Compare Venus: the hottest planetary surface due to a strong greenhouse effect.",
+    "alternate": "Swap the clue. If the question were about the hottest planetary surface due to a strong greenhouse effect, choose Venus. Here look for the closest planet to the Sun.",
+    "hint": "Mercury → the closest planet to the Sun. Venus → the hottest planetary surface due to a strong greenhouse effect."
+   },
+   "hi": {
+    "stem": "सूर्य का चक्कर सबसे कम समय में कौन सा ग्रह लगाता है?",
+    "options": [
+     "वरुण",
+     "शुक्र",
+     "मंगल",
+     "बुध"
+    ],
+    "why": "बुध का संकेत है: सूर्य के सबसे निकट ग्रह। तुलना करें: शुक्र — प्रबल ग्रीनहाउस प्रभाव से सबसे गर्म ग्रहीय सतह।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘प्रबल ग्रीनहाउस प्रभाव से सबसे गर्म ग्रहीय सतह’ की, तो उत्तर होता शुक्र। यहाँ देखें: सूर्य के सबसे निकट ग्रह।",
+    "hint": "बुध → सूर्य के सबसे निकट ग्रह। शुक्र → प्रबल ग्रीनहाउस प्रभाव से सबसे गर्म ग्रहीय सतह।"
+   }
+  },
+  {
+   "id": "GK_12_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which planet is hotter at the surface despite orbiting farther out than Mercury?",
+    "options": [
+     "Venus",
+     "Mercury",
+     "Neptune",
+     "Mars"
+    ],
+    "why": "Venus fits the clue: the hottest planetary surface due to a strong greenhouse effect. Compare Mercury: the closest planet to the Sun.",
+    "alternate": "Swap the clue. If the question were about the closest planet to the Sun, choose Mercury. Here look for the hottest planetary surface due to a strong greenhouse effect.",
+    "hint": "Mercury → the closest planet to the Sun. Venus → the hottest planetary surface due to a strong greenhouse effect."
+   },
+   "hi": {
+    "stem": "बुध से दूर होकर भी किस ग्रह की सतह उससे गर्म है?",
+    "options": [
+     "शुक्र",
+     "बुध",
+     "वरुण",
+     "मंगल"
+    ],
+    "why": "शुक्र का संकेत है: प्रबल ग्रीनहाउस प्रभाव से सबसे गर्म ग्रहीय सतह। तुलना करें: बुध — सूर्य के सबसे निकट ग्रह।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सूर्य के सबसे निकट ग्रह’ की, तो उत्तर होता बुध। यहाँ देखें: प्रबल ग्रीनहाउस प्रभाव से सबसे गर्म ग्रहीय सतह।",
+    "hint": "बुध → सूर्य के सबसे निकट ग्रह। शुक्र → प्रबल ग्रीनहाउस प्रभाव से सबसे गर्म ग्रहीय सतह।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "id": "u-di-frequency-intervals",
+ "subject": "di",
+ "chapter": "di_stats",
+ "en": {
+  "title": "Frequency intervals",
+  "idea": "A frequency shows how many observations fall inside an interval. Boundaries decide which row counts.",
+  "example": [
+   "0–9 · people: 11",
+   "10–19 · people: 19",
+   "20–29 · people: 20",
+   "Ages are in completed years. How many people are at least 10 years old?",
+   "Include both intervals beginning at or above the cutoff.",
+   "19 + 20 = 39"
+  ]
+ },
+ "hi": {
+  "title": "आवृत्ति अंतराल",
+  "idea": "आवृत्ति बताती है कि किसी अंतराल में कितने मान हैं। सीमा से तय होता है कि कौन सी पंक्ति शामिल होगी।",
+  "example": [
+   "0–9 · लोग: 11",
+   "10–19 · लोग: 19",
+   "20–29 · लोग: 20",
+   "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+   "सीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।",
+   "19 + 20 = 39"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-11-1",
+   "answer": 2,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "8",
+     "13",
+     "21",
+     "26"
+    ],
+    "why": "Include both intervals beginning at or above the cutoff.\n13 + 8 = 21",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "A frequency shows how many observations fall inside an interval. Boundaries decide which row counts."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "8",
+     "13",
+     "21",
+     "26"
+    ],
+    "why": "सीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n13 + 8 = 21",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "आवृत्ति बताती है कि किसी अंतराल में कितने मान हैं। सीमा से तय होता है कि कौन सी पंक्ति शामिल होगी।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     5,
+     13,
+     8
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   }
+  },
+  {
+   "id": "DI-11-2",
+   "answer": 3,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "30",
+     "14",
+     "10",
+     "24"
+    ],
+    "why": "Include both intervals beginning at or above the cutoff.\n14 + 10 = 24",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "A frequency shows how many observations fall inside an interval. Boundaries decide which row counts."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "30",
+     "14",
+     "10",
+     "24"
+    ],
+    "why": "सीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n14 + 10 = 24",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "आवृत्ति बताती है कि किसी अंतराल में कितने मान हैं। सीमा से तय होता है कि कौन सी पंक्ति शामिल होगी।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     6,
+     14,
+     10
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   }
+  },
+  {
+   "id": "DI-11-3",
+   "answer": 0,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "27",
+     "12",
+     "15",
+     "34"
+    ],
+    "why": "Include both intervals beginning at or above the cutoff.\n15 + 12 = 27",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "A frequency shows how many observations fall inside an interval. Boundaries decide which row counts."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "27",
+     "12",
+     "15",
+     "34"
+    ],
+    "why": "सीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n15 + 12 = 27",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "आवृत्ति बताती है कि किसी अंतराल में कितने मान हैं। सीमा से तय होता है कि कौन सी पंक्ति शामिल होगी।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     7,
+     15,
+     12
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   }
+  },
+  {
+   "id": "DI-26-1",
+   "answer": 3,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "38",
+     "16",
+     "14",
+     "30"
+    ],
+    "why": "Include both intervals beginning at or above the cutoff.\n16 + 14 = 30",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "A frequency shows how many observations fall inside an interval. Boundaries decide which row counts."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "38",
+     "16",
+     "14",
+     "30"
+    ],
+    "why": "सीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n16 + 14 = 30",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "आवृत्ति बताती है कि किसी अंतराल में कितने मान हैं। सीमा से तय होता है कि कौन सी पंक्ति शामिल होगी।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     8,
+     16,
+     14
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   }
+  },
+  {
+   "id": "DI-26-2",
+   "answer": 0,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "33",
+     "16",
+     "17",
+     "42"
+    ],
+    "why": "Include both intervals beginning at or above the cutoff.\n17 + 16 = 33",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "A frequency shows how many observations fall inside an interval. Boundaries decide which row counts."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "33",
+     "16",
+     "17",
+     "42"
+    ],
+    "why": "सीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n17 + 16 = 33",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "आवृत्ति बताती है कि किसी अंतराल में कितने मान हैं। सीमा से तय होता है कि कौन सी पंक्ति शामिल होगी।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     9,
+     17,
+     16
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   }
+  },
+  {
+   "id": "DI-26-3",
+   "answer": 1,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "46",
+     "36",
+     "18",
+     "28"
+    ],
+    "why": "Include both intervals beginning at or above the cutoff.\n18 + 18 = 36",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "A frequency shows how many observations fall inside an interval. Boundaries decide which row counts."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "46",
+     "36",
+     "18",
+     "28"
+    ],
+    "why": "सीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n18 + 18 = 36",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "आवृत्ति बताती है कि किसी अंतराल में कितने मान हैं। सीमा से तय होता है कि कौन सी पंक्ति शामिल होगी।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     10,
+     18,
+     18
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

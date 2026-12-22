@@ -1,0 +1,437 @@
+{
+ "id": "u-ga-tax-incidence",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Direct and indirect taxes: impact and incidence",
+  "idea": "Two words explain how taxes are classified. The impact of a tax is on the person who must pay it to the government by law. The incidence is on the person who finally bears its burden. A tax is direct when impact and incidence fall on the same person, so the burden cannot be passed on. It is indirect when the person who pays the government can pass the burden to someone else, usually the buyer.\n\nDirect taxes in India include income tax (on individuals) and corporation tax (on company profits). You earn the income and you bear the tax. They are administered by the CBDT (Central Board of Direct Taxes). Because the rate can rise with income, direct taxes can be progressive: richer people pay a larger share of their income.\n\nIndirect taxes include GST (Goods and Services Tax, in force since 1 July 2017), customs duty on imports and excise duty. The seller pays the government but adds the tax to the price, so the buyer bears it. At the centre they are administered by the CBIC (Central Board of Indirect Taxes and Customs). Because rich and poor pay the same rate on a purchase, indirect taxes tend to be regressive: they take a larger share of a poor person's income.\n\nMethod: 1) Who pays the government? 2) Who finally bears the cost? 3) Same person → direct; different people → indirect. Illustration: a shopkeeper sells a bag for ₹1,000 plus 18% GST. The buyer pays ₹1,180, and the shopkeeper deposits ₹180 with the government. Impact is on the shopkeeper, incidence on the buyer, so GST is an indirect tax.",
+  "example": [
+   "Is income tax direct or indirect?",
+   "Who pays the government? The earner.",
+   "Who bears the cost? The same earner.",
+   "Direct – impact and incidence are on the same person."
+  ]
+ },
+ "hi": {
+  "title": "प्रत्यक्ष और अप्रत्यक्ष कर: कर का आघात और भार",
+  "idea": "कर को बाँटने के लिए दो शब्द समझें। कर का आघात (impact) उस व्यक्ति पर होता है जिसे क़ानून के अनुसार सरकार को कर देना है। कर का भार (incidence) उस व्यक्ति पर होता है जो अंत में उसका बोझ उठाता है। जब आघात और भार एक ही व्यक्ति पर हों, यानी बोझ आगे न खिसकाया जा सके, तो कर प्रत्यक्ष (direct) है। जब सरकार को कर देने वाला बोझ किसी और पर, आमतौर पर ख़रीदार पर, डाल सके, तो कर अप्रत्यक्ष (indirect) है।\n\nभारत में प्रत्यक्ष कर हैं आयकर (व्यक्तियों पर) और निगम कर (corporation tax, कंपनियों के लाभ पर)। आय आप कमाते हैं और कर भी आप ही उठाते हैं। इन्हें CBDT (केंद्रीय प्रत्यक्ष कर बोर्ड) संभालता है। दर आय के साथ बढ़ सकती है, इसलिए प्रत्यक्ष कर प्रगतिशील (progressive) हो सकते हैं: अमीर अपनी आय का बड़ा हिस्सा देते हैं।\n\nअप्रत्यक्ष कर हैं GST (वस्तु एवं सेवा कर, 1 जुलाई 2017 से लागू), आयात पर सीमा शुल्क (customs duty) और उत्पाद शुल्क (excise duty)। विक्रेता सरकार को कर देता है पर उसे दाम में जोड़ देता है, इसलिए बोझ ख़रीदार उठाता है। केंद्र में इन्हें CBIC (केंद्रीय अप्रत्यक्ष कर और सीमा शुल्क बोर्ड) संभालता है। अमीर और ग़रीब एक ख़रीद पर एक ही दर देते हैं, इसलिए अप्रत्यक्ष कर प्रतिगामी (regressive) होते हैं: ये ग़रीब की आय का बड़ा हिस्सा लेते हैं।\n\nतरीका: 1) सरकार को कौन देता है? 2) अंत में ख़र्च कौन उठाता है? 3) एक ही व्यक्ति → प्रत्यक्ष; अलग-अलग → अप्रत्यक्ष। उदाहरण: दुकानदार ₹1,000 का बैग 18% GST के साथ बेचता है। ख़रीदार ₹1,180 देता है, और दुकानदार ₹180 सरकार में जमा करता है। आघात दुकानदार पर, भार ख़रीदार पर, इसलिए GST अप्रत्यक्ष कर है।",
+  "example": [
+   "आयकर प्रत्यक्ष है या अप्रत्यक्ष?",
+   "सरकार को कौन देता है? कमाने वाला।",
+   "ख़र्च कौन उठाता है? वही कमाने वाला।",
+   "प्रत्यक्ष – आघात और भार एक ही व्यक्ति पर।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_26_1",
+   "answer": 1,
+   "en": {
+    "stem": "How is individual income tax classified by incidence?",
+    "options": [
+     "Indirect tax",
+     "Direct tax"
+    ],
+    "why": "Income tax is paid and borne by the same person, the earner, so by incidence it is a direct tax.",
+    "alternate": "Try to pass income tax on to someone else – you cannot, which is the test of a direct tax.",
+    "hint": "Who finally bears income tax?"
+   },
+   "hi": {
+    "stem": "भार के आधार पर व्यक्तिगत आयकर का प्रकार क्या है?",
+    "options": [
+     "अप्रत्यक्ष कर",
+     "प्रत्यक्ष कर"
+    ],
+    "why": "आयकर वही व्यक्ति देता और उठाता है, यानी कमाने वाला, इसलिए भार के आधार पर यह प्रत्यक्ष कर है।",
+    "alternate": "आयकर किसी और पर डालने की कोशिश करें – नहीं डाल सकते, यही प्रत्यक्ष कर की पहचान है।",
+    "hint": "आयकर का बोझ अंत में कौन उठाता है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_26_2",
+   "answer": 0,
+   "en": {
+    "stem": "A customer sees GST charged on a taxable purchase. Which broad type applies?",
+    "options": [
+     "Indirect tax",
+     "Direct tax"
+    ],
+    "why": "GST is collected by the seller but borne by the customer in the price, so it is an indirect tax.",
+    "alternate": "Impact on the seller, incidence on the buyer – two different people means indirect.",
+    "hint": "Who pays the government, and who finally pays the cost?"
+   },
+   "hi": {
+    "stem": "कर योग्य खरीद पर ग्राहक को जीएसटी दिखता है। यह किस प्रकार का कर है?",
+    "options": [
+     "अप्रत्यक्ष कर",
+     "प्रत्यक्ष कर"
+    ],
+    "why": "GST विक्रेता वसूलता है पर ग्राहक दाम में उठाता है, इसलिए यह अप्रत्यक्ष कर है।",
+    "alternate": "आघात विक्रेता पर, भार ख़रीदार पर – दो अलग लोग, यानी अप्रत्यक्ष।",
+    "hint": "सरकार को कौन देता है, और अंत में ख़र्च कौन उठाता है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_26_3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "A tax whose burden cannot be shifted to another person is called:",
+    "options": [
+     "An indirect tax",
+     "Customs duty",
+     "A direct tax",
+     "A sales tax"
+    ],
+    "why": "When the payer must also bear the tax, impact and incidence coincide – a direct tax.",
+    "alternate": "Customs and sales taxes are passed on to buyers, so they are indirect.",
+    "hint": "Same person pays and bears."
+   },
+   "hi": {
+    "stem": "जिस कर का बोझ किसी दूसरे पर नहीं डाला जा सकता, उसे क्या कहते हैं?",
+    "options": [
+     "अप्रत्यक्ष कर",
+     "सीमा शुल्क",
+     "प्रत्यक्ष कर",
+     "बिक्री कर"
+    ],
+    "why": "जब देने वाले को ही कर उठाना पड़े, तो आघात और भार एक होते हैं – प्रत्यक्ष कर।",
+    "alternate": "सीमा शुल्क और बिक्री कर ख़रीदारों पर डाले जाते हैं, इसलिए अप्रत्यक्ष हैं।",
+    "hint": "एक ही व्यक्ति देता और उठाता है।"
+   }
+  },
+  {
+   "id": "GA_26_4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "The incidence of a tax refers to:",
+    "options": [
+     "The person who finally bears the burden of the tax",
+     "The person who files the tax return",
+     "The rate at which the tax is charged",
+     "The authority that collects the tax"
+    ],
+    "why": "Incidence is where the burden finally rests; impact is on the person who pays the government.",
+    "alternate": "Filing a return or depositing tax is about impact, not incidence.",
+    "hint": "Incidence = final burden."
+   },
+   "hi": {
+    "stem": "कर का भार (incidence) किसे दर्शाता है?",
+    "options": [
+     "कर का बोझ अंत में उठाने वाला व्यक्ति",
+     "कर विवरणी भरने वाला व्यक्ति",
+     "कर लगने की दर",
+     "कर वसूलने वाली संस्था"
+    ],
+    "why": "भार वहाँ है जहाँ बोझ अंत में टिकता है; आघात उस पर है जो सरकार को देता है।",
+    "alternate": "विवरणी भरना या कर जमा करना आघात की बात है, भार की नहीं।",
+    "hint": "भार = अंतिम बोझ।"
+   }
+  },
+  {
+   "id": "GA_26_5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "GST came into force in India on:",
+    "options": [
+     "1 April 2017",
+     "1 July 2018",
+     "1 July 2017",
+     "1 April 2016"
+    ],
+    "why": "GST was launched on 1 July 2017, after the 101st Constitutional Amendment (2016).",
+    "alternate": "1 April is the start of the financial year, which makes it a tempting wrong choice.",
+    "hint": "It began in the middle of the year, not on 1 April."
+   },
+   "hi": {
+    "stem": "भारत में GST कब लागू हुआ?",
+    "options": [
+     "1 अप्रैल 2017",
+     "1 जुलाई 2018",
+     "1 जुलाई 2017",
+     "1 अप्रैल 2016"
+    ],
+    "why": "GST 1 जुलाई 2017 को शुरू हुआ, 101वें संविधान संशोधन (2016) के बाद।",
+    "alternate": "1 अप्रैल वित्त वर्ष की शुरुआत है, इसलिए यह ग़लत विकल्प लुभाता है।",
+    "hint": "यह साल के बीच में शुरू हुआ, 1 अप्रैल को नहीं।"
+   }
+  },
+  {
+   "id": "GA_26_6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "A shopkeeper sells goods worth ₹4,000 plus 18% GST. What does the buyer pay, and on whom is the incidence?",
+    "options": [
+     "₹4,720; on the buyer",
+     "₹4,000; on the shopkeeper",
+     "₹4,720; on the shopkeeper",
+     "₹4,180; on the buyer"
+    ],
+    "why": "GST = 4,000 × 18 ÷ 100 = 720, so the buyer pays 4,720 and bears the tax.",
+    "alternate": "The shopkeeper deposits the 720 (impact), but the money came from the buyer (incidence).",
+    "hint": "Work out 18% of 4,000, then ask who finally paid it."
+   },
+   "hi": {
+    "stem": "एक दुकानदार ₹4,000 का सामान 18% GST के साथ बेचता है। ख़रीदार कितना देता है, और भार किस पर है?",
+    "options": [
+     "₹4,720; ख़रीदार पर",
+     "₹4,000; दुकानदार पर",
+     "₹4,720; दुकानदार पर",
+     "₹4,180; ख़रीदार पर"
+    ],
+    "why": "GST = 4,000 × 18 ÷ 100 = 720, इसलिए ख़रीदार 4,720 देता है और कर का बोझ उठाता है।",
+    "alternate": "दुकानदार 720 जमा करता है (आघात), पर पैसा ख़रीदार से आया (भार)।",
+    "hint": "4,000 का 18% निकालें, फिर पूछें अंत में किसने दिया।"
+   }
+  },
+  {
+   "id": "GA_26_7",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Why are indirect taxes usually called regressive?",
+    "options": [
+     "They are charged only on the rich",
+     "Their rate rises with income",
+     "Everyone pays the same rate, so they take a larger share of a poorer person's income",
+     "They are collected only once a year"
+    ],
+    "why": "The same tax on a purchase is a bigger fraction of a small income than of a large one.",
+    "alternate": "A rate that rises with income describes a progressive tax, such as income tax.",
+    "hint": "Compare the tax as a share of a small and a large income."
+   },
+   "hi": {
+    "stem": "अप्रत्यक्ष करों को आमतौर पर प्रतिगामी क्यों कहा जाता है?",
+    "options": [
+     "ये केवल अमीरों पर लगते हैं",
+     "इनकी दर आय के साथ बढ़ती है",
+     "सब एक ही दर देते हैं, इसलिए ये ग़रीब की आय का बड़ा हिस्सा लेते हैं",
+     "ये साल में केवल एक बार वसूले जाते हैं"
+    ],
+    "why": "ख़रीद पर एक जैसा कर बड़ी आय की तुलना में छोटी आय का बड़ा हिस्सा होता है।",
+    "alternate": "आय के साथ बढ़ने वाली दर प्रगतिशील कर की पहचान है, जैसे आयकर।",
+    "hint": "छोटी और बड़ी आय के हिस्से के रूप में कर की तुलना करें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Every person in India pays tax, even without an income, because GST is in the price of almost everything bought. Knowing who really bears a tax explains debates about fairness and prices. SSC asks you to classify taxes as direct or indirect, define impact and incidence, and recall facts such as the start of GST.",
+   "examples": [
+    {
+     "text": "Income tax on a salary",
+     "note": "The earner pays and bears it – direct."
+    },
+    {
+     "text": "Corporation tax on a company's profit",
+     "note": "The company pays and bears it – direct."
+    },
+    {
+     "text": "GST on a mobile phone",
+     "note": "The seller pays; the buyer bears it in the price – indirect."
+    },
+    {
+     "text": "Customs duty on imported goods",
+     "note": "The importer pays and passes it on in the price – indirect."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Tax deducted from salary (TDS) is still a direct tax.",
+     "note": "The employer only deposits it; the burden stays on the employee, so impact and incidence are the same person."
+    },
+    {
+     "text": "'Direct' does not mean 'paid in person'.",
+     "note": "It is about who bears the burden, not how the money reaches the government."
+    },
+    {
+     "text": "Indirect taxes hit the poor harder.",
+     "note": "The same tax on a purchase is a bigger share of a small income, which is why they are called regressive."
+    }
+   ]
+  },
+  "hi": {
+   "why": "भारत में हर व्यक्ति कर देता है, आय न हो तब भी, क्योंकि लगभग हर ख़रीदी चीज़ के दाम में GST होता है। असल में कर का बोझ कौन उठाता है, यह जानने से न्याय और क़ीमतों की बहस समझ आती है। SSC करों को प्रत्यक्ष या अप्रत्यक्ष में बाँटने, आघात और भार की परिभाषा, और GST शुरू होने जैसे तथ्य पूछता है।",
+   "examples": [
+    {
+     "text": "वेतन पर आयकर",
+     "note": "कमाने वाला देता और उठाता है – प्रत्यक्ष।"
+    },
+    {
+     "text": "कंपनी के लाभ पर निगम कर",
+     "note": "कंपनी देती और उठाती है – प्रत्यक्ष।"
+    },
+    {
+     "text": "मोबाइल फ़ोन पर GST",
+     "note": "विक्रेता देता है; ख़रीदार दाम में उठाता है – अप्रत्यक्ष।"
+    },
+    {
+     "text": "आयातित सामान पर सीमा शुल्क",
+     "note": "आयातक देता है और दाम में आगे बढ़ा देता है – अप्रत्यक्ष।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "वेतन से कटा कर (TDS) फिर भी प्रत्यक्ष कर है।",
+     "note": "नियोक्ता केवल जमा करता है; बोझ कर्मचारी पर ही रहता है, यानी आघात और भार एक ही व्यक्ति पर।"
+    },
+    {
+     "text": "'प्रत्यक्ष' का अर्थ 'ख़ुद जाकर भरना' नहीं है।",
+     "note": "बात यह है कि बोझ कौन उठाता है, यह नहीं कि पैसा सरकार तक कैसे पहुँचता है।"
+    },
+    {
+     "text": "अप्रत्यक्ष कर ग़रीबों पर ज़्यादा भारी पड़ते हैं।",
+     "note": "ख़रीद पर एक जैसा कर छोटी आय का बड़ा हिस्सा होता है, इसीलिए इन्हें प्रतिगामी कहते हैं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Can the burden be passed on?",
+    "left": {
+     "title": "Direct tax",
+     "items": [
+      "Impact and incidence on the same person",
+      "Income tax, corporation tax",
+      "CBDT",
+      "Can be progressive"
+     ]
+    },
+    "right": {
+     "title": "Indirect tax",
+     "items": [
+      "Paid by seller, borne by buyer",
+      "GST, customs duty, excise duty",
+      "CBIC",
+      "Tends to be regressive"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "क्या बोझ आगे खिसकाया जा सकता है?",
+    "left": {
+     "title": "प्रत्यक्ष कर",
+     "items": [
+      "आघात और भार एक ही व्यक्ति पर",
+      "आयकर, निगम कर",
+      "CBDT",
+      "प्रगतिशील हो सकता है"
+     ]
+    },
+    "right": {
+     "title": "अप्रत्यक्ष कर",
+     "items": [
+      "विक्रेता देता है, ख़रीदार उठाता है",
+      "GST, सीमा शुल्क, उत्पाद शुल्क",
+      "CBIC",
+      "प्रतिगामी होता है"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Is income tax direct or indirect?",
+    "steps": [
+     "Who pays the government? The earner.",
+     "Who bears the cost? The same earner."
+    ],
+    "answer": "Direct – impact and incidence are on the same person."
+   },
+   "hi": {
+    "problem": "आयकर प्रत्यक्ष है या अप्रत्यक्ष?",
+    "steps": [
+     "सरकार को कौन देता है? कमाने वाला।",
+     "ख़र्च कौन उठाता है? वही कमाने वाला।"
+    ],
+    "answer": "प्रत्यक्ष – आघात और भार एक ही व्यक्ति पर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "An item costs ₹500 before tax and GST is 5%. How much tax is paid and who bears it?",
+    "steps": [
+     "GST = 500 × 5 ÷ 100 = 25.",
+     "The buyer pays 500 + 25 = 525."
+    ],
+    "answer": "₹25, borne by the buyer – an indirect tax."
+   },
+   "hi": {
+    "problem": "एक सामान का दाम कर से पहले ₹500 है और GST 5% है। कितना कर लगा और बोझ कौन उठाता है?",
+    "steps": [
+     "GST = 500 × 5 ÷ 100 = 25।",
+     "ख़रीदार 500 + 25 = 525 देता है।"
+    ],
+    "answer": "₹25, बोझ ख़रीदार पर – अप्रत्यक्ष कर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A shopkeeper sells goods worth ₹2,000 with 18% GST. What does the buyer pay and what does the shopkeeper deposit?",
+    "steps": [
+     "GST = 2,000 × 18 ÷ 100 = 360.",
+     "Buyer pays 2,000 + 360 = 2,360.",
+     "The shopkeeper deposits the 360 with the government."
+    ],
+    "answer": "Buyer pays ₹2,360; shopkeeper deposits ₹360 (impact on shopkeeper, incidence on buyer)."
+   },
+   "hi": {
+    "problem": "एक दुकानदार ₹2,000 का सामान 18% GST के साथ बेचता है। ख़रीदार कितना देता है और दुकानदार कितना जमा करता है?",
+    "steps": [
+     "GST = 2,000 × 18 ÷ 100 = 360।",
+     "ख़रीदार 2,000 + 360 = 2,360 देता है।",
+     "दुकानदार 360 सरकार में जमा करता है।"
+    ],
+    "answer": "ख़रीदार ₹2,360 देता है; दुकानदार ₹360 जमा करता है (आघात दुकानदार पर, भार ख़रीदार पर)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Classify: corporation tax, customs duty, GST, income tax.",
+    "steps": [
+     "Burden stays with the payer: corporation tax, income tax.",
+     "Burden passed to buyers: customs duty, GST."
+    ],
+    "answer": "Direct: corporation tax, income tax. Indirect: customs duty, GST."
+   },
+   "hi": {
+    "problem": "बाँटें: निगम कर, सीमा शुल्क, GST, आयकर।",
+    "steps": [
+     "बोझ देने वाले पर ही: निगम कर, आयकर।",
+     "बोझ ख़रीदारों पर: सीमा शुल्क, GST।"
+    ],
+    "answer": "प्रत्यक्ष: निगम कर, आयकर। अप्रत्यक्ष: सीमा शुल्क, GST।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A earns ₹10,000 a month and B earns ₹1,00,000. Both pay ₹180 GST on the same purchase. What share of income is it for each?",
+    "steps": [
+     "A: 180 ÷ 10,000 = 1.8%.",
+     "B: 180 ÷ 1,00,000 = 0.18%."
+    ],
+    "answer": "1.8% for A and 0.18% for B – the poorer person bears more, so indirect taxes are regressive."
+   },
+   "hi": {
+    "problem": "A महीने में ₹10,000 और B ₹1,00,000 कमाता है। दोनों एक ही ख़रीद पर ₹180 GST देते हैं। हर एक की आय का कितना हिस्सा है?",
+    "steps": [
+     "A: 180 ÷ 10,000 = 1.8%।",
+     "B: 180 ÷ 1,00,000 = 0.18%।"
+    ],
+    "answer": "A के लिए 1.8% और B के लिए 0.18% – ग़रीब पर ज़्यादा बोझ, इसलिए अप्रत्यक्ष कर प्रतिगामी हैं।"
+   }
+  }
+ ]
+}

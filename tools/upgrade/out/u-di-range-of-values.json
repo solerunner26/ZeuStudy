@@ -1,0 +1,554 @@
+{
+ "id": "u-di-range-of-values",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Range: the gap between the highest and lowest",
+  "idea": "The range of a set of values is the largest value minus the smallest value. It measures how spread out the data is: a small range means the values are close together, a large range means they are far apart. Range uses only the two extreme values and ignores everything in the middle.\n\nIn a table the extremes can be in any row. The first and last rows are not the highest and lowest unless the table is sorted, so scan every value before choosing.\n\nMethod: 1) Read all the values in the column the question names. 2) Find the largest (maximum). 3) Find the smallest (minimum). 4) Range = maximum − minimum, in the same unit as the data.\n\nIllustration: calls answered – East 37, North 21, West 65. Largest = 65 (West), smallest = 21 (North). Range = 65 − 21 = 44 calls. The middle value 37 plays no part.\n\nWith negative values, such as winter temperatures, subtract carefully: from −4 to 7 the range is 7 − (−4) = 7 + 4 = 11 degrees.",
+  "example": [
+   "Calls answered: East 37, North 21, West 65. How many calls separate the busiest and quietest desks?",
+   "Busiest = 65 (West).",
+   "Quietest = 21 (North).",
+   "65 − 21 = 44.",
+   "44 calls – the range of the three desks."
+  ]
+ },
+ "hi": {
+  "title": "परिसर (range): सबसे बड़े और सबसे छोटे मान का अंतर",
+  "idea": "किसी मान-समूह का परिसर (range) सबसे बड़ा मान − सबसे छोटा मान है। यह बताता है कि आँकड़े कितने फैले हैं: छोटा परिसर मतलब मान पास-पास हैं, बड़ा परिसर मतलब दूर-दूर। परिसर केवल दो चरम मान लेता है और बीच के सभी मान छोड़ देता है।\n\nतालिका में चरम मान किसी भी पंक्ति में हो सकते हैं। पहली और आख़िरी पंक्ति सबसे बड़ी और सबसे छोटी नहीं होती, जब तक तालिका क्रम में न हो, इसलिए चुनने से पहले हर मान देखें।\n\nतरीका: 1) प्रश्न में बताए स्तंभ (column) के सभी मान पढ़ें। 2) सबसे बड़ा (अधिकतम) खोजें। 3) सबसे छोटा (न्यूनतम) खोजें। 4) परिसर = अधिकतम − न्यूनतम, उसी इकाई में।\n\nउदाहरण: उत्तर दी गई कॉल – पूर्व 37, उत्तर 21, पश्चिम 65। सबसे बड़ा = 65 (पश्चिम), सबसे छोटा = 21 (उत्तर)। परिसर = 65 − 21 = 44 कॉल। बीच का मान 37 इसमें शामिल नहीं।\n\nऋणात्मक मानों में, जैसे सर्दी का तापमान, ध्यान से घटाएँ: −4 से 7 तक परिसर 7 − (−4) = 7 + 4 = 11 डिग्री है।",
+  "example": [
+   "उत्तर दी गई कॉल: पूर्व 37, उत्तर 21, पश्चिम 65। सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+   "सबसे व्यस्त = 65 (पश्चिम)।",
+   "सबसे कम = 21 (उत्तर)।",
+   "65 − 21 = 44।",
+   "44 कॉल – तीनों डेस्क का परिसर।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-02-1",
+   "answer": 3,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "16",
+     "10",
+     "40",
+     "26"
+    ],
+    "why": "Data: East (calls) = 25, North (calls) = 15, West (calls) = 41.\nSubtract the lowest count from the highest.\n41 − 15 = 26",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "Find the tallest and the shortest bar, wherever they are, and subtract."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "16",
+     "10",
+     "40",
+     "26"
+    ],
+    "why": "आँकड़े: पूर्व (कॉल) = 25, उत्तर (कॉल) = 15, पश्चिम (कॉल) = 41।\nसबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n41 − 15 = 26",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "सबसे ऊँचा और सबसे छोटा बार खोजें, वे कहीं भी हों, और घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     25,
+     15,
+     41
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-02-2",
+   "answer": 0,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "29",
+     "43",
+     "11",
+     "18"
+    ],
+    "why": "Data: East (calls) = 27, North (calls) = 16, West (calls) = 45.\nSubtract the lowest count from the highest.\n45 − 16 = 29",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "Find the tallest and the shortest bar, wherever they are, and subtract."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "29",
+     "43",
+     "11",
+     "18"
+    ],
+    "why": "आँकड़े: पूर्व (कॉल) = 27, उत्तर (कॉल) = 16, पश्चिम (कॉल) = 45।\nसबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n45 − 16 = 29",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "सबसे ऊँचा और सबसे छोटा बार खोजें, वे कहीं भी हों, और घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     27,
+     16,
+     45
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-02-3",
+   "answer": 1,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "20",
+     "32",
+     "12",
+     "46"
+    ],
+    "why": "Data: East (calls) = 29, North (calls) = 17, West (calls) = 49.\nSubtract the lowest count from the highest.\n49 − 17 = 32",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "Find the tallest and the shortest bar, wherever they are, and subtract."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "20",
+     "32",
+     "12",
+     "46"
+    ],
+    "why": "आँकड़े: पूर्व (कॉल) = 29, उत्तर (कॉल) = 17, पश्चिम (कॉल) = 49।\nसबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n49 − 17 = 32",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "सबसे ऊँचा और सबसे छोटा बार खोजें, वे कहीं भी हों, और घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     29,
+     17,
+     49
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-17-1",
+   "answer": 0,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "35",
+     "49",
+     "13",
+     "22"
+    ],
+    "why": "Data: East (calls) = 31, North (calls) = 18, West (calls) = 53.\nSubtract the lowest count from the highest.\n53 − 18 = 35",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "Find the tallest and the shortest bar, wherever they are, and subtract."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "35",
+     "49",
+     "13",
+     "22"
+    ],
+    "why": "आँकड़े: पूर्व (कॉल) = 31, उत्तर (कॉल) = 18, पश्चिम (कॉल) = 53।\nसबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n53 − 18 = 35",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "सबसे ऊँचा और सबसे छोटा बार खोजें, वे कहीं भी हों, और घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     31,
+     18,
+     53
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-17-2",
+   "answer": 1,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "24",
+     "38",
+     "14",
+     "52"
+    ],
+    "why": "Data: East (calls) = 33, North (calls) = 19, West (calls) = 57.\nSubtract the lowest count from the highest.\n57 − 19 = 38",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "Find the tallest and the shortest bar, wherever they are, and subtract."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "24",
+     "38",
+     "14",
+     "52"
+    ],
+    "why": "आँकड़े: पूर्व (कॉल) = 33, उत्तर (कॉल) = 19, पश्चिम (कॉल) = 57।\nसबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n57 − 19 = 38",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "सबसे ऊँचा और सबसे छोटा बार खोजें, वे कहीं भी हों, और घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     33,
+     19,
+     57
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-17-3",
+   "answer": 2,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "55",
+     "15",
+     "41",
+     "26"
+    ],
+    "why": "Data: East (calls) = 35, North (calls) = 20, West (calls) = 61.\nSubtract the lowest count from the highest.\n61 − 20 = 41",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "Find the tallest and the shortest bar, wherever they are, and subtract."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "55",
+     "15",
+     "41",
+     "26"
+    ],
+    "why": "आँकड़े: पूर्व (कॉल) = 35, उत्तर (कॉल) = 20, पश्चिम (कॉल) = 61।\nसबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n61 − 20 = 41",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "सबसे ऊँचा और सबसे छोटा बार खोजें, वे कहीं भी हों, और घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     35,
+     20,
+     61
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-17-4",
+   "answer": 1,
+   "level": 2,
+   "en": {
+    "stem": "Rainfall (mm): Jan 18, Feb 42, Mar 9, Apr 27, May 51. What is the range of the rainfall?",
+    "options": [
+     "33 mm",
+     "42 mm",
+     "24 mm",
+     "60 mm"
+    ],
+    "why": "Highest = 51 (May), lowest = 9 (Mar). Range = 51 − 9 = 42.",
+    "alternate": "Sort first: 9, 18, 27, 42, 51. Then subtract the first from the last.",
+    "hint": "The lowest month is not January. Look at every month."
+   },
+   "hi": {
+    "stem": "वर्षा (mm): जनवरी 18, फ़रवरी 42, मार्च 9, अप्रैल 27, मई 51। वर्षा का परिसर क्या है?",
+    "options": [
+     "33 mm",
+     "42 mm",
+     "24 mm",
+     "60 mm"
+    ],
+    "why": "सबसे अधिक = 51 (मई), सबसे कम = 9 (मार्च)। परिसर = 51 − 9 = 42।",
+    "alternate": "पहले क्रम लगाएँ: 9, 18, 27, 42, 51। फिर आख़िरी में से पहला घटाएँ।",
+    "hint": "सबसे कम वाला महीना जनवरी नहीं है। हर महीना देखें।"
+   }
+  },
+  {
+   "id": "DI-17-5",
+   "answer": 3,
+   "level": 3,
+   "en": {
+    "stem": "Minimum temperatures (°C) at a hill station on 4 days: −3, 5, −8, 2. What is the range?",
+    "options": [
+     "3 °C",
+     "10 °C",
+     "7 °C",
+     "13 °C"
+    ],
+    "why": "Highest = 5, lowest = −8. Range = 5 − (−8) = 5 + 8 = 13.",
+    "alternate": "On a number line, from −8 up to 0 is 8 steps and from 0 up to 5 is 5 more: 8 + 5 = 13.",
+    "hint": "The lowest value is −8, not −3. Subtracting a negative number means adding it."
+   },
+   "hi": {
+    "stem": "एक पहाड़ी स्थान पर 4 दिनों का न्यूनतम तापमान (°C): −3, 5, −8, 2। परिसर क्या है?",
+    "options": [
+     "3 °C",
+     "10 °C",
+     "7 °C",
+     "13 °C"
+    ],
+    "why": "सबसे अधिक = 5, सबसे कम = −8। परिसर = 5 − (−8) = 5 + 8 = 13।",
+    "alternate": "संख्या रेखा पर −8 से 0 तक 8 कदम और 0 से 5 तक 5 और: 8 + 5 = 13।",
+    "hint": "सबसे कम मान −8 है, −3 नहीं। ऋणात्मक संख्या घटाने का अर्थ है उसे जोड़ना।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC asks for the range directly in statistics questions and indirectly in DI as 'the difference between the highest and the lowest' sales, marks or temperatures. Weather reports (daily temperature range), share prices (day's high and low) and quality checks use it. It is quick to find, but only if you pick the true extremes, not the first and last rows.",
+   "examples": [
+    {
+     "text": "East 37, North 21, West 65",
+     "note": "65 − 21 = 44."
+    },
+    {
+     "text": "Temperatures 31, 24, 38, 27",
+     "note": "Highest 38, lowest 24: range 14. The extremes are in the middle of the list."
+    },
+    {
+     "text": "Values −4, 3, 7",
+     "note": "7 − (−4) = 11."
+    },
+    {
+     "text": "Chart in hundreds: lowest 12, highest 30",
+     "note": "Range = (30 − 12) × 100 = 1800."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: first row minus last row.",
+     "note": "Rows are not sorted by size. Scan all values for the true maximum and minimum."
+    },
+    {
+     "text": "One unusual value: 20, 22, 23, 90.",
+     "note": "The range is 70, though three values are close together. Range shows spread, not a typical value."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC सांख्यिकी प्रश्नों में परिसर सीधे पूछता है, और DI में 'सबसे अधिक और सबसे कम' बिक्री, अंक या तापमान के अंतर के रूप में। मौसम रिपोर्ट (दिन का तापमान परिसर), शेयर भाव (दिन का ऊँचा और नीचा) और गुणवत्ता जाँच में इसका उपयोग होता है। यह जल्दी निकलता है, बस असली चरम मान चुनें, पहली और आख़िरी पंक्ति नहीं।",
+   "examples": [
+    {
+     "text": "पूर्व 37, उत्तर 21, पश्चिम 65",
+     "note": "65 − 21 = 44।"
+    },
+    {
+     "text": "तापमान 31, 24, 38, 27",
+     "note": "सबसे अधिक 38, सबसे कम 24: परिसर 14। चरम मान सूची के बीच में हैं।"
+    },
+    {
+     "text": "मान −4, 3, 7",
+     "note": "7 − (−4) = 11।"
+    },
+    {
+     "text": "चार्ट सैकड़ों में: सबसे कम 12, सबसे अधिक 30",
+     "note": "परिसर = (30 − 12) × 100 = 1800।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: पहली पंक्ति − आख़िरी पंक्ति।",
+     "note": "पंक्तियाँ आकार के क्रम में नहीं होतीं। असली अधिकतम और न्यूनतम के लिए सभी मान देखें।"
+    },
+    {
+     "text": "एक असामान्य मान: 20, 22, 23, 90।",
+     "note": "परिसर 70 है, जबकि तीन मान पास-पास हैं। परिसर फैलाव दिखाता है, सामान्य मान नहीं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Range = highest − lowest",
+    "parts": [
+     {
+      "text": "65 (West)",
+      "tag": "maximum"
+     },
+     {
+      "text": "− 21 (North)",
+      "tag": "minimum"
+     },
+     {
+      "text": "= 44",
+      "tag": "range"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "परिसर = सबसे बड़ा − सबसे छोटा",
+    "parts": [
+     {
+      "text": "65 (पश्चिम)",
+      "tag": "अधिकतम"
+     },
+     {
+      "text": "− 21 (उत्तर)",
+      "tag": "न्यूनतम"
+     },
+     {
+      "text": "= 44",
+      "tag": "परिसर"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Calls answered: East 37, North 21, West 65. How many calls separate the busiest and quietest desks?",
+    "steps": [
+     "Busiest = 65 (West).",
+     "Quietest = 21 (North).",
+     "65 − 21 = 44."
+    ],
+    "answer": "44 calls – the range of the three desks."
+   },
+   "hi": {
+    "problem": "उत्तर दी गई कॉल: पूर्व 37, उत्तर 21, पश्चिम 65। सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "steps": [
+     "सबसे व्यस्त = 65 (पश्चिम)।",
+     "सबसे कम = 21 (उत्तर)।",
+     "65 − 21 = 44।"
+    ],
+    "answer": "44 कॉल – तीनों डेस्क का परिसर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Maximum temperature (°C): Mon 29, Tue 33, Wed 27, Thu 35, Fri 31. Find the range.",
+    "steps": [
+     "Highest = 35 (Thu); lowest = 27 (Wed).",
+     "35 − 27 = 8."
+    ],
+    "answer": "8 °C – not Fri − Mon (31 − 29)."
+   },
+   "hi": {
+    "problem": "अधिकतम तापमान (°C): सोम 29, मंगल 33, बुध 27, गुरु 35, शुक्र 31। परिसर निकालें।",
+    "steps": [
+     "सबसे अधिक = 35 (गुरु); सबसे कम = 27 (बुध)।",
+     "35 − 27 = 8।"
+    ],
+    "answer": "8 °C – शुक्र − सोम (31 − 29) नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Five values: 18, 25, 40, 33 and x, where x is the largest. The range is 30. Find x.",
+    "steps": [
+     "Smallest = 18.",
+     "x − 18 = 30.",
+     "x = 48, which is above 40, as required."
+    ],
+    "answer": "x = 48."
+   },
+   "hi": {
+    "problem": "पाँच मान: 18, 25, 40, 33 और x, जहाँ x सबसे बड़ा है। परिसर 30 है। x निकालें।",
+    "steps": [
+     "सबसे छोटा = 18।",
+     "x − 18 = 30।",
+     "x = 48, जो 40 से बड़ा है, जैसा चाहिए।"
+    ],
+    "answer": "x = 48।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Daily sales – Shop A: 40, 55, 48. Shop B: 30, 70, 52. Which shop has the more variable sales, and by how much is its range larger?",
+    "steps": [
+     "A: 55 − 40 = 15.",
+     "B: 70 − 30 = 40.",
+     "40 − 15 = 25."
+    ],
+    "answer": "Shop B, by 25 – a bigger range means more spread."
+   },
+   "hi": {
+    "problem": "दैनिक बिक्री – दुकान A: 40, 55, 48। दुकान B: 30, 70, 52। किस दुकान की बिक्री ज़्यादा बदलती है, और उसका परिसर कितना बड़ा है?",
+    "steps": [
+     "A: 55 − 40 = 15।",
+     "B: 70 − 30 = 40।",
+     "40 − 15 = 25।"
+    ],
+    "answer": "दुकान B, 25 से – बड़ा परिसर मतलब ज़्यादा फैलाव।"
+   }
+  }
+ ]
+}

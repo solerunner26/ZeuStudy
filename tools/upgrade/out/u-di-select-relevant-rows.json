@@ -1,0 +1,530 @@
+{
+ "id": "u-di-select-relevant-rows",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Choosing the right rows and columns",
+  "idea": "A DI table usually holds much more data than one question needs. A set of five questions may use five different parts of the same table. The first job in every question is to pick exactly the rows (days, years, items) and columns (sold, returned, produced) it names, and to ignore the rest.\n\nKey words decide the selection. 'A and B together' means add those two only. 'All except C' means everything but C, which is easiest as total − C. 'From 2021 to 2023' includes 2021, 2022 and 2023. 'Sold' and 'produced' are different columns.\n\nMethod: 1) Underline every name in the question: rows, columns and units. 2) Cross out the rows and columns not named. 3) Find the cells where the chosen rows and columns cross. 4) Do the calculation only with those cells.\n\nIllustration: parcels – Mon 19, Tue 51, Wed 33. 'Monday and Wednesday together' → keep Mon and Wed, cross out Tue. 19 + 33 = 52. Check another way: all three = 103, minus Tuesday 51 = 52.\n\nA common wrong option is the sum of every row (103 here), because it is what you get by adding without reading.",
+  "example": [
+   "Parcels sent: Mon 19, Tue 51, Wed 33. How many parcels were sent on Monday and Wednesday together?",
+   "Named rows: Monday, Wednesday.",
+   "Cross out Tuesday.",
+   "19 + 33 = 52.",
+   "52 parcels – Tuesday is not asked."
+  ]
+ },
+ "hi": {
+  "title": "सही पंक्तियाँ और स्तंभ चुनना",
+  "idea": "DI तालिका में आमतौर पर एक प्रश्न की ज़रूरत से कहीं ज़्यादा आँकड़े होते हैं। पाँच प्रश्नों का सेट एक ही तालिका के पाँच अलग हिस्से इस्तेमाल कर सकता है। हर प्रश्न का पहला काम है ठीक वही पंक्तियाँ (दिन, वर्ष, वस्तुएँ) और स्तंभ (बेचे, लौटे, बनाए) चुनना जो उसमें बताए गए हैं, और बाकी छोड़ देना।\n\nकुछ शब्द चुनाव तय करते हैं। 'A और B मिलाकर' मतलब केवल उन दोनों को जोड़ें। 'C को छोड़कर सभी' मतलब C के अलावा सब, जो कुल − C से सबसे आसान है। '2021 से 2023 तक' में 2021, 2022 और 2023 आते हैं। 'बेचे' और 'बनाए' अलग स्तंभ हैं।\n\nतरीका: 1) प्रश्न का हर नाम रेखांकित करें: पंक्तियाँ, स्तंभ और इकाइयाँ। 2) जो पंक्तियाँ और स्तंभ नहीं बताए, उन्हें काट दें। 3) चुनी पंक्तियों और स्तंभों के मिलने वाले खाने (cells) खोजें। 4) केवल उन्हीं खानों से हिसाब करें।\n\nउदाहरण: पार्सल – सोम 19, मंगल 51, बुध 33। 'सोमवार और बुधवार मिलाकर' → सोम और बुध रखें, मंगल काटें। 19 + 33 = 52। दूसरी तरह जाँच: तीनों = 103, उसमें से मंगल 51 घटाएँ = 52।\n\nएक आम गलत विकल्प सभी पंक्तियों का योग होता है (यहाँ 103), क्योंकि बिना पढ़े जोड़ने पर वही आता है।",
+  "example": [
+   "भेजे गए पार्सल: सोम 19, मंगल 51, बुध 33। सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+   "बताई पंक्तियाँ: सोमवार, बुधवार।",
+   "मंगलवार काटें।",
+   "19 + 33 = 52।",
+   "52 पार्सल – मंगलवार नहीं पूछा गया।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-01-1",
+   "answer": 0,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "34",
+     "67",
+     "54",
+     "46"
+    ],
+    "why": "Data: Mon (parcels) = 13, Tue (parcels) = 33, Wed (parcels) = 21.\nOnly the first and last rows belong in the sum.\n13 + 21 = 34",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Only Monday and Wednesday are named. Leave the Tuesday bar out."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "34",
+     "67",
+     "54",
+     "46"
+    ],
+    "why": "आँकड़े: सोम (पार्सल) = 13, मंगल (पार्सल) = 33, बुध (पार्सल) = 21।\nयोग में केवल पहली और अंतिम पंक्ति आएँगी।\n13 + 21 = 34",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "केवल सोमवार और बुधवार बताए गए हैं। मंगलवार वाला बार छोड़ दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     13,
+     33,
+     21
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-01-2",
+   "answer": 1,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "50",
+     "37",
+     "59",
+     "73"
+    ],
+    "why": "Data: Mon (parcels) = 14, Tue (parcels) = 36, Wed (parcels) = 23.\nOnly the first and last rows belong in the sum.\n14 + 23 = 37",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Only Monday and Wednesday are named. Leave the Tuesday bar out."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "50",
+     "37",
+     "59",
+     "73"
+    ],
+    "why": "आँकड़े: सोम (पार्सल) = 14, मंगल (पार्सल) = 36, बुध (पार्सल) = 23।\nयोग में केवल पहली और अंतिम पंक्ति आएँगी।\n14 + 23 = 37",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "केवल सोमवार और बुधवार बताए गए हैं। मंगलवार वाला बार छोड़ दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     14,
+     36,
+     23
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-01-3",
+   "answer": 2,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "79",
+     "64",
+     "40",
+     "54"
+    ],
+    "why": "Data: Mon (parcels) = 15, Tue (parcels) = 39, Wed (parcels) = 25.\nOnly the first and last rows belong in the sum.\n15 + 25 = 40",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Only Monday and Wednesday are named. Leave the Tuesday bar out."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "79",
+     "64",
+     "40",
+     "54"
+    ],
+    "why": "आँकड़े: सोम (पार्सल) = 15, मंगल (पार्सल) = 39, बुध (पार्सल) = 25।\nयोग में केवल पहली और अंतिम पंक्ति आएँगी।\n15 + 25 = 40",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "केवल सोमवार और बुधवार बताए गए हैं। मंगलवार वाला बार छोड़ दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     15,
+     39,
+     25
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-16-1",
+   "answer": 1,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "58",
+     "43",
+     "69",
+     "85"
+    ],
+    "why": "Data: Mon (parcels) = 16, Tue (parcels) = 42, Wed (parcels) = 27.\nOnly the first and last rows belong in the sum.\n16 + 27 = 43",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Only Monday and Wednesday are named. Leave the Tuesday bar out."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "58",
+     "43",
+     "69",
+     "85"
+    ],
+    "why": "आँकड़े: सोम (पार्सल) = 16, मंगल (पार्सल) = 42, बुध (पार्सल) = 27।\nयोग में केवल पहली और अंतिम पंक्ति आएँगी।\n16 + 27 = 43",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "केवल सोमवार और बुधवार बताए गए हैं। मंगलवार वाला बार छोड़ दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     16,
+     42,
+     27
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-16-2",
+   "answer": 2,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "91",
+     "74",
+     "46",
+     "62"
+    ],
+    "why": "Data: Mon (parcels) = 17, Tue (parcels) = 45, Wed (parcels) = 29.\nOnly the first and last rows belong in the sum.\n17 + 29 = 46",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Only Monday and Wednesday are named. Leave the Tuesday bar out."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "91",
+     "74",
+     "46",
+     "62"
+    ],
+    "why": "आँकड़े: सोम (पार्सल) = 17, मंगल (पार्सल) = 45, बुध (पार्सल) = 29।\nयोग में केवल पहली और अंतिम पंक्ति आएँगी।\n17 + 29 = 46",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "केवल सोमवार और बुधवार बताए गए हैं। मंगलवार वाला बार छोड़ दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     17,
+     45,
+     29
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-16-3",
+   "answer": 3,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "66",
+     "79",
+     "97",
+     "49"
+    ],
+    "why": "Data: Mon (parcels) = 18, Tue (parcels) = 48, Wed (parcels) = 31.\nOnly the first and last rows belong in the sum.\n18 + 31 = 49",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Only Monday and Wednesday are named. Leave the Tuesday bar out."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "66",
+     "79",
+     "97",
+     "49"
+    ],
+    "why": "आँकड़े: सोम (पार्सल) = 18, मंगल (पार्सल) = 48, बुध (पार्सल) = 31।\nयोग में केवल पहली और अंतिम पंक्ति आएँगी।\n18 + 31 = 49",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "केवल सोमवार और बुधवार बताए गए हैं। मंगलवार वाला बार छोड़ दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     18,
+     48,
+     31
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-16-4",
+   "answer": 2,
+   "level": 2,
+   "en": {
+    "stem": "Books issued by a library: Jan 120, Feb 95, Mar 140, Apr 110, May 85. How many books were issued in February and April together?",
+    "options": [
+     "550",
+     "235",
+     "205",
+     "260"
+    ],
+    "why": "Only February and April: 95 + 110 = 205.",
+    "alternate": "Total 550 minus Jan, Mar and May (120 + 140 + 85 = 345) = 205.",
+    "hint": "February and April are not next to each other in the table. Skip March."
+   },
+   "hi": {
+    "stem": "एक पुस्तकालय से जारी किताबें: जनवरी 120, फ़रवरी 95, मार्च 140, अप्रैल 110, मई 85। फ़रवरी और अप्रैल को मिलाकर कितनी किताबें जारी हुईं?",
+    "options": [
+     "550",
+     "235",
+     "205",
+     "260"
+    ],
+    "why": "केवल फ़रवरी और अप्रैल: 95 + 110 = 205।",
+    "alternate": "कुल 550 में से जनवरी, मार्च और मई (120 + 140 + 85 = 345) घटाएँ = 205।",
+    "hint": "तालिका में फ़रवरी और अप्रैल पास-पास नहीं हैं। मार्च छोड़ें।"
+   }
+  },
+  {
+   "id": "DI-16-5",
+   "answer": 0,
+   "level": 3,
+   "en": {
+    "stem": "Units (Produced, Sold): 2021 – 500, 420; 2022 – 560, 510; 2023 – 620, 590; 2024 – 600, 575. How many units were sold in all the years except 2022?",
+    "options": [
+     "1585",
+     "1720",
+     "2095",
+     "1520"
+    ],
+    "why": "Column: Sold. Years: 2021, 2023, 2024. 420 + 590 + 575 = 1585.",
+    "alternate": "All sold = 2095; minus 2022's 510 = 1585.",
+    "hint": "Two choices to get right: the Sold column (not Produced) and every year except 2022."
+   },
+   "hi": {
+    "stem": "इकाइयाँ (बनीं, बिकीं): 2021 – 500, 420; 2022 – 560, 510; 2023 – 620, 590; 2024 – 600, 575। 2022 को छोड़कर सभी वर्षों में कितनी इकाइयाँ बिकीं?",
+    "options": [
+     "1585",
+     "1720",
+     "2095",
+     "1520"
+    ],
+    "why": "स्तंभ: बिकीं। वर्ष: 2021, 2023, 2024। 420 + 590 + 575 = 1585।",
+    "alternate": "सभी बिकीं = 2095; उसमें से 2022 की 510 घटाएँ = 1585।",
+    "hint": "दो चुनाव सही करने हैं: बिकीं वाला स्तंभ (बनीं नहीं) और 2022 को छोड़ हर वर्ष।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "In SSC CGL and CHSL, DI comes as a table or chart with several questions on it, and most wrong answers come from using the wrong year, the wrong column or one extra row, not from hard arithmetic. Reading bank statements, timetables and mark sheets needs the same habit: find the exact cells the question is about.",
+   "examples": [
+    {
+     "text": "Mon 19, Tue 51, Wed 33: Monday and Wednesday",
+     "note": "Keep Mon and Wed only: 19 + 33 = 52."
+    },
+    {
+     "text": "Same table: all days except Tuesday",
+     "note": "Total 103 − Tuesday 51 = 52."
+    },
+    {
+     "text": "Same table: from Monday to Wednesday",
+     "note": "Both ends are included: 19 + 51 + 33 = 103."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Two columns: \"parcels returned on Tuesday\" in a table with Sent and Returned.",
+     "note": "Find the Tuesday row and the Returned column; the one cell where they cross is the value. The Sent column is not used."
+    },
+    {
+     "text": "Trap: an option equal to the sum of all rows.",
+     "note": "It appears because many students add everything. If your answer matches it, re-read the question."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC CGL और CHSL में DI एक तालिका या चार्ट के साथ कई प्रश्नों के रूप में आता है, और ज़्यादातर गलत उत्तर कठिन गणित से नहीं, गलत वर्ष, गलत स्तंभ या एक अतिरिक्त पंक्ति लेने से होते हैं। बैंक स्टेटमेंट, समय-सारणी और अंक-पत्र पढ़ने में भी यही आदत चाहिए: ठीक वे खाने खोजें जिनके बारे में प्रश्न है।",
+   "examples": [
+    {
+     "text": "सोम 19, मंगल 51, बुध 33: सोमवार और बुधवार",
+     "note": "केवल सोम और बुध: 19 + 33 = 52।"
+    },
+    {
+     "text": "वही तालिका: मंगलवार को छोड़कर सभी दिन",
+     "note": "कुल 103 − मंगल 51 = 52।"
+    },
+    {
+     "text": "वही तालिका: सोमवार से बुधवार तक",
+     "note": "दोनों सिरे शामिल: 19 + 51 + 33 = 103।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "दो स्तंभ: भेजे और लौटे वाली तालिका में \"मंगलवार को लौटे पार्सल\"।",
+     "note": "मंगलवार की पंक्ति और लौटे वाला स्तंभ खोजें; जहाँ दोनों मिलते हैं वही मान है। भेजे वाला स्तंभ नहीं लगेगा।"
+    },
+    {
+     "text": "जाल: सभी पंक्तियों के योग वाला विकल्प।",
+     "note": "यह इसलिए होता है क्योंकि कई विद्यार्थी सब जोड़ देते हैं। आपका उत्तर उससे मिले तो प्रश्न दोबारा पढ़ें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Pick the cells before you calculate",
+    "steps": [
+     "Underline the names in the question",
+     "Cross out rows not named",
+     "Pick the right column (sold, returned…)",
+     "Calculate with the kept cells only",
+     "Distrust an answer equal to 'add everything'"
+    ]
+   },
+   "hi": {
+    "caption": "हिसाब से पहले खाने चुनें",
+    "steps": [
+     "प्रश्न के नाम रेखांकित करें",
+     "न बताई पंक्तियाँ काटें",
+     "सही स्तंभ चुनें (बेचे, लौटे…)",
+     "केवल बचे खानों से हिसाब करें",
+     "'सब जोड़ने' वाले उत्तर पर शक करें"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Parcels sent: Mon 19, Tue 51, Wed 33. How many parcels were sent on Monday and Wednesday together?",
+    "steps": [
+     "Named rows: Monday, Wednesday.",
+     "Cross out Tuesday.",
+     "19 + 33 = 52."
+    ],
+    "answer": "52 parcels – Tuesday is not asked."
+   },
+   "hi": {
+    "problem": "भेजे गए पार्सल: सोम 19, मंगल 51, बुध 33। सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "steps": [
+     "बताई पंक्तियाँ: सोमवार, बुधवार।",
+     "मंगलवार काटें।",
+     "19 + 33 = 52।"
+    ],
+    "answer": "52 पार्सल – मंगलवार नहीं पूछा गया।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Parcels (Sent, Returned): Mon 40, 4; Tue 55, 7; Wed 38, 3; Thu 47, 6. How many parcels were returned on Tuesday and Thursday?",
+    "steps": [
+     "Rows: Tue and Thu. Column: Returned.",
+     "7 + 6 = 13."
+    ],
+    "answer": "13 – the Sent column is not used."
+   },
+   "hi": {
+    "problem": "पार्सल (भेजे, लौटे): सोम 40, 4; मंगल 55, 7; बुध 38, 3; गुरु 47, 6। मंगलवार और गुरुवार को कितने पार्सल लौटे?",
+    "steps": [
+     "पंक्तियाँ: मंगल और गुरु। स्तंभ: लौटे।",
+     "7 + 6 = 13।"
+    ],
+    "answer": "13 – भेजे वाला स्तंभ नहीं लगा।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Same table. How many parcels were sent on all days except Wednesday?",
+    "steps": [
+     "Column: Sent. Rows: Mon, Tue, Thu.",
+     "40 + 55 + 47 = 142."
+    ],
+    "answer": "142 – check: all four (180) − Wednesday (38) = 142."
+   },
+   "hi": {
+    "problem": "वही तालिका। बुधवार को छोड़कर सभी दिनों में कितने पार्सल भेजे गए?",
+    "steps": [
+     "स्तंभ: भेजे। पंक्तियाँ: सोम, मंगल, गुरु।",
+     "40 + 55 + 47 = 142।"
+    ],
+    "answer": "142 – जाँच: चारों (180) − बुधवार (38) = 142।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Same table. Parcels delivered = sent − returned. How many parcels were delivered on Monday and Thursday together?",
+    "steps": [
+     "Mon: 40 − 4 = 36.",
+     "Thu: 47 − 6 = 41.",
+     "36 + 41 = 77."
+    ],
+    "answer": "77 – two columns used, two rows only."
+   },
+   "hi": {
+    "problem": "वही तालिका। पहुँचे पार्सल = भेजे − लौटे। सोमवार और गुरुवार को मिलाकर कितने पार्सल पहुँचे?",
+    "steps": [
+     "सोम: 40 − 4 = 36।",
+     "गुरु: 47 − 6 = 41।",
+     "36 + 41 = 77।"
+    ],
+    "answer": "77 – दो स्तंभ, केवल दो पंक्तियाँ।"
+   }
+  }
+ ]
+}

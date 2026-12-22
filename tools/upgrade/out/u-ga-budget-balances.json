@@ -1,0 +1,368 @@
+{
+ "id": "u-ga-budget-balances",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Budget balances: surplus, balanced and deficit budgets",
+  "idea": "A budget is a plan for one year that puts two lists side by side: what the government expects to receive (taxes, fees, other income) and what it expects to spend. Comparing the two totals tells us the budget's balance.\n\nThere are only three possibilities. If receipts are more than expenditure, it is a surplus budget. If receipts equal expenditure, it is a balanced budget. If expenditure is more than receipts, it is a deficit budget, and the gap must be filled by borrowing.\n\nOne rule makes the comparison fair: count receipts on the same basis as spending and leave out fresh borrowing. Borrowing is not income; it is how a gap is filled. If you added the borrowed money to receipts, every budget would look balanced.\n\nMethod: 1) Add up receipts, without borrowing. 2) Add up expenditure. 3) Find receipts minus expenditure. 4) Positive → surplus; zero → balanced; negative → deficit of that size.\n\nIllustration: receipts ₹100 crore, spending ₹120 crore. 100 − 120 = −20, so it is a deficit budget with a gap of ₹20 crore to borrow. A deficit is not always bad: in a slowdown, extra spending can support jobs. But large deficits year after year pile up debt and interest. India's Union budget has been a deficit budget for many decades.",
+  "example": [
+   "Receipts (without borrowing) ₹500 crore, expenditure ₹450 crore. Name the budget position.",
+   "Receipts − expenditure = 500 − 450 = 50.",
+   "The result is positive.",
+   "Surplus budget of ₹50 crore."
+  ]
+ },
+ "hi": {
+  "title": "बजट संतुलन: अधिशेष, संतुलित और घाटे का बजट",
+  "idea": "बजट एक साल की योजना है जिसमें दो सूचियाँ साथ रखी जाती हैं: सरकार को क्या मिलने की उम्मीद है (कर, शुल्क, अन्य आय) और वह क्या खर्च करेगी। दोनों के कुल योग की तुलना से बजट का संतुलन पता चलता है।\n\nकेवल तीन स्थितियाँ हैं। प्राप्तियाँ खर्च से ज़्यादा हों तो अधिशेष बजट (surplus budget)। प्राप्तियाँ खर्च के बराबर हों तो संतुलित बजट (balanced budget)। खर्च प्राप्तियों से ज़्यादा हो तो घाटे का बजट (deficit budget), और यह अंतर उधार लेकर भरना पड़ता है।\n\nतुलना सही हो, इसके लिए एक नियम है: प्राप्तियों को खर्च के समान आधार पर गिनें और नया उधार (borrowing) न जोड़ें। उधार आय नहीं है; वह अंतर भरने का साधन है। उधार को प्राप्तियों में जोड़ देंगे तो हर बजट संतुलित दिखेगा।\n\nतरीका: 1) उधार छोड़कर प्राप्तियाँ जोड़ें। 2) खर्च जोड़ें। 3) प्राप्तियाँ घटा खर्च निकालें। 4) धनात्मक → अधिशेष; शून्य → संतुलित; ऋणात्मक → उतने का घाटा।\n\nउदाहरण: प्राप्तियाँ ₹100 करोड़, खर्च ₹120 करोड़। 100 − 120 = −20, इसलिए यह घाटे का बजट है और ₹20 करोड़ उधार लेना होगा। घाटा हमेशा बुरा नहीं: मंदी में ज़्यादा खर्च रोज़गार को सहारा दे सकता है। पर हर साल बड़ा घाटा कर्ज़ और ब्याज बढ़ाता है। भारत का संघीय बजट कई दशकों से घाटे का बजट रहा है।",
+  "example": [
+   "प्राप्तियाँ (उधार के बिना) ₹500 करोड़, खर्च ₹450 करोड़। बजट की स्थिति बताएँ।",
+   "प्राप्तियाँ − खर्च = 500 − 450 = 50।",
+   "परिणाम धनात्मक है।",
+   "₹50 करोड़ का अधिशेष बजट।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "Every family and every government must decide whether to live within its income or borrow. The budget balance shows this in one word, and it shapes taxes, interest rates and future debt. SSC asks you to name the position from given figures, and sets the trap of counting borrowing as income.",
+   "examples": [
+    {
+     "text": "Receipts ₹500 crore, expenditure ₹450 crore",
+     "note": "Receipts are larger: surplus budget."
+    },
+    {
+     "text": "Receipts ₹300 crore, expenditure ₹300 crore",
+     "note": "Equal totals: balanced budget."
+    },
+    {
+     "text": "Receipts ₹700 crore, expenditure ₹760 crore",
+     "note": "Spending is larger: deficit budget, gap filled by borrowing."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Counting borrowing as a receipt",
+     "note": "Borrowing only fills the gap; include it and every budget looks balanced. Leave it out."
+    },
+    {
+     "text": "Thinking a deficit is always bad",
+     "note": "In a slowdown a deficit can support demand; the danger is large deficits year after year."
+    }
+   ]
+  },
+  "hi": {
+   "why": "हर परिवार और हर सरकार को तय करना होता है कि आय के भीतर रहे या उधार ले। बजट संतुलन यह एक शब्द में बताता है, और इसका असर करों, ब्याज दरों और भविष्य के कर्ज़ पर पड़ता है। SSC दिए गए आँकड़ों से स्थिति पहचानने को कहता है, और उधार को आय गिनने का जाल रखता है।",
+   "examples": [
+    {
+     "text": "प्राप्तियाँ ₹500 करोड़, खर्च ₹450 करोड़",
+     "note": "प्राप्तियाँ ज़्यादा: अधिशेष बजट।"
+    },
+    {
+     "text": "प्राप्तियाँ ₹300 करोड़, खर्च ₹300 करोड़",
+     "note": "दोनों बराबर: संतुलित बजट।"
+    },
+    {
+     "text": "प्राप्तियाँ ₹700 करोड़, खर्च ₹760 करोड़",
+     "note": "खर्च ज़्यादा: घाटे का बजट, अंतर उधार से भरता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "उधार को प्राप्ति गिनना",
+     "note": "उधार केवल अंतर भरता है; उसे जोड़ें तो हर बजट संतुलित दिखेगा। इसे बाहर रखें।"
+    },
+    {
+     "text": "मानना कि घाटा हमेशा बुरा है",
+     "note": "मंदी में घाटा माँग को सहारा दे सकता है; खतरा साल-दर-साल बड़े घाटे में है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Finding the budget balance",
+    "steps": [
+     "Add receipts, leaving out borrowing",
+     "Add expenditure",
+     "Work out receipts − expenditure",
+     "Positive → surplus; zero → balanced; negative → deficit"
+    ]
+   },
+   "hi": {
+    "caption": "बजट संतुलन कैसे निकालें",
+    "steps": [
+     "उधार छोड़कर प्राप्तियाँ जोड़ें",
+     "खर्च जोड़ें",
+     "प्राप्तियाँ − खर्च निकालें",
+     "धनात्मक → अधिशेष; शून्य → संतुलित; ऋणात्मक → घाटा"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Receipts (without borrowing) ₹500 crore, expenditure ₹450 crore. Name the budget position.",
+    "steps": [
+     "Receipts − expenditure = 500 − 450 = 50.",
+     "The result is positive."
+    ],
+    "answer": "Surplus budget of ₹50 crore."
+   },
+   "hi": {
+    "problem": "प्राप्तियाँ (उधार के बिना) ₹500 करोड़, खर्च ₹450 करोड़। बजट की स्थिति बताएँ।",
+    "steps": [
+     "प्राप्तियाँ − खर्च = 500 − 450 = 50।",
+     "परिणाम धनात्मक है।"
+    ],
+    "answer": "₹50 करोड़ का अधिशेष बजट।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Receipts ₹300 crore, expenditure ₹300 crore. Position?",
+    "steps": [
+     "300 − 300 = 0."
+    ],
+    "answer": "Balanced budget – nothing left over, nothing to borrow."
+   },
+   "hi": {
+    "problem": "प्राप्तियाँ ₹300 करोड़, खर्च ₹300 करोड़। स्थिति?",
+    "steps": [
+     "300 − 300 = 0।"
+    ],
+    "answer": "संतुलित बजट – न बचत, न उधार।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A budget shows total receipts of ₹800 crore, which include ₹100 crore of new borrowing, and expenditure of ₹800 crore. Is it balanced?",
+    "steps": [
+     "Remove borrowing: 800 − 100 = 700.",
+     "700 − 800 = −100.",
+     "The borrowing was filling a gap."
+    ],
+    "answer": "No – it is a deficit budget of ₹100 crore."
+   },
+   "hi": {
+    "problem": "एक बजट में कुल प्राप्तियाँ ₹800 करोड़ हैं, जिनमें ₹100 करोड़ नया उधार शामिल है, और खर्च ₹800 करोड़ है। क्या यह संतुलित है?",
+    "steps": [
+     "उधार हटाएँ: 800 − 100 = 700।",
+     "700 − 800 = −100।",
+     "उधार एक अंतर भर रहा था।"
+    ],
+    "answer": "नहीं – यह ₹100 करोड़ का घाटे का बजट है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A deficit budget has receipts ₹460 crore and expenditure ₹500 crore. By how much must spending fall to make it balanced, if receipts stay the same?",
+    "steps": [
+     "Gap = 500 − 460 = 40.",
+     "Balanced means expenditure = receipts = 460."
+    ],
+    "answer": "By ₹40 crore."
+   },
+   "hi": {
+    "problem": "घाटे के बजट में प्राप्तियाँ ₹460 करोड़ और खर्च ₹500 करोड़ है। प्राप्तियाँ वही रहें तो संतुलित करने के लिए खर्च कितना घटाना होगा?",
+    "steps": [
+     "अंतर = 500 − 460 = 40।",
+     "संतुलित यानी खर्च = प्राप्तियाँ = 460।"
+    ],
+    "answer": "₹40 करोड़।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which budget position adds to government debt, and which can reduce it?",
+    "steps": [
+     "A deficit is filled by borrowing, so debt rises.",
+     "A surplus leaves money over, which can repay old loans.",
+     "A balanced budget leaves debt unchanged."
+    ],
+    "answer": "Deficit adds to debt; surplus can reduce it."
+   },
+   "hi": {
+    "problem": "कौन-सी बजट स्थिति सरकारी कर्ज़ बढ़ाती है और कौन-सी उसे घटा सकती है?",
+    "steps": [
+     "घाटा उधार से भरता है, इसलिए कर्ज़ बढ़ता है।",
+     "अधिशेष में पैसा बचता है, जिससे पुराने कर्ज़ चुकाए जा सकते हैं।",
+     "संतुलित बजट कर्ज़ को वैसा ही रखता है।"
+    ],
+    "answer": "घाटा कर्ज़ बढ़ाता है; अधिशेष उसे घटा सकता है।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_27_1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A simple budget takes in more than it spends, ignoring borrowing. Name this balance.",
+    "options": [
+     "Budget surplus",
+     "Balanced budget"
+    ],
+    "why": "Budget surplus fits the clue: receipts exceed expenditure on a comparable basis. Compare Balanced budget: receipts equal expenditure on the same basis.",
+    "alternate": "Swap the clue. If the question were about receipts equal expenditure on the same basis, choose Balanced budget. Here look for receipts exceed expenditure on a comparable basis.",
+    "hint": "Budget surplus → receipts exceed expenditure on a comparable basis. Balanced budget → receipts equal expenditure on the same basis."
+   },
+   "hi": {
+    "stem": "ऋण को छोड़कर साधारण बजट में प्राप्तियाँ खर्च से अधिक हैं। स्थिति पहचानें।",
+    "options": [
+     "बजट अधिशेष",
+     "संतुलित बजट"
+    ],
+    "why": "बजट अधिशेष का संकेत है: समान आधार पर प्राप्तियाँ खर्च से अधिक। तुलना करें: संतुलित बजट — समान आधार पर आय और खर्च बराबर।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘समान आधार पर आय और खर्च बराबर’ की, तो उत्तर होता संतुलित बजट। यहाँ देखें: समान आधार पर प्राप्तियाँ खर्च से अधिक।",
+    "hint": "बजट अधिशेष → समान आधार पर प्राप्तियाँ खर्च से अधिक। संतुलित बजट → समान आधार पर आय और खर्च बराबर।"
+   }
+  },
+  {
+   "id": "GA_27_2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "A simple budget has equal income and expenditure. What is its position?",
+    "options": [
+     "Budget surplus",
+     "Balanced budget"
+    ],
+    "why": "Balanced budget fits the clue: receipts equal expenditure on the same basis. Compare Budget surplus: receipts exceed expenditure on a comparable basis.",
+    "alternate": "Swap the clue. If the question were about receipts exceed expenditure on a comparable basis, choose Budget surplus. Here look for receipts equal expenditure on the same basis.",
+    "hint": "Budget surplus → receipts exceed expenditure on a comparable basis. Balanced budget → receipts equal expenditure on the same basis."
+   },
+   "hi": {
+    "stem": "साधारण बजट में आय और खर्च बराबर हैं। स्थिति क्या है?",
+    "options": [
+     "बजट अधिशेष",
+     "संतुलित बजट"
+    ],
+    "why": "संतुलित बजट का संकेत है: समान आधार पर आय और खर्च बराबर। तुलना करें: बजट अधिशेष — समान आधार पर प्राप्तियाँ खर्च से अधिक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘समान आधार पर प्राप्तियाँ खर्च से अधिक’ की, तो उत्तर होता बजट अधिशेष। यहाँ देखें: समान आधार पर आय और खर्च बराबर।",
+    "hint": "बजट अधिशेष → समान आधार पर प्राप्तियाँ खर्च से अधिक। संतुलित बजट → समान आधार पर आय और खर्च बराबर।"
+   }
+  },
+  {
+   "id": "GA_27_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Expected receipts are ₹200 crore and expected expenditure is ₹250 crore (borrowing not counted). The budget is a:",
+    "options": [
+     "Deficit budget",
+     "Surplus budget",
+     "Balanced budget",
+     "Revenue budget"
+    ],
+    "why": "Spending (250) is more than receipts (200), so it is a deficit budget of ₹50 crore. \"Revenue budget\" is one part of the budget, not a balance position.",
+    "alternate": "200 − 250 is negative; negative means deficit.",
+    "hint": "Which is bigger: receipts or spending?"
+   },
+   "hi": {
+    "stem": "अनुमानित प्राप्तियाँ ₹200 करोड़ और अनुमानित खर्च ₹250 करोड़ है (उधार नहीं गिना)। यह बजट है:",
+    "options": [
+     "घाटे का बजट",
+     "अधिशेष बजट",
+     "संतुलित बजट",
+     "राजस्व बजट"
+    ],
+    "why": "खर्च (250) प्राप्तियों (200) से ज़्यादा है, इसलिए ₹50 करोड़ का घाटे का बजट। \"राजस्व बजट\" बजट का एक हिस्सा है, संतुलन की स्थिति नहीं।",
+    "alternate": "200 − 250 ऋणात्मक है; ऋणात्मक यानी घाटा।",
+    "hint": "कौन बड़ा है: प्राप्तियाँ या खर्च?"
+   }
+  },
+  {
+   "id": "GA_27_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Receipts excluding borrowing are ₹900 crore and expenditure is ₹840 crore. What is the budget balance?",
+    "options": [
+     "Deficit of ₹60 crore",
+     "Balanced budget",
+     "Surplus of ₹60 crore",
+     "Surplus of ₹1740 crore"
+    ],
+    "why": "900 − 840 = 60, and it is positive, so a surplus of ₹60 crore. Calling it a deficit reverses the sign; 1740 wrongly adds the two totals.",
+    "alternate": "Receipts are larger, so the answer must be a surplus; then find the size of the gap.",
+    "hint": "Subtract expenditure from receipts."
+   },
+   "hi": {
+    "stem": "उधार छोड़कर प्राप्तियाँ ₹900 करोड़ और खर्च ₹840 करोड़ है। बजट संतुलन क्या है?",
+    "options": [
+     "₹60 करोड़ का घाटा",
+     "संतुलित बजट",
+     "₹60 करोड़ का अधिशेष",
+     "₹1740 करोड़ का अधिशेष"
+    ],
+    "why": "900 − 840 = 60, धनात्मक, इसलिए ₹60 करोड़ का अधिशेष। इसे घाटा कहना चिह्न उल्टा करना है; 1740 दोनों योग जोड़ने की गलती है।",
+    "alternate": "प्राप्तियाँ बड़ी हैं, तो उत्तर अधिशेष होगा; फिर अंतर का आकार निकालें।",
+    "hint": "प्राप्तियों में से खर्च घटाएँ।"
+   }
+  },
+  {
+   "id": "GA_27_5",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "A budget shows total receipts of ₹1000 crore, including ₹150 crore of fresh borrowing, and expenditure of ₹1000 crore. Which description is correct?",
+    "options": [
+     "Deficit of ₹150 crore, because the borrowing only fills a gap",
+     "Balanced budget, because receipts equal expenditure",
+     "Surplus of ₹150 crore",
+     "Deficit of ₹1150 crore"
+    ],
+    "why": "Leave out borrowing: 1000 − 150 = 850 of real receipts. 850 − 1000 = −150, so a deficit of ₹150 crore. Calling it balanced is the borrowing trap.",
+    "alternate": "Ask: why did the government need to borrow ₹150 crore? Only because its own receipts fell short by that much.",
+    "hint": "Borrowing is not income."
+   },
+   "hi": {
+    "stem": "एक बजट में कुल प्राप्तियाँ ₹1000 करोड़ हैं, जिनमें ₹150 करोड़ नया उधार शामिल है, और खर्च ₹1000 करोड़ है। कौन-सा विवरण सही है?",
+    "options": [
+     "₹150 करोड़ का घाटा, क्योंकि उधार केवल अंतर भरता है",
+     "संतुलित बजट, क्योंकि प्राप्तियाँ खर्च के बराबर हैं",
+     "₹150 करोड़ का अधिशेष",
+     "₹1150 करोड़ का घाटा"
+    ],
+    "why": "उधार हटाएँ: असली प्राप्तियाँ 1000 − 150 = 850। 850 − 1000 = −150, यानी ₹150 करोड़ का घाटा। इसे संतुलित कहना उधार वाला जाल है।",
+    "alternate": "पूछें: सरकार को ₹150 करोड़ उधार क्यों लेना पड़ा? क्योंकि उसकी अपनी प्राप्तियाँ उतनी कम पड़ीं।",
+    "hint": "उधार आय नहीं है।"
+   }
+  },
+  {
+   "id": "GA_27_6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Which budget position directly adds to the government's debt?",
+    "options": [
+     "Surplus budget",
+     "Balanced budget",
+     "Deficit budget",
+     "A budget that repays old loans from its surplus"
+    ],
+    "why": "A deficit is filled by borrowing, which adds to debt. A balanced budget leaves debt unchanged, and a surplus used to repay loans reduces debt.",
+    "alternate": "Debt grows only when the government has to borrow, and it borrows only to cover a gap.",
+    "hint": "Which position leaves a gap to be borrowed?"
+   },
+   "hi": {
+    "stem": "कौन-सी बजट स्थिति सीधे सरकार का कर्ज़ बढ़ाती है?",
+    "options": [
+     "अधिशेष बजट",
+     "संतुलित बजट",
+     "घाटे का बजट",
+     "ऐसा बजट जो अपने अधिशेष से पुराने कर्ज़ चुकाता है"
+    ],
+    "why": "घाटा उधार से भरता है, जो कर्ज़ बढ़ाता है। संतुलित बजट कर्ज़ नहीं बदलता, और कर्ज़ चुकाने में लगा अधिशेष कर्ज़ घटाता है।",
+    "alternate": "कर्ज़ तभी बढ़ता है जब सरकार को उधार लेना पड़े, और वह उधार केवल अंतर भरने को लेती है।",
+    "hint": "किस स्थिति में उधार से भरने वाला अंतर बचता है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

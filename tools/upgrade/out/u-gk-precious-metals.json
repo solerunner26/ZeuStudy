@@ -1,0 +1,441 @@
+{
+ "id": "u-gk-precious-metals",
+ "subject": "gk",
+ "chapter": "chemistry",
+ "en": {
+  "title": "Precious metals: gold (Au) and silver (Ag)",
+  "idea": "Gold and silver are called precious (noble) metals because they are rare, beautiful and do not easily react with air or water. That is why old gold coins still shine after hundreds of years. Their symbols come from Latin: gold was 'aurum', so Au; silver was 'argentum', so Ag. The country Argentina was named from 'argentum', the land of silver.\n\nEach metal has its own exam facts. Gold (atomic number 79) is the most malleable and ductile metal: it can be beaten into very thin sheets and drawn into fine wire. It does not rust, but it dissolves in aqua regia, a mixture of concentrated nitric acid and hydrochloric acid in the ratio 1:3. Silver (atomic number 47) is the best conductor of heat and electricity of all metals. Silver articles slowly turn black because sulphur compounds in the air form a layer of silver sulphide.\n\nPurity of gold is told in carats, out of 24. Method: purity % = carat ÷ 24 × 100. 24 carat is pure gold; 22 carat = 22 ÷ 24 ≈ 91.7%, which is why Indian hallmarked jewellery shows 22K916; 18 carat = 75%, shown as 18K750. Hallmarking in India is done under the Bureau of Indian Standards (BIS).\n\nQuick method for symbol questions: 1) If the letters do not match the English name, think Latin. 2) Au – aurum – gold; Ag – argentum – silver. 3) Platinum, another precious metal, is simply Pt.\n\nMemory aid: 'Ag' – think 'Argentina, AG' for silver; 'Au' – aurum, think of the golden 'aura' of shining gold.",
+  "example": [
+   "A coin is stamped 'Au'. Which metal is it made of?",
+   "Au matches no English name directly.",
+   "Latin aurum → Au.",
+   "Gold."
+  ]
+ },
+ "hi": {
+  "title": "बहुमूल्य धातुएँ: सोना (Au) और चाँदी (Ag)",
+  "idea": "सोना और चाँदी बहुमूल्य (noble) धातुएँ कहलाती हैं क्योंकि ये दुर्लभ, सुंदर होती हैं और हवा या पानी से आसानी से क्रिया नहीं करतीं। इसीलिए सोने के पुराने सिक्के सैकड़ों साल बाद भी चमकते हैं। इनके प्रतीक लैटिन से आए हैं: सोना 'aurum' था, इसलिए Au; चाँदी 'argentum' थी, इसलिए Ag। अर्जेंटीना देश का नाम भी 'argentum' यानी चाँदी की भूमि से पड़ा।\n\nहर धातु के अपने परीक्षा तथ्य हैं। सोना (परमाणु क्रमांक 79) सबसे अधिक आघातवर्ध्य (malleable) और तन्य (ductile) धातु है: इसे पीटकर बहुत पतली चादर और खींचकर बारीक तार बनाया जा सकता है। इसमें जंग नहीं लगता, पर यह अम्लराज (aqua regia) में घुल जाता है, जो सांद्र नाइट्रिक अम्ल और हाइड्रोक्लोरिक अम्ल का 1:3 मिश्रण है। चाँदी (परमाणु क्रमांक 47) सभी धातुओं में ऊष्मा और बिजली की सबसे अच्छी चालक है। चाँदी की चीज़ें धीरे-धीरे काली पड़ती हैं क्योंकि हवा के सल्फ़र यौगिक इन पर सिल्वर सल्फ़ाइड की परत बना देते हैं।\n\nसोने की शुद्धता कैरेट में, 24 में से, बताई जाती है। तरीका: शुद्धता % = कैरेट ÷ 24 × 100। 24 कैरेट शुद्ध सोना है; 22 कैरेट = 22 ÷ 24 ≈ 91.7%, इसीलिए भारत में हॉलमार्क वाले गहनों पर 22K916 लिखा होता है; 18 कैरेट = 75%, जिसे 18K750 लिखते हैं। भारत में हॉलमार्किंग भारतीय मानक ब्यूरो (BIS) के अंतर्गत होती है।\n\nप्रतीक वाले प्रश्नों का तरीका: 1) अक्षर अंग्रेज़ी नाम से न मिलें तो लैटिन सोचें। 2) Au – aurum – सोना; Ag – argentum – चाँदी। 3) प्लैटिनम, एक और बहुमूल्य धातु, सीधे Pt है।\n\nयाद रखने का तरीका: 'Ag' – चाँदी के लिए 'Argentina' सोचें; 'Au' – aurum, चमकते सोने की सुनहरी आभा (aura) सोचें।",
+  "example": [
+   "एक सिक्के पर 'Au' छपा है। यह किस धातु का है?",
+   "Au सीधे किसी अंग्रेज़ी नाम से मेल नहीं खाता।",
+   "लैटिन aurum → Au।",
+   "सोना।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_18_1",
+   "answer": 1,
+   "en": {
+    "stem": "A metal sample is marked Au. Identify the element.",
+    "options": [
+     "Sodium",
+     "Gold",
+     "Silver",
+     "Tin"
+    ],
+    "why": "Au is the symbol of gold, from its Latin name 'aurum'. Silver is Ag, sodium is Na and tin is Sn.",
+    "alternate": "Remove the metals whose symbols you know (Ag, Na, Sn); gold is left.",
+    "hint": "Gold → Au (Latin 'aurum'). Silver → Ag (Latin 'argentum')."
+   },
+   "hi": {
+    "stem": "धातु के नमूने पर Au लिखा है। तत्व पहचानें।",
+    "options": [
+     "सोडियम",
+     "सोना",
+     "चाँदी",
+     "टिन"
+    ],
+    "why": "Au सोने का प्रतीक है, उसके लैटिन नाम 'aurum' से। चाँदी Ag, सोडियम Na और टिन Sn है।",
+    "alternate": "जिनके प्रतीक पता हैं (Ag, Na, Sn) उन्हें हटाएँ; सोना बचता है।",
+    "hint": "सोना → Au (लैटिन 'aurum')। चाँदी → Ag (लैटिन 'argentum')।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_18_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which element is represented by Ag in AgCl?",
+    "options": [
+     "Tin",
+     "Iron",
+     "Gold",
+     "Silver"
+    ],
+    "why": "Ag is the symbol of silver, from 'argentum', so AgCl is silver chloride. Gold is Au, iron is Fe and tin is Sn.",
+    "alternate": "Read the compound's name: AgCl is called silver chloride.",
+    "hint": "Gold → Au (Latin 'aurum'). Silver → Ag (Latin 'argentum')."
+   },
+   "hi": {
+    "stem": "AgCl में Ag किस तत्व को दिखाता है?",
+    "options": [
+     "टिन",
+     "लोहा",
+     "सोना",
+     "चाँदी"
+    ],
+    "why": "Ag चाँदी का प्रतीक है, 'argentum' से, इसलिए AgCl सिल्वर क्लोराइड है। सोना Au, लोहा Fe और टिन Sn है।",
+    "alternate": "यौगिक का नाम पढ़ें: AgCl को सिल्वर क्लोराइड कहते हैं।",
+    "hint": "सोना → Au (लैटिन 'aurum')। चाँदी → Ag (लैटिन 'argentum')।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_18_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "What is the chemical symbol of platinum?",
+    "options": [
+     "Pt",
+     "Pl",
+     "P",
+     "Au"
+    ],
+    "why": "Platinum is Pt. P is phosphorus, Au is gold, and Pl is not an element symbol.",
+    "alternate": "Platinum's symbol follows its English name: P + t.",
+    "hint": "First letter P, second letter from 'platinum'."
+   },
+   "hi": {
+    "stem": "प्लैटिनम का रासायनिक प्रतीक क्या है?",
+    "options": [
+     "Pt",
+     "Pl",
+     "P",
+     "Au"
+    ],
+    "why": "प्लैटिनम Pt है। P फ़ॉस्फ़ोरस है, Au सोना है, और Pl किसी तत्व का प्रतीक नहीं है।",
+    "alternate": "प्लैटिनम का प्रतीक अंग्रेज़ी नाम से है: P + t।",
+    "hint": "पहला अक्षर P, दूसरा 'platinum' से।"
+   }
+  },
+  {
+   "id": "GK_18_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "What is the percentage of pure gold in 18 carat gold?",
+    "options": [
+     "18%",
+     "82%",
+     "75%",
+     "91.7%"
+    ],
+    "why": "Purity = 18 ÷ 24 × 100 = 75%. 91.7% is 22 carat; 18% and 82% misuse the carat number.",
+    "alternate": "18 out of 24 parts = 3 out of 4 parts = three-quarters.",
+    "hint": "Pure gold is 24 carat."
+   },
+   "hi": {
+    "stem": "18 कैरेट सोने में शुद्ध सोने का प्रतिशत कितना है?",
+    "options": [
+     "18%",
+     "82%",
+     "75%",
+     "91.7%"
+    ],
+    "why": "शुद्धता = 18 ÷ 24 × 100 = 75%। 91.7% तो 22 कैरेट है; 18% और 82% कैरेट संख्या का गलत इस्तेमाल हैं।",
+    "alternate": "24 में से 18 भाग = 4 में से 3 भाग = तीन-चौथाई।",
+    "hint": "शुद्ध सोना 24 कैरेट है।"
+   }
+  },
+  {
+   "id": "GK_18_5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Which metal is the best conductor of electricity?",
+    "options": [
+     "Silver",
+     "Copper",
+     "Gold",
+     "Aluminium"
+    ],
+    "why": "Silver conducts electricity better than any other metal. Copper is second and is used in wires because it is far cheaper; gold and aluminium conduct less well.",
+    "alternate": "Do not choose 'what is used in wires'; the question asks 'best'.",
+    "hint": "Not the one used in house wiring."
+   },
+   "hi": {
+    "stem": "बिजली की सबसे अच्छी चालक धातु कौन-सी है?",
+    "options": [
+     "चाँदी",
+     "ताँबा",
+     "सोना",
+     "ऐल्युमिनियम"
+    ],
+    "why": "चाँदी किसी भी दूसरी धातु से बेहतर बिजली चलाती है। ताँबा दूसरे स्थान पर है और सस्ता होने के कारण तारों में लगता है; सोना और ऐल्युमिनियम कम अच्छे चालक हैं।",
+    "alternate": "'तारों में क्या लगता है' न चुनें; प्रश्न 'सबसे अच्छी' पूछ रहा है।",
+    "hint": "घर की वायरिंग वाली धातु नहीं।"
+   }
+  },
+  {
+   "id": "GK_18_6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Silver articles turn black on exposure to air due to the formation of:",
+    "options": [
+     "Silver nitrate",
+     "Silver chloride",
+     "Silver sulphide",
+     "Silver carbonate"
+    ],
+    "why": "Sulphur compounds in air (such as hydrogen sulphide) react with silver to form black silver sulphide. The other compounds are not what causes this blackening.",
+    "alternate": "Compare: iron rusts (oxide), copper turns green, silver turns black (sulphide).",
+    "hint": "The element in rotten-egg smell."
+   },
+   "hi": {
+    "stem": "चाँदी की वस्तुएँ हवा में रहने पर किसके बनने से काली पड़ जाती हैं?",
+    "options": [
+     "सिल्वर नाइट्रेट",
+     "सिल्वर क्लोराइड",
+     "सिल्वर सल्फ़ाइड",
+     "सिल्वर कार्बोनेट"
+    ],
+    "why": "हवा के सल्फ़र यौगिक (जैसे हाइड्रोजन सल्फ़ाइड) चाँदी से क्रिया करके काला सिल्वर सल्फ़ाइड बनाते हैं। बाकी यौगिक इस कालेपन का कारण नहीं हैं।",
+    "alternate": "तुलना करें: लोहे पर जंग (ऑक्साइड), ताँबा हरा, चाँदी काली (सल्फ़ाइड)।",
+    "hint": "सड़े अंडे की गंध वाला तत्व।"
+   }
+  },
+  {
+   "id": "GK_18_7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Gold dissolves in which of the following?",
+    "options": [
+     "Aqua regia",
+     "Concentrated nitric acid alone",
+     "Concentrated sulphuric acid",
+     "Concentrated hydrochloric acid alone"
+    ],
+    "why": "Gold resists single acids but dissolves in aqua regia, a 1:3 mixture of concentrated nitric acid and hydrochloric acid.",
+    "alternate": "'Aqua regia' means 'royal water' – the liquid that dissolves the 'king of metals'.",
+    "hint": "It is a mixture, not a single acid."
+   },
+   "hi": {
+    "stem": "सोना इनमें से किसमें घुलता है?",
+    "options": [
+     "अम्लराज (aqua regia)",
+     "केवल सांद्र नाइट्रिक अम्ल",
+     "सांद्र सल्फ़्यूरिक अम्ल",
+     "केवल सांद्र हाइड्रोक्लोरिक अम्ल"
+    ],
+    "why": "सोना अकेले अम्लों से बचा रहता है पर अम्लराज में घुलता है, जो सांद्र नाइट्रिक अम्ल और हाइड्रोक्लोरिक अम्ल का 1:3 मिश्रण है।",
+    "alternate": "'Aqua regia' का अर्थ 'शाही जल' – जो 'धातुओं के राजा' को घोल दे।",
+    "hint": "यह मिश्रण है, अकेला अम्ल नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC asks the symbols Au and Ag, gold purity in carats, aqua regia, and why silver turns black. These facts are also practical: buying jewellery (22K916 hallmark), checking purity, and knowing why silver is used in electrical contacts and gold in electronics.",
+   "examples": [
+    {
+     "text": "Au = gold (Latin: aurum)",
+     "note": "Atomic number 79; most malleable and ductile metal."
+    },
+    {
+     "text": "Ag = silver (Latin: argentum)",
+     "note": "Atomic number 47; best conductor of electricity."
+    },
+    {
+     "text": "22 carat gold ≈ 91.7% pure",
+     "note": "22 ÷ 24 × 100; hallmarked as 916."
+    },
+    {
+     "text": "Silver anklets turn black over time.",
+     "note": "A layer of silver sulphide forms from sulphur compounds in air."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: gold does dissolve – in aqua regia.",
+     "note": "Gold resists single acids, but a 1:3 mix of concentrated nitric and hydrochloric acid dissolves it."
+    },
+    {
+     "text": "Trap: copper is not the best conductor.",
+     "note": "Silver conducts best; copper is used in wires because it is much cheaper and still very good."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC में Au और Ag प्रतीक, कैरेट में सोने की शुद्धता, अम्लराज और चाँदी के काले पड़ने का कारण पूछे जाते हैं। ये तथ्य व्यावहारिक भी हैं: गहने ख़रीदना (22K916 हॉलमार्क), शुद्धता जाँचना, और यह जानना कि बिजली के संपर्कों में चाँदी और इलेक्ट्रॉनिक्स में सोना क्यों लगता है।",
+   "examples": [
+    {
+     "text": "Au = सोना (लैटिन: aurum)",
+     "note": "परमाणु क्रमांक 79; सबसे अधिक आघातवर्ध्य और तन्य धातु।"
+    },
+    {
+     "text": "Ag = चाँदी (लैटिन: argentum)",
+     "note": "परमाणु क्रमांक 47; बिजली की सबसे अच्छी चालक।"
+    },
+    {
+     "text": "22 कैरेट सोना ≈ 91.7% शुद्ध",
+     "note": "22 ÷ 24 × 100; हॉलमार्क 916।"
+    },
+    {
+     "text": "चाँदी की पायल समय के साथ काली पड़ती है।",
+     "note": "हवा के सल्फ़र यौगिकों से सिल्वर सल्फ़ाइड की परत बनती है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: सोना घुलता है – अम्लराज में।",
+     "note": "सोना अकेले अम्लों से बचा रहता है, पर सांद्र नाइट्रिक और हाइड्रोक्लोरिक अम्ल का 1:3 मिश्रण इसे घोल देता है।"
+    },
+    {
+     "text": "जाल: ताँबा सबसे अच्छा चालक नहीं है।",
+     "note": "चाँदी सबसे अच्छी चालक है; तारों में ताँबा इसलिए लगता है क्योंकि वह बहुत सस्ता है और फिर भी बहुत अच्छा चालक है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Gold and silver side by side",
+    "left": {
+     "title": "Gold – Au",
+     "items": [
+      "Latin: aurum",
+      "Atomic number 79",
+      "Most malleable and ductile",
+      "Dissolves in aqua regia"
+     ]
+    },
+    "right": {
+     "title": "Silver – Ag",
+     "items": [
+      "Latin: argentum",
+      "Atomic number 47",
+      "Best conductor of electricity",
+      "Tarnishes black (silver sulphide)"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "सोना और चाँदी आमने-सामने",
+    "left": {
+     "title": "सोना – Au",
+     "items": [
+      "लैटिन: aurum",
+      "परमाणु क्रमांक 79",
+      "सबसे अधिक आघातवर्ध्य और तन्य",
+      "अम्लराज में घुलता है"
+     ]
+    },
+    "right": {
+     "title": "चाँदी – Ag",
+     "items": [
+      "लैटिन: argentum",
+      "परमाणु क्रमांक 47",
+      "बिजली की सबसे अच्छी चालक",
+      "काली पड़ती है (सिल्वर सल्फ़ाइड)"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A coin is stamped 'Au'. Which metal is it made of?",
+    "steps": [
+     "Au matches no English name directly.",
+     "Latin aurum → Au."
+    ],
+    "answer": "Gold."
+   },
+   "hi": {
+    "problem": "एक सिक्के पर 'Au' छपा है। यह किस धातु का है?",
+    "steps": [
+     "Au सीधे किसी अंग्रेज़ी नाम से मेल नहीं खाता।",
+     "लैटिन aurum → Au।"
+    ],
+    "answer": "सोना।"
+   }
+  },
+  {
+   "en": {
+    "problem": "What percentage of 18 carat gold is pure gold?",
+    "steps": [
+     "Purity = carat ÷ 24 × 100.",
+     "18 ÷ 24 = 0.75.",
+     "0.75 × 100 = 75."
+    ],
+    "answer": "75% – hallmarked as 18K750."
+   },
+   "hi": {
+    "problem": "18 कैरेट सोने में कितने प्रतिशत शुद्ध सोना है?",
+    "steps": [
+     "शुद्धता = कैरेट ÷ 24 × 100।",
+     "18 ÷ 24 = 0.75।",
+     "0.75 × 100 = 75।"
+    ],
+    "answer": "75% – हॉलमार्क 18K750।"
+   }
+  },
+  {
+   "en": {
+    "problem": "In silver chloride, AgCl, what does Ag stand for?",
+    "steps": [
+     "The name itself says 'silver' chloride.",
+     "Ag comes from argentum."
+    ],
+    "answer": "Silver."
+   },
+   "hi": {
+    "problem": "सिल्वर क्लोराइड, AgCl, में Ag क्या है?",
+    "steps": [
+     "नाम ही 'सिल्वर' क्लोराइड बताता है।",
+     "Ag, argentum से आया है।"
+    ],
+    "answer": "चाँदी।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Why does a silver spoon turn black over months?",
+    "steps": [
+     "Air contains small amounts of sulphur compounds.",
+     "Silver reacts with them to form silver sulphide.",
+     "Silver sulphide is black."
+    ],
+    "answer": "A black coating of silver sulphide forms (tarnishing)."
+   },
+   "hi": {
+    "problem": "चाँदी का चम्मच महीनों में काला क्यों पड़ जाता है?",
+    "steps": [
+     "हवा में सल्फ़र यौगिक थोड़ी मात्रा में होते हैं।",
+     "चाँदी इनसे क्रिया करके सिल्वर सल्फ़ाइड बनाती है।",
+     "सिल्वर सल्फ़ाइड काला होता है।"
+    ],
+    "answer": "सिल्वर सल्फ़ाइड की काली परत बनती है (tarnishing)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which mixture can dissolve gold, and in what ratio?",
+    "steps": [
+     "Gold does not dissolve in one acid alone.",
+     "Aqua regia = concentrated nitric acid + hydrochloric acid.",
+     "Ratio nitric : hydrochloric = 1:3."
+    ],
+    "answer": "Aqua regia, nitric and hydrochloric acid in 1:3."
+   },
+   "hi": {
+    "problem": "कौन-सा मिश्रण सोने को घोल सकता है, और किस अनुपात में?",
+    "steps": [
+     "सोना अकेले एक अम्ल में नहीं घुलता।",
+     "अम्लराज = सांद्र नाइट्रिक अम्ल + हाइड्रोक्लोरिक अम्ल।",
+     "अनुपात नाइट्रिक : हाइड्रोक्लोरिक = 1:3।"
+    ],
+    "answer": "अम्लराज, नाइट्रिक और हाइड्रोक्लोरिक अम्ल 1:3 में।"
+   }
+  }
+ ]
+}

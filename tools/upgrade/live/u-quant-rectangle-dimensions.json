@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-rectangle-dimensions",
+ "subject": "quant",
+ "chapter": "mensuration",
+ "en": {
+  "title": "Rectangle dimensions",
+  "idea": "Perimeter measures the boundary, while area measures the surface. Find the missing side before multiplying.",
+  "example": [
+   "A rectangle has perimeter 72 m and length 24 m. What is its area in square metres?",
+   "Half the perimeter equals length plus width. Width is 12 m.",
+   "(72 ÷ 2 − 24) × 24 = 288"
+  ]
+ },
+ "hi": {
+  "title": "आयत की भुजाएँ",
+  "idea": "परिमाप सीमा की लंबाई है और क्षेत्रफल सतह का माप। गुणा करने से पहले दूसरी भुजा निकालें।",
+  "example": [
+   "आयत का परिमाप 72 मीटर और लंबाई 24 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+   "आधा परिमाप लंबाई और चौड़ाई का योग है। चौड़ाई 12 मीटर है।",
+   "(72 ÷ 2 − 24) × 24 = 288"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-11-1",
+   "answer": 1,
+   "en": {
+    "stem": "A rectangle has perimeter 36 m and length 12 m. What is its area in square metres?",
+    "options": [
+     "144",
+     "72",
+     "36",
+     "18"
+    ],
+    "why": "Half the perimeter equals length plus width. Width is 6 m.\n(36 ÷ 2 − 12) × 12 = 72",
+    "alternate": "Sketch two long and two short edges. Deduct both long edges and halve what remains.",
+    "hint": "Perimeter measures the boundary, while area measures the surface. Find the missing side before multiplying."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 36 मीटर और लंबाई 12 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "144",
+     "72",
+     "36",
+     "18"
+    ],
+    "why": "आधा परिमाप लंबाई और चौड़ाई का योग है। चौड़ाई 6 मीटर है।\n(36 ÷ 2 − 12) × 12 = 72",
+    "alternate": "दो लंबी और दो छोटी भुजाएँ बनाएँ। दोनों लंबी भुजाएँ घटाकर बची लंबाई आधी करें।",
+    "hint": "परिमाप सीमा की लंबाई है और क्षेत्रफल सतह का माप। गुणा करने से पहले दूसरी भुजा निकालें।"
+   }
+  },
+  {
+   "id": "Maths-11-2",
+   "answer": 2,
+   "en": {
+    "stem": "A rectangle has perimeter 42 m and length 14 m. What is its area in square metres?",
+    "options": [
+     "21",
+     "42",
+     "98",
+     "196"
+    ],
+    "why": "Half the perimeter equals length plus width. Width is 7 m.\n(42 ÷ 2 − 14) × 14 = 98",
+    "alternate": "Sketch two long and two short edges. Deduct both long edges and halve what remains.",
+    "hint": "Perimeter measures the boundary, while area measures the surface. Find the missing side before multiplying."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 42 मीटर और लंबाई 14 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "21",
+     "42",
+     "98",
+     "196"
+    ],
+    "why": "आधा परिमाप लंबाई और चौड़ाई का योग है। चौड़ाई 7 मीटर है।\n(42 ÷ 2 − 14) × 14 = 98",
+    "alternate": "दो लंबी और दो छोटी भुजाएँ बनाएँ। दोनों लंबी भुजाएँ घटाकर बची लंबाई आधी करें।",
+    "hint": "परिमाप सीमा की लंबाई है और क्षेत्रफल सतह का माप। गुणा करने से पहले दूसरी भुजा निकालें।"
+   }
+  },
+  {
+   "id": "Maths-11-3",
+   "answer": 3,
+   "en": {
+    "stem": "A rectangle has perimeter 48 m and length 16 m. What is its area in square metres?",
+    "options": [
+     "256",
+     "48",
+     "24",
+     "128"
+    ],
+    "why": "Half the perimeter equals length plus width. Width is 8 m.\n(48 ÷ 2 − 16) × 16 = 128",
+    "alternate": "Sketch two long and two short edges. Deduct both long edges and halve what remains.",
+    "hint": "Perimeter measures the boundary, while area measures the surface. Find the missing side before multiplying."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 48 मीटर और लंबाई 16 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "256",
+     "48",
+     "24",
+     "128"
+    ],
+    "why": "आधा परिमाप लंबाई और चौड़ाई का योग है। चौड़ाई 8 मीटर है।\n(48 ÷ 2 − 16) × 16 = 128",
+    "alternate": "दो लंबी और दो छोटी भुजाएँ बनाएँ। दोनों लंबी भुजाएँ घटाकर बची लंबाई आधी करें।",
+    "hint": "परिमाप सीमा की लंबाई है और क्षेत्रफल सतह का माप। गुणा करने से पहले दूसरी भुजा निकालें।"
+   }
+  },
+  {
+   "id": "Maths-26-1",
+   "answer": 2,
+   "en": {
+    "stem": "A rectangle has perimeter 54 m and length 18 m. What is its area in square metres?",
+    "options": [
+     "27",
+     "54",
+     "162",
+     "324"
+    ],
+    "why": "Half the perimeter equals length plus width. Width is 9 m.\n(54 ÷ 2 − 18) × 18 = 162",
+    "alternate": "Sketch two long and two short edges. Deduct both long edges and halve what remains.",
+    "hint": "Perimeter measures the boundary, while area measures the surface. Find the missing side before multiplying."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 54 मीटर और लंबाई 18 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "27",
+     "54",
+     "162",
+     "324"
+    ],
+    "why": "आधा परिमाप लंबाई और चौड़ाई का योग है। चौड़ाई 9 मीटर है।\n(54 ÷ 2 − 18) × 18 = 162",
+    "alternate": "दो लंबी और दो छोटी भुजाएँ बनाएँ। दोनों लंबी भुजाएँ घटाकर बची लंबाई आधी करें।",
+    "hint": "परिमाप सीमा की लंबाई है और क्षेत्रफल सतह का माप। गुणा करने से पहले दूसरी भुजा निकालें।"
+   }
+  },
+  {
+   "id": "Maths-26-2",
+   "answer": 3,
+   "en": {
+    "stem": "A rectangle has perimeter 60 m and length 20 m. What is its area in square metres?",
+    "options": [
+     "400",
+     "60",
+     "30",
+     "200"
+    ],
+    "why": "Half the perimeter equals length plus width. Width is 10 m.\n(60 ÷ 2 − 20) × 20 = 200",
+    "alternate": "Sketch two long and two short edges. Deduct both long edges and halve what remains.",
+    "hint": "Perimeter measures the boundary, while area measures the surface. Find the missing side before multiplying."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 60 मीटर और लंबाई 20 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "400",
+     "60",
+     "30",
+     "200"
+    ],
+    "why": "आधा परिमाप लंबाई और चौड़ाई का योग है। चौड़ाई 10 मीटर है।\n(60 ÷ 2 − 20) × 20 = 200",
+    "alternate": "दो लंबी और दो छोटी भुजाएँ बनाएँ। दोनों लंबी भुजाएँ घटाकर बची लंबाई आधी करें।",
+    "hint": "परिमाप सीमा की लंबाई है और क्षेत्रफल सतह का माप। गुणा करने से पहले दूसरी भुजा निकालें।"
+   }
+  },
+  {
+   "id": "Maths-26-3",
+   "answer": 0,
+   "en": {
+    "stem": "A rectangle has perimeter 66 m and length 22 m. What is its area in square metres?",
+    "options": [
+     "242",
+     "33",
+     "66",
+     "484"
+    ],
+    "why": "Half the perimeter equals length plus width. Width is 11 m.\n(66 ÷ 2 − 22) × 22 = 242",
+    "alternate": "Sketch two long and two short edges. Deduct both long edges and halve what remains.",
+    "hint": "Perimeter measures the boundary, while area measures the surface. Find the missing side before multiplying."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 66 मीटर और लंबाई 22 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "242",
+     "33",
+     "66",
+     "484"
+    ],
+    "why": "आधा परिमाप लंबाई और चौड़ाई का योग है। चौड़ाई 11 मीटर है।\n(66 ÷ 2 − 22) × 22 = 242",
+    "alternate": "दो लंबी और दो छोटी भुजाएँ बनाएँ। दोनों लंबी भुजाएँ घटाकर बची लंबाई आधी करें।",
+    "hint": "परिमाप सीमा की लंबाई है और क्षेत्रफल सतह का माप। गुणा करने से पहले दूसरी भुजा निकालें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

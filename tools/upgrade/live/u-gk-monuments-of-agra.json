@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-monuments-of-agra",
+ "subject": "gk",
+ "chapter": "history_culture",
+ "en": {
+  "title": "Monuments of Agra",
+  "idea": "Taj Mahal → a white marble mausoleum. Agra Fort → a red sandstone fortified royal complex.",
+  "example": [
+   "Clue: a red sandstone fortified royal complex. Match: Agra Fort. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "आगरा की धरोहर",
+  "idea": "ताजमहल → सफेद संगमरमर का मकबरा। आगरा किला → लाल बलुआ पत्थर का किलेबंद शाही परिसर।",
+  "example": [
+   "संकेत: लाल बलुआ पत्थर का किलेबंद शाही परिसर। सही जोड़ी: आगरा किला। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_07_1",
+   "answer": 3,
+   "en": {
+    "stem": "Identify the Mughal monument commissioned in memory of Mumtaz Mahal.",
+    "options": [
+     "Sanchi",
+     "Bodh Gaya",
+     "Agra Fort",
+     "Taj Mahal"
+    ],
+    "why": "Taj Mahal fits the clue: a white marble mausoleum. Compare Agra Fort: a red sandstone fortified royal complex.",
+    "alternate": "Swap the clue. If the question were about a red sandstone fortified royal complex, choose Agra Fort. Here look for a white marble mausoleum.",
+    "hint": "Taj Mahal → a white marble mausoleum. Agra Fort → a red sandstone fortified royal complex."
+   },
+   "hi": {
+    "stem": "मुमताज़ महल की स्मृति में बनवाया गया मुगल स्मारक पहचानें।",
+    "options": [
+     "साँची",
+     "बोधगया",
+     "आगरा किला",
+     "ताजमहल"
+    ],
+    "why": "ताजमहल का संकेत है: सफेद संगमरमर का मकबरा। तुलना करें: आगरा किला — लाल बलुआ पत्थर का किलेबंद शाही परिसर।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘लाल बलुआ पत्थर का किलेबंद शाही परिसर’ की, तो उत्तर होता आगरा किला। यहाँ देखें: सफेद संगमरमर का मकबरा।",
+    "hint": "ताजमहल → सफेद संगमरमर का मकबरा। आगरा किला → लाल बलुआ पत्थर का किलेबंद शाही परिसर।"
+   }
+  },
+  {
+   "id": "GK_07_2",
+   "answer": 2,
+   "en": {
+    "stem": "Which Agra World Heritage fortress encloses palaces and audience halls?",
+    "options": [
+     "Bodh Gaya",
+     "Mahabalipuram",
+     "Agra Fort",
+     "Taj Mahal"
+    ],
+    "why": "Agra Fort fits the clue: a red sandstone fortified royal complex. Compare Taj Mahal: a white marble mausoleum.",
+    "alternate": "Swap the clue. If the question were about a white marble mausoleum, choose Taj Mahal. Here look for a red sandstone fortified royal complex.",
+    "hint": "Taj Mahal → a white marble mausoleum. Agra Fort → a red sandstone fortified royal complex."
+   },
+   "hi": {
+    "stem": "आगरा का कौन सा विश्व धरोहर किला महलों और दरबारों को घेरे है?",
+    "options": [
+     "बोधगया",
+     "महाबलीपुरम",
+     "आगरा किला",
+     "ताजमहल"
+    ],
+    "why": "आगरा किला का संकेत है: लाल बलुआ पत्थर का किलेबंद शाही परिसर। तुलना करें: ताजमहल — सफेद संगमरमर का मकबरा।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सफेद संगमरमर का मकबरा’ की, तो उत्तर होता ताजमहल। यहाँ देखें: लाल बलुआ पत्थर का किलेबंद शाही परिसर।",
+    "hint": "ताजमहल → सफेद संगमरमर का मकबरा। आगरा किला → लाल बलुआ पत्थर का किलेबंद शाही परिसर।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

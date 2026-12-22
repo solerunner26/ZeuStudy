@@ -1,0 +1,435 @@
+{
+ "id": "u-gk-temperature-and-substance",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "SI base units for heat and chemistry: kelvin and mole",
+  "idea": "The SI system has 7 base units from which all other units are built: metre (length), kilogram (mass), second (time), ampere (current), kelvin (temperature), mole (amount of substance) and candela (luminous intensity). Two of them, kelvin and mole, come from heat and chemistry.\n\nThe kelvin (K) measures thermodynamic or absolute temperature. Its zero, 0 K, is absolute zero (−273.15 °C), the coldest possible temperature, where particles have the least possible energy. A step of 1 K is the same size as 1 °C, so converting is just adding: K = °C + 273.15 (exams often use 273). Water freezes at about 273 K and boils at about 373 K at normal air pressure. We write '300 K', with no degree sign.\n\nThe mole (mol) measures amount of substance – how many particles (atoms, molecules or ions) there are. Atoms are far too small to count one by one, so chemists count them in packets: 1 mole = 6.022 × 10^23 particles, the Avogadro number. The useful link: the mass of 1 mole in grams equals the molar mass. Water (H2O) has molar mass 18 g/mol, so 18 g of water is 1 mol.\n\nMethod: 1) Temperature, absolute zero, '°C to K' → kelvin; add 273. 2) Number of particles, 'amount of substance' → mole. 3) Moles = mass ÷ molar mass.\n\nIllustration: 27 °C = 27 + 273 = 300 K. And 36 g of water = 36 ÷ 18 = 2 mol. Memory aid: a mole is a chemist's 'dozen', just a much bigger one.",
+  "example": [
+   "Convert 27 °C into kelvin (use 273).",
+   "K = °C + 273.",
+   "27 + 273 = 300.",
+   "300 K."
+  ]
+ },
+ "hi": {
+  "title": "ताप और रसायन के मूल SI मात्रक: केल्विन और मोल",
+  "idea": "SI प्रणाली में 7 मूल मात्रक (base units) हैं, जिनसे बाकी सब मात्रक बनते हैं: मीटर (लंबाई), किलोग्राम (द्रव्यमान), सेकंड (समय), ऐम्पियर (धारा), केल्विन (ताप), मोल (पदार्थ की मात्रा) और कैंडेला (ज्योति तीव्रता)। इनमें से दो, केल्विन और मोल, ताप और रसायन से आते हैं।\n\nकेल्विन (K) ऊष्मागतिक या परम (absolute) ताप मापता है। इसका शून्य, 0 K, परम शून्य (absolute zero, −273.15 °C) है – सबसे ठंडा संभव ताप, जहाँ कणों की ऊर्जा सबसे कम होती है। 1 K का एक कदम 1 °C जितना ही है, इसलिए बदलना बस जोड़ना है: K = °C + 273.15 (परीक्षा में अक्सर 273 लेते हैं)। सामान्य वायुदाब पर पानी लगभग 273 K पर जमता है और लगभग 373 K पर उबलता है। हम '300 K' लिखते हैं, डिग्री के निशान के बिना।\n\nमोल (mol) पदार्थ की मात्रा मापता है – कितने कण (परमाणु, अणु या आयन) हैं। परमाणु एक-एक करके गिनने के लिए बहुत छोटे हैं, इसलिए रसायनज्ञ इन्हें पैकेट में गिनते हैं: 1 मोल = 6.022 × 10^23 कण, जिसे आवोगाद्रो संख्या कहते हैं। काम का संबंध: 1 मोल का ग्राम में द्रव्यमान मोलर द्रव्यमान के बराबर है। पानी (H2O) का मोलर द्रव्यमान 18 g/mol है, इसलिए 18 g पानी 1 mol है।\n\nतरीका: 1) ताप, परम शून्य, '°C से K' → केल्विन; 273 जोड़ें। 2) कणों की संख्या, 'पदार्थ की मात्रा' → मोल। 3) मोल = द्रव्यमान ÷ मोलर द्रव्यमान।\n\nउदाहरण: 27 °C = 27 + 273 = 300 K। और 36 g पानी = 36 ÷ 18 = 2 mol। याद रखने का तरीका: मोल रसायनज्ञ का 'दर्जन' है, बस बहुत बड़ा।",
+  "example": [
+   "27 °C को केल्विन में बदलें (273 लें)।",
+   "K = °C + 273।",
+   "27 + 273 = 300।",
+   "300 K।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_28_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which SI base unit belongs to absolute temperature?",
+    "options": [
+     "volt",
+     "mole",
+     "kelvin",
+     "newton"
+    ],
+    "why": "Absolute (thermodynamic) temperature is measured in kelvin, an SI base unit. Mole is amount of substance; volt and newton are derived units for voltage and force.",
+    "alternate": "'Absolute' temperature starts at absolute zero, 0 K – so kelvin.",
+    "hint": "kelvin (K) → SI base unit of thermodynamic (absolute) temperature; K = °C + 273.15. mole (mol) → SI base unit of amount of substance; 1 mol = 6.022 × 10^23 particles."
+   },
+   "hi": {
+    "stem": "परम ताप का मूल एसआई मात्रक कौन सा है?",
+    "options": [
+     "वोल्ट",
+     "मोल",
+     "केल्विन",
+     "न्यूटन"
+    ],
+    "why": "परम (ऊष्मागतिक) ताप केल्विन में मापा जाता है, जो मूल SI मात्रक है। मोल पदार्थ की मात्रा है; वोल्ट और न्यूटन वोल्टेज और बल के व्युत्पन्न मात्रक हैं।",
+    "alternate": "'परम' ताप परम शून्य, 0 K, से शुरू होता है – इसलिए केल्विन।",
+    "hint": "केल्विन (K) → ऊष्मागतिक (परम) ताप का मूल SI मात्रक; K = °C + 273.15। मोल (mol) → पदार्थ की मात्रा का मूल SI मात्रक; 1 mol = 6.022 × 10^23 कण।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_28_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which SI base unit describes amount of substance in chemistry?",
+    "options": [
+     "metre",
+     "ohm",
+     "kelvin",
+     "mole"
+    ],
+    "why": "Amount of substance – how many particles – is measured in moles, an SI base unit. Metre is length, kelvin is temperature and ohm is resistance.",
+    "alternate": "Chemists count particles in packets called moles.",
+    "hint": "kelvin (K) → SI base unit of thermodynamic (absolute) temperature; K = °C + 273.15. mole (mol) → SI base unit of amount of substance; 1 mol = 6.022 × 10^23 particles."
+   },
+   "hi": {
+    "stem": "रसायन में पदार्थ की मात्रा का मूल एसआई मात्रक कौन सा है?",
+    "options": [
+     "मीटर",
+     "ओम",
+     "केल्विन",
+     "मोल"
+    ],
+    "why": "पदार्थ की मात्रा – कितने कण – मोल में मापी जाती है, जो मूल SI मात्रक है। मीटर लंबाई, केल्विन ताप और ओम प्रतिरोध है।",
+    "alternate": "रसायनज्ञ कणों को मोल नाम के पैकेटों में गिनते हैं।",
+    "hint": "केल्विन (K) → ऊष्मागतिक (परम) ताप का मूल SI मात्रक; K = °C + 273.15। मोल (mol) → पदार्थ की मात्रा का मूल SI मात्रक; 1 mol = 6.022 × 10^23 कण।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_28_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "27 °C is equal to how many kelvin? (use 273)",
+    "options": [
+     "246 K",
+     "27 K",
+     "327 K",
+     "300 K"
+    ],
+    "why": "K = °C + 273 = 27 + 273 = 300 K. 246 comes from subtracting; 27 K forgets to convert.",
+    "alternate": "Kelvin numbers are always 273 more than Celsius numbers.",
+    "hint": "Add, do not subtract."
+   },
+   "hi": {
+    "stem": "27 °C कितने केल्विन के बराबर है? (273 लें)",
+    "options": [
+     "246 K",
+     "27 K",
+     "327 K",
+     "300 K"
+    ],
+    "why": "K = °C + 273 = 27 + 273 = 300 K। 246 घटाने से आता है; 27 K में बदलना भूल गए।",
+    "alternate": "केल्विन की संख्या हमेशा सेल्सियस से 273 ज़्यादा होती है।",
+    "hint": "जोड़ें, घटाएँ नहीं।"
+   }
+  },
+  {
+   "id": "GK_28_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "How many SI base units are there?",
+    "options": [
+     "5",
+     "7",
+     "6",
+     "9"
+    ],
+    "why": "There are 7 SI base units: metre, kilogram, second, ampere, kelvin, mole and candela.",
+    "alternate": "Count the symbols: m, kg, s, A, K, mol, cd.",
+    "hint": "Kelvin and mole are two of them."
+   },
+   "hi": {
+    "stem": "कुल कितने मूल SI मात्रक हैं?",
+    "options": [
+     "5",
+     "7",
+     "6",
+     "9"
+    ],
+    "why": "7 मूल SI मात्रक हैं: मीटर, किलोग्राम, सेकंड, ऐम्पियर, केल्विन, मोल और कैंडेला।",
+    "alternate": "प्रतीक गिनें: m, kg, s, A, K, mol, cd।",
+    "hint": "केल्विन और मोल इनमें से दो हैं।"
+   }
+  },
+  {
+   "id": "GK_28_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "How many moles are present in 36 g of water (H2O, molar mass 18 g/mol)?",
+    "options": [
+     "18 mol",
+     "0.5 mol",
+     "648 mol",
+     "2 mol"
+    ],
+    "why": "Moles = mass ÷ molar mass = 36 ÷ 18 = 2 mol. 0.5 divides the wrong way and 648 multiplies.",
+    "alternate": "18 g is 1 mol, so 36 g (double) is 2 mol.",
+    "hint": "How many 18 g packets fit in 36 g?"
+   },
+   "hi": {
+    "stem": "36 g पानी (H2O, मोलर द्रव्यमान 18 g/mol) में कितने मोल हैं?",
+    "options": [
+     "18 mol",
+     "0.5 mol",
+     "648 mol",
+     "2 mol"
+    ],
+    "why": "मोल = द्रव्यमान ÷ मोलर द्रव्यमान = 36 ÷ 18 = 2 mol। 0.5 उल्टा भाग है और 648 गुणा।",
+    "alternate": "18 g = 1 mol, तो 36 g (दोगुना) = 2 mol।",
+    "hint": "36 g में 18 g के कितने पैकेट आते हैं?"
+   }
+  },
+  {
+   "id": "GK_28_6",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Absolute zero on the Celsius scale is:",
+    "options": [
+     "0 °C",
+     "−273.15 °C",
+     "−100 °C",
+     "−373.15 °C"
+    ],
+    "why": "Absolute zero is 0 K = −273.15 °C, the lowest possible temperature. 0 °C is only the freezing point of water.",
+    "alternate": "Use °C = K − 273.15 with K = 0.",
+    "hint": "0 K in Celsius."
+   },
+   "hi": {
+    "stem": "सेल्सियस पैमाने पर परम शून्य है:",
+    "options": [
+     "0 °C",
+     "−273.15 °C",
+     "−100 °C",
+     "−373.15 °C"
+    ],
+    "why": "परम शून्य 0 K = −273.15 °C है, सबसे कम संभव ताप। 0 °C तो केवल पानी का हिमांक है।",
+    "alternate": "°C = K − 273.15 में K = 0 रखें।",
+    "hint": "0 K सेल्सियस में।"
+   }
+  },
+  {
+   "id": "GK_28_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Which is the correct way to write a temperature in kelvin?",
+    "options": [
+     "300 °K",
+     "300 K°",
+     "300 deg K",
+     "300 K"
+    ],
+    "why": "The kelvin is written with a capital K and no degree sign: 300 K. '°K', 'K°' and 'deg K' all add a degree that is not used.",
+    "alternate": "Kelvin is an absolute scale – no 'degrees' at all.",
+    "hint": "Look for the one with no degree sign at all."
+   },
+   "hi": {
+    "stem": "केल्विन में ताप लिखने का सही तरीका कौन-सा है?",
+    "options": [
+     "300 °K",
+     "300 K°",
+     "300 deg K",
+     "300 K"
+    ],
+    "why": "केल्विन बड़े K से, बिना डिग्री के निशान के लिखा जाता है: 300 K। '°K', 'K°' और 'deg K' सब बेकार डिग्री जोड़ते हैं।",
+    "alternate": "केल्विन परम पैमाना है – इसमें 'डिग्री' होती ही नहीं।",
+    "hint": "वह चुनें जिसमें डिग्री का निशान बिल्कुल न हो।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "'Which is an SI base unit?' and 'convert °C to K' are among the most common SSC science questions, and mole calculations appear in chemistry. Kelvin is used wherever science needs a true zero of temperature (gas laws, space, low-temperature physics); the mole lets chemists and medicine makers measure exact amounts of substances.",
+   "examples": [
+    {
+     "text": "0 K = −273.15 °C",
+     "note": "Absolute zero – the lowest possible temperature."
+    },
+    {
+     "text": "100 °C = 373 K",
+     "note": "Add 273: water's boiling point at normal pressure."
+    },
+    {
+     "text": "1 mol = 6.022 × 10^23 particles",
+     "note": "The Avogadro number – a chemist's 'dozen'."
+    },
+    {
+     "text": "18 g of water = 1 mol",
+     "note": "Molar mass of H2O is 18 g/mol."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: write 300 K, not 300 °K.",
+     "note": "Kelvin is an absolute scale, so no degree sign is used; and the symbol is a capital K (small k means kilo)."
+    },
+    {
+     "text": "Trap: Celsius is not an SI base unit.",
+     "note": "The base unit of temperature is the kelvin; °C is a derived unit used in daily life."
+    }
+   ]
+  },
+  "hi": {
+   "why": "'कौन-सा मूल SI मात्रक है?' और '°C को K में बदलें' SSC विज्ञान के सबसे आम प्रश्नों में हैं, और रसायन में मोल की गणना आती है। जहाँ भी विज्ञान को ताप का असली शून्य चाहिए (गैस नियम, अंतरिक्ष, निम्न ताप भौतिकी), वहाँ केल्विन लगता है; मोल से रसायनज्ञ और दवा बनाने वाले पदार्थों की सटीक मात्रा मापते हैं।",
+   "examples": [
+    {
+     "text": "0 K = −273.15 °C",
+     "note": "परम शून्य – सबसे कम संभव ताप।"
+    },
+    {
+     "text": "100 °C = 373 K",
+     "note": "273 जोड़ें: सामान्य दाब पर पानी का क्वथनांक।"
+    },
+    {
+     "text": "1 mol = 6.022 × 10^23 कण",
+     "note": "आवोगाद्रो संख्या – रसायनज्ञ का 'दर्जन'।"
+    },
+    {
+     "text": "18 g पानी = 1 mol",
+     "note": "H2O का मोलर द्रव्यमान 18 g/mol है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: 300 K लिखें, 300 °K नहीं।",
+     "note": "केल्विन परम पैमाना है, इसलिए डिग्री का निशान नहीं लगता; और प्रतीक बड़ा K है (छोटा k यानी किलो)।"
+    },
+    {
+     "text": "जाल: सेल्सियस मूल SI मात्रक नहीं है।",
+     "note": "ताप का मूल मात्रक केल्विन है; °C रोज़मर्रा में चलने वाला व्युत्पन्न मात्रक है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two base units side by side",
+    "left": {
+     "title": "kelvin (K)",
+     "items": [
+      "Measures thermodynamic temperature",
+      "0 K = absolute zero = −273.15 °C",
+      "K = °C + 273",
+      "No degree sign"
+     ]
+    },
+    "right": {
+     "title": "mole (mol)",
+     "items": [
+      "Measures amount of substance",
+      "1 mol = 6.022 × 10^23 particles",
+      "moles = mass ÷ molar mass",
+      "18 g water = 1 mol"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "दो मूल मात्रक आमने-सामने",
+    "left": {
+     "title": "केल्विन (K)",
+     "items": [
+      "ऊष्मागतिक ताप मापता है",
+      "0 K = परम शून्य = −273.15 °C",
+      "K = °C + 273",
+      "डिग्री का निशान नहीं"
+     ]
+    },
+    "right": {
+     "title": "मोल (mol)",
+     "items": [
+      "पदार्थ की मात्रा मापता है",
+      "1 mol = 6.022 × 10^23 कण",
+      "मोल = द्रव्यमान ÷ मोलर द्रव्यमान",
+      "18 g पानी = 1 mol"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Convert 27 °C into kelvin (use 273).",
+    "steps": [
+     "K = °C + 273.",
+     "27 + 273 = 300."
+    ],
+    "answer": "300 K."
+   },
+   "hi": {
+    "problem": "27 °C को केल्विन में बदलें (273 लें)।",
+    "steps": [
+     "K = °C + 273।",
+     "27 + 273 = 300।"
+    ],
+    "answer": "300 K।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Convert 310 K into °C (use 273).",
+    "steps": [
+     "°C = K − 273.",
+     "310 − 273 = 37."
+    ],
+    "answer": "37 °C – normal human body temperature."
+   },
+   "hi": {
+    "problem": "310 K को °C में बदलें (273 लें)।",
+    "steps": [
+     "°C = K − 273।",
+     "310 − 273 = 37।"
+    ],
+    "answer": "37 °C – मनुष्य के शरीर का सामान्य ताप।"
+   }
+  },
+  {
+   "en": {
+    "problem": "How many moles are in 36 g of water? (molar mass of H2O = 18 g/mol)",
+    "steps": [
+     "Moles = mass ÷ molar mass.",
+     "36 ÷ 18 = 2."
+    ],
+    "answer": "2 mol."
+   },
+   "hi": {
+    "problem": "36 g पानी में कितने मोल हैं? (H2O का मोलर द्रव्यमान = 18 g/mol)",
+    "steps": [
+     "मोल = द्रव्यमान ÷ मोलर द्रव्यमान।",
+     "36 ÷ 18 = 2।"
+    ],
+    "answer": "2 mol।"
+   }
+  },
+  {
+   "en": {
+    "problem": "How many molecules are in 2 mol of a gas?",
+    "steps": [
+     "1 mol = 6.022 × 10^23 molecules.",
+     "2 × 6.022 = 12.044."
+    ],
+    "answer": "12.044 × 10^23 molecules (about 1.2 × 10^24)."
+   },
+   "hi": {
+    "problem": "2 mol गैस में कितने अणु हैं?",
+    "steps": [
+     "1 mol = 6.022 × 10^23 अणु।",
+     "2 × 6.022 = 12.044।"
+    ],
+    "answer": "12.044 × 10^23 अणु (लगभग 1.2 × 10^24)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "From 'kelvin, Celsius, mole, litre', pick the SI base units.",
+    "steps": [
+     "Base list: m, kg, s, A, K, mol, cd.",
+     "Celsius and litre are not in it."
+    ],
+    "answer": "Kelvin and mole."
+   },
+   "hi": {
+    "problem": "'केल्विन, सेल्सियस, मोल, लीटर' में से मूल SI मात्रक चुनें।",
+    "steps": [
+     "मूल सूची: m, kg, s, A, K, mol, cd।",
+     "सेल्सियस और लीटर इसमें नहीं हैं।"
+    ],
+    "answer": "केल्विन और मोल।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-temperature-and-substance",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Temperature and substance",
+  "idea": "kelvin → thermodynamic temperature. mole → amount of substance.",
+  "example": [
+   "Clue: amount of substance. Match: mole. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "ताप और पदार्थ",
+  "idea": "केल्विन → ऊष्मागतिक तापमान। मोल → पदार्थ की मात्रा।",
+  "example": [
+   "संकेत: पदार्थ की मात्रा। सही जोड़ी: मोल। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_28_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which SI base unit belongs to absolute temperature?",
+    "options": [
+     "volt",
+     "mole",
+     "kelvin",
+     "newton"
+    ],
+    "why": "kelvin fits the clue: thermodynamic temperature. Compare mole: amount of substance.",
+    "alternate": "Swap the clue. If the question were about amount of substance, choose mole. Here look for thermodynamic temperature.",
+    "hint": "kelvin → thermodynamic temperature. mole → amount of substance."
+   },
+   "hi": {
+    "stem": "परम ताप का मूल एसआई मात्रक कौन सा है?",
+    "options": [
+     "वोल्ट",
+     "मोल",
+     "केल्विन",
+     "न्यूटन"
+    ],
+    "why": "केल्विन का संकेत है: ऊष्मागतिक तापमान। तुलना करें: मोल — पदार्थ की मात्रा।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘पदार्थ की मात्रा’ की, तो उत्तर होता मोल। यहाँ देखें: ऊष्मागतिक तापमान।",
+    "hint": "केल्विन → ऊष्मागतिक तापमान। मोल → पदार्थ की मात्रा।"
+   }
+  },
+  {
+   "id": "GK_28_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which SI base unit describes amount of substance in chemistry?",
+    "options": [
+     "metre",
+     "ohm",
+     "kelvin",
+     "mole"
+    ],
+    "why": "mole fits the clue: amount of substance. Compare kelvin: thermodynamic temperature.",
+    "alternate": "Swap the clue. If the question were about thermodynamic temperature, choose kelvin. Here look for amount of substance.",
+    "hint": "kelvin → thermodynamic temperature. mole → amount of substance."
+   },
+   "hi": {
+    "stem": "रसायन में पदार्थ की मात्रा का मूल एसआई मात्रक कौन सा है?",
+    "options": [
+     "मीटर",
+     "ओम",
+     "केल्विन",
+     "मोल"
+    ],
+    "why": "मोल का संकेत है: पदार्थ की मात्रा। तुलना करें: केल्विन — ऊष्मागतिक तापमान।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘ऊष्मागतिक तापमान’ की, तो उत्तर होता केल्विन। यहाँ देखें: पदार्थ की मात्रा।",
+    "hint": "केल्विन → ऊष्मागतिक तापमान। मोल → पदार्थ की मात्रा।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

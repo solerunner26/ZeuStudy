@@ -1,0 +1,562 @@
+{
+ "id": "u-di-net-flow",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Net flow: opening, inflow, outflow and closing",
+  "idea": "Many tables describe a stock that changes: goods in a godown, money in a bank account, water in a tank, people in a town. Such a table has three kinds of rows. The opening stock is the level at the start. Inflow (arrivals, deposits, births) adds to it. Outflow (sales, withdrawals, deaths) takes away from it.\n\nThe rule: closing stock = opening + inflow − outflow. The net flow is inflow − outflow. If it is positive the stock rises, if negative it falls. The common mistake is to treat every row as something to add.\n\nMethod: 1) Label each row as level, in or out. 2) Start from the opening level. 3) Add all inflows. 4) Subtract all outflows. 5) For several days, the closing of one day is the opening of the next.\n\nIllustration: Start 108 kg, In 29 kg, Out 27 kg. Closing = 108 + 29 − 27 = 110 kg. Net flow = 29 − 27 = +2, so the stock rose by 2 kg.\n\nThe same rule works backwards. If the closing, inflow and outflow are known, opening = closing − inflow + outflow. If the opening, inflow and closing are known, outflow = opening + inflow − closing.",
+  "example": [
+   "Rice stock (kg): Start 108, In 29, Out 27. What stock remains at the end?",
+   "Start is a level; In adds; Out subtracts.",
+   "108 + 29 = 137.",
+   "137 − 27 = 110.",
+   "110 kg – opening plus inflow minus outflow."
+  ]
+ },
+ "hi": {
+  "title": "शुद्ध प्रवाह (net flow): आरंभिक, आवक, जावक और अंतिम",
+  "idea": "कई तालिकाएँ बदलते भंडार (stock) को दिखाती हैं: गोदाम में सामान, बैंक खाते में पैसा, टंकी में पानी, शहर में लोग। ऐसी तालिका में तीन तरह की पंक्तियाँ होती हैं। आरंभिक भंडार (opening) शुरुआत का स्तर है। आवक (inflow: आना, जमा, जन्म) इसमें जुड़ती है। जावक (outflow: बिक्री, निकासी, मृत्यु) इसमें से घटती है।\n\nनियम: अंतिम भंडार (closing) = आरंभिक + आवक − जावक। शुद्ध प्रवाह (net flow) = आवक − जावक। यह धनात्मक हो तो भंडार बढ़ता है, ऋणात्मक हो तो घटता है। आम गलती है हर पंक्ति को जोड़ देना।\n\nतरीका: 1) हर पंक्ति पर लिखें: स्तर, आवक या जावक। 2) आरंभिक स्तर से शुरू करें। 3) सारी आवक जोड़ें। 4) सारी जावक घटाएँ। 5) कई दिनों के लिए, एक दिन का अंतिम भंडार अगले दिन का आरंभिक भंडार है।\n\nउदाहरण: आरंभ 108 kg, आवक 29 kg, जावक 27 kg। अंतिम = 108 + 29 − 27 = 110 kg। शुद्ध प्रवाह = 29 − 27 = +2, यानी भंडार 2 kg बढ़ा।\n\nयही नियम उल्टा भी चलता है। अंतिम, आवक और जावक पता हों तो आरंभिक = अंतिम − आवक + जावक। आरंभिक, आवक और अंतिम पता हों तो जावक = आरंभिक + आवक − अंतिम।",
+  "example": [
+   "चावल का भंडार (kg): आरंभ 108, आवक 29, जावक 27। अंत में कितना भंडार बचा?",
+   "आरंभ एक स्तर है; आवक जुड़ती है; जावक घटती है।",
+   "108 + 29 = 137।",
+   "137 − 27 = 110।",
+   "110 kg – आरंभिक + आवक − जावक।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-14-1",
+   "answer": 3,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "122",
+     "101",
+     "63",
+     "80"
+    ],
+    "why": "Data: Start (kg) = 84, In (kg) = 17, Out (kg) = 21.\nCombine the starting stock and arrivals before subtracting departures.\n84 + 17 − 21 = 80",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "Start is the level you begin with. Add In, subtract Out – do not add all three bars."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "122",
+     "101",
+     "63",
+     "80"
+    ],
+    "why": "आँकड़े: आरंभ (किग्रा) = 84, आया (किग्रा) = 17, गया (किग्रा) = 21।\nपहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n84 + 17 − 21 = 80",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "आरंभ वह स्तर है जिससे शुरुआत होती है। आवक जोड़ें, जावक घटाएँ – तीनों बार न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     84,
+     17,
+     21
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-14-2",
+   "answer": 0,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "85",
+     "66",
+     "107",
+     "129"
+    ],
+    "why": "Data: Start (kg) = 88, In (kg) = 19, Out (kg) = 22.\nCombine the starting stock and arrivals before subtracting departures.\n88 + 19 − 22 = 85",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "Start is the level you begin with. Add In, subtract Out – do not add all three bars."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "85",
+     "66",
+     "107",
+     "129"
+    ],
+    "why": "आँकड़े: आरंभ (किग्रा) = 88, आया (किग्रा) = 19, गया (किग्रा) = 22।\nपहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n88 + 19 − 22 = 85",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "आरंभ वह स्तर है जिससे शुरुआत होती है। आवक जोड़ें, जावक घटाएँ – तीनों बार न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     88,
+     19,
+     22
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-14-3",
+   "answer": 1,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "136",
+     "90",
+     "113",
+     "69"
+    ],
+    "why": "Data: Start (kg) = 92, In (kg) = 21, Out (kg) = 23.\nCombine the starting stock and arrivals before subtracting departures.\n92 + 21 − 23 = 90",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "Start is the level you begin with. Add In, subtract Out – do not add all three bars."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "136",
+     "90",
+     "113",
+     "69"
+    ],
+    "why": "आँकड़े: आरंभ (किग्रा) = 92, आया (किग्रा) = 21, गया (किग्रा) = 23।\nपहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n92 + 21 − 23 = 90",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "आरंभ वह स्तर है जिससे शुरुआत होती है। आवक जोड़ें, जावक घटाएँ – तीनों बार न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     92,
+     21,
+     23
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-29-1",
+   "answer": 0,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "95",
+     "72",
+     "119",
+     "143"
+    ],
+    "why": "Data: Start (kg) = 96, In (kg) = 23, Out (kg) = 24.\nCombine the starting stock and arrivals before subtracting departures.\n96 + 23 − 24 = 95",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "Start is the level you begin with. Add In, subtract Out – do not add all three bars."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "95",
+     "72",
+     "119",
+     "143"
+    ],
+    "why": "आँकड़े: आरंभ (किग्रा) = 96, आया (किग्रा) = 23, गया (किग्रा) = 24।\nपहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n96 + 23 − 24 = 95",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "आरंभ वह स्तर है जिससे शुरुआत होती है। आवक जोड़ें, जावक घटाएँ – तीनों बार न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     96,
+     23,
+     24
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-29-2",
+   "answer": 1,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "150",
+     "100",
+     "125",
+     "75"
+    ],
+    "why": "Data: Start (kg) = 100, In (kg) = 25, Out (kg) = 25.\nCombine the starting stock and arrivals before subtracting departures.\n100 + 25 − 25 = 100",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "Start is the level you begin with. Add In, subtract Out – do not add all three bars."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "150",
+     "100",
+     "125",
+     "75"
+    ],
+    "why": "आँकड़े: आरंभ (किग्रा) = 100, आया (किग्रा) = 25, गया (किग्रा) = 25।\nपहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n100 + 25 − 25 = 100",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "आरंभ वह स्तर है जिससे शुरुआत होती है। आवक जोड़ें, जावक घटाएँ – तीनों बार न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     100,
+     25,
+     25
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-29-3",
+   "answer": 2,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "78",
+     "131",
+     "105",
+     "157"
+    ],
+    "why": "Data: Start (kg) = 104, In (kg) = 27, Out (kg) = 26.\nCombine the starting stock and arrivals before subtracting departures.\n104 + 27 − 26 = 105",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "Start is the level you begin with. Add In, subtract Out – do not add all three bars."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "78",
+     "131",
+     "105",
+     "157"
+    ],
+    "why": "आँकड़े: आरंभ (किग्रा) = 104, आया (किग्रा) = 27, गया (किग्रा) = 26।\nपहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n104 + 27 − 26 = 105",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "आरंभ वह स्तर है जिससे शुरुआत होती है। आवक जोड़ें, जावक घटाएँ – तीनों बार न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     104,
+     27,
+     26
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-29-4",
+   "answer": 0,
+   "level": 2,
+   "en": {
+    "stem": "Water tank (litres): Start 500, Filled 350, Used 420. How many litres are left?",
+    "options": [
+     "430",
+     "1270",
+     "570",
+     "70"
+    ],
+    "why": "Closing = start + filled − used = 500 + 350 − 420 = 430.",
+    "alternate": "Net flow = 350 − 420 = −70, so the level falls from 500 to 430.",
+    "hint": "Water used leaves the tank: subtract it."
+   },
+   "hi": {
+    "stem": "पानी की टंकी (लीटर): आरंभ 500, भरा 350, इस्तेमाल 420। कितने लीटर बचे?",
+    "options": [
+     "430",
+     "1270",
+     "570",
+     "70"
+    ],
+    "why": "अंतिम = आरंभ + भरा − इस्तेमाल = 500 + 350 − 420 = 430।",
+    "alternate": "शुद्ध प्रवाह = 350 − 420 = −70, इसलिए स्तर 500 से घटकर 430 होता है।",
+    "hint": "इस्तेमाल हुआ पानी टंकी से निकलता है: उसे घटाएँ।"
+   }
+  },
+  {
+   "id": "DI-29-5",
+   "answer": 2,
+   "level": 3,
+   "en": {
+    "stem": "Bags in a warehouse. Opening on Monday: 240. Mon: in 60, out 85. Tue: in 45, out 30. Wed: in 0, out 70. Find the closing stock on Wednesday.",
+    "options": [
+     "230",
+     "345",
+     "160",
+     "185"
+    ],
+    "why": "Total in = 60 + 45 + 0 = 105. Total out = 85 + 30 + 70 = 185. Closing = 240 + 105 − 185 = 160.",
+    "alternate": "Day by day: Mon 240 + 60 − 85 = 215; Tue 215 + 45 − 30 = 230; Wed 230 − 70 = 160.",
+    "hint": "Wednesday has no inflow but still has an outflow. Don't stop at Tuesday."
+   },
+   "hi": {
+    "stem": "गोदाम में बोरे। सोमवार को आरंभिक: 240। सोम: आवक 60, जावक 85। मंगल: आवक 45, जावक 30। बुध: आवक 0, जावक 70। बुधवार का अंतिम भंडार निकालें।",
+    "options": [
+     "230",
+     "345",
+     "160",
+     "185"
+    ],
+    "why": "कुल आवक = 60 + 45 + 0 = 105। कुल जावक = 85 + 30 + 70 = 185। अंतिम = 240 + 105 − 185 = 160।",
+    "alternate": "दिन-ब-दिन: सोम 240 + 60 − 85 = 215; मंगल 215 + 45 − 30 = 230; बुध 230 − 70 = 160।",
+    "hint": "बुधवार को आवक नहीं है पर जावक है। मंगलवार पर न रुकें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC DI tables on production and sales, stock in a warehouse, or population with births, deaths and migration all follow this rule, and the arithmetic chapters use it for tanks and bank balances. Business stock registers, bank passbooks and census reports are built the same way. Mixing up which rows add and which subtract is the trap the options are built around.",
+   "examples": [
+    {
+     "text": "Start 108, In 29, Out 27",
+     "note": "Closing = 108 + 29 − 27 = 110."
+    },
+    {
+     "text": "Net flow for the same data",
+     "note": "29 − 27 = +2: the stock rose by 2."
+    },
+    {
+     "text": "Start 50; Day 1: in 20, out 30; Day 2: in 25, out 10",
+     "note": "Day 1 closes at 50 + 20 − 30 = 40, which opens Day 2: 40 + 25 − 10 = 55."
+    },
+    {
+     "text": "Closing 90, In 40, Out 30: find the opening.",
+     "note": "Opening = 90 − 40 + 30 = 80."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: adding every row, 108 + 29 + 27 = 164.",
+     "note": "Outflow leaves the stock, so it must be subtracted."
+    },
+    {
+     "text": "Day 2 starts from Day 1's closing, not from the first opening.",
+     "note": "Carry the running level forward day by day, or add all inflows and all outflows over the whole period."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC DI में उत्पादन और बिक्री, गोदाम का भंडार, या जन्म, मृत्यु और प्रवास वाली जनसंख्या की तालिकाएँ इसी नियम पर चलती हैं, और गणित के अध्याय टंकी व बैंक बैलेंस में इसे लगाते हैं। दुकान का स्टॉक रजिस्टर, बैंक पासबुक और जनगणना रिपोर्ट भी ऐसे ही बनते हैं। कौन सी पंक्ति जुड़ेगी और कौन सी घटेगी, यही गड़बड़ विकल्पों का जाल होती है।",
+   "examples": [
+    {
+     "text": "आरंभ 108, आवक 29, जावक 27",
+     "note": "अंतिम = 108 + 29 − 27 = 110।"
+    },
+    {
+     "text": "उन्हीं आँकड़ों का शुद्ध प्रवाह",
+     "note": "29 − 27 = +2: भंडार 2 बढ़ा।"
+    },
+    {
+     "text": "आरंभ 50; दिन 1: आवक 20, जावक 30; दिन 2: आवक 25, जावक 10",
+     "note": "दिन 1 का अंत 50 + 20 − 30 = 40, यही दिन 2 का आरंभ: 40 + 25 − 10 = 55।"
+    },
+    {
+     "text": "अंतिम 90, आवक 40, जावक 30: आरंभिक निकालें।",
+     "note": "आरंभिक = 90 − 40 + 30 = 80।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: हर पंक्ति जोड़ना, 108 + 29 + 27 = 164।",
+     "note": "जावक भंडार से बाहर जाती है, इसलिए उसे घटाना ज़रूरी है।"
+    },
+    {
+     "text": "दिन 2 की शुरुआत दिन 1 के अंतिम भंडार से होती है, पहले आरंभिक भंडार से नहीं।",
+     "note": "चलता हुआ स्तर दिन-ब-दिन आगे ले जाएँ, या पूरी अवधि की सारी आवक और सारी जावक एक साथ लें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Closing = opening + in − out",
+    "parts": [
+     {
+      "text": "Opening 108",
+      "tag": "starting level"
+     },
+     {
+      "text": "+ In 29",
+      "tag": "arrivals: add"
+     },
+     {
+      "text": "− Out 27",
+      "tag": "departures: subtract"
+     },
+     {
+      "text": "= Closing 110",
+      "tag": "level at the end"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "अंतिम = आरंभिक + आवक − जावक",
+    "parts": [
+     {
+      "text": "आरंभिक 108",
+      "tag": "शुरुआती स्तर"
+     },
+     {
+      "text": "+ आवक 29",
+      "tag": "आया: जोड़ें"
+     },
+     {
+      "text": "− जावक 27",
+      "tag": "गया: घटाएँ"
+     },
+     {
+      "text": "= अंतिम 110",
+      "tag": "अंत का स्तर"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Rice stock (kg): Start 108, In 29, Out 27. What stock remains at the end?",
+    "steps": [
+     "Start is a level; In adds; Out subtracts.",
+     "108 + 29 = 137.",
+     "137 − 27 = 110."
+    ],
+    "answer": "110 kg – opening plus inflow minus outflow."
+   },
+   "hi": {
+    "problem": "चावल का भंडार (kg): आरंभ 108, आवक 29, जावक 27। अंत में कितना भंडार बचा?",
+    "steps": [
+     "आरंभ एक स्तर है; आवक जुड़ती है; जावक घटती है।",
+     "108 + 29 = 137।",
+     "137 − 27 = 110।"
+    ],
+    "answer": "110 kg – आरंभिक + आवक − जावक।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Opening on Monday: 60 kg. Mon: in 25, out 18. Tue: in 10, out 30. Wed: in 40, out 22. Find the closing stock on Wednesday.",
+    "steps": [
+     "Total in = 25 + 10 + 40 = 75.",
+     "Total out = 18 + 30 + 22 = 70.",
+     "Closing = 60 + 75 − 70 = 65."
+    ],
+    "answer": "65 kg – the day-by-day path gives the same: 67, 47, 65."
+   },
+   "hi": {
+    "problem": "सोमवार को आरंभिक: 60 kg। सोम: आवक 25, जावक 18। मंगल: आवक 10, जावक 30। बुध: आवक 40, जावक 22। बुधवार का अंतिम भंडार निकालें।",
+    "steps": [
+     "कुल आवक = 25 + 10 + 40 = 75।",
+     "कुल जावक = 18 + 30 + 22 = 70।",
+     "अंतिम = 60 + 75 − 70 = 65।"
+    ],
+    "answer": "65 kg – दिन-ब-दिन भी यही: 67, 47, 65।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A shop opened with 150 units, received 70 and closed with 135. How many units were sold?",
+    "steps": [
+     "Outflow = opening + inflow − closing.",
+     "150 + 70 − 135 = 85."
+    ],
+    "answer": "85 units – check: 150 + 70 − 85 = 135."
+   },
+   "hi": {
+    "problem": "एक दुकान 150 इकाइयों से शुरू हुई, 70 आईं और अंत में 135 बचीं। कितनी इकाइयाँ बिकीं?",
+    "steps": [
+     "जावक = आरंभिक + आवक − अंतिम।",
+     "150 + 70 − 135 = 85।"
+    ],
+    "answer": "85 इकाइयाँ – जाँच: 150 + 70 − 85 = 135।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A town had 12000 people. In a year there were 340 births and 120 deaths; 200 people moved in and 260 moved out. Find the population at the end of the year.",
+    "steps": [
+     "Inflows: births 340 + moved in 200 = 540.",
+     "Outflows: deaths 120 + moved out 260 = 380.",
+     "12000 + 540 − 380 = 12160."
+    ],
+    "answer": "12160 – the net flow is +160."
+   },
+   "hi": {
+    "problem": "एक शहर में 12000 लोग थे। एक वर्ष में 340 जन्म और 120 मृत्यु हुईं; 200 लोग आए और 260 लोग चले गए। वर्ष के अंत में जनसंख्या निकालें।",
+    "steps": [
+     "आवक: जन्म 340 + आए 200 = 540।",
+     "जावक: मृत्यु 120 + गए 260 = 380।",
+     "12000 + 540 − 380 = 12160।"
+    ],
+    "answer": "12160 – शुद्ध प्रवाह +160 है।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-fixed-and-variable-cost",
+ "subject": "quant",
+ "chapter": "profit_loss",
+ "en": {
+  "title": "Fixed and variable cost",
+  "idea": "Separate the one-time charge from the cost paid for each unit.",
+  "example": [
+   "A courier charges ₹55 once plus an equal fee per box. Sending 6 boxes costs ₹127. Find the fee per box in rupees.",
+   "Subtract the fixed charge before dividing by the number of boxes.",
+   "(127 − 55) ÷ 6 = 12"
+  ]
+ },
+ "hi": {
+  "title": "स्थिर और बदलती लागत",
+  "idea": "एक बार लगने वाले शुल्क को प्रति इकाई लागत से अलग करें।",
+  "example": [
+   "कूरियर एक बार ₹55 और हर डिब्बे पर बराबर शुल्क लेता है। 6 डिब्बे भेजने में ₹127 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+   "डिब्बों की संख्या से भाग देने से पहले स्थिर शुल्क घटाएँ।",
+   "(127 − 55) ÷ 6 = 12"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-13-1",
+   "answer": 3,
+   "en": {
+    "stem": "A courier charges ₹25 once plus an equal fee per box. Sending 4 boxes costs ₹49. Find the fee per box in rupees.",
+    "options": [
+     "5",
+     "8",
+     "24",
+     "6"
+    ],
+    "why": "Subtract the fixed charge before dividing by the number of boxes.\n(49 − 25) ÷ 4 = 6",
+    "alternate": "Check by rebuilding the bill. Multiply the unit fee by the count, then add the fixed fee once.",
+    "hint": "Separate the one-time charge from the cost paid for each unit."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹25 और हर डिब्बे पर बराबर शुल्क लेता है। 4 डिब्बे भेजने में ₹49 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "5",
+     "8",
+     "24",
+     "6"
+    ],
+    "why": "डिब्बों की संख्या से भाग देने से पहले स्थिर शुल्क घटाएँ।\n(49 − 25) ÷ 4 = 6",
+    "alternate": "बिल फिर से बनाकर जाँचें। प्रति डिब्बा शुल्क को संख्या से गुणा करें और स्थिर शुल्क एक बार जोड़ें।",
+    "hint": "एक बार लगने वाले शुल्क को प्रति इकाई लागत से अलग करें।"
+   }
+  },
+  {
+   "id": "Maths-13-2",
+   "answer": 0,
+   "en": {
+    "stem": "A courier charges ₹30 once plus an equal fee per box. Sending 5 boxes costs ₹65. Find the fee per box in rupees.",
+    "options": [
+     "7",
+     "35",
+     "9",
+     "6"
+    ],
+    "why": "Subtract the fixed charge before dividing by the number of boxes.\n(65 − 30) ÷ 5 = 7",
+    "alternate": "Check by rebuilding the bill. Multiply the unit fee by the count, then add the fixed fee once.",
+    "hint": "Separate the one-time charge from the cost paid for each unit."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹30 और हर डिब्बे पर बराबर शुल्क लेता है। 5 डिब्बे भेजने में ₹65 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "7",
+     "35",
+     "9",
+     "6"
+    ],
+    "why": "डिब्बों की संख्या से भाग देने से पहले स्थिर शुल्क घटाएँ।\n(65 − 30) ÷ 5 = 7",
+    "alternate": "बिल फिर से बनाकर जाँचें। प्रति डिब्बा शुल्क को संख्या से गुणा करें और स्थिर शुल्क एक बार जोड़ें।",
+    "hint": "एक बार लगने वाले शुल्क को प्रति इकाई लागत से अलग करें।"
+   }
+  },
+  {
+   "id": "Maths-13-3",
+   "answer": 1,
+   "en": {
+    "stem": "A courier charges ₹35 once plus an equal fee per box. Sending 6 boxes costs ₹83. Find the fee per box in rupees.",
+    "options": [
+     "7",
+     "8",
+     "10",
+     "48"
+    ],
+    "why": "Subtract the fixed charge before dividing by the number of boxes.\n(83 − 35) ÷ 6 = 8",
+    "alternate": "Check by rebuilding the bill. Multiply the unit fee by the count, then add the fixed fee once.",
+    "hint": "Separate the one-time charge from the cost paid for each unit."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹35 और हर डिब्बे पर बराबर शुल्क लेता है। 6 डिब्बे भेजने में ₹83 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "7",
+     "8",
+     "10",
+     "48"
+    ],
+    "why": "डिब्बों की संख्या से भाग देने से पहले स्थिर शुल्क घटाएँ।\n(83 − 35) ÷ 6 = 8",
+    "alternate": "बिल फिर से बनाकर जाँचें। प्रति डिब्बा शुल्क को संख्या से गुणा करें और स्थिर शुल्क एक बार जोड़ें।",
+    "hint": "एक बार लगने वाले शुल्क को प्रति इकाई लागत से अलग करें।"
+   }
+  },
+  {
+   "id": "Maths-28-1",
+   "answer": 0,
+   "en": {
+    "stem": "A courier charges ₹40 once plus an equal fee per box. Sending 3 boxes costs ₹67. Find the fee per box in rupees.",
+    "options": [
+     "9",
+     "27",
+     "11",
+     "8"
+    ],
+    "why": "Subtract the fixed charge before dividing by the number of boxes.\n(67 − 40) ÷ 3 = 9",
+    "alternate": "Check by rebuilding the bill. Multiply the unit fee by the count, then add the fixed fee once.",
+    "hint": "Separate the one-time charge from the cost paid for each unit."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹40 और हर डिब्बे पर बराबर शुल्क लेता है। 3 डिब्बे भेजने में ₹67 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "9",
+     "27",
+     "11",
+     "8"
+    ],
+    "why": "डिब्बों की संख्या से भाग देने से पहले स्थिर शुल्क घटाएँ।\n(67 − 40) ÷ 3 = 9",
+    "alternate": "बिल फिर से बनाकर जाँचें। प्रति डिब्बा शुल्क को संख्या से गुणा करें और स्थिर शुल्क एक बार जोड़ें।",
+    "hint": "एक बार लगने वाले शुल्क को प्रति इकाई लागत से अलग करें।"
+   }
+  },
+  {
+   "id": "Maths-28-2",
+   "answer": 1,
+   "en": {
+    "stem": "A courier charges ₹45 once plus an equal fee per box. Sending 4 boxes costs ₹85. Find the fee per box in rupees.",
+    "options": [
+     "9",
+     "10",
+     "12",
+     "40"
+    ],
+    "why": "Subtract the fixed charge before dividing by the number of boxes.\n(85 − 45) ÷ 4 = 10",
+    "alternate": "Check by rebuilding the bill. Multiply the unit fee by the count, then add the fixed fee once.",
+    "hint": "Separate the one-time charge from the cost paid for each unit."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹45 और हर डिब्बे पर बराबर शुल्क लेता है। 4 डिब्बे भेजने में ₹85 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "9",
+     "10",
+     "12",
+     "40"
+    ],
+    "why": "डिब्बों की संख्या से भाग देने से पहले स्थिर शुल्क घटाएँ।\n(85 − 45) ÷ 4 = 10",
+    "alternate": "बिल फिर से बनाकर जाँचें। प्रति डिब्बा शुल्क को संख्या से गुणा करें और स्थिर शुल्क एक बार जोड़ें।",
+    "hint": "एक बार लगने वाले शुल्क को प्रति इकाई लागत से अलग करें।"
+   }
+  },
+  {
+   "id": "Maths-28-3",
+   "answer": 2,
+   "en": {
+    "stem": "A courier charges ₹50 once plus an equal fee per box. Sending 5 boxes costs ₹105. Find the fee per box in rupees.",
+    "options": [
+     "55",
+     "13",
+     "11",
+     "10"
+    ],
+    "why": "Subtract the fixed charge before dividing by the number of boxes.\n(105 − 50) ÷ 5 = 11",
+    "alternate": "Check by rebuilding the bill. Multiply the unit fee by the count, then add the fixed fee once.",
+    "hint": "Separate the one-time charge from the cost paid for each unit."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹50 और हर डिब्बे पर बराबर शुल्क लेता है। 5 डिब्बे भेजने में ₹105 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "55",
+     "13",
+     "11",
+     "10"
+    ],
+    "why": "डिब्बों की संख्या से भाग देने से पहले स्थिर शुल्क घटाएँ।\n(105 − 50) ÷ 5 = 11",
+    "alternate": "बिल फिर से बनाकर जाँचें। प्रति डिब्बा शुल्क को संख्या से गुणा करें और स्थिर शुल्क एक बार जोड़ें।",
+    "hint": "एक बार लगने वाले शुल्क को प्रति इकाई लागत से अलग करें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

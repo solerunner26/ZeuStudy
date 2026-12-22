@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-himalayan-belts",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "Himalayan belts",
+  "idea": "Himadri → the highest and northernmost main Himalayan belt. Shiwalik → the outer foothill belt.",
+  "example": [
+   "Clue: the outer foothill belt. Match: Shiwalik. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "हिमालय की श्रेणियाँ",
+  "idea": "हिमाद्रि → हिमालय की सबसे ऊँची और उत्तरी मुख्य श्रेणी। शिवालिक → सबसे बाहरी पादपर्वतीय श्रेणी।",
+  "example": [
+   "संकेत: सबसे बाहरी पादपर्वतीय श्रेणी। सही जोड़ी: शिवालिक। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_01_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which belt is also called the Great Himalaya?",
+    "options": [
+     "Shiwalik",
+     "Andaman and Nicobar",
+     "Bhangar",
+     "Himadri"
+    ],
+    "why": "Himadri fits the clue: the highest and northernmost main Himalayan belt. Compare Shiwalik: the outer foothill belt.",
+    "alternate": "Swap the clue. If the question were about the outer foothill belt, choose Shiwalik. Here look for the highest and northernmost main Himalayan belt.",
+    "hint": "Himadri → the highest and northernmost main Himalayan belt. Shiwalik → the outer foothill belt."
+   },
+   "hi": {
+    "stem": "महान हिमालय किस श्रेणी का दूसरा नाम है?",
+    "options": [
+     "शिवालिक",
+     "अंडमान और निकोबार",
+     "बांगर",
+     "हिमाद्रि"
+    ],
+    "why": "हिमाद्रि का संकेत है: हिमालय की सबसे ऊँची और उत्तरी मुख्य श्रेणी। तुलना करें: शिवालिक — सबसे बाहरी पादपर्वतीय श्रेणी।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सबसे बाहरी पादपर्वतीय श्रेणी’ की, तो उत्तर होता शिवालिक। यहाँ देखें: हिमालय की सबसे ऊँची और उत्तरी मुख्य श्रेणी।",
+    "hint": "हिमाद्रि → हिमालय की सबसे ऊँची और उत्तरी मुख्य श्रेणी। शिवालिक → सबसे बाहरी पादपर्वतीय श्रेणी।"
+   }
+  },
+  {
+   "id": "GK_01_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which range forms the outermost Himalayan belt beside the plains?",
+    "options": [
+     "Andaman and Nicobar",
+     "Shiwalik",
+     "Himadri",
+     "Western Ghats"
+    ],
+    "why": "Shiwalik fits the clue: the outer foothill belt. Compare Himadri: the highest and northernmost main Himalayan belt.",
+    "alternate": "Swap the clue. If the question were about the highest and northernmost main Himalayan belt, choose Himadri. Here look for the outer foothill belt.",
+    "hint": "Himadri → the highest and northernmost main Himalayan belt. Shiwalik → the outer foothill belt."
+   },
+   "hi": {
+    "stem": "मैदानों के पास हिमालय की सबसे बाहरी श्रेणी कौन सी है?",
+    "options": [
+     "अंडमान और निकोबार",
+     "शिवालिक",
+     "हिमाद्रि",
+     "पश्चिमी घाट"
+    ],
+    "why": "शिवालिक का संकेत है: सबसे बाहरी पादपर्वतीय श्रेणी। तुलना करें: हिमाद्रि — हिमालय की सबसे ऊँची और उत्तरी मुख्य श्रेणी।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘हिमालय की सबसे ऊँची और उत्तरी मुख्य श्रेणी’ की, तो उत्तर होता हिमाद्रि। यहाँ देखें: सबसे बाहरी पादपर्वतीय श्रेणी।",
+    "hint": "हिमाद्रि → हिमालय की सबसे ऊँची और उत्तरी मुख्य श्रेणी। शिवालिक → सबसे बाहरी पादपर्वतीय श्रेणी।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

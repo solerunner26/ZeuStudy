@@ -1,0 +1,431 @@
+{
+ "id": "u-gk-energy-and-rate",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Joule and watt: energy and power",
+  "idea": "Energy is the ability to do work. Work is done when a force moves something through a distance: lifting a book, pushing a cart, pumping water. Both work and energy are measured in the joule (J). 1 joule is the work done when a force of 1 newton moves a body 1 metre: W = F × d.\n\nPower is how fast the work is done or the energy is used: the rate of energy transfer. Its SI unit is the watt (W), and 1 watt = 1 joule per second. So P = W ÷ t. Two people can lift the same box onto the same shelf and do the same work in joules, but the one who does it faster has more power in watts.\n\nBills and appliances use bigger units. 1 kilowatt (kW) = 1000 W. The kilowatt-hour (kWh), the 'unit' on an electricity bill, is energy, not power: it is the energy used by a 1 kW device running for 1 hour. 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J. An older power unit, 1 horsepower, is about 746 W.\n\nMethod: 1) Decide if the question asks for energy (how much) or power (how fast). 2) For energy use W = F × d, or energy = power × time. 3) For power use P = W ÷ t, with time in seconds. 4) For bills, use kW × hours = kWh.\n\nMemory aid: 'Joule = how much, Watt = how fast'.",
+  "example": [
+   "A force of 10 N pushes a box 2 m. How much work is done?",
+   "W = F × d.",
+   "W = 10 × 2.",
+   "20 J."
+  ]
+ },
+ "hi": {
+  "title": "जूल और वाट: ऊर्जा और शक्ति",
+  "idea": "ऊर्जा (energy) कार्य करने की क्षमता है। कार्य (work) तब होता है जब कोई बल किसी वस्तु को कुछ दूरी तक हिलाता है: किताब उठाना, ठेला धकेलना, पानी पंप करना। कार्य और ऊर्जा दोनों जूल (J) में मापे जाते हैं। 1 जूल वह कार्य है जब 1 न्यूटन बल किसी वस्तु को 1 मीटर हिलाता है: W = F × d।\n\nशक्ति (power) बताती है कि कार्य कितनी तेज़ी से होता है या ऊर्जा कितनी तेज़ी से खर्च होती है, यानी ऊर्जा अंतरण की दर। इसका SI मात्रक वाट (W) है, और 1 वाट = 1 जूल प्रति सेकंड। तो P = W ÷ t। दो लोग एक ही डिब्बा एक ही शेल्फ पर रखें तो जूल में कार्य बराबर है, पर जो जल्दी रखता है उसकी शक्ति (वाट) ज़्यादा है।\n\nबिल और उपकरणों में बड़े मात्रक चलते हैं। 1 किलोवाट (kW) = 1000 W। किलोवाट-घंटा (kWh), बिजली बिल की 'यूनिट', ऊर्जा है, शक्ति नहीं: यह 1 kW का उपकरण 1 घंटा चलने पर खर्च ऊर्जा है। 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J। शक्ति का एक पुराना मात्रक, 1 हॉर्सपावर, लगभग 746 W है।\n\nतरीका: 1) तय करें कि प्रश्न ऊर्जा (कितना) पूछ रहा है या शक्ति (कितनी तेज़ी से)। 2) ऊर्जा के लिए W = F × d, या ऊर्जा = शक्ति × समय। 3) शक्ति के लिए P = W ÷ t, समय सेकंड में। 4) बिल के लिए kW × घंटे = kWh।\n\nयाद रखने का तरीका: 'जूल = कितना, वाट = कितनी तेज़ी से'।",
+  "example": [
+   "10 N का बल एक डिब्बे को 2 m धकेलता है। कितना कार्य हुआ?",
+   "W = F × d।",
+   "W = 10 × 2।",
+   "20 J।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_24_1",
+   "answer": 0,
+   "en": {
+    "stem": "A book is lifted onto a shelf. Which SI unit measures work done?",
+    "options": [
+     "joule",
+     "ampere",
+     "volt",
+     "watt"
+    ],
+    "why": "Lifting a book moves it against gravity through a height, so work is done, and work is measured in joule.",
+    "alternate": "watt would tell how fast the book was lifted, not how much work; ampere and volt belong to circuits.",
+    "hint": "Work answers \"how much\", not \"how fast\"."
+   },
+   "hi": {
+    "stem": "किताब शेल्फ पर उठाई गई। किया गया कार्य किस एसआई मात्रक में है?",
+    "options": [
+     "जूल",
+     "ऐम्पियर",
+     "वोल्ट",
+     "वाट"
+    ],
+    "why": "किताब उठाने में उसे गुरुत्व के विरुद्ध ऊँचाई तक ले जाते हैं, इसलिए कार्य होता है, और कार्य जूल में मापा जाता है।",
+    "alternate": "वाट बताता कि किताब कितनी जल्दी उठाई गई, कितना कार्य नहीं; ऐम्पियर और वोल्ट परिपथ के हैं।",
+    "hint": "कार्य \"कितना\" बताता है, \"कितनी तेज़ी\" नहीं।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_24_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which named SI unit equals a joule per second?",
+    "options": [
+     "joule",
+     "pascal",
+     "lumen",
+     "watt"
+    ],
+    "why": "Power is energy per unit time, and 1 joule per second is 1 watt.",
+    "alternate": "joule is the energy itself, pascal is pressure and lumen is light output.",
+    "hint": "Energy per second = power."
+   },
+   "hi": {
+    "stem": "एक जूल प्रति सेकंड किस एसआई मात्रक के बराबर है?",
+    "options": [
+     "जूल",
+     "पास्कल",
+     "ल्यूमेन",
+     "वाट"
+    ],
+    "why": "शक्ति प्रति इकाई समय ऊर्जा है, और 1 जूल प्रति सेकंड = 1 वाट।",
+    "alternate": "जूल खुद ऊर्जा है, पास्कल दाब और ल्यूमेन प्रकाश का मात्रक है।",
+    "hint": "ऊर्जा प्रति सेकंड = शक्ति।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_24_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "The kilowatt-hour (kWh) on an electricity bill is a unit of:",
+    "options": [
+     "Power",
+     "Current",
+     "Force",
+     "Energy"
+    ],
+    "why": "kWh = kilowatt × hour = power × time, which is energy. 1 kWh = 3.6 × 10⁶ J.",
+    "alternate": "You pay for how much electricity you used, not how fast, so the bill counts energy.",
+    "hint": "Power multiplied by time gives what?"
+   },
+   "hi": {
+    "stem": "बिजली बिल पर किलोवाट-घंटा (kWh) किसका मात्रक है?",
+    "options": [
+     "शक्ति",
+     "धारा",
+     "बल",
+     "ऊर्जा"
+    ],
+    "why": "kWh = किलोवाट × घंटा = शक्ति × समय, जो ऊर्जा है। 1 kWh = 3.6 × 10⁶ J।",
+    "alternate": "आप इस्तेमाल की गई बिजली की मात्रा का भुगतान करते हैं, रफ़्तार का नहीं, इसलिए बिल ऊर्जा गिनता है।",
+    "hint": "शक्ति × समय से क्या मिलता है?"
+   }
+  },
+  {
+   "id": "GK_24_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A motor does 1200 J of work in 4 s. What is its power?",
+    "options": [
+     "4800 W",
+     "300 W",
+     "30 W",
+     "1204 W"
+    ],
+    "why": "P = W ÷ t = 1200 ÷ 4 = 300 W. Multiplying gives the wrong 4800.",
+    "alternate": "Per second the motor does 1200 ÷ 4 = 300 J, and 300 J per second is 300 W.",
+    "hint": "P = W ÷ t."
+   },
+   "hi": {
+    "stem": "एक मोटर 4 s में 1200 J कार्य करती है। उसकी शक्ति कितनी है?",
+    "options": [
+     "4800 W",
+     "300 W",
+     "30 W",
+     "1204 W"
+    ],
+    "why": "P = W ÷ t = 1200 ÷ 4 = 300 W। गुणा करने पर गलत 4800 आता है।",
+    "alternate": "हर सेकंड मोटर 1200 ÷ 4 = 300 J कार्य करती है, और 300 J प्रति सेकंड = 300 W।",
+    "hint": "P = W ÷ t।"
+   }
+  },
+  {
+   "id": "GK_24_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "1 kWh is equal to:",
+    "options": [
+     "1000 J",
+     "3600 J",
+     "3.6 × 10⁹ J",
+     "3.6 × 10⁶ J"
+    ],
+    "why": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10⁶ J.",
+    "alternate": "3600 J is only 1 W for 1 hour; a kilowatt is 1000 times more.",
+    "hint": "Change kW to W and hour to seconds, then multiply."
+   },
+   "hi": {
+    "stem": "1 kWh बराबर है:",
+    "options": [
+     "1000 J",
+     "3600 J",
+     "3.6 × 10⁹ J",
+     "3.6 × 10⁶ J"
+    ],
+    "why": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10⁶ J।",
+    "alternate": "3600 J सिर्फ़ 1 W का 1 घंटा है; किलोवाट उससे 1000 गुना है।",
+    "hint": "kW को W और घंटे को सेकंड में बदलकर गुणा करें।"
+   }
+  },
+  {
+   "id": "GK_24_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "A 2000 W heater is used for 3 hours every day for 30 days. How much energy does it use?",
+    "options": [
+     "6 kWh",
+     "180 kWh",
+     "60 kWh",
+     "180000 kWh"
+    ],
+    "why": "2000 W = 2 kW. Per day: 2 × 3 = 6 kWh. For 30 days: 6 × 30 = 180 kWh. 6 kWh is only one day.",
+    "alternate": "Total hours = 3 × 30 = 90 h; energy = 2 kW × 90 h = 180 kWh.",
+    "hint": "Change W to kW before multiplying."
+   },
+   "hi": {
+    "stem": "2000 W का हीटर 30 दिन तक रोज़ 3 घंटे चलता है। कुल कितनी ऊर्जा खर्च होगी?",
+    "options": [
+     "6 kWh",
+     "180 kWh",
+     "60 kWh",
+     "180000 kWh"
+    ],
+    "why": "2000 W = 2 kW। एक दिन: 2 × 3 = 6 kWh। 30 दिन: 6 × 30 = 180 kWh। 6 kWh सिर्फ़ एक दिन का है।",
+    "alternate": "कुल घंटे = 3 × 30 = 90 h; ऊर्जा = 2 kW × 90 h = 180 kWh।",
+    "hint": "गुणा करने से पहले W को kW में बदलें।"
+   }
+  },
+  {
+   "id": "GK_24_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "One horsepower is approximately equal to:",
+    "options": [
+     "1000 W",
+     "100 W",
+     "3600 W",
+     "746 W"
+    ],
+    "why": "1 horsepower ≈ 746 W, a little less than 1 kW.",
+    "alternate": "Remember \"three-quarters of a kilowatt\": 0.75 × 1000 = 750, close to 746.",
+    "hint": "It is a bit less than 1 kW."
+   },
+   "hi": {
+    "stem": "एक हॉर्सपावर लगभग बराबर है:",
+    "options": [
+     "1000 W",
+     "100 W",
+     "3600 W",
+     "746 W"
+    ],
+    "why": "1 हॉर्सपावर ≈ 746 W, 1 kW से थोड़ा कम।",
+    "alternate": "\"किलोवाट का तीन-चौथाई\" याद रखें: 0.75 × 1000 = 750, जो 746 के पास है।",
+    "hint": "यह 1 kW से थोड़ा कम है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Every bulb, fan and motor is rated in watts, and every electricity bill counts kilowatt-hours, so this is the physics you pay for each month. SSC asks the unit of work or power, that 1 W = 1 J/s, that kWh is a unit of energy, its value in joules, horsepower in watts, and short work, power and bill calculations.",
+   "examples": [
+    {
+     "text": "Lifting a book: work in joule",
+     "note": "A force moves the book through a height, so work is done."
+    },
+    {
+     "text": "A 60 W bulb uses 60 J every second.",
+     "note": "1 watt = 1 joule per second."
+    },
+    {
+     "text": "A 1 kW heater for 1 hour uses 1 kWh, one unit.",
+     "note": "kWh = power × time, which is energy."
+    },
+    {
+     "text": "1 kWh = 3.6 × 10⁶ J",
+     "note": "1000 W × 3600 s = 3,600,000 J."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "kWh looks like power but is energy.",
+     "note": "It contains \"watt\", yet it is watt × hour, so it measures energy."
+    },
+    {
+     "text": "Holding a heavy bag still does no work in physics.",
+     "note": "Work needs movement in the direction of the force; with no distance moved, W = F × 0 = 0."
+    }
+   ]
+  },
+  "hi": {
+   "why": "हर बल्ब, पंखा और मोटर वाट में रेट होता है, और हर बिजली बिल किलोवाट-घंटे गिनता है, यानी यह वह भौतिकी है जिसका आप हर महीने भुगतान करते हैं। SSC पूछता है कि कार्य या शक्ति का मात्रक क्या है, 1 W = 1 J/s, kWh ऊर्जा का मात्रक है, उसका जूल में मान, हॉर्सपावर वाट में, और कार्य, शक्ति व बिल के छोटे प्रश्न।",
+   "examples": [
+    {
+     "text": "किताब उठाना: कार्य जूल में",
+     "note": "बल किताब को कुछ ऊँचाई तक ले जाता है, इसलिए कार्य होता है।"
+    },
+    {
+     "text": "60 W का बल्ब हर सेकंड 60 J खर्च करता है।",
+     "note": "1 वाट = 1 जूल प्रति सेकंड।"
+    },
+    {
+     "text": "1 kW का हीटर 1 घंटा चले तो 1 kWh, यानी एक यूनिट।",
+     "note": "kWh = शक्ति × समय, जो ऊर्जा है।"
+    },
+    {
+     "text": "1 kWh = 3.6 × 10⁶ J",
+     "note": "1000 W × 3600 s = 3,600,000 J।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "kWh शक्ति जैसा दिखता है पर ऊर्जा है।",
+     "note": "इसमें \"वाट\" है, पर यह वाट × घंटा है, इसलिए यह ऊर्जा मापता है।"
+    },
+    {
+     "text": "भारी थैला स्थिर पकड़े रहने पर भौतिकी में कार्य नहीं होता।",
+     "note": "कार्य के लिए बल की दिशा में हलचल चाहिए; दूरी शून्य हो तो W = F × 0 = 0।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Energy versus power",
+    "left": {
+     "title": "Energy / work – joule",
+     "items": [
+      "How much",
+      "W = F × d",
+      "Bill unit: kWh"
+     ]
+    },
+    "right": {
+     "title": "Power – watt",
+     "items": [
+      "How fast",
+      "P = W ÷ t",
+      "1 W = 1 J/s"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "ऊर्जा बनाम शक्ति",
+    "left": {
+     "title": "ऊर्जा / कार्य – जूल",
+     "items": [
+      "कितना",
+      "W = F × d",
+      "बिल की यूनिट: kWh"
+     ]
+    },
+    "right": {
+     "title": "शक्ति – वाट",
+     "items": [
+      "कितनी तेज़ी से",
+      "P = W ÷ t",
+      "1 W = 1 J/s"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A force of 10 N pushes a box 2 m. How much work is done?",
+    "steps": [
+     "W = F × d.",
+     "W = 10 × 2."
+    ],
+    "answer": "20 J."
+   },
+   "hi": {
+    "problem": "10 N का बल एक डिब्बे को 2 m धकेलता है। कितना कार्य हुआ?",
+    "steps": [
+     "W = F × d।",
+     "W = 10 × 2।"
+    ],
+    "answer": "20 J।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A pump does 600 J of work in 2 minutes. Find its power.",
+    "steps": [
+     "Change time to seconds: 2 × 60 = 120 s.",
+     "P = W ÷ t = 600 ÷ 120."
+    ],
+    "answer": "5 W."
+   },
+   "hi": {
+    "problem": "एक पंप 2 मिनट में 600 J कार्य करता है। उसकी शक्ति ज्ञात करें।",
+    "steps": [
+     "समय सेकंड में: 2 × 60 = 120 s।",
+     "P = W ÷ t = 600 ÷ 120।"
+    ],
+    "answer": "5 W।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A 100 W bulb glows for 10 hours. How many units (kWh) does it use?",
+    "steps": [
+     "100 W = 0.1 kW.",
+     "Energy = 0.1 kW × 10 h."
+    ],
+    "answer": "1 kWh, one unit."
+   },
+   "hi": {
+    "problem": "100 W का बल्ब 10 घंटे जलता है। कितनी यूनिट (kWh) खर्च होंगी?",
+    "steps": [
+     "100 W = 0.1 kW।",
+     "ऊर्जा = 0.1 kW × 10 h।"
+    ],
+    "answer": "1 kWh, एक यूनिट।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Express 1 kWh in joule.",
+    "steps": [
+     "1 kW = 1000 W and 1 hour = 3600 s.",
+     "Energy = 1000 × 3600 = 3,600,000 J."
+    ],
+    "answer": "3.6 × 10⁶ J."
+   },
+   "hi": {
+    "problem": "1 kWh को जूल में लिखें।",
+    "steps": [
+     "1 kW = 1000 W और 1 घंटा = 3600 s।",
+     "ऊर्जा = 1000 × 3600 = 3,600,000 J।"
+    ],
+    "answer": "3.6 × 10⁶ J।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A 2 kW geyser runs 3 hours. At ₹8 per unit, what is the cost?",
+    "steps": [
+     "Energy = 2 kW × 3 h = 6 kWh.",
+     "Cost = 6 × 8."
+    ],
+    "answer": "₹48."
+   },
+   "hi": {
+    "problem": "2 kW का गीज़र 3 घंटे चलता है। ₹8 प्रति यूनिट पर खर्च कितना?",
+    "steps": [
+     "ऊर्जा = 2 kW × 3 h = 6 kWh।",
+     "खर्च = 6 × 8।"
+    ],
+    "answer": "₹48।"
+   }
+  }
+ ]
+}

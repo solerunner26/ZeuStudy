@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-everyday-metals",
+ "subject": "gk",
+ "chapter": "chemistry",
+ "en": {
+  "title": "Everyday metals",
+  "idea": "Iron → the element denoted by Fe. Copper → the element denoted by Cu.",
+  "example": [
+   "Clue: the element denoted by Cu. Match: Copper. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "रोज़मर्रा की धातुएँ",
+  "idea": "लोहा → Fe से दर्शाया गया तत्व। ताँबा → Cu से दर्शाया गया तत्व।",
+  "example": [
+   "संकेत: Cu से दर्शाया गया तत्व। सही जोड़ी: ताँबा। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_19_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which metal appears in the formula FeO?",
+    "options": [
+     "Iron",
+     "Gold",
+     "Potassium",
+     "Copper"
+    ],
+    "why": "Iron fits the clue: the element denoted by Fe. Compare Copper: the element denoted by Cu.",
+    "alternate": "Swap the clue. If the question were about the element denoted by Cu, choose Copper. Here look for the element denoted by Fe.",
+    "hint": "Iron → the element denoted by Fe. Copper → the element denoted by Cu."
+   },
+   "hi": {
+    "stem": "FeO सूत्र में कौन सी धातु है?",
+    "options": [
+     "लोहा",
+     "सोना",
+     "पोटैशियम",
+     "ताँबा"
+    ],
+    "why": "लोहा का संकेत है: Fe से दर्शाया गया तत्व। तुलना करें: ताँबा — Cu से दर्शाया गया तत्व।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘Cu से दर्शाया गया तत्व’ की, तो उत्तर होता ताँबा। यहाँ देखें: Fe से दर्शाया गया तत्व।",
+    "hint": "लोहा → Fe से दर्शाया गया तत्व। ताँबा → Cu से दर्शाया गया तत्व।"
+   }
+  },
+  {
+   "id": "GK_19_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which metal appears in the formula CuO?",
+    "options": [
+     "Iron",
+     "Sodium",
+     "Gold",
+     "Copper"
+    ],
+    "why": "Copper fits the clue: the element denoted by Cu. Compare Iron: the element denoted by Fe.",
+    "alternate": "Swap the clue. If the question were about the element denoted by Fe, choose Iron. Here look for the element denoted by Cu.",
+    "hint": "Iron → the element denoted by Fe. Copper → the element denoted by Cu."
+   },
+   "hi": {
+    "stem": "CuO सूत्र में कौन सी धातु है?",
+    "options": [
+     "लोहा",
+     "सोडियम",
+     "सोना",
+     "ताँबा"
+    ],
+    "why": "ताँबा का संकेत है: Cu से दर्शाया गया तत्व। तुलना करें: लोहा — Fe से दर्शाया गया तत्व।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘Fe से दर्शाया गया तत्व’ की, तो उत्तर होता लोहा। यहाँ देखें: Cu से दर्शाया गया तत्व।",
+    "hint": "लोहा → Fe से दर्शाया गया तत्व। ताँबा → Cu से दर्शाया गया तत्व।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

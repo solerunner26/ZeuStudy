@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-rocky-neighbours",
+ "subject": "gk",
+ "chapter": "space",
+ "en": {
+  "title": "Rocky neighbours",
+  "idea": "Earth → the third planet from the Sun. Mars → the reddish fourth planet.",
+  "example": [
+   "Clue: the reddish fourth planet. Match: Mars. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "पथरीले पड़ोसी",
+  "idea": "पृथ्वी → सूर्य से तीसरा ग्रह। मंगल → लालिमा वाला चौथा ग्रह।",
+  "example": [
+   "संकेत: लालिमा वाला चौथा ग्रह। सही जोड़ी: मंगल। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_13_1",
+   "answer": 1,
+   "en": {
+    "stem": "Which planet orbits between Venus and Mars?",
+    "options": [
+     "Venus",
+     "Earth",
+     "Mars",
+     "Saturn"
+    ],
+    "why": "Earth fits the clue: the third planet from the Sun. Compare Mars: the reddish fourth planet.",
+    "alternate": "Swap the clue. If the question were about the reddish fourth planet, choose Mars. Here look for the third planet from the Sun.",
+    "hint": "Earth → the third planet from the Sun. Mars → the reddish fourth planet."
+   },
+   "hi": {
+    "stem": "शुक्र और मंगल के बीच किस ग्रह की कक्षा है?",
+    "options": [
+     "शुक्र",
+     "पृथ्वी",
+     "मंगल",
+     "शनि"
+    ],
+    "why": "पृथ्वी का संकेत है: सूर्य से तीसरा ग्रह। तुलना करें: मंगल — लालिमा वाला चौथा ग्रह।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘लालिमा वाला चौथा ग्रह’ की, तो उत्तर होता मंगल। यहाँ देखें: सूर्य से तीसरा ग्रह।",
+    "hint": "पृथ्वी → सूर्य से तीसरा ग्रह। मंगल → लालिमा वाला चौथा ग्रह।"
+   }
+  },
+  {
+   "id": "GK_13_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which rocky planet is just outside Earth's orbit?",
+    "options": [
+     "Earth",
+     "Neptune",
+     "Venus",
+     "Mars"
+    ],
+    "why": "Mars fits the clue: the reddish fourth planet. Compare Earth: the third planet from the Sun.",
+    "alternate": "Swap the clue. If the question were about the third planet from the Sun, choose Earth. Here look for the reddish fourth planet.",
+    "hint": "Earth → the third planet from the Sun. Mars → the reddish fourth planet."
+   },
+   "hi": {
+    "stem": "पृथ्वी की कक्षा के ठीक बाहर कौन सा पथरीला ग्रह है?",
+    "options": [
+     "पृथ्वी",
+     "वरुण",
+     "शुक्र",
+     "मंगल"
+    ],
+    "why": "मंगल का संकेत है: लालिमा वाला चौथा ग्रह। तुलना करें: पृथ्वी — सूर्य से तीसरा ग्रह।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सूर्य से तीसरा ग्रह’ की, तो उत्तर होता पृथ्वी। यहाँ देखें: लालिमा वाला चौथा ग्रह।",
+    "hint": "पृथ्वी → सूर्य से तीसरा ग्रह। मंगल → लालिमा वाला चौथा ग्रह।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

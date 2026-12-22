@@ -1,0 +1,528 @@
+{
+ "id": "u-di-frequency-intervals",
+ "subject": "di",
+ "chapter": "di_stats",
+ "en": {
+  "title": "Frequency tables and class intervals",
+  "idea": "A frequency table groups data into intervals (classes) and shows how many observations fall in each. 'Ages 10–19: 19 people' means 19 people are aged 10, 11, … up to 19. The number 19 here is the frequency, the count of people, not an age.\n\nQuestions use words like 'at least 10', 'less than 20' or 'more than 29'. First turn the words into a cutoff: 'at least 10' means 10 and above, 'less than 20' means up to 19. Then pick every interval that lies fully on the needed side of that cutoff and add their frequencies.\n\nMethod: 1) Write the cutoff from the question. 2) Mark the intervals on the needed side. 3) Add their frequencies. 4) Check with the opposite side: total − the other intervals should give the same answer.\n\nIllustration: ages in completed years 0–9: 11, 10–19: 19, 20–29: 20. 'At least 10' takes 10–19 and 20–29: 19 + 20 = 39. Check: total 50, below 10 is 11, and 50 − 11 = 39.\n\nIntervals are sometimes written as 0–10, 10–20, 20–30. Then the lower limit is included and the upper limit is not, so a value of 10 belongs to 10–20.",
+  "example": [
+   "Ages in completed years: 0–9: 11, 10–19: 19, 20–29: 20. How many people are at least 10 years old?",
+   "'At least 10' = 10 and above.",
+   "Intervals: 10–19 and 20–29.",
+   "Add: 19 + 20 = 39.",
+   "39 people – both intervals at or above the cutoff."
+  ]
+ },
+ "hi": {
+  "title": "आवृत्ति तालिका और वर्ग अंतराल (class intervals)",
+  "idea": "आवृत्ति तालिका (frequency table) आँकड़ों को अंतरालों (classes) में बाँटती है और बताती है कि हर अंतराल में कितने मान हैं। 'आयु 10–19: 19 लोग' का अर्थ है 19 लोगों की आयु 10, 11, … से 19 तक है। यहाँ 19 आवृत्ति (frequency) है, यानी लोगों की गिनती, आयु नहीं।\n\nप्रश्न में 'कम से कम 10', '20 से कम' या '29 से अधिक' जैसे शब्द होते हैं। पहले शब्दों को सीमा (cutoff) में बदलें: 'कम से कम 10' मतलब 10 और उससे ऊपर, '20 से कम' मतलब 19 तक। फिर वे सारे अंतराल चुनें जो पूरी तरह सही तरफ़ हैं और उनकी आवृत्तियाँ जोड़ें।\n\nतरीका: 1) प्रश्न से सीमा लिखें। 2) सही तरफ़ के अंतराल चिह्नित करें। 3) उनकी आवृत्तियाँ जोड़ें। 4) उल्टी तरफ़ से जाँचें: कुल − बाकी अंतराल = वही उत्तर।\n\nउदाहरण: पूरे वर्षों में आयु 0–9: 11, 10–19: 19, 20–29: 20। 'कम से कम 10' में 10–19 और 20–29 आते हैं: 19 + 20 = 39। जाँच: कुल 50, 10 से कम 11, और 50 − 11 = 39।\n\nकभी अंतराल 0–10, 10–20, 20–30 लिखे होते हैं। तब निचली सीमा शामिल होती है और ऊपरी नहीं, इसलिए 10 का मान 10–20 में जाता है।",
+  "example": [
+   "आयु पूरे वर्षों में: 0–9: 11, 10–19: 19, 20–29: 20। कम से कम 10 वर्ष के कितने लोग हैं?",
+   "'कम से कम 10' = 10 और ऊपर।",
+   "अंतराल: 10–19 और 20–29।",
+   "जोड़ें: 19 + 20 = 39।",
+   "39 लोग – सीमा पर और उसके ऊपर के दोनों अंतराल।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-11-1",
+   "answer": 2,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "8",
+     "13",
+     "21",
+     "26"
+    ],
+    "why": "Data: 0–9 (people) = 5, 10–19 (people) = 13, 20–29 (people) = 8.\nInclude both intervals beginning at or above the cutoff.\n13 + 8 = 21",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "'At least 10' means 10 and above: add the 10–19 and 20–29 bars."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "8",
+     "13",
+     "21",
+     "26"
+    ],
+    "why": "आँकड़े: 0–9 (लोग) = 5, 10–19 (लोग) = 13, 20–29 (लोग) = 8।\nसीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n13 + 8 = 21",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "'कम से कम 10' मतलब 10 और ऊपर: 10–19 और 20–29 के बार जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     5,
+     13,
+     8
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-11-2",
+   "answer": 3,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "30",
+     "14",
+     "10",
+     "24"
+    ],
+    "why": "Data: 0–9 (people) = 6, 10–19 (people) = 14, 20–29 (people) = 10.\nInclude both intervals beginning at or above the cutoff.\n14 + 10 = 24",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "'At least 10' means 10 and above: add the 10–19 and 20–29 bars."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "30",
+     "14",
+     "10",
+     "24"
+    ],
+    "why": "आँकड़े: 0–9 (लोग) = 6, 10–19 (लोग) = 14, 20–29 (लोग) = 10।\nसीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n14 + 10 = 24",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "'कम से कम 10' मतलब 10 और ऊपर: 10–19 और 20–29 के बार जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     6,
+     14,
+     10
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-11-3",
+   "answer": 0,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "27",
+     "12",
+     "15",
+     "34"
+    ],
+    "why": "Data: 0–9 (people) = 7, 10–19 (people) = 15, 20–29 (people) = 12.\nInclude both intervals beginning at or above the cutoff.\n15 + 12 = 27",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "'At least 10' means 10 and above: add the 10–19 and 20–29 bars."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "27",
+     "12",
+     "15",
+     "34"
+    ],
+    "why": "आँकड़े: 0–9 (लोग) = 7, 10–19 (लोग) = 15, 20–29 (लोग) = 12।\nसीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n15 + 12 = 27",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "'कम से कम 10' मतलब 10 और ऊपर: 10–19 और 20–29 के बार जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     7,
+     15,
+     12
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-26-1",
+   "answer": 3,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "38",
+     "16",
+     "14",
+     "30"
+    ],
+    "why": "Data: 0–9 (people) = 8, 10–19 (people) = 16, 20–29 (people) = 14.\nInclude both intervals beginning at or above the cutoff.\n16 + 14 = 30",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "'At least 10' means 10 and above: add the 10–19 and 20–29 bars."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "38",
+     "16",
+     "14",
+     "30"
+    ],
+    "why": "आँकड़े: 0–9 (लोग) = 8, 10–19 (लोग) = 16, 20–29 (लोग) = 14।\nसीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n16 + 14 = 30",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "'कम से कम 10' मतलब 10 और ऊपर: 10–19 और 20–29 के बार जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     8,
+     16,
+     14
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-26-2",
+   "answer": 0,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "33",
+     "16",
+     "17",
+     "42"
+    ],
+    "why": "Data: 0–9 (people) = 9, 10–19 (people) = 17, 20–29 (people) = 16.\nInclude both intervals beginning at or above the cutoff.\n17 + 16 = 33",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "'At least 10' means 10 and above: add the 10–19 and 20–29 bars."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "33",
+     "16",
+     "17",
+     "42"
+    ],
+    "why": "आँकड़े: 0–9 (लोग) = 9, 10–19 (लोग) = 17, 20–29 (लोग) = 16।\nसीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n17 + 16 = 33",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "'कम से कम 10' मतलब 10 और ऊपर: 10–19 और 20–29 के बार जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     9,
+     17,
+     16
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-26-3",
+   "answer": 1,
+   "en": {
+    "stem": "Ages are in completed years. How many people are at least 10 years old?",
+    "options": [
+     "46",
+     "36",
+     "18",
+     "28"
+    ],
+    "why": "Data: 0–9 (people) = 10, 10–19 (people) = 18, 20–29 (people) = 18.\nInclude both intervals beginning at or above the cutoff.\n18 + 18 = 36",
+    "alternate": "Subtract everyone below the cutoff from the full group to cross-check.",
+    "hint": "'At least 10' means 10 and above: add the 10–19 and 20–29 bars."
+   },
+   "hi": {
+    "stem": "आयु पूरे वर्षों में है। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "options": [
+     "46",
+     "36",
+     "18",
+     "28"
+    ],
+    "why": "आँकड़े: 0–9 (लोग) = 10, 10–19 (लोग) = 18, 20–29 (लोग) = 18।\nसीमा से शुरू होने वाला और उससे ऊपर वाला, दोनों अंतराल शामिल करें।\n18 + 18 = 36",
+    "alternate": "जाँचने के लिए पूरे समूह से सीमा से कम उम्र के लोग घटाएँ।",
+    "hint": "'कम से कम 10' मतलब 10 और ऊपर: 10–19 और 20–29 के बार जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     10,
+     18,
+     18
+    ],
+    "en": [
+     "0–9 (people)",
+     "10–19 (people)",
+     "20–29 (people)"
+    ],
+    "hi": [
+     "0–9 (लोग)",
+     "10–19 (लोग)",
+     "20–29 (लोग)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-26-4",
+   "answer": 0,
+   "level": 2,
+   "en": {
+    "stem": "Marks of 50 students: 0–10: 4, 10–20: 9, 20–30: 15, 30–40: 14, 40–50: 8 (lower limit included, upper limit not). How many students scored less than 30?",
+    "options": [
+     "28",
+     "37",
+     "13",
+     "22"
+    ],
+    "why": "Less than 30 = classes 0–10, 10–20 and 20–30 (30 itself goes to 30–40). 4 + 9 + 15 = 28.",
+    "alternate": "Total − (30 and above) = 50 − (14 + 8) = 28.",
+    "hint": "The class 20–30 holds marks from 20 up to just below 30, so it is included."
+   },
+   "hi": {
+    "stem": "50 विद्यार्थियों के अंक: 0–10: 4, 10–20: 9, 20–30: 15, 30–40: 14, 40–50: 8 (निचली सीमा शामिल, ऊपरी नहीं)। 30 से कम अंक कितने विद्यार्थियों के हैं?",
+    "options": [
+     "28",
+     "37",
+     "13",
+     "22"
+    ],
+    "why": "30 से कम = वर्ग 0–10, 10–20 और 20–30 (30 स्वयं 30–40 में)। 4 + 9 + 15 = 28।",
+    "alternate": "कुल − (30 और ऊपर) = 50 − (14 + 8) = 28।",
+    "hint": "वर्ग 20–30 में 20 से 30 से ठीक नीचे तक के अंक हैं, इसलिए यह शामिल है।"
+   }
+  },
+  {
+   "id": "DI-26-5",
+   "answer": 2,
+   "level": 3,
+   "en": {
+    "stem": "Ages of 80 visitors (completed years): 0–14: 12, 15–29: 26, 30–44: 22, 45–59: 13, 60 and above: 7. What percentage of visitors are at least 30 years old?",
+    "options": [
+     "47.5%",
+     "25%",
+     "52.5%",
+     "42%"
+    ],
+    "why": "At least 30 = 30–44, 45–59 and 60 and above: 22 + 13 + 7 = 42. Percentage = 42 × 100 ÷ 80 = 52.5.",
+    "alternate": "Below 30 = 12 + 26 = 38, which is 47.5%. So at least 30 = 100 − 47.5 = 52.5%.",
+    "hint": "Count the people first (42), then turn the count into a percentage of 80."
+   },
+   "hi": {
+    "stem": "80 आगंतुकों की आयु (पूरे वर्ष): 0–14: 12, 15–29: 26, 30–44: 22, 45–59: 13, 60 और ऊपर: 7। कितने प्रतिशत आगंतुक कम से कम 30 वर्ष के हैं?",
+    "options": [
+     "47.5%",
+     "25%",
+     "52.5%",
+     "42%"
+    ],
+    "why": "कम से कम 30 = 30–44, 45–59 और 60 व ऊपर: 22 + 13 + 7 = 42। प्रतिशत = 42 × 100 ÷ 80 = 52.5।",
+    "alternate": "30 से कम = 12 + 26 = 38, जो 47.5% है। इसलिए कम से कम 30 = 100 − 47.5 = 52.5%।",
+    "hint": "पहले लोग गिनें (42), फिर गिनती को 80 के प्रतिशत में बदलें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC DI and statistics questions give tables of marks, ages, wages or heights in classes and ask 'how many scored at least 40' or 'what percent are below 30'. The census, school results and salary surveys are reported the same way. Most mistakes come from taking one interval too many or too few at the boundary.",
+   "examples": [
+    {
+     "text": "Ages 0–9: 11, 10–19: 19, 20–29: 20. At least 10 years old?",
+     "note": "10 and above = 10–19 and 20–29: 19 + 20 = 39."
+    },
+    {
+     "text": "Same table: less than 20 years old?",
+     "note": "Up to 19 = 0–9 and 10–19: 11 + 19 = 30."
+    },
+    {
+     "text": "Same table: check by the opposite side.",
+     "note": "Total = 11 + 19 + 20 = 50. Below 10 = 11, so at least 10 = 50 − 11 = 39."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Classes written 10–20, 20–30: where does 20 go?",
+     "note": "In this form the lower limit is included and the upper limit is not, so 20 belongs to 20–30."
+    },
+    {
+     "text": "'More than 10' is not the same as 'at least 10'.",
+     "note": "Age 10 itself is not more than 10. A table cannot split one class, so read the words carefully and match them to a class edge."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC के DI और सांख्यिकी प्रश्नों में अंक, आयु, मज़दूरी या लंबाई की वर्गों वाली तालिका दी जाती है और पूछा जाता है 'कम से कम 40 अंक किसके' या '30 से कम कितने प्रतिशत'। जनगणना, स्कूल के परिणाम और वेतन सर्वे भी ऐसे ही दिखाए जाते हैं। ज़्यादातर गलतियाँ सीमा पर एक अंतराल ज़्यादा या कम लेने से होती हैं।",
+   "examples": [
+    {
+     "text": "आयु 0–9: 11, 10–19: 19, 20–29: 20। कम से कम 10 वर्ष के?",
+     "note": "10 और ऊपर = 10–19 और 20–29: 19 + 20 = 39।"
+    },
+    {
+     "text": "वही तालिका: 20 वर्ष से कम?",
+     "note": "19 तक = 0–9 और 10–19: 11 + 19 = 30।"
+    },
+    {
+     "text": "वही तालिका: उल्टी तरफ़ से जाँच।",
+     "note": "कुल = 11 + 19 + 20 = 50। 10 से कम = 11, इसलिए कम से कम 10 = 50 − 11 = 39।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "वर्ग 10–20, 20–30 लिखे हों: 20 कहाँ जाएगा?",
+     "note": "इस रूप में निचली सीमा शामिल और ऊपरी नहीं, इसलिए 20, 20–30 में जाता है।"
+    },
+    {
+     "text": "'10 से अधिक' और 'कम से कम 10' एक नहीं हैं।",
+     "note": "आयु 10 स्वयं 10 से अधिक नहीं है। तालिका एक वर्ग को बाँट नहीं सकती, इसलिए शब्द ध्यान से पढ़ें और वर्ग की सीमा से मिलाएँ।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "From words to intervals",
+    "steps": [
+     "Turn the words into a cutoff ('at least 10' → 10 and above)",
+     "Mark the intervals fully on that side",
+     "Add their frequencies",
+     "Check: total − the other side"
+    ]
+   },
+   "hi": {
+    "caption": "शब्दों से अंतराल तक",
+    "steps": [
+     "शब्दों को सीमा में बदलें ('कम से कम 10' → 10 और ऊपर)",
+     "उस तरफ़ के पूरे अंतराल चिह्नित करें",
+     "उनकी आवृत्तियाँ जोड़ें",
+     "जाँच: कुल − दूसरी तरफ़"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Ages in completed years: 0–9: 11, 10–19: 19, 20–29: 20. How many people are at least 10 years old?",
+    "steps": [
+     "'At least 10' = 10 and above.",
+     "Intervals: 10–19 and 20–29.",
+     "Add: 19 + 20 = 39."
+    ],
+    "answer": "39 people – both intervals at or above the cutoff."
+   },
+   "hi": {
+    "problem": "आयु पूरे वर्षों में: 0–9: 11, 10–19: 19, 20–29: 20। कम से कम 10 वर्ष के कितने लोग हैं?",
+    "steps": [
+     "'कम से कम 10' = 10 और ऊपर।",
+     "अंतराल: 10–19 और 20–29।",
+     "जोड़ें: 19 + 20 = 39।"
+    ],
+    "answer": "39 लोग – सीमा पर और उसके ऊपर के दोनों अंतराल।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Marks of 60 students: 0–20: 6, 20–40: 14, 40–60: 22, 60–80: 12, 80–100: 6 (lower limit included). How many scored less than 40?",
+    "steps": [
+     "Less than 40 = classes 0–20 and 20–40 (40 itself goes to 40–60).",
+     "Add: 6 + 14 = 20."
+    ],
+    "answer": "20 students."
+   },
+   "hi": {
+    "problem": "60 विद्यार्थियों के अंक: 0–20: 6, 20–40: 14, 40–60: 22, 60–80: 12, 80–100: 6 (निचली सीमा शामिल)। 40 से कम अंक कितनों के?",
+    "steps": [
+     "40 से कम = वर्ग 0–20 और 20–40 (40 स्वयं 40–60 में)।",
+     "जोड़ें: 6 + 14 = 20।"
+    ],
+    "answer": "20 विद्यार्थी।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Same table. What percentage of students scored at least 60?",
+    "steps": [
+     "At least 60 = 60–80 and 80–100: 12 + 6 = 18.",
+     "Percentage = 18 × 100 ÷ 60 = 30."
+    ],
+    "answer": "30% – count first, then divide by the total."
+   },
+   "hi": {
+    "problem": "वही तालिका। कितने प्रतिशत विद्यार्थियों के कम से कम 60 अंक हैं?",
+    "steps": [
+     "कम से कम 60 = 60–80 और 80–100: 12 + 6 = 18।",
+     "प्रतिशत = 18 × 100 ÷ 60 = 30।"
+    ],
+    "answer": "30% – पहले गिनती, फिर कुल से भाग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Daily wages: ₹100–199: 8 workers, ₹200–299: 15, ₹300–399: 12, ₹400–499: 5. How many earn ₹200 or more but less than ₹400?",
+    "steps": [
+     "Lower cutoff 200, upper cutoff 400 (not included).",
+     "Classes: ₹200–299 and ₹300–399.",
+     "Add: 15 + 12 = 27."
+    ],
+    "answer": "27 workers – only the classes between the two cutoffs."
+   },
+   "hi": {
+    "problem": "दैनिक मज़दूरी: ₹100–199: 8 मज़दूर, ₹200–299: 15, ₹300–399: 12, ₹400–499: 5। कितने मज़दूर ₹200 या अधिक पर ₹400 से कम कमाते हैं?",
+    "steps": [
+     "निचली सीमा 200, ऊपरी सीमा 400 (शामिल नहीं)।",
+     "वर्ग: ₹200–299 और ₹300–399।",
+     "जोड़ें: 15 + 12 = 27।"
+    ],
+    "answer": "27 मज़दूर – केवल दोनों सीमाओं के बीच के वर्ग।"
+   }
+  }
+ ]
+}

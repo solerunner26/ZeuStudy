@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-time-and-cycles",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Time and cycles",
+  "idea": "second → duration of a time interval in SI. hertz → frequency in cycles per second.",
+  "example": [
+   "Clue: frequency in cycles per second. Match: hertz. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "समय और चक्र",
+  "idea": "सेकंड → समय अंतराल का एसआई मात्रक। हर्ट्ज़ → प्रति सेकंड चक्रों की आवृत्ति।",
+  "example": [
+   "संकेत: प्रति सेकंड चक्रों की आवृत्ति। सही जोड़ी: हर्ट्ज़। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_22_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which SI base unit measures the duration of a single swing?",
+    "options": [
+     "ohm",
+     "hertz",
+     "second",
+     "becquerel"
+    ],
+    "why": "second fits the clue: duration of a time interval in SI. Compare hertz: frequency in cycles per second.",
+    "alternate": "Swap the clue. If the question were about frequency in cycles per second, choose hertz. Here look for duration of a time interval in SI.",
+    "hint": "second → duration of a time interval in SI. hertz → frequency in cycles per second."
+   },
+   "hi": {
+    "stem": "एक दोलन का समय किस मूल एसआई मात्रक में मापेंगे?",
+    "options": [
+     "ओम",
+     "हर्ट्ज़",
+     "सेकंड",
+     "बेकरेल"
+    ],
+    "why": "सेकंड का संकेत है: समय अंतराल का एसआई मात्रक। तुलना करें: हर्ट्ज़ — प्रति सेकंड चक्रों की आवृत्ति।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘प्रति सेकंड चक्रों की आवृत्ति’ की, तो उत्तर होता हर्ट्ज़। यहाँ देखें: समय अंतराल का एसआई मात्रक।",
+    "hint": "सेकंड → समय अंतराल का एसआई मात्रक। हर्ट्ज़ → प्रति सेकंड चक्रों की आवृत्ति।"
+   }
+  },
+  {
+   "id": "GK_22_2",
+   "answer": 3,
+   "en": {
+    "stem": "Name the special SI unit of frequency for a vibrating string.",
+    "options": [
+     "second",
+     "kelvin",
+     "pascal",
+     "hertz"
+    ],
+    "why": "hertz fits the clue: frequency in cycles per second. Compare second: duration of a time interval in SI.",
+    "alternate": "Swap the clue. If the question were about duration of a time interval in SI, choose second. Here look for frequency in cycles per second.",
+    "hint": "second → duration of a time interval in SI. hertz → frequency in cycles per second."
+   },
+   "hi": {
+    "stem": "कंपित तार की आवृत्ति का विशेष एसआई मात्रक बताइए।",
+    "options": [
+     "सेकंड",
+     "केल्विन",
+     "पास्कल",
+     "हर्ट्ज़"
+    ],
+    "why": "हर्ट्ज़ का संकेत है: प्रति सेकंड चक्रों की आवृत्ति। तुलना करें: सेकंड — समय अंतराल का एसआई मात्रक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘समय अंतराल का एसआई मात्रक’ की, तो उत्तर होता सेकंड। यहाँ देखें: प्रति सेकंड चक्रों की आवृत्ति।",
+    "hint": "सेकंड → समय अंतराल का एसआई मात्रक। हर्ट्ज़ → प्रति सेकंड चक्रों की आवृत्ति।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

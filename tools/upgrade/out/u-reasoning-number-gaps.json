@@ -1,0 +1,465 @@
+{
+ "id": "u-reasoning-number-gaps",
+ "subject": "reasoning",
+ "chapter": "series",
+ "en": {
+  "title": "Number series: the gap (difference) method",
+  "idea": "In a number series each term comes from the one before it by a rule, and you must find the next or missing term. The first thing to try is the gap (difference): subtract each term from the next one, and write these gaps on a line below the series.\n\nIf all the gaps are the same, the rule is 'add the same number': 4, 7, 10, 13 has gaps 3, 3, 3, so the next term is 13 + 3 = 16. If the gaps are not the same, look at the gaps themselves. They often make their own simple pattern, such as 3, 4, 5, 6 (growing by 1) or 8, 7, 6, 5 (shrinking by 1). Continue the pattern of the gaps first, then add the new gap to the last term.\n\nMethod: 1) Subtract neighbours to get the gaps. 2) Look at the gaps: same, growing or shrinking? 3) If it is still unclear, find the gaps of the gaps (second differences). 4) Predict the next gap. 5) Last term + next gap = answer. Two common mistakes: giving the gap itself as the answer, and forgetting to add it to the last term.\n\nIllustration: 2, 5, 9, 14, ? The gaps are 3, 4, 5. They grow by 1, so the next gap is 6, and the next term is 14 + 6 = 20.",
+  "example": [
+   "What comes next? 6, 11, 16, 21, ?",
+   "Gaps: 5, 5, 5.",
+   "Next gap: 5.",
+   "21 + 5 = 26.",
+   "26 – a constant gap of 5."
+  ]
+ },
+ "hi": {
+  "title": "संख्या श्रेणी: अंतर (difference) का तरीका",
+  "idea": "संख्या श्रेणी में हर पद पिछले पद से किसी नियम से बनता है, और आपको अगला या छूटा पद खोजना होता है। सबसे पहले अंतर (difference) आज़माएँ: हर पद को उसके अगले पद से घटाएँ, और ये अंतर श्रेणी के नीचे एक पंक्ति में लिखें।\n\nअगर सारे अंतर समान हैं, तो नियम है 'वही संख्या जोड़ो': 4, 7, 10, 13 में अंतर 3, 3, 3 हैं, इसलिए अगला पद 13 + 3 = 16। अगर अंतर समान नहीं हैं, तो अंतरों को ही देखें। वे अक्सर अपना सरल क्रम बनाते हैं, जैसे 3, 4, 5, 6 (1 बढ़ते हुए) या 8, 7, 6, 5 (1 घटते हुए)। पहले अंतरों का क्रम आगे बढ़ाएँ, फिर नया अंतर आखिरी पद में जोड़ें।\n\nतरीका: 1) पड़ोसी पद घटाकर अंतर निकालें। 2) अंतर देखें: समान, बढ़ते या घटते? 3) फिर भी साफ़ न हो तो अंतरों का अंतर (second difference) निकालें। 4) अगला अंतर तय करें। 5) आखिरी पद + अगला अंतर = उत्तर। दो आम गलतियाँ: अंतर को ही उत्तर मान लेना, और उसे आखिरी पद में जोड़ना भूल जाना।\n\nउदाहरण: 2, 5, 9, 14, ? अंतर 3, 4, 5 हैं। ये 1 बढ़ते हैं, इसलिए अगला अंतर 6, और अगला पद 14 + 6 = 20।",
+  "example": [
+   "अगला पद क्या है? 6, 11, 16, 21, ?",
+   "अंतर: 5, 5, 5।",
+   "अगला अंतर: 5।",
+   "21 + 5 = 26।",
+   "26 – 5 का समान अंतर।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-01-1",
+   "answer": 2,
+   "en": {
+    "stem": "The gap stays constant. What comes next? 7, 10, 13, 16, ?",
+    "options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "why": "Gaps: 3, 3, 3; the gap stays the same. So the next gap is 3, and the next term is 16 + 3 = 19.",
+    "alternate": "Check the answer by subtracting: 19 − 16 = 3, which continues the gaps 3, 3, 3.",
+    "hint": "Write the gaps between neighbours on a line below, find the next gap and add it to 16."
+   },
+   "hi": {
+    "stem": "अंतर समान रहता है। अगला पद क्या है? 7, 10, 13, 16, ?",
+    "options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "why": "अंतर: 3, 3, 3; अंतर समान रहता है। इसलिए अगला अंतर 3 है, और अगला पद 16 + 3 = 19।",
+    "alternate": "घटाकर जाँचें: 19 − 16 = 3, जो अंतर 3, 3, 3 का अगला है।",
+    "hint": "पड़ोसी पदों के अंतर नीचे एक पंक्ति में लिखें, अगला अंतर निकालें और 16 में जोड़ें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-01-2",
+   "answer": 1,
+   "en": {
+    "stem": "The gap stays constant. What comes next? 10, 14, 18, 22, ?",
+    "options": [
+     "27",
+     "26",
+     "25",
+     "28"
+    ],
+    "why": "Gaps: 4, 4, 4; the gap stays the same. So the next gap is 4, and the next term is 22 + 4 = 26.",
+    "alternate": "Check the answer by subtracting: 26 − 22 = 4, which continues the gaps 4, 4, 4.",
+    "hint": "Write the gaps between neighbours on a line below, find the next gap and add it to 22."
+   },
+   "hi": {
+    "stem": "अंतर समान रहता है। अगला पद क्या है? 10, 14, 18, 22, ?",
+    "options": [
+     "27",
+     "26",
+     "25",
+     "28"
+    ],
+    "why": "अंतर: 4, 4, 4; अंतर समान रहता है। इसलिए अगला अंतर 4 है, और अगला पद 22 + 4 = 26।",
+    "alternate": "घटाकर जाँचें: 26 − 22 = 4, जो अंतर 4, 4, 4 का अगला है।",
+    "hint": "पड़ोसी पदों के अंतर नीचे एक पंक्ति में लिखें, अगला अंतर निकालें और 22 में जोड़ें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-11-1",
+   "answer": 1,
+   "en": {
+    "stem": "Each gap grows by 1. What comes next? 13, 18, 24, 31, ?",
+    "options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "why": "Gaps: 5, 6, 7; each gap is 1 more than the one before. So the next gap is 8, and the next term is 31 + 8 = 39.",
+    "alternate": "Check the answer by subtracting: 39 − 31 = 8, which continues the gaps 5, 6, 7.",
+    "hint": "Write the gaps between neighbours on a line below, find the next gap and add it to 31."
+   },
+   "hi": {
+    "stem": "हर अगला अंतर 1 बढ़ता है। अगला पद क्या है? 13, 18, 24, 31, ?",
+    "options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "why": "अंतर: 5, 6, 7; हर अंतर पिछले से 1 अधिक है। इसलिए अगला अंतर 8 है, और अगला पद 31 + 8 = 39।",
+    "alternate": "घटाकर जाँचें: 39 − 31 = 8, जो अंतर 5, 6, 7 का अगला है।",
+    "hint": "पड़ोसी पदों के अंतर नीचे एक पंक्ति में लिखें, अगला अंतर निकालें और 31 में जोड़ें।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-11-2",
+   "answer": 1,
+   "en": {
+    "stem": "Each gap grows by 1. What comes next? 16, 22, 29, 37, ?",
+    "options": [
+     "48",
+     "46",
+     "45",
+     "47"
+    ],
+    "why": "Gaps: 6, 7, 8; each gap is 1 more than the one before. So the next gap is 9, and the next term is 37 + 9 = 46.",
+    "alternate": "Check the answer by subtracting: 46 − 37 = 9, which continues the gaps 6, 7, 8.",
+    "hint": "Write the gaps between neighbours on a line below, find the next gap and add it to 37."
+   },
+   "hi": {
+    "stem": "हर अगला अंतर 1 बढ़ता है। अगला पद क्या है? 16, 22, 29, 37, ?",
+    "options": [
+     "48",
+     "46",
+     "45",
+     "47"
+    ],
+    "why": "अंतर: 6, 7, 8; हर अंतर पिछले से 1 अधिक है। इसलिए अगला अंतर 9 है, और अगला पद 37 + 9 = 46।",
+    "alternate": "घटाकर जाँचें: 46 − 37 = 9, जो अंतर 6, 7, 8 का अगला है।",
+    "hint": "पड़ोसी पदों के अंतर नीचे एक पंक्ति में लिखें, अगला अंतर निकालें और 37 में जोड़ें।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-21-1",
+   "answer": 1,
+   "en": {
+    "stem": "Each gap shrinks by 1. What comes next? 19, 26, 32, 37, ?",
+    "options": [
+     "43",
+     "41",
+     "42",
+     "40"
+    ],
+    "why": "Gaps: 7, 6, 5; each gap is 1 less than the one before. So the next gap is 4, and the next term is 37 + 4 = 41.",
+    "alternate": "Check the answer by subtracting: 41 − 37 = 4, which continues the gaps 7, 6, 5.",
+    "hint": "Write the gaps between neighbours on a line below, find the next gap and add it to 37."
+   },
+   "hi": {
+    "stem": "हर अगला अंतर 1 घटता है। अगला पद क्या है? 19, 26, 32, 37, ?",
+    "options": [
+     "43",
+     "41",
+     "42",
+     "40"
+    ],
+    "why": "अंतर: 7, 6, 5; हर अंतर पिछले से 1 कम है। इसलिए अगला अंतर 4 है, और अगला पद 37 + 4 = 41।",
+    "alternate": "घटाकर जाँचें: 41 − 37 = 4, जो अंतर 7, 6, 5 का अगला है।",
+    "hint": "पड़ोसी पदों के अंतर नीचे एक पंक्ति में लिखें, अगला अंतर निकालें और 37 में जोड़ें।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-21-2",
+   "answer": 2,
+   "en": {
+    "stem": "Each gap shrinks by 1. What comes next? 22, 30, 37, 43, ?",
+    "options": [
+     "49",
+     "47",
+     "48",
+     "50"
+    ],
+    "why": "Gaps: 8, 7, 6; each gap is 1 less than the one before. So the next gap is 5, and the next term is 43 + 5 = 48.",
+    "alternate": "Check the answer by subtracting: 48 − 43 = 5, which continues the gaps 8, 7, 6.",
+    "hint": "Write the gaps between neighbours on a line below, find the next gap and add it to 43."
+   },
+   "hi": {
+    "stem": "हर अगला अंतर 1 घटता है। अगला पद क्या है? 22, 30, 37, 43, ?",
+    "options": [
+     "49",
+     "47",
+     "48",
+     "50"
+    ],
+    "why": "अंतर: 8, 7, 6; हर अंतर पिछले से 1 कम है। इसलिए अगला अंतर 5 है, और अगला पद 43 + 5 = 48।",
+    "alternate": "घटाकर जाँचें: 48 − 43 = 5, जो अंतर 8, 7, 6 का अगला है।",
+    "hint": "पड़ोसी पदों के अंतर नीचे एक पंक्ति में लिखें, अगला अंतर निकालें और 43 में जोड़ें।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-21-3",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "What comes next? 2, 6, 12, 20, 30, ?",
+    "options": [
+     "40",
+     "44",
+     "42",
+     "36"
+    ],
+    "why": "Gaps: 4, 6, 8, 10. Each gap is 2 more than the one before, so the next gap is 12 and the next term is 30 + 12 = 42.",
+    "alternate": "Each term is a number times the next number: 1 × 2, 2 × 3, 3 × 4, 4 × 5, 5 × 6, so next is 6 × 7 = 42.",
+    "hint": "The gaps are not equal. Find the gaps of the gaps."
+   },
+   "hi": {
+    "stem": "अगला पद क्या है? 2, 6, 12, 20, 30, ?",
+    "options": [
+     "40",
+     "44",
+     "42",
+     "36"
+    ],
+    "why": "अंतर: 4, 6, 8, 10। हर अंतर पिछले से 2 अधिक है, इसलिए अगला अंतर 12 और अगला पद 30 + 12 = 42।",
+    "alternate": "हर पद एक संख्या गुणा उसकी अगली संख्या है: 1 × 2, 2 × 3, 3 × 4, 4 × 5, 5 × 6, इसलिए अगला 6 × 7 = 42।",
+    "hint": "अंतर बराबर नहीं हैं। अंतरों का अंतर निकालें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Number series questions come in almost every SSC reasoning section, and the gap method solves most of the easy and medium ones. It is always the first test to try before looking for multiplication, squares or other rules. The same habit of looking at how a value changes step by step is used to read trends in prices, marks or sales.",
+   "examples": [
+    {
+     "text": "5, 9, 13, 17, 21",
+     "note": "Gaps 4, 4, 4, 4: a constant gap."
+    },
+    {
+     "text": "1, 2, 4, 7, 11, 16",
+     "note": "Gaps 1, 2, 3, 4, 5: each gap grows by 1."
+    },
+    {
+     "text": "50, 42, 35, 29, 24",
+     "note": "Gaps −8, −7, −6, −5: a falling series whose gaps shrink by 1."
+    },
+    {
+     "text": "2, 3, 7, 16, 32",
+     "note": "Gaps 1, 4, 9, 16 are the squares 1 × 1, 2 × 2, 3 × 3, 4 × 4."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "2, 4, 8, 16, 32",
+     "note": "Gaps 2, 4, 8, 16 keep doubling: the real rule is × 2. When terms grow very fast, test multiplication too."
+    },
+    {
+     "text": "7, 10, 13, 16, ? → 19, not 3",
+     "note": "The gap 3 is not the answer. Add it to the last term: 16 + 3 = 19."
+    }
+   ]
+  },
+  "hi": {
+   "why": "संख्या श्रेणी के प्रश्न लगभग हर SSC reasoning भाग में आते हैं, और अंतर का तरीका ज़्यादातर आसान और मध्यम प्रश्न हल कर देता है। गुणा, वर्ग या दूसरे नियम खोजने से पहले हमेशा यही जाँच पहले करें। कोई मान कदम-दर-कदम कैसे बदलता है, यह देखने की आदत दामों, अंकों या बिक्री का रुझान समझने में भी काम आती है।",
+   "examples": [
+    {
+     "text": "5, 9, 13, 17, 21",
+     "note": "अंतर 4, 4, 4, 4: समान अंतर।"
+    },
+    {
+     "text": "1, 2, 4, 7, 11, 16",
+     "note": "अंतर 1, 2, 3, 4, 5: हर अंतर 1 बढ़ता है।"
+    },
+    {
+     "text": "50, 42, 35, 29, 24",
+     "note": "अंतर −8, −7, −6, −5: घटती श्रेणी जिसके अंतर हर बार 1 छोटे होते हैं।"
+    },
+    {
+     "text": "2, 3, 7, 16, 32",
+     "note": "अंतर 1, 4, 9, 16 वर्ग संख्याएँ हैं: 1 × 1, 2 × 2, 3 × 3, 4 × 4।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "2, 4, 8, 16, 32",
+     "note": "अंतर 2, 4, 8, 16 हर बार दोगुने होते हैं: असली नियम × 2 है। जब पद बहुत तेज़ी से बढ़ें, तो गुणा भी जाँचें।"
+    },
+    {
+     "text": "7, 10, 13, 16, ? → 19, 3 नहीं",
+     "note": "अंतर 3 उत्तर नहीं है। उसे आखिरी पद में जोड़ें: 16 + 3 = 19।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "2, 5, 9, 14, ?: gaps first, then add the next gap",
+    "parts": [
+     {
+      "text": "2, 5, 9, 14",
+      "tag": "the series"
+     },
+     {
+      "text": "+3, +4, +5",
+      "tag": "gaps grow by 1"
+     },
+     {
+      "text": "+6",
+      "tag": "next gap"
+     },
+     {
+      "text": "14 + 6 = 20",
+      "tag": "answer"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "2, 5, 9, 14, ?: पहले अंतर, फिर अगला अंतर जोड़ें",
+    "parts": [
+     {
+      "text": "2, 5, 9, 14",
+      "tag": "श्रेणी"
+     },
+     {
+      "text": "+3, +4, +5",
+      "tag": "अंतर 1 बढ़ते हैं"
+     },
+     {
+      "text": "+6",
+      "tag": "अगला अंतर"
+     },
+     {
+      "text": "14 + 6 = 20",
+      "tag": "उत्तर"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "What comes next? 6, 11, 16, 21, ?",
+    "steps": [
+     "Gaps: 5, 5, 5.",
+     "Next gap: 5.",
+     "21 + 5 = 26."
+    ],
+    "answer": "26 – a constant gap of 5."
+   },
+   "hi": {
+    "problem": "अगला पद क्या है? 6, 11, 16, 21, ?",
+    "steps": [
+     "अंतर: 5, 5, 5।",
+     "अगला अंतर: 5।",
+     "21 + 5 = 26।"
+    ],
+    "answer": "26 – 5 का समान अंतर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "What comes next? 40, 36, 32, 28, ?",
+    "steps": [
+     "Gaps: −4, −4, −4.",
+     "28 − 4 = 24."
+    ],
+    "answer": "24 – the series falls by 4 each time."
+   },
+   "hi": {
+    "problem": "अगला पद क्या है? 40, 36, 32, 28, ?",
+    "steps": [
+     "अंतर: −4, −4, −4।",
+     "28 − 4 = 24।"
+    ],
+    "answer": "24 – श्रेणी हर बार 4 घटती है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "What comes next? 3, 4, 6, 9, 13, ?",
+    "steps": [
+     "Gaps: 1, 2, 3, 4.",
+     "They grow by 1, so the next gap is 5.",
+     "13 + 5 = 18."
+    ],
+    "answer": "18 – continue the gap pattern first."
+   },
+   "hi": {
+    "problem": "अगला पद क्या है? 3, 4, 6, 9, 13, ?",
+    "steps": [
+     "अंतर: 1, 2, 3, 4।",
+     "ये 1 बढ़ते हैं, इसलिए अगला अंतर 5।",
+     "13 + 5 = 18।"
+    ],
+    "answer": "18 – पहले अंतरों का क्रम आगे बढ़ाएँ।"
+   }
+  },
+  {
+   "en": {
+    "problem": "What comes next? 60, 52, 45, 39, 34, ?",
+    "steps": [
+     "Gaps: −8, −7, −6, −5.",
+     "The size of the fall shrinks by 1, so the next gap is −4.",
+     "34 − 4 = 30."
+    ],
+    "answer": "30 – a falling series with shrinking gaps."
+   },
+   "hi": {
+    "problem": "अगला पद क्या है? 60, 52, 45, 39, 34, ?",
+    "steps": [
+     "अंतर: −8, −7, −6, −5।",
+     "गिरावट हर बार 1 कम होती है, इसलिए अगला अंतर −4।",
+     "34 − 4 = 30।"
+    ],
+    "answer": "30 – घटती श्रेणी, छोटे होते अंतर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "What comes next? 1, 3, 7, 13, 21, ?",
+    "steps": [
+     "Gaps: 2, 4, 6, 8.",
+     "Gaps of the gaps: 2, 2, 2 – so each gap grows by 2.",
+     "Next gap 10: 21 + 10 = 31."
+    ],
+    "answer": "31 – second differences are constant."
+   },
+   "hi": {
+    "problem": "अगला पद क्या है? 1, 3, 7, 13, 21, ?",
+    "steps": [
+     "अंतर: 2, 4, 6, 8।",
+     "अंतरों का अंतर: 2, 2, 2 – यानी हर अंतर 2 बढ़ता है।",
+     "अगला अंतर 10: 21 + 10 = 31।"
+    ],
+    "answer": "31 – दूसरे अंतर समान हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the missing term: 4, 9, ?, 22, 30",
+    "steps": [
+     "Known gaps: 9 − 4 = 5 and 30 − 22 = 8.",
+     "Gaps growing by 1 fit: 5, 6, 7, 8.",
+     "9 + 6 = 15; check 15 + 7 = 22."
+    ],
+    "answer": "15 – the missing term must fit the gaps on both sides."
+   },
+   "hi": {
+    "problem": "छूटा पद खोजें: 4, 9, ?, 22, 30",
+    "steps": [
+     "ज्ञात अंतर: 9 − 4 = 5 और 30 − 22 = 8।",
+     "1 बढ़ते अंतर सही बैठते हैं: 5, 6, 7, 8।",
+     "9 + 6 = 15; जाँच 15 + 7 = 22।"
+    ],
+    "answer": "15 – छूटा पद दोनों ओर के अंतरों में सही बैठना चाहिए।"
+   }
+  }
+ ]
+}

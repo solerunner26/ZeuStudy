@@ -1,0 +1,512 @@
+{
+ "id": "u-quant-compound-growth",
+ "subject": "quant",
+ "chapter": "interest",
+ "en": {
+  "title": "Compound interest: interest on interest",
+  "idea": "With simple interest you earn interest only on the money you first put in (the principal). With compound interest, each year's interest is added to the balance, and next year's interest is worked out on this bigger balance. So you also earn interest on the interest, and the money grows a little faster every year.\n\nHow it works: at R% a year, every year the balance is multiplied by (1 + R/100), called the growth factor. At 10% the factor is 11/10. After n years: Amount A = P × (1 + R/100)^n, which means multiplying by the factor once for every year. Compound interest CI = A − P.\n\nMethod: 1) Write the growth factor as a fraction (10% → 11/10, 20% → 6/5, 5% → 21/20). 2) Multiply the principal by it once for each year. 3) For the interest only, subtract the principal. Year by year also works: find this year's interest on the current balance, add it, and repeat.\n\nIllustration: ₹1000 at 10% for 2 years. Year 1: interest 100, balance 1100. Year 2: interest = 10% of 1100 = 110, balance 1210. CI = 1210 − 1000 = 210. Simple interest would be only 200; the extra ₹10 is the interest earned on the first year's interest.",
+  "example": [
+   "₹600 compounds at 10% annually for 2 years. Find the amount.",
+   "Growth factor = 1 + 10/100 = 11/10.",
+   "Year 1: 600 × 11/10 = 660.",
+   "Year 2: 660 × 11/10 = 726.",
+   "₹726."
+  ]
+ },
+ "hi": {
+  "title": "चक्रवृद्धि ब्याज (Compound interest): ब्याज पर ब्याज",
+  "idea": "साधारण ब्याज में ब्याज केवल शुरू में लगाई गई रकम (मूलधन, principal) पर मिलता है। चक्रवृद्धि ब्याज में हर साल का ब्याज रकम में जुड़ जाता है, और अगले साल का ब्याज इस बढ़ी हुई रकम पर निकलता है। इसलिए ब्याज पर भी ब्याज मिलता है, और रकम हर साल थोड़ी तेज़ी से बढ़ती है।\n\nयह कैसे काम करता है: R% सालाना पर हर साल रकम को (1 + R/100) से गुणा किया जाता है, इसे वृद्धि गुणक (growth factor) कहते हैं। 10% पर गुणक 11/10 है। n साल बाद: मिश्रधन A = P × (1 + R/100)^n, यानी हर साल के लिए एक बार गुणक से गुणा। चक्रवृद्धि ब्याज CI = A − P।\n\nतरीका: 1) वृद्धि गुणक को भिन्न में लिखें (10% → 11/10, 20% → 6/5, 5% → 21/20)। 2) मूलधन को हर साल के लिए एक बार इससे गुणा करें। 3) केवल ब्याज चाहिए तो मूलधन घटाएँ। साल-दर-साल भी कर सकते हैं: इस साल की रकम पर ब्याज निकालें, जोड़ें, और दोहराएँ।\n\nउदाहरण: ₹1000, 10% पर 2 साल। साल 1: ब्याज 100, रकम 1100। साल 2: ब्याज = 1100 का 10% = 110, रकम 1210। CI = 1210 − 1000 = 210। साधारण ब्याज केवल 200 होता; ज़्यादा ₹10 पहले साल के ब्याज पर मिला ब्याज है।",
+  "example": [
+   "₹600 पर 10% सालाना चक्रवृद्धि ब्याज, 2 साल के लिए। मिश्रधन ज्ञात करें।",
+   "वृद्धि गुणक = 1 + 10/100 = 11/10।",
+   "साल 1: 600 × 11/10 = 660।",
+   "साल 2: 660 × 11/10 = 726।",
+   "₹726।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-07-1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "₹600 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "126",
+     "726",
+     "660",
+     "720"
+    ],
+    "why": "Year 1: 600 × 11/10 = 660. Year 2 is on the new balance: 660 × 11/10 = 726.",
+    "alternate": "2 years at 10% is a growth of 21%: 600 × 121/100 = 726.",
+    "hint": "Year 2’s interest is on the new balance, not on the original ₹600."
+   },
+   "hi": {
+    "stem": "₹600 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "126",
+     "726",
+     "660",
+     "720"
+    ],
+    "why": "साल 1: 600 × 11/10 = 660। साल 2 नई रकम पर: 660 × 11/10 = 726।",
+    "alternate": "10% पर 2 साल की वृद्धि 21% है: 600 × 121/100 = 726।",
+    "hint": "साल 2 का ब्याज नई रकम पर लगता है, मूल ₹600 पर नहीं।"
+   }
+  },
+  {
+   "id": "Maths-07-2",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "₹700 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "840",
+     "770",
+     "847",
+     "147"
+    ],
+    "why": "Year 1: 700 × 11/10 = 770. Year 2 is on the new balance: 770 × 11/10 = 847.",
+    "alternate": "2 years at 10% is a growth of 21%: 700 × 121/100 = 847.",
+    "hint": "Year 2’s interest is on the new balance, not on the original ₹700."
+   },
+   "hi": {
+    "stem": "₹700 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "840",
+     "770",
+     "847",
+     "147"
+    ],
+    "why": "साल 1: 700 × 11/10 = 770। साल 2 नई रकम पर: 770 × 11/10 = 847।",
+    "alternate": "10% पर 2 साल की वृद्धि 21% है: 700 × 121/100 = 847।",
+    "hint": "साल 2 का ब्याज नई रकम पर लगता है, मूल ₹700 पर नहीं।"
+   }
+  },
+  {
+   "id": "Maths-07-3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "₹800 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "168",
+     "880",
+     "960",
+     "968"
+    ],
+    "why": "Year 1: 800 × 11/10 = 880. Year 2 is on the new balance: 880 × 11/10 = 968.",
+    "alternate": "2 years at 10% is a growth of 21%: 800 × 121/100 = 968.",
+    "hint": "Year 2’s interest is on the new balance, not on the original ₹800."
+   },
+   "hi": {
+    "stem": "₹800 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "168",
+     "880",
+     "960",
+     "968"
+    ],
+    "why": "साल 1: 800 × 11/10 = 880। साल 2 नई रकम पर: 880 × 11/10 = 968।",
+    "alternate": "10% पर 2 साल की वृद्धि 21% है: 800 × 121/100 = 968।",
+    "hint": "साल 2 का ब्याज नई रकम पर लगता है, मूल ₹800 पर नहीं।"
+   }
+  },
+  {
+   "id": "Maths-22-1",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "₹900 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "1080",
+     "990",
+     "1089",
+     "189"
+    ],
+    "why": "Year 1: 900 × 11/10 = 990. Year 2 is on the new balance: 990 × 11/10 = 1089.",
+    "alternate": "2 years at 10% is a growth of 21%: 900 × 121/100 = 1089.",
+    "hint": "Year 2’s interest is on the new balance, not on the original ₹900."
+   },
+   "hi": {
+    "stem": "₹900 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "1080",
+     "990",
+     "1089",
+     "189"
+    ],
+    "why": "साल 1: 900 × 11/10 = 990। साल 2 नई रकम पर: 990 × 11/10 = 1089।",
+    "alternate": "10% पर 2 साल की वृद्धि 21% है: 900 × 121/100 = 1089।",
+    "hint": "साल 2 का ब्याज नई रकम पर लगता है, मूल ₹900 पर नहीं।"
+   }
+  },
+  {
+   "id": "Maths-22-2",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "₹1000 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "210",
+     "1100",
+     "1200",
+     "1210"
+    ],
+    "why": "Year 1: 1000 × 11/10 = 1100. Year 2 is on the new balance: 1100 × 11/10 = 1210.",
+    "alternate": "2 years at 10% is a growth of 21%: 1000 × 121/100 = 1210.",
+    "hint": "Year 2’s interest is on the new balance, not on the original ₹1000."
+   },
+   "hi": {
+    "stem": "₹1000 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "210",
+     "1100",
+     "1200",
+     "1210"
+    ],
+    "why": "साल 1: 1000 × 11/10 = 1100। साल 2 नई रकम पर: 1100 × 11/10 = 1210।",
+    "alternate": "10% पर 2 साल की वृद्धि 21% है: 1000 × 121/100 = 1210।",
+    "hint": "साल 2 का ब्याज नई रकम पर लगता है, मूल ₹1000 पर नहीं।"
+   }
+  },
+  {
+   "id": "Maths-22-3",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "₹1100 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "1331",
+     "1320",
+     "1210",
+     "231"
+    ],
+    "why": "Year 1: 1100 × 11/10 = 1210. Year 2 is on the new balance: 1210 × 11/10 = 1331.",
+    "alternate": "2 years at 10% is a growth of 21%: 1100 × 121/100 = 1331.",
+    "hint": "Year 2’s interest is on the new balance, not on the original ₹1100."
+   },
+   "hi": {
+    "stem": "₹1100 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "1331",
+     "1320",
+     "1210",
+     "231"
+    ],
+    "why": "साल 1: 1100 × 11/10 = 1210। साल 2 नई रकम पर: 1210 × 11/10 = 1331।",
+    "alternate": "10% पर 2 साल की वृद्धि 21% है: 1100 × 121/100 = 1331।",
+    "hint": "साल 2 का ब्याज नई रकम पर लगता है, मूल ₹1100 पर नहीं।"
+   }
+  },
+  {
+   "id": "Maths-22-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Find the compound interest on ₹5000 at 10% per annum for 2 years, compounded annually.",
+    "options": [
+     "1000",
+     "6050",
+     "1050",
+     "1100"
+    ],
+    "why": "Amount = 5000 × 11/10 × 11/10 = 6050. CI = 6050 − 5000 = 1050.",
+    "alternate": "Year 1 interest 500, year 2 interest 10% of 5500 = 550; 500 + 550 = 1050.",
+    "hint": "Find the amount first, then subtract the principal."
+   },
+   "hi": {
+    "stem": "₹5000 पर 10% वार्षिक दर से 2 साल का चक्रवृद्धि ब्याज ज्ञात करें (सालाना चक्रवृद्धि)।",
+    "options": [
+     "1000",
+     "6050",
+     "1050",
+     "1100"
+    ],
+    "why": "मिश्रधन = 5000 × 11/10 × 11/10 = 6050। CI = 6050 − 5000 = 1050।",
+    "alternate": "साल 1 का ब्याज 500, साल 2 का ब्याज 5500 का 10% = 550; 500 + 550 = 1050।",
+    "hint": "पहले मिश्रधन निकालें, फिर मूलधन घटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-22-5",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "The difference between the compound interest and the simple interest on a sum for 2 years at 5% per annum is ₹25. Find the sum.",
+    "options": [
+     "10000",
+     "5000",
+     "2500",
+     "20000"
+    ],
+    "why": "For 2 years, CI − SI = P × (5/100) × (5/100) = P/400. So P/400 = 25 and P = 10000.",
+    "alternate": "Check: on ₹10000, SI = 1000 and CI = 11025 − 10000 = 1025; the difference is 25.",
+    "hint": "The extra in CI over 2 years is the interest on the first year’s interest."
+   },
+   "hi": {
+    "stem": "किसी रकम पर 5% वार्षिक दर से 2 साल के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ₹25 है। रकम ज्ञात करें।",
+    "options": [
+     "10000",
+     "5000",
+     "2500",
+     "20000"
+    ],
+    "why": "2 साल के लिए CI − SI = P × (5/100) × (5/100) = P/400। इसलिए P/400 = 25 और P = 10000।",
+    "alternate": "जाँच: ₹10000 पर SI = 1000 और CI = 11025 − 10000 = 1025; अंतर 25 है।",
+    "hint": "2 साल में CI की अतिरिक्त रकम पहले साल के ब्याज पर मिला ब्याज है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Bank fixed deposits, loans, credit cards, population growth and price inflation all grow by compounding. SSC asks compound interest in almost every Quant section: the amount, the interest, the difference between CI and SI, or the rate. With the growth-factor method most of these take one line.",
+   "examples": [
+    {
+     "text": "₹500 at 20% for 1 year: 500 × 6/5 = ₹600.",
+     "note": "For a single year, CI and SI are the same."
+    },
+    {
+     "text": "₹2000 at 10% for 2 years: 2000 × 11/10 × 11/10 = ₹2420.",
+     "note": "Multiply by the factor once for each year."
+    },
+    {
+     "text": "₹1000 at 10% for 3 years: 1000 → 1100 → 1210 → 1331.",
+     "note": "Each year’s interest is bigger than the last: 100, 110, 121."
+    },
+    {
+     "text": "CI − SI on ₹5000 at 10% for 2 years = 5000 × 1/10 × 1/10 = ₹50.",
+     "note": "The extra is the interest on the first year’s interest."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Half-yearly compounding: 10% a year for 1 year becomes 5% for 2 half-years.",
+     "note": "Halve the rate and double the number of periods."
+    },
+    {
+     "text": "Do not multiply the rate by the years.",
+     "note": "10% for 2 years is a growth of 21%, not 20%, because 1.1 × 1.1 = 1.21."
+    },
+    {
+     "text": "Amount and interest are different answers.",
+     "note": "The amount includes the principal; the compound interest is amount − principal. Read what is asked."
+    }
+   ]
+  },
+  "hi": {
+   "why": "बैंक की सावधि जमा (FD), कर्ज़, क्रेडिट कार्ड, जनसंख्या वृद्धि और महँगाई सब चक्रवृद्धि तरीके से बढ़ते हैं। SSC लगभग हर Quant भाग में चक्रवृद्धि ब्याज पूछता है: मिश्रधन, ब्याज, CI और SI का अंतर, या दर। वृद्धि गुणक वाले तरीके से इनमें से ज़्यादातर एक पंक्ति में हल हो जाते हैं।",
+   "examples": [
+    {
+     "text": "₹500, 20% पर 1 साल: 500 × 6/5 = ₹600।",
+     "note": "केवल एक साल के लिए CI और SI बराबर होते हैं।"
+    },
+    {
+     "text": "₹2000, 10% पर 2 साल: 2000 × 11/10 × 11/10 = ₹2420।",
+     "note": "हर साल के लिए एक बार गुणक से गुणा करें।"
+    },
+    {
+     "text": "₹1000, 10% पर 3 साल: 1000 → 1100 → 1210 → 1331।",
+     "note": "हर साल का ब्याज पिछले से बड़ा है: 100, 110, 121।"
+    },
+    {
+     "text": "₹5000 पर 10% से 2 साल का CI − SI = 5000 × 1/10 × 1/10 = ₹50।",
+     "note": "यह अतिरिक्त रकम पहले साल के ब्याज पर मिला ब्याज है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "छमाही चक्रवृद्धि: 10% सालाना, 1 साल के लिए, 2 छमाहियों तक 5% बन जाता है।",
+     "note": "दर आधी करें और अवधियाँ दोगुनी करें।"
+    },
+    {
+     "text": "दर को सालों से गुणा न करें।",
+     "note": "2 साल के लिए 10% की वृद्धि 21% है, 20% नहीं, क्योंकि 1.1 × 1.1 = 1.21।"
+    },
+    {
+     "text": "मिश्रधन और ब्याज अलग उत्तर हैं।",
+     "note": "मिश्रधन में मूलधन शामिल है; चक्रवृद्धि ब्याज = मिश्रधन − मूलधन। देखें क्या पूछा गया है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "The compound interest formula",
+    "parts": [
+     {
+      "text": "A",
+      "tag": "amount at the end"
+     },
+     {
+      "text": "= P",
+      "tag": "principal (the start)"
+     },
+     {
+      "text": "× (1 + R/100)",
+      "tag": "growth factor for one year"
+     },
+     {
+      "text": "^n",
+      "tag": "once for every year"
+     },
+     {
+      "text": "CI = A − P",
+      "tag": "the interest only"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "चक्रवृद्धि ब्याज का सूत्र",
+    "parts": [
+     {
+      "text": "A",
+      "tag": "अंत में मिश्रधन"
+     },
+     {
+      "text": "= P",
+      "tag": "मूलधन (शुरुआत)"
+     },
+     {
+      "text": "× (1 + R/100)",
+      "tag": "एक साल का वृद्धि गुणक"
+     },
+     {
+      "text": "^n",
+      "tag": "हर साल के लिए एक बार"
+     },
+     {
+      "text": "CI = A − P",
+      "tag": "केवल ब्याज"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "₹600 compounds at 10% annually for 2 years. Find the amount.",
+    "steps": [
+     "Growth factor = 1 + 10/100 = 11/10.",
+     "Year 1: 600 × 11/10 = 660.",
+     "Year 2: 660 × 11/10 = 726."
+    ],
+    "answer": "₹726."
+   },
+   "hi": {
+    "problem": "₹600 पर 10% सालाना चक्रवृद्धि ब्याज, 2 साल के लिए। मिश्रधन ज्ञात करें।",
+    "steps": [
+     "वृद्धि गुणक = 1 + 10/100 = 11/10।",
+     "साल 1: 600 × 11/10 = 660।",
+     "साल 2: 660 × 11/10 = 726।"
+    ],
+    "answer": "₹726।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the compound interest on ₹8000 at 5% per annum for 2 years.",
+    "steps": [
+     "Growth factor = 21/20.",
+     "8000 × 21/20 = 8400.",
+     "8400 × 21/20 = 8820.",
+     "CI = 8820 − 8000 = 820."
+    ],
+    "answer": "₹820."
+   },
+   "hi": {
+    "problem": "₹8000 पर 5% वार्षिक दर से 2 साल का चक्रवृद्धि ब्याज ज्ञात करें।",
+    "steps": [
+     "वृद्धि गुणक = 21/20।",
+     "8000 × 21/20 = 8400।",
+     "8400 × 21/20 = 8820।",
+     "CI = 8820 − 8000 = 820।"
+    ],
+    "answer": "₹820।"
+   }
+  },
+  {
+   "en": {
+    "problem": "₹10000 is invested at 20% compounded annually for 3 years. Find the amount.",
+    "steps": [
+     "Growth factor = 6/5.",
+     "10000 → 12000 → 14400 → 17280."
+    ],
+    "answer": "₹17280."
+   },
+   "hi": {
+    "problem": "₹10000, 20% सालाना चक्रवृद्धि दर पर 3 साल के लिए लगाए गए। मिश्रधन ज्ञात करें।",
+    "steps": [
+     "वृद्धि गुणक = 6/5।",
+     "10000 → 12000 → 14400 → 17280।"
+    ],
+    "answer": "₹17280।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The difference between CI and SI on a sum for 2 years at 10% is ₹40. Find the sum.",
+    "steps": [
+     "Difference = P × 10/100 × 10/100 = P/100.",
+     "P/100 = 40.",
+     "P = 4000."
+    ],
+    "answer": "₹4000 — check: CI 840, SI 800."
+   },
+   "hi": {
+    "problem": "किसी रकम पर 10% से 2 साल के CI और SI का अंतर ₹40 है। रकम ज्ञात करें।",
+    "steps": [
+     "अंतर = P × 10/100 × 10/100 = P/100।",
+     "P/100 = 40।",
+     "P = 4000।"
+    ],
+    "answer": "₹4000 — जाँच: CI 840, SI 800।"
+   }
+  },
+  {
+   "en": {
+    "problem": "₹4000 at 10% per annum, compounded half-yearly, for 1 year. Find the amount.",
+    "steps": [
+     "Half-yearly: rate 5% for 2 periods.",
+     "4000 × 21/20 = 4200.",
+     "4200 × 21/20 = 4410."
+    ],
+    "answer": "₹4410 — ₹10 more than with yearly compounding (₹4400)."
+   },
+   "hi": {
+    "problem": "₹4000 पर 10% वार्षिक दर, छमाही चक्रवृद्धि, 1 साल के लिए। मिश्रधन ज्ञात करें।",
+    "steps": [
+     "छमाही: 2 अवधियों के लिए दर 5%।",
+     "4000 × 21/20 = 4200।",
+     "4200 × 21/20 = 4410।"
+    ],
+    "answer": "₹4410 — सालाना चक्रवृद्धि (₹4400) से ₹10 ज़्यादा।"
+   }
+  },
+  {
+   "en": {
+    "problem": "₹5000 becomes ₹6050 in 2 years at compound interest. Find the rate.",
+    "steps": [
+     "6050 ÷ 5000 = 121/100.",
+     "This is the factor for 2 years; for one year take the square root: 11/10.",
+     "Rate = 10%."
+    ],
+    "answer": "10% per annum."
+   },
+   "hi": {
+    "problem": "₹5000 चक्रवृद्धि ब्याज पर 2 साल में ₹6050 हो जाते हैं। दर ज्ञात करें।",
+    "steps": [
+     "6050 ÷ 5000 = 121/100।",
+     "यह 2 साल का गुणक है; एक साल के लिए वर्गमूल लें: 11/10।",
+     "दर = 10%।"
+    ],
+    "answer": "10% वार्षिक।"
+   }
+  }
+ ]
+}

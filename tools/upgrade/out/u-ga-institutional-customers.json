@@ -1,0 +1,394 @@
+{
+ "id": "u-ga-institutional-customers",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "RBI as banker to the government and banker to banks",
+  "idea": "You cannot open a savings account at the Reserve Bank of India. RBI does not serve the public directly; its customers are institutions — governments and banks. Just as you use a bank, they use RBI.\n\nBanker to the government: RBI is the banker to the Central Government by law, and to state governments by agreement with them. It keeps their accounts, receives money into them and makes payments from them. It manages the government's borrowing, called public debt management: it issues and services government securities and treasury bills on the government's behalf. When a government's payments run ahead of its receipts for a short time, RBI can give it Ways and Means Advances, short-term loans to cover the gap.\n\nBanker to banks: every bank keeps a current account with RBI. Banks hold their cash reserve (CRR) in it, and payments between banks are settled through these accounts, for example through RTGS, which RBI runs. When a sound bank faces a sudden shortage of cash, RBI can lend to it as the lender of last resort, which prevents panic spreading through the system.\n\nMethod: 1) Who is RBI serving: a government or a bank? 2) Government accounts, public debt, treasury bills, Ways and Means Advances → banker to government. 3) Bank accounts with RBI, CRR, settlement between banks, emergency loans to banks → banker to banks.\n\nIllustration: when Bank A pays Bank B ₹10 crore, RBI moves the money from A's account to B's account in its books — that is RBI acting as banker to banks.",
+  "example": [
+   "The Central Government is short of cash for a few days before tax receipts arrive. How can RBI help, and in which role?",
+   "The gap is short-term: payments are ahead of receipts.",
+   "RBI gives governments short-term loans called Ways and Means Advances.",
+   "Through Ways and Means Advances, as banker to government."
+  ]
+ },
+ "hi": {
+  "title": "RBI: सरकार का बैंकर और बैंकों का बैंकर",
+  "idea": "आप भारतीय रिज़र्व बैंक में बचत खाता नहीं खोल सकते। RBI आम जनता को सीधे सेवा नहीं देता; उसके ग्राहक संस्थाएँ हैं — सरकारें और बैंक। जैसे आप बैंक का उपयोग करते हैं, वैसे वे RBI का करते हैं।\n\nसरकार का बैंकर (banker to government): RBI कानून के अनुसार केंद्र सरकार का बैंकर है, और राज्य सरकारों का उनके साथ समझौते से। वह उनके खाते रखता है, उनमें पैसा लेता है और उनसे भुगतान करता है। वह सरकार का उधार संभालता है, जिसे लोक ऋण प्रबंधन (public debt management) कहते हैं: वह सरकार की ओर से सरकारी प्रतिभूतियाँ और ट्रेज़री बिल जारी करता और उनका भुगतान संभालता है। जब किसी सरकार के भुगतान कुछ समय के लिए प्राप्तियों से आगे निकल जाएँ, तो RBI उसे अर्थोपाय अग्रिम (Ways and Means Advances) दे सकता है, यानी अंतर भरने के लिए अल्पकालिक ऋण।\n\nबैंकों का बैंकर (banker to banks): हर बैंक RBI में एक चालू खाता रखता है। बैंक अपना नकद आरक्षित अनुपात (CRR) इसी में रखते हैं, और बैंकों के बीच भुगतान इन्हीं खातों से निपटते हैं, जैसे RTGS से, जिसे RBI चलाता है। जब किसी मज़बूत बैंक को अचानक नकदी की कमी हो, तो RBI अंतिम ऋणदाता (lender of last resort) के रूप में उसे ऋण दे सकता है, जिससे व्यवस्था में घबराहट नहीं फैलती।\n\nतरीका: 1) RBI किसे सेवा दे रहा है: सरकार या बैंक? 2) सरकारी खाते, लोक ऋण, ट्रेज़री बिल, अर्थोपाय अग्रिम → सरकार का बैंकर। 3) RBI में बैंकों के खाते, CRR, बैंकों के बीच निपटान, बैंकों को आपात ऋण → बैंकों का बैंकर।\n\nउदाहरण: जब बैंक A बैंक B को ₹10 करोड़ देता है, तो RBI अपनी बही में पैसा A के खाते से B के खाते में डालता है — यह RBI का बैंकों के बैंकर के रूप में काम है।",
+  "example": [
+   "कर प्राप्तियाँ आने से पहले कुछ दिनों के लिए केंद्र सरकार के पास नकदी कम है। RBI कैसे मदद कर सकता है, और किस भूमिका में?",
+   "अंतर अल्पकालिक है: भुगतान प्राप्तियों से आगे हैं।",
+   "RBI सरकारों को अर्थोपाय अग्रिम नाम के अल्पकालिक ऋण देता है।",
+   "अर्थोपाय अग्रिम से, सरकार के बैंकर के रूप में।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "These two roles keep the whole money system running: governments can pay salaries and raise loans smoothly, and banks can settle payments with each other every day and survive sudden shortages. Banking awareness questions in SSC and bank exams ask which role fits a given activity, what Ways and Means Advances are, and where banks keep their CRR.",
+   "examples": [
+    {
+     "text": "RBI keeps the Central Government's accounts and makes its payments",
+     "note": "Banker to government."
+    },
+    {
+     "text": "RBI issues treasury bills on behalf of the government",
+     "note": "Managing public debt: banker to government."
+    },
+    {
+     "text": "Banks keep their CRR balances with RBI",
+     "note": "Banks hold accounts with RBI: banker to banks."
+    },
+    {
+     "text": "RBI lends to a bank facing a sudden cash shortage",
+     "note": "Lender of last resort: banker to banks."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "RBI is banker to state governments only by agreement.",
+     "note": "For the Central Government the role comes from law; for states it comes from agreements with each state."
+    },
+    {
+     "text": "RBI does not open savings accounts for the public.",
+     "note": "Its customers are governments and banks; people bank with commercial banks."
+    }
+   ]
+  },
+  "hi": {
+   "why": "ये दो भूमिकाएँ पूरी मुद्रा व्यवस्था चलाती हैं: सरकारें आसानी से वेतन दे पाती हैं और ऋण जुटा पाती हैं, और बैंक हर दिन आपस में भुगतान निपटा पाते हैं और अचानक कमी से बच पाते हैं। SSC और बैंक परीक्षाओं के बैंकिंग जागरूकता प्रश्न पूछते हैं कि किसी काम में कौन-सी भूमिका है, अर्थोपाय अग्रिम क्या हैं, और बैंक अपना CRR कहाँ रखते हैं।",
+   "examples": [
+    {
+     "text": "RBI केंद्र सरकार के खाते रखता है और उसके भुगतान करता है",
+     "note": "सरकार का बैंकर।"
+    },
+    {
+     "text": "RBI सरकार की ओर से ट्रेज़री बिल जारी करता है",
+     "note": "लोक ऋण प्रबंधन: सरकार का बैंकर।"
+    },
+    {
+     "text": "बैंक अपना CRR RBI में रखते हैं",
+     "note": "बैंकों के खाते RBI में: बैंकों का बैंकर।"
+    },
+    {
+     "text": "RBI अचानक नकदी की कमी वाले बैंक को ऋण देता है",
+     "note": "अंतिम ऋणदाता: बैंकों का बैंकर।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "RBI राज्य सरकारों का बैंकर केवल समझौते से है।",
+     "note": "केंद्र सरकार के लिए यह भूमिका कानून से है; राज्यों के लिए हर राज्य से समझौते से।"
+    },
+    {
+     "text": "RBI जनता के लिए बचत खाते नहीं खोलता।",
+     "note": "इसके ग्राहक सरकारें और बैंक हैं; लोग वाणिज्यिक बैंकों से काम करते हैं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "RBI's two institutional customers",
+    "left": {
+     "title": "Banker to government",
+     "items": [
+      "Keeps government accounts and makes payments",
+      "Manages public debt: securities, treasury bills",
+      "Gives Ways and Means Advances"
+     ]
+    },
+    "right": {
+     "title": "Banker to banks",
+     "items": [
+      "Holds banks' current accounts and CRR",
+      "Settles payments between banks (RTGS)",
+      "Lender of last resort"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "RBI के दो संस्थागत ग्राहक",
+    "left": {
+     "title": "सरकार का बैंकर",
+     "items": [
+      "सरकारी खाते रखता और भुगतान करता है",
+      "लोक ऋण प्रबंधन: प्रतिभूतियाँ, ट्रेज़री बिल",
+      "अर्थोपाय अग्रिम देता है"
+     ]
+    },
+    "right": {
+     "title": "बैंकों का बैंकर",
+     "items": [
+      "बैंकों के चालू खाते और CRR रखता है",
+      "बैंकों के बीच भुगतान निपटाता है (RTGS)",
+      "अंतिम ऋणदाता"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "The Central Government is short of cash for a few days before tax receipts arrive. How can RBI help, and in which role?",
+    "steps": [
+     "The gap is short-term: payments are ahead of receipts.",
+     "RBI gives governments short-term loans called Ways and Means Advances."
+    ],
+    "answer": "Through Ways and Means Advances, as banker to government."
+   },
+   "hi": {
+    "problem": "कर प्राप्तियाँ आने से पहले कुछ दिनों के लिए केंद्र सरकार के पास नकदी कम है। RBI कैसे मदद कर सकता है, और किस भूमिका में?",
+    "steps": [
+     "अंतर अल्पकालिक है: भुगतान प्राप्तियों से आगे हैं।",
+     "RBI सरकारों को अर्थोपाय अग्रिम नाम के अल्पकालिक ऋण देता है।"
+    ],
+    "answer": "अर्थोपाय अग्रिम से, सरकार के बैंकर के रूप में।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Bank A pays Bank B ₹10 crore through RTGS. Where does the money actually move, and which role is this?",
+    "steps": [
+     "Both banks hold current accounts with RBI.",
+     "RBI debits A's account and credits B's account."
+    ],
+    "answer": "In the banks' accounts at RBI – banker to banks."
+   },
+   "hi": {
+    "problem": "बैंक A, RTGS से बैंक B को ₹10 करोड़ देता है। पैसा वास्तव में कहाँ चलता है, और यह कौन-सी भूमिका है?",
+    "steps": [
+     "दोनों बैंकों के RBI में चालू खाते हैं।",
+     "RBI, A के खाते से घटाता है और B के खाते में जोड़ता है।"
+    ],
+    "answer": "RBI में बैंकों के खातों में – बैंकों का बैंकर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "RBI holds an auction of 91-day treasury bills for the government. Which role is this?",
+    "steps": [
+     "Treasury bills are short-term government borrowing.",
+     "Arranging the government's borrowing is public debt management."
+    ],
+    "answer": "Banker to government (public debt management)."
+   },
+   "hi": {
+    "problem": "RBI सरकार के लिए 91 दिन के ट्रेज़री बिलों की नीलामी करता है। यह कौन-सी भूमिका है?",
+    "steps": [
+     "ट्रेज़री बिल सरकार का अल्पकालिक उधार हैं।",
+     "सरकार का उधार व्यवस्थित करना लोक ऋण प्रबंधन है।"
+    ],
+    "answer": "सरकार का बैंकर (लोक ऋण प्रबंधन)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A bank must keep a part of its deposits as cash reserve. Where is it kept, and which role does this show?",
+    "steps": [
+     "The cash reserve ratio (CRR) is held as a balance with RBI.",
+     "Banks keeping accounts with RBI is the banker-to-banks role."
+    ],
+    "answer": "With RBI – banker to banks."
+   },
+   "hi": {
+    "problem": "एक बैंक को अपनी जमा का एक हिस्सा नकद आरक्षित रखना होता है। यह कहाँ रखा जाता है, और यह कौन-सी भूमिका दिखाता है?",
+    "steps": [
+     "नकद आरक्षित अनुपात (CRR) RBI में शेष के रूप में रखा जाता है।",
+     "बैंकों का RBI में खाता रखना बैंकों के बैंकर की भूमिका है।"
+    ],
+    "answer": "RBI में – बैंकों का बैंकर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A healthy bank suddenly faces heavy withdrawals and cannot get money from other banks. RBI lends to it. What is this role called?",
+    "steps": [
+     "Other lenders have refused; RBI is the last place to turn.",
+     "Lending to banks in such a crisis stops panic spreading."
+    ],
+    "answer": "Lender of last resort – part of RBI's role as banker to banks."
+   },
+   "hi": {
+    "problem": "एक मज़बूत बैंक से अचानक भारी निकासी होती है और उसे दूसरे बैंकों से पैसा नहीं मिलता। RBI उसे ऋण देता है। इस भूमिका को क्या कहते हैं?",
+    "steps": [
+     "दूसरे ऋणदाता मना कर चुके हैं; RBI आख़िरी सहारा है।",
+     "ऐसे संकट में बैंकों को ऋण देने से घबराहट नहीं फैलती।"
+    ],
+    "answer": "अंतिम ऋणदाता – RBI की बैंकों के बैंकर वाली भूमिका का हिस्सा।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_16_1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Which RBI role covers banking services to the Union government?",
+    "options": [
+     "Banker to government",
+     "Banker to banks"
+    ],
+    "why": "Banker to government fits the clue: handling government banking business. Compare Banker to banks: maintaining accounts for banks.",
+    "alternate": "Swap the clue. If the question were about maintaining accounts for banks, choose Banker to banks. Here look for handling government banking business.",
+    "hint": "Banker to government → handling government banking business. Banker to banks → maintaining accounts for banks."
+   },
+   "hi": {
+    "stem": "संघ सरकार के बैंकिंग कार्य किस भूमिका में आते हैं?",
+    "options": [
+     "सरकार का बैंकर",
+     "बैंकों का बैंकर"
+    ],
+    "why": "सरकार का बैंकर का संकेत है: सरकारी बैंकिंग कार्य संभालना। तुलना करें: बैंकों का बैंकर — बैंकों के खाते रखना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘बैंकों के खाते रखना’ की, तो उत्तर होता बैंकों का बैंकर। यहाँ देखें: सरकारी बैंकिंग कार्य संभालना।",
+    "hint": "सरकार का बैंकर → सरकारी बैंकिंग कार्य संभालना। बैंकों का बैंकर → बैंकों के खाते रखना।"
+   }
+  },
+  {
+   "id": "GA_16_2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A commercial bank holds its settlement account with the RBI. Which role fits?",
+    "options": [
+     "Banker to banks",
+     "Banker to government"
+    ],
+    "why": "Banker to banks fits the clue: maintaining accounts for banks. Compare Banker to government: handling government banking business.",
+    "alternate": "Swap the clue. If the question were about handling government banking business, choose Banker to government. Here look for maintaining accounts for banks.",
+    "hint": "Banker to government → handling government banking business. Banker to banks → maintaining accounts for banks."
+   },
+   "hi": {
+    "stem": "वाणिज्यिक बैंक अपना निपटान खाता रिज़र्व बैंक में रखता है। यह कौन सी भूमिका है?",
+    "options": [
+     "बैंकों का बैंकर",
+     "सरकार का बैंकर"
+    ],
+    "why": "बैंकों का बैंकर का संकेत है: बैंकों के खाते रखना। तुलना करें: सरकार का बैंकर — सरकारी बैंकिंग कार्य संभालना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सरकारी बैंकिंग कार्य संभालना’ की, तो उत्तर होता सरकार का बैंकर। यहाँ देखें: बैंकों के खाते रखना।",
+    "hint": "सरकार का बैंकर → सरकारी बैंकिंग कार्य संभालना। बैंकों का बैंकर → बैंकों के खाते रखना।"
+   }
+  },
+  {
+   "id": "GA_16_3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "Banks keep their cash reserve ratio (CRR) balances with:",
+    "options": [
+     "State Bank of India",
+     "Ministry of Finance",
+     "Reserve Bank of India",
+     "SEBI"
+    ],
+    "why": "CRR is kept as a balance in the bank's account with RBI, part of RBI's role as banker to banks. SBI is itself a bank that keeps CRR with RBI; SEBI regulates securities markets.",
+    "alternate": "Banks keep their own accounts with the banker to banks.",
+    "hint": "Who is the banker to banks?"
+   },
+   "hi": {
+    "stem": "बैंक अपना नकद आरक्षित अनुपात (CRR) कहाँ रखते हैं?",
+    "options": [
+     "भारतीय स्टेट बैंक",
+     "वित्त मंत्रालय",
+     "भारतीय रिज़र्व बैंक",
+     "सेबी (SEBI)"
+    ],
+    "why": "CRR, RBI में बैंक के खाते में शेष के रूप में रखा जाता है, जो RBI की बैंकों के बैंकर वाली भूमिका है। SBI स्वयं एक बैंक है जो अपना CRR RBI में रखता है; सेबी प्रतिभूति बाज़ार का नियामक है।",
+    "alternate": "बैंक अपने खाते बैंकों के बैंकर के पास रखते हैं।",
+    "hint": "बैंकों का बैंकर कौन है?"
+   }
+  },
+  {
+   "id": "GA_16_4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Short-term loans by RBI to a government to cover temporary gaps between its receipts and payments are called:",
+    "options": [
+     "Ways and Means Advances",
+     "Repo loans",
+     "Priority sector loans",
+     "Call money"
+    ],
+    "why": "Ways and Means Advances are RBI's temporary loans to governments. Repo is RBI lending to banks, priority sector loans are bank loans to areas like farming, and call money is overnight lending between banks.",
+    "alternate": "The name says it: a way and a means to tide over a short gap.",
+    "hint": "Which option is lent to a government, not to banks?"
+   },
+   "hi": {
+    "stem": "RBI द्वारा सरकार को प्राप्तियों और भुगतानों के अस्थायी अंतर को भरने के लिए दिए अल्पकालिक ऋण कहलाते हैं:",
+    "options": [
+     "अर्थोपाय अग्रिम (Ways and Means Advances)",
+     "रेपो ऋण",
+     "प्राथमिकता क्षेत्र ऋण",
+     "कॉल मनी"
+    ],
+    "why": "अर्थोपाय अग्रिम सरकारों को RBI के अस्थायी ऋण हैं। रेपो में RBI बैंकों को उधार देता है, प्राथमिकता क्षेत्र ऋण खेती जैसे क्षेत्रों को बैंक ऋण हैं, और कॉल मनी बैंकों के बीच एक दिन का उधार है।",
+    "alternate": "नाम ही बताता है: छोटे अंतर को पार करने का उपाय और साधन।",
+    "hint": "कौन-सा सरकार को दिया जाता है, बैंकों को नहीं?"
+   }
+  },
+  {
+   "id": "GA_16_5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "RBI acting as the 'lender of last resort' is part of which role?",
+    "options": [
+     "Banker to government",
+     "Currency management",
+     "Banker to banks",
+     "Foreign exchange management"
+    ],
+    "why": "As lender of last resort RBI lends to banks in a liquidity crisis, so it is part of its role as banker to banks.",
+    "alternate": "Ask who receives the loan: a bank.",
+    "hint": "Who borrows from the lender of last resort?"
+   },
+   "hi": {
+    "stem": "RBI का 'अंतिम ऋणदाता' के रूप में काम किस भूमिका का हिस्सा है?",
+    "options": [
+     "सरकार का बैंकर",
+     "मुद्रा प्रबंधन",
+     "बैंकों का बैंकर",
+     "विदेशी मुद्रा प्रबंधन"
+    ],
+    "why": "अंतिम ऋणदाता के रूप में RBI नकदी संकट में बैंकों को ऋण देता है, इसलिए यह बैंकों के बैंकर की भूमिका का हिस्सा है।",
+    "alternate": "पूछें कि ऋण किसे मिलता है: बैंक को।",
+    "hint": "अंतिम ऋणदाता से कौन उधार लेता है?"
+   }
+  },
+  {
+   "id": "GA_16_6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Which statement about RBI as a banker is correct?",
+    "options": [
+     "RBI manages the public debt of the Central Government",
+     "RBI is banker to every state government by law, without any agreement",
+     "Commercial banks keep their CRR balances with SBI",
+     "RBI opens savings accounts for the general public"
+    ],
+    "why": "Managing public debt is a core part of RBI's role as banker to the government. RBI serves state governments by agreement, CRR is kept with RBI, and RBI does not open savings accounts for the public.",
+    "alternate": "Test each statement against the two customers: governments (by law for the Centre, by agreement for states) and banks.",
+    "hint": "Who issues government securities on the government's behalf?"
+   },
+   "hi": {
+    "stem": "बैंकर के रूप में RBI के बारे में कौन-सा कथन सही है?",
+    "options": [
+     "RBI केंद्र सरकार के लोक ऋण का प्रबंधन करता है",
+     "RBI बिना किसी समझौते के, कानून से हर राज्य सरकार का बैंकर है",
+     "वाणिज्यिक बैंक अपना CRR, SBI में रखते हैं",
+     "RBI आम जनता के लिए बचत खाते खोलता है"
+    ],
+    "why": "लोक ऋण प्रबंधन RBI की सरकार के बैंकर वाली भूमिका का मुख्य हिस्सा है। RBI राज्य सरकारों का बैंकर समझौते से है, CRR, RBI में रखा जाता है, और RBI जनता के लिए बचत खाते नहीं खोलता।",
+    "alternate": "हर कथन को दो ग्राहकों पर परखें: सरकारें (केंद्र के लिए कानून से, राज्यों के लिए समझौते से) और बैंक।",
+    "hint": "सरकार की ओर से सरकारी प्रतिभूतियाँ कौन जारी करता है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

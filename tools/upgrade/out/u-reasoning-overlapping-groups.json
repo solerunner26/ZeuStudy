@@ -1,0 +1,451 @@
+{
+ "id": "u-reasoning-overlapping-groups",
+ "subject": "reasoning",
+ "chapter": "venn",
+ "en": {
+  "title": "Overlapping groups (two-circle Venn)",
+  "idea": "Sometimes people can belong to two groups at the same time, for example people who like tea and people who like coffee. The groups then overlap. Draw two circles that cross each other: the middle part holds the people in both groups, and the two side parts hold the people in only one group. People in neither group stand outside both circles.\n\nIf you simply add the two group sizes, everyone in the middle is counted twice, once in each circle. So: at least one (tea or coffee or both) = A + B − both. Only A = A − both, and only B = B − both. Exactly one = only A + only B = A + B − 2 × both. Neither = total − at least one.\n\nMethod: 1) Write the 'both' number in the middle first. 2) Subtract it from each group to get the 'only' parts. 3) Add the parts the question asks for. 4) For 'neither', subtract everyone inside the circles from the total. Read the question words carefully: 'like tea' includes those who like both, but 'like only tea' does not.\n\nIllustration: 8 like tea, 6 like coffee and 3 like both. Only tea = 8 − 3 = 5, only coffee = 6 − 3 = 3. At least one = 5 + 3 + 3 = 11, which is the same as 8 + 6 − 3. Exactly one = 5 + 3 = 8.",
+  "example": [
+   "20 students like cricket, 15 like football and 6 like both. How many like at least one?",
+   "Adding gives 20 + 15 = 35, but the 6 are counted twice.",
+   "35 − 6 = 29.",
+   "29 – at least one = A + B − both."
+  ]
+ },
+ "hi": {
+  "title": "दो समूहों की गिनती (दो गोलों वाला Venn)",
+  "idea": "कभी-कभी लोग एक साथ दो समूहों में होते हैं, जैसे चाय पसंद करने वाले और कॉफ़ी पसंद करने वाले। तब समूह आपस में मिलते (overlap) हैं। एक-दूसरे को काटते दो गोले बनाएँ: बीच का हिस्सा दोनों समूहों वाले लोगों का है, और दोनों ओर के हिस्से केवल एक समूह वालों के। जो किसी समूह में नहीं, वे दोनों गोलों से बाहर हैं।\n\nअगर दोनों समूहों की संख्या सीधे जोड़ दें, तो बीच वाले हर व्यक्ति दो बार गिने जाते हैं, हर गोले में एक बार। इसलिए: कम से कम एक (चाय या कॉफ़ी या दोनों) = A + B − दोनों। केवल A = A − दोनों, और केवल B = B − दोनों। ठीक एक = केवल A + केवल B = A + B − 2 × दोनों। कोई नहीं = कुल − कम से कम एक।\n\nतरीका: 1) पहले 'दोनों' वाली संख्या बीच में लिखें। 2) उसे हर समूह से घटाकर 'केवल' वाले हिस्से निकालें। 3) प्रश्न जो हिस्से पूछे, उन्हें जोड़ें। 4) 'कोई नहीं' के लिए गोलों के अंदर के सभी लोगों को कुल से घटाएँ। प्रश्न के शब्द ध्यान से पढ़ें: 'चाय पसंद है' में दोनों वाले भी शामिल हैं, पर 'केवल चाय' में नहीं।\n\nउदाहरण: 8 को चाय, 6 को कॉफ़ी और 3 को दोनों पसंद हैं। केवल चाय = 8 − 3 = 5, केवल कॉफ़ी = 6 − 3 = 3। कम से कम एक = 5 + 3 + 3 = 11, जो 8 + 6 − 3 के बराबर है। ठीक एक = 5 + 3 = 8।",
+  "example": [
+   "20 छात्रों को क्रिकेट, 15 को फ़ुटबॉल और 6 को दोनों पसंद हैं। कम से कम एक पसंद करने वाले कितने हैं?",
+   "जोड़ने पर 20 + 15 = 35, पर 6 दो बार गिने गए।",
+   "35 − 6 = 29।",
+   "29 – कम से कम एक = A + B − दोनों।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-07-1",
+   "answer": 0,
+   "en": {
+    "stem": "24 like tea, 18 like coffee and 7 like both. How many like at least one?",
+    "options": [
+     "35",
+     "34",
+     "42",
+     "28"
+    ],
+    "why": "24 + 18 counts the 7 'both' people twice, so subtract them once: 24 + 18 − 7 = 35.",
+    "alternate": "Fill the circles: only tea 17, both 7, only coffee 11. Add the three parts: 17 + 7 + 11 = 35.",
+    "hint": "Adding the two groups counts the overlap twice. Keep it once."
+   },
+   "hi": {
+    "stem": "24 को चाय, 18 को कॉफ़ी और 7 को दोनों पसंद हैं। कम से कम एक पसंद करने वाले कितने हैं?",
+    "options": [
+     "35",
+     "34",
+     "42",
+     "28"
+    ],
+    "why": "24 + 18 में 'दोनों' वाले 7 लोग दो बार गिने गए, इसलिए एक बार घटाएँ: 24 + 18 − 7 = 35।",
+    "alternate": "गोले भरें: केवल चाय 17, दोनों 7, केवल कॉफ़ी 11। तीनों हिस्से जोड़ें: 17 + 7 + 11 = 35।",
+    "hint": "दोनों समूह जोड़ने पर साझा लोग दो बार गिने जाते हैं। उन्हें एक बार रखें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-07-2",
+   "answer": 3,
+   "en": {
+    "stem": "27 like tea, 19 like coffee and 8 like both. How many like at least one?",
+    "options": [
+     "46",
+     "30",
+     "37",
+     "38"
+    ],
+    "why": "27 + 19 counts the 8 'both' people twice, so subtract them once: 27 + 19 − 8 = 38.",
+    "alternate": "Fill the circles: only tea 19, both 8, only coffee 11. Add the three parts: 19 + 8 + 11 = 38.",
+    "hint": "Adding the two groups counts the overlap twice. Keep it once."
+   },
+   "hi": {
+    "stem": "27 को चाय, 19 को कॉफ़ी और 8 को दोनों पसंद हैं। कम से कम एक पसंद करने वाले कितने हैं?",
+    "options": [
+     "46",
+     "30",
+     "37",
+     "38"
+    ],
+    "why": "27 + 19 में 'दोनों' वाले 8 लोग दो बार गिने गए, इसलिए एक बार घटाएँ: 27 + 19 − 8 = 38।",
+    "alternate": "गोले भरें: केवल चाय 19, दोनों 8, केवल कॉफ़ी 11। तीनों हिस्से जोड़ें: 19 + 8 + 11 = 38।",
+    "hint": "दोनों समूह जोड़ने पर साझा लोग दो बार गिने जाते हैं। उन्हें एक बार रखें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-17-1",
+   "answer": 1,
+   "en": {
+    "stem": "30 like tea, 20 like coffee and 9 like both. How many like exactly one?",
+    "options": [
+     "41",
+     "32",
+     "31",
+     "50"
+    ],
+    "why": "Only tea = 30 − 9 = 21; only coffee = 20 − 9 = 11. Exactly one = 21 + 11 = 32.",
+    "alternate": "Or use the formula: tea + coffee − 2 × both = 30 + 20 − 2 × 9 = 32.",
+    "hint": "'Exactly one' leaves out the people who like both."
+   },
+   "hi": {
+    "stem": "30 को चाय, 20 को कॉफ़ी और 9 को दोनों पसंद हैं। ठीक एक पसंद करने वाले कितने हैं?",
+    "options": [
+     "41",
+     "32",
+     "31",
+     "50"
+    ],
+    "why": "केवल चाय = 30 − 9 = 21; केवल कॉफ़ी = 20 − 9 = 11। ठीक एक = 21 + 11 = 32।",
+    "alternate": "या सूत्र से: चाय + कॉफ़ी − 2 × दोनों = 30 + 20 − 2 × 9 = 32।",
+    "hint": "'ठीक एक' में दोनों पसंद करने वाले शामिल नहीं होते।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-17-2",
+   "answer": 2,
+   "en": {
+    "stem": "33 like tea, 21 like coffee and 10 like both. How many like exactly one?",
+    "options": [
+     "54",
+     "44",
+     "34",
+     "33"
+    ],
+    "why": "Only tea = 33 − 10 = 23; only coffee = 21 − 10 = 11. Exactly one = 23 + 11 = 34.",
+    "alternate": "Or use the formula: tea + coffee − 2 × both = 33 + 21 − 2 × 10 = 34.",
+    "hint": "'Exactly one' leaves out the people who like both."
+   },
+   "hi": {
+    "stem": "33 को चाय, 21 को कॉफ़ी और 10 को दोनों पसंद हैं। ठीक एक पसंद करने वाले कितने हैं?",
+    "options": [
+     "54",
+     "44",
+     "34",
+     "33"
+    ],
+    "why": "केवल चाय = 33 − 10 = 23; केवल कॉफ़ी = 21 − 10 = 11। ठीक एक = 23 + 11 = 34।",
+    "alternate": "या सूत्र से: चाय + कॉफ़ी − 2 × दोनों = 33 + 21 − 2 × 10 = 34।",
+    "hint": "'ठीक एक' में दोनों पसंद करने वाले शामिल नहीं होते।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-27-1",
+   "answer": 2,
+   "en": {
+    "stem": "36 like tea, 22 like coffee and 11 like both. Among 56 people, how many like neither?",
+    "options": [
+     "58",
+     "20",
+     "9",
+     "8"
+    ],
+    "why": "At least one = 36 + 22 − 11 = 47. Neither = 56 − 47 = 9.",
+    "alternate": "Add the parts inside the circles: 25 (only tea) + 11 (both) + 11 (only coffee) = 47; the rest of the 56 are outside: 9.",
+    "hint": "First find how many like at least one, then subtract from the total."
+   },
+   "hi": {
+    "stem": "36 को चाय, 22 को कॉफ़ी और 11 को दोनों पसंद हैं। कुल 56 लोगों में दोनों में से कोई भी पसंद न करने वाले कितने हैं?",
+    "options": [
+     "58",
+     "20",
+     "9",
+     "8"
+    ],
+    "why": "कम से कम एक = 36 + 22 − 11 = 47। कोई नहीं = 56 − 47 = 9।",
+    "alternate": "गोलों के अंदर के हिस्से जोड़ें: 25 (केवल चाय) + 11 (दोनों) + 11 (केवल कॉफ़ी) = 47; 56 में से बाकी बाहर हैं: 9।",
+    "hint": "पहले कम से कम एक पसंद करने वाले निकालें, फिर कुल में से घटाएँ।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-27-2",
+   "answer": 2,
+   "en": {
+    "stem": "39 like tea, 23 like coffee and 12 like both. Among 60 people, how many like neither?",
+    "options": [
+     "9",
+     "22",
+     "10",
+     "62"
+    ],
+    "why": "At least one = 39 + 23 − 12 = 50. Neither = 60 − 50 = 10.",
+    "alternate": "Add the parts inside the circles: 27 (only tea) + 12 (both) + 11 (only coffee) = 50; the rest of the 60 are outside: 10.",
+    "hint": "First find how many like at least one, then subtract from the total."
+   },
+   "hi": {
+    "stem": "39 को चाय, 23 को कॉफ़ी और 12 को दोनों पसंद हैं। कुल 60 लोगों में दोनों में से कोई भी पसंद न करने वाले कितने हैं?",
+    "options": [
+     "9",
+     "22",
+     "10",
+     "62"
+    ],
+    "why": "कम से कम एक = 39 + 23 − 12 = 50। कोई नहीं = 60 − 50 = 10।",
+    "alternate": "गोलों के अंदर के हिस्से जोड़ें: 27 (केवल चाय) + 12 (दोनों) + 11 (केवल कॉफ़ी) = 50; 60 में से बाकी बाहर हैं: 10।",
+    "hint": "पहले कम से कम एक पसंद करने वाले निकालें, फिर कुल में से घटाएँ।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-27-3",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "In a group of 50 people, 28 like tea, 6 like both tea and coffee, and 4 like neither. How many like only coffee?",
+    "options": [
+     "22",
+     "24",
+     "12",
+     "18"
+    ],
+    "why": "People inside the circles = 50 − 4 = 46. The tea circle (28, including the 6 who like both) is part of them, so only coffee = 46 − 28 = 18.",
+    "alternate": "Only tea = 28 − 6 = 22. Then 22 + 6 + only coffee + 4 = 50, so only coffee = 50 − 32 = 18.",
+    "hint": "Remove the 'neither' people first. Then everyone left who is not in the tea circle likes only coffee."
+   },
+   "hi": {
+    "stem": "50 लोगों के समूह में 28 को चाय पसंद है, 6 को चाय और कॉफ़ी दोनों, और 4 को दोनों में से कोई नहीं। केवल कॉफ़ी पसंद करने वाले कितने हैं?",
+    "options": [
+     "22",
+     "24",
+     "12",
+     "18"
+    ],
+    "why": "गोलों के अंदर के लोग = 50 − 4 = 46। चाय का गोला (28, जिसमें दोनों वाले 6 भी हैं) इन्हीं में है, इसलिए केवल कॉफ़ी = 46 − 28 = 18।",
+    "alternate": "केवल चाय = 28 − 6 = 22। फिर 22 + 6 + केवल कॉफ़ी + 4 = 50, इसलिए केवल कॉफ़ी = 50 − 32 = 18।",
+    "hint": "पहले 'कोई नहीं' वाले हटाएँ। फिर बचे लोगों में जो चाय के गोले में नहीं हैं, उन्हें केवल कॉफ़ी पसंद है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Venn diagram counting is a regular SSC reasoning topic: 'how many like at least one', 'only one', 'neither'. Surveys, school results (passed in Hindi, in English, in both) and club memberships are all counted this way. Once you fill the middle first, every such question becomes simple addition and subtraction.",
+   "examples": [
+    {
+     "text": "Tea 10, coffee 7, both 4 → at least one = 13",
+     "note": "10 + 7 − 4 = 13: the 4 were counted twice, so remove them once."
+    },
+    {
+     "text": "Tea 10, coffee 7, both 4 → exactly one = 9",
+     "note": "Only tea 10 − 4 = 6, only coffee 7 − 4 = 3, and 6 + 3 = 9."
+    },
+    {
+     "text": "Tea 10, coffee 7, both 4 → only coffee = 3",
+     "note": "'Only coffee' leaves out the 4 who like both: 7 − 4 = 3."
+    },
+    {
+     "text": "Class of 30: Hindi 18, English 15, both 8 → neither = 5",
+     "note": "At least one = 18 + 15 − 8 = 25, so neither = 30 − 25 = 5."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "24 like tea, 18 like coffee, 7 like both: not 42",
+     "note": "Simply adding 24 + 18 = 42 counts the 7 people twice. At least one = 42 − 7 = 35."
+    },
+    {
+     "text": "'Like tea' is not 'like only tea'",
+     "note": "The 24 tea lovers include the 7 who like both. Only tea = 24 − 7 = 17."
+    }
+   ]
+  },
+  "hi": {
+   "why": "Venn diagram से गिनती SSC reasoning का नियमित विषय है: 'कम से कम एक', 'केवल एक', 'कोई नहीं' कितने। सर्वे, स्कूल के परिणाम (हिंदी में पास, अंग्रेज़ी में पास, दोनों में) और क्लब की सदस्यता इसी तरह गिनी जाती है। बीच का हिस्सा पहले भरने की आदत हो तो हर ऐसा प्रश्न सीधा जोड़-घटाव बन जाता है।",
+   "examples": [
+    {
+     "text": "चाय 10, कॉफ़ी 7, दोनों 4 → कम से कम एक = 13",
+     "note": "10 + 7 − 4 = 13: 4 लोग दो बार गिने गए, इसलिए एक बार हटाएँ।"
+    },
+    {
+     "text": "चाय 10, कॉफ़ी 7, दोनों 4 → ठीक एक = 9",
+     "note": "केवल चाय 10 − 4 = 6, केवल कॉफ़ी 7 − 4 = 3, और 6 + 3 = 9।"
+    },
+    {
+     "text": "चाय 10, कॉफ़ी 7, दोनों 4 → केवल कॉफ़ी = 3",
+     "note": "'केवल कॉफ़ी' में दोनों वाले 4 शामिल नहीं: 7 − 4 = 3।"
+    },
+    {
+     "text": "30 की कक्षा: हिंदी 18, अंग्रेज़ी 15, दोनों 8 → कोई नहीं = 5",
+     "note": "कम से कम एक = 18 + 15 − 8 = 25, इसलिए कोई नहीं = 30 − 25 = 5।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "24 को चाय, 18 को कॉफ़ी, 7 को दोनों: 42 नहीं",
+     "note": "सीधे 24 + 18 = 42 जोड़ने से 7 लोग दो बार गिने जाते हैं। कम से कम एक = 42 − 7 = 35।"
+    },
+    {
+     "text": "'चाय पसंद है' और 'केवल चाय पसंद है' अलग हैं",
+     "note": "चाय वाले 24 में दोनों वाले 7 भी हैं। केवल चाय = 24 − 7 = 17।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Tea 8, coffee 6, both 3: fill the middle first",
+    "parts": [
+     {
+      "text": "8 − 3 = 5",
+      "tag": "only tea"
+     },
+     {
+      "text": "3",
+      "tag": "both (middle)"
+     },
+     {
+      "text": "6 − 3 = 3",
+      "tag": "only coffee"
+     },
+     {
+      "text": "5 + 3 + 3 = 11",
+      "tag": "at least one"
+     },
+     {
+      "text": "5 + 3 = 8",
+      "tag": "exactly one"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "चाय 8, कॉफ़ी 6, दोनों 3: पहले बीच भरें",
+    "parts": [
+     {
+      "text": "8 − 3 = 5",
+      "tag": "केवल चाय"
+     },
+     {
+      "text": "3",
+      "tag": "दोनों (बीच)"
+     },
+     {
+      "text": "6 − 3 = 3",
+      "tag": "केवल कॉफ़ी"
+     },
+     {
+      "text": "5 + 3 + 3 = 11",
+      "tag": "कम से कम एक"
+     },
+     {
+      "text": "5 + 3 = 8",
+      "tag": "ठीक एक"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "20 students like cricket, 15 like football and 6 like both. How many like at least one?",
+    "steps": [
+     "Adding gives 20 + 15 = 35, but the 6 are counted twice.",
+     "35 − 6 = 29."
+    ],
+    "answer": "29 – at least one = A + B − both."
+   },
+   "hi": {
+    "problem": "20 छात्रों को क्रिकेट, 15 को फ़ुटबॉल और 6 को दोनों पसंद हैं। कम से कम एक पसंद करने वाले कितने हैं?",
+    "steps": [
+     "जोड़ने पर 20 + 15 = 35, पर 6 दो बार गिने गए।",
+     "35 − 6 = 29।"
+    ],
+    "answer": "29 – कम से कम एक = A + B − दोनों।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Same students: how many like exactly one game?",
+    "steps": [
+     "Only cricket = 20 − 6 = 14.",
+     "Only football = 15 − 6 = 9.",
+     "14 + 9 = 23."
+    ],
+    "answer": "23 – 'exactly one' leaves out the 6 who like both."
+   },
+   "hi": {
+    "problem": "उन्हीं छात्रों में ठीक एक खेल पसंद करने वाले कितने हैं?",
+    "steps": [
+     "केवल क्रिकेट = 20 − 6 = 14।",
+     "केवल फ़ुटबॉल = 15 − 6 = 9।",
+     "14 + 9 = 23।"
+    ],
+    "answer": "23 – 'ठीक एक' में दोनों वाले 6 शामिल नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "In a group of 50, 30 speak Hindi and 25 speak English. Everyone speaks at least one. How many speak both?",
+    "steps": [
+     "At least one = 50 (everyone).",
+     "Hindi + English − both = 50, so 30 + 25 − both = 50.",
+     "Both = 55 − 50 = 5."
+    ],
+    "answer": "5 – the extra over the total is the overlap."
+   },
+   "hi": {
+    "problem": "50 के समूह में 30 हिंदी और 25 अंग्रेज़ी बोलते हैं। हर कोई कम से कम एक बोलता है। दोनों बोलने वाले कितने हैं?",
+    "steps": [
+     "कम से कम एक = 50 (सभी)।",
+     "हिंदी + अंग्रेज़ी − दोनों = 50, यानी 30 + 25 − दोनों = 50।",
+     "दोनों = 55 − 50 = 5।"
+    ],
+    "answer": "5 – कुल से जितना ज़्यादा है, वही साझा हिस्सा है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A class has 45 students. 20 play chess, 18 play carrom and 7 play both. How many play neither?",
+    "steps": [
+     "At least one = 20 + 18 − 7 = 31.",
+     "Neither = 45 − 31 = 14."
+    ],
+    "answer": "14 – neither = total − at least one."
+   },
+   "hi": {
+    "problem": "एक कक्षा में 45 छात्र हैं। 20 शतरंज, 18 कैरम और 7 दोनों खेलते हैं। कोई भी न खेलने वाले कितने हैं?",
+    "steps": [
+     "कम से कम एक = 20 + 18 − 7 = 31।",
+     "कोई नहीं = 45 − 31 = 14।"
+    ],
+    "answer": "14 – कोई नहीं = कुल − कम से कम एक।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Of 40 people, 26 read paper A, 9 read both A and B, and 5 read neither. How many read only B?",
+    "steps": [
+     "Inside the circles: 40 − 5 = 35.",
+     "The A circle holds 26 of them (including the 9 who read both).",
+     "Only B = 35 − 26 = 9.",
+     "Check: only A 17 + both 9 + only B 9 + neither 5 = 40."
+    ],
+    "answer": "9 – remove neither first, then the whole A circle."
+   },
+   "hi": {
+    "problem": "40 लोगों में 26 अखबार A पढ़ते हैं, 9 A और B दोनों, और 5 कोई नहीं। केवल B पढ़ने वाले कितने हैं?",
+    "steps": [
+     "गोलों के अंदर: 40 − 5 = 35।",
+     "A के गोले में इनमें से 26 हैं (दोनों वाले 9 समेत)।",
+     "केवल B = 35 − 26 = 9।",
+     "जाँच: केवल A 17 + दोनों 9 + केवल B 9 + कोई नहीं 5 = 40।"
+    ],
+    "answer": "9 – पहले कोई नहीं वाले हटाएँ, फिर पूरा A का गोला।"
+   }
+  }
+ ]
+}

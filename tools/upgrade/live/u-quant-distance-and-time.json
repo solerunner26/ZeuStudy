@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-distance-and-time",
+ "subject": "quant",
+ "chapter": "time_distance",
+ "en": {
+  "title": "Distance and time",
+  "idea": "Match the time unit to the speed. Kilometres per hour must be multiplied by hours.",
+  "example": [
+   "A bus travels at 54 km/h for 50 minutes without stopping. Find the distance in km.",
+   "Divide minutes by 60 to get hours, then multiply by speed.",
+   "54 × 50 ÷ 60 = 45"
+  ]
+ },
+ "hi": {
+  "title": "दूरी और समय",
+  "idea": "समय की इकाई चाल से मिलाएँ। किलोमीटर प्रति घंटा वाली चाल को घंटों से गुणा करें।",
+  "example": [
+   "बस 54 किमी प्रति घंटा की चाल से बिना रुके 50 मिनट चली। दूरी किमी में निकालें।",
+   "घंटे पाने के लिए मिनट को 60 से भाग दें, फिर चाल से गुणा करें।",
+   "54 × 50 ÷ 60 = 45"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-08-1",
+   "answer": 0,
+   "en": {
+    "stem": "A bus travels at 18 km/h for 30 minutes without stopping. Find the distance in km.",
+    "options": [
+     "9",
+     "18",
+     "12",
+     "10"
+    ],
+    "why": "Divide minutes by 60 to get hours, then multiply by speed.\n18 × 30 ÷ 60 = 9",
+    "alternate": "The trip takes less than an hour. Your distance must be below the distance covered in a full hour.",
+    "hint": "Match the time unit to the speed. Kilometres per hour must be multiplied by hours."
+   },
+   "hi": {
+    "stem": "बस 18 किमी प्रति घंटा की चाल से बिना रुके 30 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "9",
+     "18",
+     "12",
+     "10"
+    ],
+    "why": "घंटे पाने के लिए मिनट को 60 से भाग दें, फिर चाल से गुणा करें।\n18 × 30 ÷ 60 = 9",
+    "alternate": "यात्रा एक घंटे से कम की है। दूरी पूरे घंटे में तय दूरी से कम होगी।",
+    "hint": "समय की इकाई चाल से मिलाएँ। किलोमीटर प्रति घंटा वाली चाल को घंटों से गुणा करें।"
+   }
+  },
+  {
+   "id": "Maths-08-2",
+   "answer": 1,
+   "en": {
+    "stem": "A bus travels at 24 km/h for 40 minutes without stopping. Find the distance in km.",
+    "options": [
+     "32",
+     "16",
+     "19",
+     "24"
+    ],
+    "why": "Divide minutes by 60 to get hours, then multiply by speed.\n24 × 40 ÷ 60 = 16",
+    "alternate": "The trip takes less than an hour. Your distance must be below the distance covered in a full hour.",
+    "hint": "Match the time unit to the speed. Kilometres per hour must be multiplied by hours."
+   },
+   "hi": {
+    "stem": "बस 24 किमी प्रति घंटा की चाल से बिना रुके 40 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "32",
+     "16",
+     "19",
+     "24"
+    ],
+    "why": "घंटे पाने के लिए मिनट को 60 से भाग दें, फिर चाल से गुणा करें।\n24 × 40 ÷ 60 = 16",
+    "alternate": "यात्रा एक घंटे से कम की है। दूरी पूरे घंटे में तय दूरी से कम होगी।",
+    "hint": "समय की इकाई चाल से मिलाएँ। किलोमीटर प्रति घंटा वाली चाल को घंटों से गुणा करें।"
+   }
+  },
+  {
+   "id": "Maths-08-3",
+   "answer": 2,
+   "en": {
+    "stem": "A bus travels at 30 km/h for 50 minutes without stopping. Find the distance in km.",
+    "options": [
+     "30",
+     "28",
+     "25",
+     "50"
+    ],
+    "why": "Divide minutes by 60 to get hours, then multiply by speed.\n30 × 50 ÷ 60 = 25",
+    "alternate": "The trip takes less than an hour. Your distance must be below the distance covered in a full hour.",
+    "hint": "Match the time unit to the speed. Kilometres per hour must be multiplied by hours."
+   },
+   "hi": {
+    "stem": "बस 30 किमी प्रति घंटा की चाल से बिना रुके 50 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "30",
+     "28",
+     "25",
+     "50"
+    ],
+    "why": "घंटे पाने के लिए मिनट को 60 से भाग दें, फिर चाल से गुणा करें।\n30 × 50 ÷ 60 = 25",
+    "alternate": "यात्रा एक घंटे से कम की है। दूरी पूरे घंटे में तय दूरी से कम होगी।",
+    "hint": "समय की इकाई चाल से मिलाएँ। किलोमीटर प्रति घंटा वाली चाल को घंटों से गुणा करें।"
+   }
+  },
+  {
+   "id": "Maths-23-1",
+   "answer": 1,
+   "en": {
+    "stem": "A bus travels at 36 km/h for 20 minutes without stopping. Find the distance in km.",
+    "options": [
+     "24",
+     "12",
+     "15",
+     "36"
+    ],
+    "why": "Divide minutes by 60 to get hours, then multiply by speed.\n36 × 20 ÷ 60 = 12",
+    "alternate": "The trip takes less than an hour. Your distance must be below the distance covered in a full hour.",
+    "hint": "Match the time unit to the speed. Kilometres per hour must be multiplied by hours."
+   },
+   "hi": {
+    "stem": "बस 36 किमी प्रति घंटा की चाल से बिना रुके 20 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "24",
+     "12",
+     "15",
+     "36"
+    ],
+    "why": "घंटे पाने के लिए मिनट को 60 से भाग दें, फिर चाल से गुणा करें।\n36 × 20 ÷ 60 = 12",
+    "alternate": "यात्रा एक घंटे से कम की है। दूरी पूरे घंटे में तय दूरी से कम होगी।",
+    "hint": "समय की इकाई चाल से मिलाएँ। किलोमीटर प्रति घंटा वाली चाल को घंटों से गुणा करें।"
+   }
+  },
+  {
+   "id": "Maths-23-2",
+   "answer": 2,
+   "en": {
+    "stem": "A bus travels at 42 km/h for 30 minutes without stopping. Find the distance in km.",
+    "options": [
+     "42",
+     "24",
+     "21",
+     "22"
+    ],
+    "why": "Divide minutes by 60 to get hours, then multiply by speed.\n42 × 30 ÷ 60 = 21",
+    "alternate": "The trip takes less than an hour. Your distance must be below the distance covered in a full hour.",
+    "hint": "Match the time unit to the speed. Kilometres per hour must be multiplied by hours."
+   },
+   "hi": {
+    "stem": "बस 42 किमी प्रति घंटा की चाल से बिना रुके 30 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "42",
+     "24",
+     "21",
+     "22"
+    ],
+    "why": "घंटे पाने के लिए मिनट को 60 से भाग दें, फिर चाल से गुणा करें।\n42 × 30 ÷ 60 = 21",
+    "alternate": "यात्रा एक घंटे से कम की है। दूरी पूरे घंटे में तय दूरी से कम होगी।",
+    "hint": "समय की इकाई चाल से मिलाएँ। किलोमीटर प्रति घंटा वाली चाल को घंटों से गुणा करें।"
+   }
+  },
+  {
+   "id": "Maths-23-3",
+   "answer": 3,
+   "en": {
+    "stem": "A bus travels at 48 km/h for 40 minutes without stopping. Find the distance in km.",
+    "options": [
+     "64",
+     "35",
+     "48",
+     "32"
+    ],
+    "why": "Divide minutes by 60 to get hours, then multiply by speed.\n48 × 40 ÷ 60 = 32",
+    "alternate": "The trip takes less than an hour. Your distance must be below the distance covered in a full hour.",
+    "hint": "Match the time unit to the speed. Kilometres per hour must be multiplied by hours."
+   },
+   "hi": {
+    "stem": "बस 48 किमी प्रति घंटा की चाल से बिना रुके 40 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "64",
+     "35",
+     "48",
+     "32"
+    ],
+    "why": "घंटे पाने के लिए मिनट को 60 से भाग दें, फिर चाल से गुणा करें।\n48 × 40 ÷ 60 = 32",
+    "alternate": "यात्रा एक घंटे से कम की है। दूरी पूरे घंटे में तय दूरी से कम होगी।",
+    "hint": "समय की इकाई चाल से मिलाएँ। किलोमीटर प्रति घंटा वाली चाल को घंटों से गुणा करें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

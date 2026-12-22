@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-liberty",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Liberty",
+  "idea": "Article 19 → specified freedoms of citizens including expression. Article 21 → life and personal liberty of every person.",
+  "example": [
+   "Clue: life and personal liberty of every person. Match: Article 21. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "स्वतंत्रता",
+  "idea": "अनुच्छेद 19 → अभिव्यक्ति सहित नागरिकों की निर्दिष्ट स्वतंत्रताएँ। अनुच्छेद 21 → हर व्यक्ति का जीवन और व्यक्तिगत स्वतंत्रता।",
+  "example": [
+   "संकेत: हर व्यक्ति का जीवन और व्यक्तिगत स्वतंत्रता। सही जोड़ी: अनुच्छेद 21। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_02_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which provision expressly mentions freedom of speech?",
+    "options": [
+     "Article 19",
+     "Article 21A",
+     "Article 21",
+     "Article 23"
+    ],
+    "why": "Article 19 fits the clue: specified freedoms of citizens including expression. Compare Article 21: life and personal liberty of every person.",
+    "alternate": "Swap the clue. If the question were about life and personal liberty of every person, choose Article 21. Here look for specified freedoms of citizens including expression.",
+    "hint": "Article 19 → specified freedoms of citizens including expression. Article 21 → life and personal liberty of every person."
+   },
+   "hi": {
+    "stem": "बोलने की स्वतंत्रता का स्पष्ट उल्लेख कहाँ है?",
+    "options": [
+     "अनुच्छेद 19",
+     "अनुच्छेद 21A",
+     "अनुच्छेद 21",
+     "अनुच्छेद 23"
+    ],
+    "why": "अनुच्छेद 19 का संकेत है: अभिव्यक्ति सहित नागरिकों की निर्दिष्ट स्वतंत्रताएँ। तुलना करें: अनुच्छेद 21 — हर व्यक्ति का जीवन और व्यक्तिगत स्वतंत्रता।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘हर व्यक्ति का जीवन और व्यक्तिगत स्वतंत्रता’ की, तो उत्तर होता अनुच्छेद 21। यहाँ देखें: अभिव्यक्ति सहित नागरिकों की निर्दिष्ट स्वतंत्रताएँ।",
+    "hint": "अनुच्छेद 19 → अभिव्यक्ति सहित नागरिकों की निर्दिष्ट स्वतंत्रताएँ। अनुच्छेद 21 → हर व्यक्ति का जीवन और व्यक्तिगत स्वतंत्रता।"
+   }
+  },
+  {
+   "id": "GA_02_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which guarantee concerns deprivation of life except by procedure established by law?",
+    "options": [
+     "Article 26",
+     "Article 21",
+     "Article 23",
+     "Article 19"
+    ],
+    "why": "Article 21 fits the clue: life and personal liberty of every person. Compare Article 19: specified freedoms of citizens including expression.",
+    "alternate": "Swap the clue. If the question were about specified freedoms of citizens including expression, choose Article 19. Here look for life and personal liberty of every person.",
+    "hint": "Article 19 → specified freedoms of citizens including expression. Article 21 → life and personal liberty of every person."
+   },
+   "hi": {
+    "stem": "विधि द्वारा स्थापित प्रक्रिया के बिना जीवन से वंचित करने पर रोक कहाँ है?",
+    "options": [
+     "अनुच्छेद 26",
+     "अनुच्छेद 21",
+     "अनुच्छेद 23",
+     "अनुच्छेद 19"
+    ],
+    "why": "अनुच्छेद 21 का संकेत है: हर व्यक्ति का जीवन और व्यक्तिगत स्वतंत्रता। तुलना करें: अनुच्छेद 19 — अभिव्यक्ति सहित नागरिकों की निर्दिष्ट स्वतंत्रताएँ।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘अभिव्यक्ति सहित नागरिकों की निर्दिष्ट स्वतंत्रताएँ’ की, तो उत्तर होता अनुच्छेद 19। यहाँ देखें: हर व्यक्ति का जीवन और व्यक्तिगत स्वतंत्रता।",
+    "hint": "अनुच्छेद 19 → अभिव्यक्ति सहित नागरिकों की निर्दिष्ट स्वतंत्रताएँ। अनुच्छेद 21 → हर व्यक्ति का जीवन और व्यक्तिगत स्वतंत्रता।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

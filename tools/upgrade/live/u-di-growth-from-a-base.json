@@ -1,0 +1,291 @@
+{
+ "id": "u-di-growth-from-a-base",
+ "subject": "di",
+ "chapter": "di_bars",
+ "en": {
+  "title": "Growth from a base",
+  "idea": "Growth compares the change with the earlier value. The later value answers a different question.",
+  "example": [
+   "April · orders: 240",
+   "May · orders: 348",
+   "What was the percentage growth in orders from April to May?",
+   "Orders rose by 108. April is the starting point.",
+   "(348 − 240) × 100 ÷ 240 = 45"
+  ]
+ },
+ "hi": {
+  "title": "आधार से वृद्धि",
+  "idea": "वृद्धि में बदलाव की तुलना पहले के मान से होती है। बाद का मान लेने पर सवाल बदल जाता है।",
+  "example": [
+   "अप्रैल · ऑर्डर: 240",
+   "मई · ऑर्डर: 348",
+   "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+   "ऑर्डर 108 बढ़े। शुरुआती मान अप्रैल का है।",
+   "(348 − 240) × 100 ÷ 240 = 45"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-05-1",
+   "answer": 0,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "15",
+     "18",
+     "115",
+     "20"
+    ],
+    "why": "Orders rose by 18. April is the starting point.\n(138 − 120) × 100 ÷ 120 = 15",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Growth compares the change with the earlier value. The later value answers a different question."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "15",
+     "18",
+     "115",
+     "20"
+    ],
+    "why": "ऑर्डर 18 बढ़े। शुरुआती मान अप्रैल का है।\n(138 − 120) × 100 ÷ 120 = 15",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "वृद्धि में बदलाव की तुलना पहले के मान से होती है। बाद का मान लेने पर सवाल बदल जाता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     120,
+     138
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   }
+  },
+  {
+   "id": "DI-05-2",
+   "answer": 1,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "25",
+     "20",
+     "120",
+     "28"
+    ],
+    "why": "Orders rose by 28. April is the starting point.\n(168 − 140) × 100 ÷ 140 = 20",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Growth compares the change with the earlier value. The later value answers a different question."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "25",
+     "20",
+     "120",
+     "28"
+    ],
+    "why": "ऑर्डर 28 बढ़े। शुरुआती मान अप्रैल का है।\n(168 − 140) × 100 ÷ 140 = 20",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "वृद्धि में बदलाव की तुलना पहले के मान से होती है। बाद का मान लेने पर सवाल बदल जाता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     140,
+     168
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   }
+  },
+  {
+   "id": "DI-05-3",
+   "answer": 2,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "40",
+     "125",
+     "25",
+     "30"
+    ],
+    "why": "Orders rose by 40. April is the starting point.\n(200 − 160) × 100 ÷ 160 = 25",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Growth compares the change with the earlier value. The later value answers a different question."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "40",
+     "125",
+     "25",
+     "30"
+    ],
+    "why": "ऑर्डर 40 बढ़े। शुरुआती मान अप्रैल का है।\n(200 − 160) × 100 ÷ 160 = 25",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "वृद्धि में बदलाव की तुलना पहले के मान से होती है। बाद का मान लेने पर सवाल बदल जाता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     160,
+     200
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   }
+  },
+  {
+   "id": "DI-20-1",
+   "answer": 1,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "35",
+     "30",
+     "130",
+     "54"
+    ],
+    "why": "Orders rose by 54. April is the starting point.\n(234 − 180) × 100 ÷ 180 = 30",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Growth compares the change with the earlier value. The later value answers a different question."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "35",
+     "30",
+     "130",
+     "54"
+    ],
+    "why": "ऑर्डर 54 बढ़े। शुरुआती मान अप्रैल का है।\n(234 − 180) × 100 ÷ 180 = 30",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "वृद्धि में बदलाव की तुलना पहले के मान से होती है। बाद का मान लेने पर सवाल बदल जाता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     180,
+     234
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   }
+  },
+  {
+   "id": "DI-20-2",
+   "answer": 2,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "70",
+     "135",
+     "35",
+     "40"
+    ],
+    "why": "Orders rose by 70. April is the starting point.\n(270 − 200) × 100 ÷ 200 = 35",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Growth compares the change with the earlier value. The later value answers a different question."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "70",
+     "135",
+     "35",
+     "40"
+    ],
+    "why": "ऑर्डर 70 बढ़े। शुरुआती मान अप्रैल का है।\n(270 − 200) × 100 ÷ 200 = 35",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "वृद्धि में बदलाव की तुलना पहले के मान से होती है। बाद का मान लेने पर सवाल बदल जाता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     200,
+     270
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   }
+  },
+  {
+   "id": "DI-20-3",
+   "answer": 3,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "45",
+     "140",
+     "88",
+     "40"
+    ],
+    "why": "Orders rose by 88. April is the starting point.\n(308 − 220) × 100 ÷ 220 = 40",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Growth compares the change with the earlier value. The later value answers a different question."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "45",
+     "140",
+     "88",
+     "40"
+    ],
+    "why": "ऑर्डर 88 बढ़े। शुरुआती मान अप्रैल का है।\n(308 − 220) × 100 ÷ 220 = 40",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "वृद्धि में बदलाव की तुलना पहले के मान से होती है। बाद का मान लेने पर सवाल बदल जाता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     220,
+     308
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

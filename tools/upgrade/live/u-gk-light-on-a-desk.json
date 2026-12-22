@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-light-on-a-desk",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Light on a desk",
+  "idea": "lumen → luminous flux. lux → illuminance on a surface.",
+  "example": [
+   "Clue: illuminance on a surface. Match: lux. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "मेज़ पर प्रकाश",
+  "idea": "ल्यूमेन → ज्योति फ्लक्स। लक्स → सतह की प्रदीप्ति।",
+  "example": [
+   "संकेत: सतह की प्रदीप्ति। सही जोड़ी: लक्स। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_27_1",
+   "answer": 3,
+   "en": {
+    "stem": "Name the SI unit for a lamp's total luminous flux.",
+    "options": [
+     "pascal",
+     "lux",
+     "mole",
+     "lumen"
+    ],
+    "why": "lumen fits the clue: luminous flux. Compare lux: illuminance on a surface.",
+    "alternate": "Swap the clue. If the question were about illuminance on a surface, choose lux. Here look for luminous flux.",
+    "hint": "lumen → luminous flux. lux → illuminance on a surface."
+   },
+   "hi": {
+    "stem": "दीपक के कुल ज्योति फ्लक्स का एसआई मात्रक बताइए।",
+    "options": [
+     "पास्कल",
+     "लक्स",
+     "मोल",
+     "ल्यूमेन"
+    ],
+    "why": "ल्यूमेन का संकेत है: ज्योति फ्लक्स। तुलना करें: लक्स — सतह की प्रदीप्ति।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सतह की प्रदीप्ति’ की, तो उत्तर होता लक्स। यहाँ देखें: ज्योति फ्लक्स।",
+    "hint": "ल्यूमेन → ज्योति फ्लक्स। लक्स → सतह की प्रदीप्ति।"
+   }
+  },
+  {
+   "id": "GK_27_2",
+   "answer": 2,
+   "en": {
+    "stem": "Which SI unit means one lumen per square metre?",
+    "options": [
+     "lumen",
+     "kilogram",
+     "lux",
+     "mole"
+    ],
+    "why": "lux fits the clue: illuminance on a surface. Compare lumen: luminous flux.",
+    "alternate": "Swap the clue. If the question were about luminous flux, choose lumen. Here look for illuminance on a surface.",
+    "hint": "lumen → luminous flux. lux → illuminance on a surface."
+   },
+   "hi": {
+    "stem": "एक ल्यूमेन प्रति वर्ग मीटर का एसआई नाम क्या है?",
+    "options": [
+     "ल्यूमेन",
+     "किलोग्राम",
+     "लक्स",
+     "मोल"
+    ],
+    "why": "लक्स का संकेत है: सतह की प्रदीप्ति। तुलना करें: ल्यूमेन — ज्योति फ्लक्स।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘ज्योति फ्लक्स’ की, तो उत्तर होता ल्यूमेन। यहाँ देखें: सतह की प्रदीप्ति।",
+    "hint": "ल्यूमेन → ज्योति फ्लक्स। लक्स → सतह की प्रदीप्ति।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

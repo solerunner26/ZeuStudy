@@ -1,0 +1,412 @@
+{
+ "id": "u-ga-securities-markets",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Primary market and secondary market",
+  "idea": "Securities are financial instruments such as shares and bonds. They are traded in two linked markets, and the key difference is who gets the money.\n\nPrimary market (the new issue market): a company or the government sells new securities for the first time and receives the money. Ways to do this include an IPO (Initial Public Offer – a company's first sale of shares to the public), an FPO (Follow-on Public Offer – a listed company selling more new shares to the public), a rights issue (new shares offered to existing shareholders) and private placement (a sale to a few chosen investors).\n\nSecondary market: securities that already exist are bought and sold between investors, mainly on stock exchanges such as BSE and NSE. The company receives nothing from these trades; money passes from one investor to another. The secondary market gives investors liquidity – they can sell when they need cash – and that is why they are willing to buy in the primary market in the first place. In India both markets are regulated by SEBI (Securities and Exchange Board of India).\n\nMethod: 1) Is the security new, and does the money go to the issuer? → primary market. 2) Is an existing security changing hands between investors? → secondary market. Illustration: a company sells 1 crore new shares in its IPO and gets the money – primary. A week later the shares are listed, and Ravi buys 50 of them from Sita on the NSE; the company gets nothing – secondary.",
+  "example": [
+   "A company sells shares to the public for the first time through an IPO. Which market?",
+   "The shares are new.",
+   "The money goes to the company.",
+   "Primary market."
+  ]
+ },
+ "hi": {
+  "title": "प्राथमिक बाज़ार और द्वितीयक बाज़ार",
+  "idea": "प्रतिभूतियाँ (securities) शेयर और बॉन्ड जैसे वित्तीय साधन हैं। इनका कारोबार दो जुड़े हुए बाज़ारों में होता है, और मुख्य अंतर यह है कि पैसा किसे मिलता है।\n\nप्राथमिक बाज़ार (primary market – नए निर्गम का बाज़ार): कोई कंपनी या सरकार पहली बार नई प्रतिभूतियाँ बेचती है और पैसा उसे मिलता है। इसके तरीके हैं IPO (Initial Public Offer – कंपनी का जनता को शेयरों की पहली बिक्री), FPO (Follow-on Public Offer – सूचीबद्ध कंपनी का जनता को और नए शेयर बेचना), राइट्स इश्यू (rights issue – मौजूदा शेयरधारकों को नए शेयर देना) और निजी नियोजन (private placement – कुछ चुने निवेशकों को बिक्री)।\n\nद्वितीयक बाज़ार (secondary market): पहले से मौजूद प्रतिभूतियाँ निवेशकों के बीच ख़रीदी-बेची जाती हैं, मुख्य रूप से BSE और NSE जैसे स्टॉक एक्सचेंजों पर। इन सौदों से कंपनी को कुछ नहीं मिलता; पैसा एक निवेशक से दूसरे निवेशक के पास जाता है। द्वितीयक बाज़ार निवेशकों को तरलता (liquidity) देता है – ज़रूरत पर वे बेच सकते हैं – और इसी कारण वे प्राथमिक बाज़ार में ख़रीदने को तैयार होते हैं। भारत में दोनों बाज़ारों का नियामक SEBI (भारतीय प्रतिभूति और विनिमय बोर्ड) है।\n\nतरीका: 1) क्या प्रतिभूति नई है और पैसा जारीकर्ता को जाता है? → प्राथमिक बाज़ार। 2) क्या मौजूदा प्रतिभूति निवेशकों के बीच हाथ बदल रही है? → द्वितीयक बाज़ार। उदाहरण: एक कंपनी अपने IPO में 1 करोड़ नए शेयर बेचती है और पैसा उसे मिलता है – प्राथमिक। एक हफ़्ते बाद शेयर सूचीबद्ध होते हैं, और रवि NSE पर सीता से उनमें से 50 शेयर ख़रीदता है; कंपनी को कुछ नहीं मिलता – द्वितीयक।",
+  "example": [
+   "एक कंपनी IPO के ज़रिए पहली बार जनता को शेयर बेचती है। कौन सा बाज़ार?",
+   "शेयर नए हैं।",
+   "पैसा कंपनी को जाता है।",
+   "प्राथमिक बाज़ार।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_21_1",
+   "answer": 1,
+   "en": {
+    "stem": "A company raises capital through newly issued shares. Identify the market.",
+    "options": [
+     "Secondary market",
+     "Primary market"
+    ],
+    "why": "Newly issued shares are sold in the primary market, and the company receives the capital.",
+    "alternate": "In the secondary market the company raises nothing; only investors trade.",
+    "hint": "New issue → which market?"
+   },
+   "hi": {
+    "stem": "नई शेयर पूँजी जारी करके कंपनी रकम जुटाती है। बाज़ार पहचानें।",
+    "options": [
+     "द्वितीयक बाज़ार",
+     "प्राथमिक बाज़ार"
+    ],
+    "why": "नए जारी शेयर प्राथमिक बाज़ार में बिकते हैं, और पूँजी कंपनी को मिलती है।",
+    "alternate": "द्वितीयक बाज़ार में कंपनी कुछ नहीं जुटाती; केवल निवेशक सौदा करते हैं।",
+    "hint": "नया निर्गम → कौन सा बाज़ार?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_21_2",
+   "answer": 1,
+   "en": {
+    "stem": "An investor buys existing shares from a different investor on an exchange.",
+    "options": [
+     "Primary market",
+     "Secondary market"
+    ],
+    "why": "Existing shares bought from another investor on an exchange is a secondary market trade.",
+    "alternate": "Ask: does the company get any money? No – so it is not the primary market.",
+    "hint": "Investor to investor → which market?"
+   },
+   "hi": {
+    "stem": "एक निवेशक एक्सचेंज पर दूसरे निवेशक के मौजूदा शेयर खरीदता है।",
+    "options": [
+     "प्राथमिक बाज़ार",
+     "द्वितीयक बाज़ार"
+    ],
+    "why": "एक्सचेंज पर दूसरे निवेशक से मौजूदा शेयर ख़रीदना द्वितीयक बाज़ार का सौदा है।",
+    "alternate": "पूछें: क्या कंपनी को पैसा मिलता है? नहीं – इसलिए यह प्राथमिक बाज़ार नहीं है।",
+    "hint": "निवेशक से निवेशक → कौन सा बाज़ार?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_21_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "IPO stands for:",
+    "options": [
+     "International Public Offer",
+     "Initial Public Offer",
+     "Internal Profit Order",
+     "Indian Primary Offer"
+    ],
+    "why": "IPO = Initial Public Offer, a company's first sale of shares to the public.",
+    "alternate": "'Initial' means first – which is why an IPO belongs to the primary market.",
+    "hint": "The I means 'first'."
+   },
+   "hi": {
+    "stem": "IPO का पूरा नाम क्या है?",
+    "options": [
+     "International Public Offer",
+     "Initial Public Offer",
+     "Internal Profit Order",
+     "Indian Primary Offer"
+    ],
+    "why": "IPO = Initial Public Offer, कंपनी की जनता को शेयरों की पहली बिक्री।",
+    "alternate": "'Initial' का अर्थ पहला – इसीलिए IPO प्राथमिक बाज़ार का है।",
+    "hint": "I का अर्थ 'पहला' है।"
+   }
+  },
+  {
+   "id": "GA_21_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The regulator of the securities market in India is:",
+    "options": [
+     "RBI",
+     "IRDAI",
+     "NABARD",
+     "SEBI"
+    ],
+    "why": "SEBI regulates both the primary and secondary securities markets.",
+    "alternate": "The RBI regulates banks, IRDAI insurance, and NABARD is a development bank for agriculture.",
+    "hint": "Its name contains 'Securities'."
+   },
+   "hi": {
+    "stem": "भारत में प्रतिभूति बाज़ार का नियामक कौन है?",
+    "options": [
+     "RBI",
+     "IRDAI",
+     "NABARD",
+     "SEBI"
+    ],
+    "why": "SEBI प्राथमिक और द्वितीयक दोनों प्रतिभूति बाज़ारों का नियामक है।",
+    "alternate": "RBI बैंकों, IRDAI बीमा का नियामक है, और NABARD कृषि का विकास बैंक है।",
+    "hint": "इसके नाम में 'Securities' है।"
+   }
+  },
+  {
+   "id": "GA_21_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A listed company offers new shares to its existing shareholders in proportion to their holding. This is a:",
+    "options": [
+     "Bonus issue",
+     "Rights issue",
+     "Offer for sale",
+     "Buyback"
+    ],
+    "why": "A rights issue gives existing shareholders the right to buy new shares in proportion to what they hold; the company raises money.",
+    "alternate": "Bonus shares are given free, so no money is raised; in a buyback the company buys its own shares back.",
+    "hint": "Existing holders get the 'right' to buy."
+   },
+   "hi": {
+    "stem": "एक सूचीबद्ध कंपनी अपने मौजूदा शेयरधारकों को उनकी हिस्सेदारी के अनुपात में नए शेयर देती है। यह क्या है?",
+    "options": [
+     "बोनस इश्यू",
+     "राइट्स इश्यू",
+     "ऑफ़र फ़ॉर सेल",
+     "बायबैक"
+    ],
+    "why": "राइट्स इश्यू मौजूदा शेयरधारकों को उनकी हिस्सेदारी के अनुपात में नए शेयर ख़रीदने का अधिकार देता है; कंपनी पैसा जुटाती है।",
+    "alternate": "बोनस शेयर मुफ़्त मिलते हैं, कोई पैसा नहीं जुटता; बायबैक में कंपनी अपने शेयर वापस ख़रीदती है।",
+    "hint": "मौजूदा धारकों को ख़रीदने का 'अधिकार' मिलता है।"
+   }
+  },
+  {
+   "id": "GA_21_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Which statement is correct?",
+    "options": [
+     "A company receives money every time its shares are traded on the NSE",
+     "In an Offer for Sale, the money always goes to the company",
+     "The primary market deals only in old securities",
+     "The secondary market gives investors a way to sell their securities"
+    ],
+    "why": "The secondary market provides liquidity: investors can sell when they need cash.",
+    "alternate": "Exchange trades pay the selling investor, OFS money goes to the selling shareholders, and the primary market is for new securities.",
+    "hint": "Follow the money in each statement."
+   },
+   "hi": {
+    "stem": "कौन सा कथन सही है?",
+    "options": [
+     "NSE पर हर बार शेयरों के सौदे से कंपनी को पैसा मिलता है",
+     "Offer for Sale में पैसा हमेशा कंपनी को जाता है",
+     "प्राथमिक बाज़ार में केवल पुरानी प्रतिभूतियों का सौदा होता है",
+     "द्वितीयक बाज़ार निवेशकों को अपनी प्रतिभूतियाँ बेचने का रास्ता देता है"
+    ],
+    "why": "द्वितीयक बाज़ार तरलता देता है: ज़रूरत पर निवेशक बेच सकते हैं।",
+    "alternate": "एक्सचेंज के सौदों का पैसा बेचने वाले निवेशक को, OFS का पैसा बेचने वाले शेयरधारकों को जाता है, और प्राथमिक बाज़ार नई प्रतिभूतियों का है।",
+    "hint": "हर कथन में पैसे का रास्ता देखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "IPOs and stock market news are everywhere, and millions of Indians now invest through demat accounts. Knowing the two markets explains how companies raise capital and why share prices move without the company getting money. SSC asks you to identify the market from a situation, expand IPO and FPO, and name the regulator.",
+   "examples": [
+    {
+     "text": "A company's IPO",
+     "note": "New shares sold for the first time; money goes to the company – primary."
+    },
+    {
+     "text": "Buying shares on the NSE from another investor",
+     "note": "Existing shares change hands – secondary."
+    },
+    {
+     "text": "A rights issue to existing shareholders",
+     "note": "New shares, money to the company – primary."
+    },
+    {
+     "text": "The government issues new bonds to borrow",
+     "note": "A new issue by the issuer – primary."
+    },
+    {
+     "text": "Selling your shares on the BSE",
+     "note": "Investor to investor – secondary."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "An Offer for Sale (OFS) inside an IPO",
+     "note": "Existing shareholders sell their shares to the public; that money goes to them, not to the company."
+    },
+    {
+     "text": "Trading on listing day is already secondary.",
+     "note": "Once shares are listed and investors trade them, the company gets nothing."
+    },
+    {
+     "text": "'Primary' does not mean 'more important'.",
+     "note": "It only means the first sale; both markets need each other."
+    }
+   ]
+  },
+  "hi": {
+   "why": "IPO और शेयर बाज़ार की ख़बरें हर जगह हैं, और लाखों भारतीय अब डीमैट खातों से निवेश करते हैं। दोनों बाज़ारों को जानने से समझ आता है कि कंपनियाँ पूँजी कैसे जुटाती हैं और कंपनी को पैसा मिले बिना शेयरों के दाम क्यों बदलते हैं। SSC किसी स्थिति से बाज़ार पहचानने, IPO और FPO का पूरा नाम और नियामक का नाम पूछता है।",
+   "examples": [
+    {
+     "text": "किसी कंपनी का IPO",
+     "note": "पहली बार नए शेयर बिके; पैसा कंपनी को – प्राथमिक।"
+    },
+    {
+     "text": "NSE पर दूसरे निवेशक से शेयर ख़रीदना",
+     "note": "मौजूदा शेयर हाथ बदलते हैं – द्वितीयक।"
+    },
+    {
+     "text": "मौजूदा शेयरधारकों को राइट्स इश्यू",
+     "note": "नए शेयर, पैसा कंपनी को – प्राथमिक।"
+    },
+    {
+     "text": "सरकार उधार के लिए नए बॉन्ड जारी करती है",
+     "note": "जारीकर्ता का नया निर्गम – प्राथमिक।"
+    },
+    {
+     "text": "BSE पर अपने शेयर बेचना",
+     "note": "निवेशक से निवेशक – द्वितीयक।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "IPO के भीतर Offer for Sale (OFS)",
+     "note": "मौजूदा शेयरधारक जनता को अपने शेयर बेचते हैं; वह पैसा उन्हें मिलता है, कंपनी को नहीं।"
+    },
+    {
+     "text": "सूचीबद्धता (listing) के दिन का कारोबार भी द्वितीयक है।",
+     "note": "शेयर सूचीबद्ध होकर निवेशकों में बिकने लगें तो कंपनी को कुछ नहीं मिलता।"
+    },
+    {
+     "text": "'प्राथमिक' का अर्थ 'ज़्यादा महत्वपूर्ण' नहीं है।",
+     "note": "इसका अर्थ केवल पहली बिक्री है; दोनों बाज़ार एक-दूसरे पर निर्भर हैं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Who gets the money?",
+    "left": {
+     "title": "Primary market",
+     "items": [
+      "New securities, first sale",
+      "Money goes to the issuer",
+      "IPO, FPO, rights issue, private placement"
+     ]
+    },
+    "right": {
+     "title": "Secondary market",
+     "items": [
+      "Existing securities traded",
+      "Money passes between investors",
+      "Stock exchanges such as BSE, NSE"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "पैसा किसे मिलता है?",
+    "left": {
+     "title": "प्राथमिक बाज़ार",
+     "items": [
+      "नई प्रतिभूतियाँ, पहली बिक्री",
+      "पैसा जारीकर्ता को",
+      "IPO, FPO, राइट्स इश्यू, निजी नियोजन"
+     ]
+    },
+    "right": {
+     "title": "द्वितीयक बाज़ार",
+     "items": [
+      "मौजूदा प्रतिभूतियों का कारोबार",
+      "पैसा निवेशकों के बीच",
+      "BSE, NSE जैसे स्टॉक एक्सचेंज"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A company sells shares to the public for the first time through an IPO. Which market?",
+    "steps": [
+     "The shares are new.",
+     "The money goes to the company."
+    ],
+    "answer": "Primary market."
+   },
+   "hi": {
+    "problem": "एक कंपनी IPO के ज़रिए पहली बार जनता को शेयर बेचती है। कौन सा बाज़ार?",
+    "steps": [
+     "शेयर नए हैं।",
+     "पैसा कंपनी को जाता है।"
+    ],
+    "answer": "प्राथमिक बाज़ार।"
+   }
+  },
+  {
+   "en": {
+    "problem": "An investor sells 100 shares on the BSE. How much does the company receive?",
+    "steps": [
+     "The shares already exist.",
+     "The buyer pays the seller, not the company."
+    ],
+    "answer": "Nothing – it is a secondary market trade."
+   },
+   "hi": {
+    "problem": "एक निवेशक BSE पर 100 शेयर बेचता है। कंपनी को कितना मिलता है?",
+    "steps": [
+     "शेयर पहले से मौजूद हैं।",
+     "ख़रीदार विक्रेता को पैसा देता है, कंपनी को नहीं।"
+    ],
+    "answer": "कुछ नहीं – यह द्वितीयक बाज़ार का सौदा है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A company sells 2 lakh new shares at ₹50 each. How much does it raise, and in which market?",
+    "steps": [
+     "Money raised = number × price.",
+     "2 lakh × 50 = 100 lakh = ₹1 crore.",
+     "New shares, money to the company."
+    ],
+    "answer": "₹1 crore, in the primary market."
+   },
+   "hi": {
+    "problem": "एक कंपनी ₹50 प्रति शेयर पर 2 लाख नए शेयर बेचती है। कितना पैसा जुटाती है, और किस बाज़ार में?",
+    "steps": [
+     "जुटाई राशि = संख्या × दाम।",
+     "2 लाख × 50 = 100 लाख = ₹1 करोड़।",
+     "नए शेयर, पैसा कंपनी को।"
+    ],
+    "answer": "₹1 करोड़, प्राथमिक बाज़ार में।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A rights issue offers 1 new share for every 4 held. Meena holds 400 shares. How many new shares can she buy, and which market is it?",
+    "steps": [
+     "400 ÷ 4 = 100.",
+     "The shares are new and the company gets the money."
+    ],
+    "answer": "100 shares – primary market."
+   },
+   "hi": {
+    "problem": "राइट्स इश्यू में हर 4 शेयर पर 1 नया शेयर मिलता है। मीना के पास 400 शेयर हैं। वह कितने नए शेयर ख़रीद सकती है, और यह कौन सा बाज़ार है?",
+    "steps": [
+     "400 ÷ 4 = 100।",
+     "शेयर नए हैं और पैसा कंपनी को मिलता है।"
+    ],
+    "answer": "100 शेयर – प्राथमिक बाज़ार।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Who regulates both the primary and secondary markets in India?",
+    "steps": [
+     "Banks are regulated by the RBI.",
+     "Securities markets have their own regulator."
+    ],
+    "answer": "SEBI."
+   },
+   "hi": {
+    "problem": "भारत में प्राथमिक और द्वितीयक दोनों बाज़ारों का नियामक कौन है?",
+    "steps": [
+     "बैंकों का नियामक RBI है।",
+     "प्रतिभूति बाज़ारों का अपना नियामक है।"
+    ],
+    "answer": "SEBI।"
+   }
+  }
+ ]
+}

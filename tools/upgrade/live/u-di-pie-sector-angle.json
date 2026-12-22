@@ -1,0 +1,311 @@
+{
+ "id": "u-di-pie-sector-angle",
+ "subject": "di",
+ "chapter": "di_pie",
+ "en": {
+  "title": "Pie sector angle",
+  "idea": "A complete pie is a full turn. Give each category the same fraction of the angle as its fraction of the count.",
+  "example": [
+   "Rail · trips: 11",
+   "Air · trips: 9",
+   "Road · trips: 16",
+   "If these observations form a pie chart, how many degrees represent rail travel?",
+   "Multiply the share of rail trips by 360 degrees.",
+   "11 × 360 ÷ (11 + 9 + 16) = 110"
+  ]
+ },
+ "hi": {
+  "title": "वृत्त आरेख का कोण",
+  "idea": "पूरा वृत्त एक पूरा चक्कर है। हर श्रेणी का कोण उसकी संख्या के हिस्से के अनुपात में होगा।",
+  "example": [
+   "रेल · यात्राएँ: 11",
+   "हवाई · यात्राएँ: 9",
+   "सड़क · यात्राएँ: 16",
+   "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+   "रेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।",
+   "11 × 360 ÷ (11 + 9 + 16) = 110"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-12-1",
+   "answer": 1,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "90",
+     "50",
+     "220",
+     "25"
+    ],
+    "why": "Multiply the share of rail trips by 360 degrees.\n5 × 360 ÷ (5 + 9 + 22) = 50",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "A complete pie is a full turn. Give each category the same fraction of the angle as its fraction of the count."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "90",
+     "50",
+     "220",
+     "25"
+    ],
+    "why": "रेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n5 × 360 ÷ (5 + 9 + 22) = 50",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "पूरा वृत्त एक पूरा चक्कर है। हर श्रेणी का कोण उसकी संख्या के हिस्से के अनुपात में होगा।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     5,
+     9,
+     22
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-12-2",
+   "answer": 2,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "30",
+     "210",
+     "60",
+     "90"
+    ],
+    "why": "Multiply the share of rail trips by 360 degrees.\n6 × 360 ÷ (6 + 9 + 21) = 60",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "A complete pie is a full turn. Give each category the same fraction of the angle as its fraction of the count."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "30",
+     "210",
+     "60",
+     "90"
+    ],
+    "why": "रेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n6 × 360 ÷ (6 + 9 + 21) = 60",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "पूरा वृत्त एक पूरा चक्कर है। हर श्रेणी का कोण उसकी संख्या के हिस्से के अनुपात में होगा।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     6,
+     9,
+     21
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-12-3",
+   "answer": 3,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "90",
+     "200",
+     "35",
+     "70"
+    ],
+    "why": "Multiply the share of rail trips by 360 degrees.\n7 × 360 ÷ (7 + 9 + 20) = 70",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "A complete pie is a full turn. Give each category the same fraction of the angle as its fraction of the count."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "90",
+     "200",
+     "35",
+     "70"
+    ],
+    "why": "रेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n7 × 360 ÷ (7 + 9 + 20) = 70",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "पूरा वृत्त एक पूरा चक्कर है। हर श्रेणी का कोण उसकी संख्या के हिस्से के अनुपात में होगा।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     7,
+     9,
+     20
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-27-1",
+   "answer": 2,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "40",
+     "190",
+     "80",
+     "90"
+    ],
+    "why": "Multiply the share of rail trips by 360 degrees.\n8 × 360 ÷ (8 + 9 + 19) = 80",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "A complete pie is a full turn. Give each category the same fraction of the angle as its fraction of the count."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "40",
+     "190",
+     "80",
+     "90"
+    ],
+    "why": "रेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n8 × 360 ÷ (8 + 9 + 19) = 80",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "पूरा वृत्त एक पूरा चक्कर है। हर श्रेणी का कोण उसकी संख्या के हिस्से के अनुपात में होगा।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     8,
+     9,
+     19
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-27-2",
+   "answer": 3,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "180",
+     "45",
+     "110",
+     "90"
+    ],
+    "why": "Multiply the share of rail trips by 360 degrees.\n9 × 360 ÷ (9 + 9 + 18) = 90",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "A complete pie is a full turn. Give each category the same fraction of the angle as its fraction of the count."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "180",
+     "45",
+     "110",
+     "90"
+    ],
+    "why": "रेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n9 × 360 ÷ (9 + 9 + 18) = 90",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "पूरा वृत्त एक पूरा चक्कर है। हर श्रेणी का कोण उसकी संख्या के हिस्से के अनुपात में होगा।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     9,
+     9,
+     18
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-27-3",
+   "answer": 0,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "100",
+     "50",
+     "170",
+     "90"
+    ],
+    "why": "Multiply the share of rail trips by 360 degrees.\n10 × 360 ÷ (10 + 9 + 17) = 100",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "A complete pie is a full turn. Give each category the same fraction of the angle as its fraction of the count."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "100",
+     "50",
+     "170",
+     "90"
+    ],
+    "why": "रेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n10 × 360 ÷ (10 + 9 + 17) = 100",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "पूरा वृत्त एक पूरा चक्कर है। हर श्रेणी का कोण उसकी संख्या के हिस्से के अनुपात में होगा।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     10,
+     9,
+     17
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

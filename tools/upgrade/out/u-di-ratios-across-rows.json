@@ -1,0 +1,554 @@
+{
+ "id": "u-di-ratios-across-rows",
+ "subject": "di",
+ "chapter": "di_bars",
+ "en": {
+  "title": "Ratios and \"how many times\" across rows",
+  "idea": "A ratio compares two quantities by division. 'How many times B is A?' means A ÷ B. 'The ratio of A to B' means A : B, which is the fraction A ÷ B written in lowest terms. The order of words decides the order of numbers.\n\nThe key is to find the reference quantity: the one after 'of', 'than' or 'to'. It goes below the line (in the denominator). The quantity being described goes on top. If the question names several rows on one side, combine them first, then divide.\n\nMethod: 1) Underline the reference row (after 'of', 'than' or 'to'). 2) Add up any rows the question groups together. 3) Divide: described quantity ÷ reference. 4) For a ratio, simplify by dividing both sides by their highest common factor (HCF).\n\nIllustration: loans – A 22, B 11, C 110. 'How many times the loan count of B is the combined count of A and C?' Reference = B = 11. Combined A and C = 22 + 110 = 132. 132 ÷ 11 = 12 times.\n\nA ratio of three or more items, read with 'respectively', keeps the order given: A, B, C = 22 : 11 : 110 = 2 : 1 : 10.",
+  "example": [
+   "Loans: A 22, B 11, C 110. How many times the loan count of B is the combined loan count of A and C?",
+   "Reference = B = 11 (goes below).",
+   "A and C combined = 22 + 110 = 132.",
+   "132 ÷ 11 = 12.",
+   "12 times – combine A and C first, then divide by B."
+  ]
+ },
+ "hi": {
+  "title": "पंक्तियों के बीच अनुपात और \"कितने गुना\"",
+  "idea": "अनुपात (ratio) भाग देकर दो राशियों की तुलना करता है। 'A, B का कितने गुना है?' का अर्थ है A ÷ B। 'A का B से अनुपात' का अर्थ है A : B, जो भिन्न A ÷ B को सबसे सरल रूप में लिखना है। शब्दों का क्रम ही संख्याओं का क्रम तय करता है।\n\nमुख्य बात है संदर्भ राशि (reference) पहचानना: वह राशि जो 'का', 'से' या 'की तुलना में' के साथ आती है। वह रेखा के नीचे (हर में) जाती है। जिस राशि का वर्णन हो रहा है वह ऊपर जाती है। अगर प्रश्न एक तरफ़ कई पंक्तियाँ बताता है, तो पहले उन्हें जोड़ें, फिर भाग दें।\n\nतरीका: 1) संदर्भ पंक्ति रेखांकित करें। 2) प्रश्न जिन पंक्तियों को साथ रखता है, उन्हें जोड़ें। 3) भाग दें: वर्णित राशि ÷ संदर्भ। 4) अनुपात हो तो दोनों तरफ़ को उनके महत्तम समापवर्तक (HCF) से भाग देकर सरल करें।\n\nउदाहरण: ऋण – A 22, B 11, C 110। 'A और C के कुल ऋण, B के ऋणों के कितने गुना हैं?' संदर्भ = B = 11। A और C मिलाकर = 22 + 110 = 132। 132 ÷ 11 = 12 गुना।\n\nतीन या अधिक का अनुपात, 'क्रमशः (respectively)' के साथ, दिए गए क्रम में रहता है: A, B, C = 22 : 11 : 110 = 2 : 1 : 10।",
+  "example": [
+   "ऋण: A 22, B 11, C 110। A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+   "संदर्भ = B = 11 (नीचे जाएगा)।",
+   "A और C मिलाकर = 22 + 110 = 132।",
+   "132 ÷ 11 = 12।",
+   "12 गुना – पहले A और C जोड़ें, फिर B से भाग दें।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-06-1",
+   "answer": 3,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "why": "Data: A (loans) = 10, B (loans) = 5, C (loans) = 20.\nAdd the two requested branches before dividing by B.\n(10 + 20) ÷ 5 = 6",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "B is the reference (after 'of'), so it goes below. Add A and C on top."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "why": "आँकड़े: A (ऋण) = 10, B (ऋण) = 5, C (ऋण) = 20।\nB से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(10 + 20) ÷ 5 = 6",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "B संदर्भ राशि है, इसलिए नीचे जाएगी। ऊपर A और C जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     10,
+     5,
+     20
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-06-2",
+   "answer": 0,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "7",
+     "8",
+     "6",
+     "5"
+    ],
+    "why": "Data: A (loans) = 12, B (loans) = 6, C (loans) = 30.\nAdd the two requested branches before dividing by B.\n(12 + 30) ÷ 6 = 7",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "B is the reference (after 'of'), so it goes below. Add A and C on top."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "7",
+     "8",
+     "6",
+     "5"
+    ],
+    "why": "आँकड़े: A (ऋण) = 12, B (ऋण) = 6, C (ऋण) = 30।\nB से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(12 + 30) ÷ 6 = 7",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "B संदर्भ राशि है, इसलिए नीचे जाएगी। ऊपर A और C जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     12,
+     6,
+     30
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-06-3",
+   "answer": 1,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "6",
+     "8",
+     "7",
+     "9"
+    ],
+    "why": "Data: A (loans) = 14, B (loans) = 7, C (loans) = 42.\nAdd the two requested branches before dividing by B.\n(14 + 42) ÷ 7 = 8",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "B is the reference (after 'of'), so it goes below. Add A and C on top."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "6",
+     "8",
+     "7",
+     "9"
+    ],
+    "why": "आँकड़े: A (ऋण) = 14, B (ऋण) = 7, C (ऋण) = 42।\nB से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(14 + 42) ÷ 7 = 8",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "B संदर्भ राशि है, इसलिए नीचे जाएगी। ऊपर A और C जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     14,
+     7,
+     42
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-21-1",
+   "answer": 0,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "9",
+     "10",
+     "8",
+     "7"
+    ],
+    "why": "Data: A (loans) = 16, B (loans) = 8, C (loans) = 56.\nAdd the two requested branches before dividing by B.\n(16 + 56) ÷ 8 = 9",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "B is the reference (after 'of'), so it goes below. Add A and C on top."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "9",
+     "10",
+     "8",
+     "7"
+    ],
+    "why": "आँकड़े: A (ऋण) = 16, B (ऋण) = 8, C (ऋण) = 56।\nB से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(16 + 56) ÷ 8 = 9",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "B संदर्भ राशि है, इसलिए नीचे जाएगी। ऊपर A और C जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     16,
+     8,
+     56
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-21-2",
+   "answer": 1,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "8",
+     "10",
+     "9",
+     "11"
+    ],
+    "why": "Data: A (loans) = 18, B (loans) = 9, C (loans) = 72.\nAdd the two requested branches before dividing by B.\n(18 + 72) ÷ 9 = 10",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "B is the reference (after 'of'), so it goes below. Add A and C on top."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "8",
+     "10",
+     "9",
+     "11"
+    ],
+    "why": "आँकड़े: A (ऋण) = 18, B (ऋण) = 9, C (ऋण) = 72।\nB से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(18 + 72) ÷ 9 = 10",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "B संदर्भ राशि है, इसलिए नीचे जाएगी। ऊपर A और C जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     18,
+     9,
+     72
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-21-3",
+   "answer": 2,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "12",
+     "10",
+     "11",
+     "9"
+    ],
+    "why": "Data: A (loans) = 20, B (loans) = 10, C (loans) = 90.\nAdd the two requested branches before dividing by B.\n(20 + 90) ÷ 10 = 11",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "B is the reference (after 'of'), so it goes below. Add A and C on top."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "12",
+     "10",
+     "11",
+     "9"
+    ],
+    "why": "आँकड़े: A (ऋण) = 20, B (ऋण) = 10, C (ऋण) = 90।\nB से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(20 + 90) ÷ 10 = 11",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "B संदर्भ राशि है, इसलिए नीचे जाएगी। ऊपर A और C जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     20,
+     10,
+     90
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-21-4",
+   "answer": 2,
+   "level": 2,
+   "en": {
+    "stem": "Loans: A 36, B 12, C 90, D 48. The combined loans of A and D are how many times the loans of B?",
+    "options": [
+     "10.5",
+     "4",
+     "7",
+     "3"
+    ],
+    "why": "A and D = 36 + 48 = 84. Reference B = 12. 84 ÷ 12 = 7.",
+    "alternate": "In units of B: A = 3 times, D = 4 times, so together 3 + 4 = 7 times.",
+    "hint": "Use only A and D on top – C is not asked."
+   },
+   "hi": {
+    "stem": "ऋण: A 36, B 12, C 90, D 48। A और D के कुल ऋण, B के ऋणों के कितने गुना हैं?",
+    "options": [
+     "10.5",
+     "4",
+     "7",
+     "3"
+    ],
+    "why": "A और D = 36 + 48 = 84। संदर्भ B = 12। 84 ÷ 12 = 7।",
+    "alternate": "B की इकाई में: A = 3 गुना, D = 4 गुना, इसलिए मिलकर 3 + 4 = 7 गुना।",
+    "hint": "ऊपर केवल A और D लें – C नहीं पूछा गया।"
+   }
+  },
+  {
+   "id": "DI-21-5",
+   "answer": 0,
+   "level": 3,
+   "en": {
+    "stem": "Units sold – 2023: X 240, Y 300. 2024: X 270, Y 330. What is the ratio of X's total sales over the two years to Y's total sales over the two years?",
+    "options": [
+     "17 : 21",
+     "4 : 5",
+     "21 : 17",
+     "9 : 11"
+    ],
+    "why": "X total = 240 + 270 = 510. Y total = 300 + 330 = 630. 510 : 630; HCF = 30, so 17 : 21.",
+    "alternate": "Divide both totals by 10 first: 51 : 63, then by 3: 17 : 21.",
+    "hint": "The ratio for one year alone is not asked. Add each company's two years first, and keep X first."
+   },
+   "hi": {
+    "stem": "बिकी इकाइयाँ – 2023: X 240, Y 300। 2024: X 270, Y 330। दोनों वर्षों में X की कुल बिक्री का दोनों वर्षों में Y की कुल बिक्री से अनुपात क्या है?",
+    "options": [
+     "17 : 21",
+     "4 : 5",
+     "21 : 17",
+     "9 : 11"
+    ],
+    "why": "X कुल = 240 + 270 = 510। Y कुल = 300 + 330 = 630। 510 : 630; HCF = 30, इसलिए 17 : 21।",
+    "alternate": "पहले दोनों योगों को 10 से भाग दें: 51 : 63, फिर 3 से: 17 : 21।",
+    "hint": "केवल एक वर्ष का अनुपात नहीं पूछा गया। पहले हर कंपनी के दोनों वर्ष जोड़ें, और X को पहले रखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC DI sets regularly ask 'what is the ratio of the production of X in 2019 to that of Y in 2021' or 'the sales of A are how many times those of B'. Ratios are used to compare incomes, populations and prices everywhere. The trap options are the reversed ratio and the ratio of the wrong rows, so reading the words in order is the whole skill.",
+   "examples": [
+    {
+     "text": "A 22, B 11, C 110: (A + C) is how many times B?",
+     "note": "(22 + 110) ÷ 11 = 132 ÷ 11 = 12."
+    },
+    {
+     "text": "Ratio of A to B",
+     "note": "22 : 11 = 2 : 1 (divide both by 11)."
+    },
+    {
+     "text": "B as a fraction of C",
+     "note": "11 ÷ 110 = 1/10."
+    },
+    {
+     "text": "A, B and C respectively",
+     "note": "22 : 11 : 110 = 2 : 1 : 10, in the order named."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Reversed wording: (A + C) as a fraction of B is not the same as B as a fraction of (A + C).",
+     "note": "132 ÷ 11 = 12, but 11 ÷ 132 = 1/12. Always put the reference quantity below."
+    },
+    {
+     "text": "Ratio of sums: (45 + 54) : (60 + 72).",
+     "note": "Add each side first: 99 : 132 = 3 : 4. Do not add the two separate ratios."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC DI सेट अक्सर पूछते हैं '2019 में X के उत्पादन का 2021 में Y के उत्पादन से अनुपात क्या है' या 'A की बिक्री B की कितने गुना है'। आय, जनसंख्या और कीमतों की तुलना में अनुपात हर जगह लगता है। जाल वाले विकल्प उल्टा अनुपात और गलत पंक्तियों का अनुपात होते हैं, इसलिए शब्दों को क्रम से पढ़ना ही असली कौशल है।",
+   "examples": [
+    {
+     "text": "A 22, B 11, C 110: (A + C), B का कितने गुना?",
+     "note": "(22 + 110) ÷ 11 = 132 ÷ 11 = 12।"
+    },
+    {
+     "text": "A का B से अनुपात",
+     "note": "22 : 11 = 2 : 1 (दोनों को 11 से भाग)।"
+    },
+    {
+     "text": "C के भिन्न के रूप में B",
+     "note": "11 ÷ 110 = 1/10।"
+    },
+    {
+     "text": "A, B और C क्रमशः",
+     "note": "22 : 11 : 110 = 2 : 1 : 10, बताए गए क्रम में।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "उल्टे शब्द: B के भिन्न के रूप में (A + C) और (A + C) के भिन्न के रूप में B एक नहीं हैं।",
+     "note": "132 ÷ 11 = 12, पर 11 ÷ 132 = 1/12। संदर्भ राशि हमेशा नीचे रखें।"
+    },
+    {
+     "text": "योगों का अनुपात: (45 + 54) : (60 + 72)।",
+     "note": "पहले हर तरफ़ जोड़ें: 99 : 132 = 3 : 4। दो अलग अनुपात न जोड़ें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Described quantity on top, reference below",
+    "parts": [
+     {
+      "text": "(22 + 110)",
+      "tag": "A and C: the quantity described"
+     },
+     {
+      "text": "÷ 11",
+      "tag": "B: the reference after 'of'"
+     },
+     {
+      "text": "= 12",
+      "tag": "times"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "वर्णित राशि ऊपर, संदर्भ नीचे",
+    "parts": [
+     {
+      "text": "(22 + 110)",
+      "tag": "A और C: वर्णित राशि"
+     },
+     {
+      "text": "÷ 11",
+      "tag": "B: संदर्भ राशि"
+     },
+     {
+      "text": "= 12",
+      "tag": "गुना"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Loans: A 22, B 11, C 110. How many times the loan count of B is the combined loan count of A and C?",
+    "steps": [
+     "Reference = B = 11 (goes below).",
+     "A and C combined = 22 + 110 = 132.",
+     "132 ÷ 11 = 12."
+    ],
+    "answer": "12 times – combine A and C first, then divide by B."
+   },
+   "hi": {
+    "problem": "ऋण: A 22, B 11, C 110। A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "steps": [
+     "संदर्भ = B = 11 (नीचे जाएगा)।",
+     "A और C मिलाकर = 22 + 110 = 132।",
+     "132 ÷ 11 = 12।"
+    ],
+    "answer": "12 गुना – पहले A और C जोड़ें, फिर B से भाग दें।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Units made: Factory X 360, Factory Y 480. Find the ratio of X to Y.",
+    "steps": [
+     "X : Y = 360 : 480.",
+     "HCF of 360 and 480 = 120.",
+     "360 ÷ 120 = 3, 480 ÷ 120 = 4."
+    ],
+    "answer": "3 : 4."
+   },
+   "hi": {
+    "problem": "बनी इकाइयाँ: फ़ैक्टरी X 360, फ़ैक्टरी Y 480। X का Y से अनुपात निकालें।",
+    "steps": [
+     "X : Y = 360 : 480।",
+     "360 और 480 का HCF = 120।",
+     "360 ÷ 120 = 3, 480 ÷ 120 = 4।"
+    ],
+    "answer": "3 : 4।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Sales – 2023: P 45, Q 60. 2024: P 54, Q 72. Find the ratio of P's total sales over both years to Q's total.",
+    "steps": [
+     "P total = 45 + 54 = 99.",
+     "Q total = 60 + 72 = 132.",
+     "99 : 132; divide both by 33."
+    ],
+    "answer": "3 : 4."
+   },
+   "hi": {
+    "problem": "बिक्री – 2023: P 45, Q 60। 2024: P 54, Q 72। दोनों वर्षों में P की कुल बिक्री का Q की कुल बिक्री से अनुपात निकालें।",
+    "steps": [
+     "P कुल = 45 + 54 = 99।",
+     "Q कुल = 60 + 72 = 132।",
+     "99 : 132; दोनों को 33 से भाग दें।"
+    ],
+    "answer": "3 : 4।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Members of three clubs are 150, 250 and 400 respectively. Find the ratio of their members.",
+    "steps": [
+     "150 : 250 : 400, in the given order.",
+     "HCF = 50: 150 ÷ 50 = 3, 250 ÷ 50 = 5, 400 ÷ 50 = 8."
+    ],
+    "answer": "3 : 5 : 8 – the order stays as given."
+   },
+   "hi": {
+    "problem": "तीन क्लबों के सदस्य क्रमशः 150, 250 और 400 हैं। उनके सदस्यों का अनुपात निकालें।",
+    "steps": [
+     "150 : 250 : 400, दिए गए क्रम में।",
+     "HCF = 50: 150 ÷ 50 = 3, 250 ÷ 50 = 5, 400 ÷ 50 = 8।"
+    ],
+    "answer": "3 : 5 : 8 – क्रम वही रहता है।"
+   }
+  }
+ ]
+}

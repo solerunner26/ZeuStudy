@@ -1,0 +1,439 @@
+{
+ "id": "u-gk-alkali-metals",
+ "subject": "gk",
+ "chapter": "chemistry",
+ "en": {
+  "title": "Alkali metals: sodium (Na) and potassium (K)",
+  "idea": "Every element has a short chemical symbol, usually its first one or two letters: H for hydrogen, O for oxygen, Ca for calcium. A few symbols look strange because they come from old Latin names. Two of the most asked are sodium = Na (from Latin 'Natrium') and potassium = K (from Latin 'Kalium').\n\nSodium and potassium belong to the alkali metals, the first column (Group 1) of the periodic table: lithium (Li), sodium (Na), potassium (K), rubidium (Rb), caesium (Cs) and francium (Fr). Each has only one electron in its outermost shell. It gives this electron away very easily, so these metals are extremely reactive and form ions with charge +1 (Na+, K+).\n\nBecause they react so fast, alkali metals are soft enough to cut with a knife and are never found free in nature. Sodium and potassium react quickly with air and water, so they are stored under kerosene. With water they make a hydroxide (NaOH, KOH) and hydrogen gas, which can catch fire. The hydroxide solution is strongly basic (alkaline), which gives the group its name.\n\nHow to read a formula: 1) Split it into symbols, each starting with a capital letter: NaCl = Na + Cl. 2) Name each symbol: Na is sodium, Cl is chlorine. 3) The metal comes first. So NaCl is sodium chloride (common salt) and KCl is potassium chloride.\n\nMemory aid: 'Na = Natrium, K = Kalium'. Neither letter matches the English name, which is exactly why SSC asks it.",
+  "example": [
+   "What does K stand for in KCl?",
+   "Split: KCl = K + Cl.",
+   "Cl is chlorine, the non-metal.",
+   "K is from Latin Kalium.",
+   "Potassium – KCl is potassium chloride."
+  ]
+ },
+ "hi": {
+  "title": "क्षार धातुएँ: सोडियम (Na) और पोटैशियम (K)",
+  "idea": "हर तत्व का एक छोटा रासायनिक प्रतीक (chemical symbol) होता है, अक्सर नाम के पहले एक या दो अक्षर: hydrogen का H, oxygen का O, calcium का Ca। कुछ प्रतीक अजीब लगते हैं क्योंकि वे पुराने लैटिन नामों से आए हैं। सबसे ज़्यादा पूछे जाने वाले दो हैं: सोडियम = Na (लैटिन 'Natrium' से) और पोटैशियम = K (लैटिन 'Kalium' से)।\n\nसोडियम और पोटैशियम क्षार धातुएँ (alkali metals) हैं, यानी आवर्त सारणी (periodic table) का पहला स्तंभ (Group 1): लीथियम (Li), सोडियम (Na), पोटैशियम (K), रुबिडियम (Rb), सीज़ियम (Cs) और फ़्रांसियम (Fr)। इनके सबसे बाहरी कोश में सिर्फ़ एक इलेक्ट्रॉन होता है। यह इलेक्ट्रॉन ये आसानी से दे देते हैं, इसलिए ये बहुत क्रियाशील (reactive) हैं और +1 आवेश वाले आयन (Na+, K+) बनाते हैं।\n\nइतनी तेज़ क्रिया के कारण ये धातुएँ चाकू से कटने जितनी नरम हैं और प्रकृति में कभी मुक्त अवस्था में नहीं मिलतीं। सोडियम और पोटैशियम हवा और पानी से जल्दी क्रिया करते हैं, इसलिए इन्हें केरोसिन (kerosene) में डुबोकर रखा जाता है। पानी के साथ ये हाइड्रॉक्साइड (NaOH, KOH) और हाइड्रोजन गैस बनाते हैं, जो आग पकड़ सकती है। हाइड्रॉक्साइड का घोल प्रबल क्षारीय (alkaline) होता है, इसी से इस समूह का नाम पड़ा।\n\nसूत्र कैसे पढ़ें: 1) सूत्र को प्रतीकों में तोड़ें, हर प्रतीक बड़े अक्षर (capital letter) से शुरू होता है: NaCl = Na + Cl। 2) हर प्रतीक का नाम लें: Na सोडियम, Cl क्लोरीन। 3) धातु पहले आती है। तो NaCl सोडियम क्लोराइड (साधारण नमक) है और KCl पोटैशियम क्लोराइड।\n\nयाद रखने का तरीका: 'Na = Natrium, K = Kalium'। कोई भी अक्षर अंग्रेज़ी नाम से मेल नहीं खाता, इसीलिए SSC इसे पूछता है।",
+  "example": [
+   "KCl में K का अर्थ क्या है?",
+   "तोड़ें: KCl = K + Cl।",
+   "Cl क्लोरीन है, अधातु।",
+   "K लैटिन Kalium से है।",
+   "पोटैशियम – KCl पोटैशियम क्लोराइड है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_17_1",
+   "answer": 0,
+   "en": {
+    "stem": "What does Na denote in NaCl?",
+    "options": [
+     "Sodium",
+     "Potassium",
+     "Copper",
+     "Tin"
+    ],
+    "why": "Na comes from the Latin name Natrium, so Na is sodium and NaCl is sodium chloride, common salt.",
+    "alternate": "Split the formula: NaCl = Na + Cl. Cl is chlorine, so the metal Na must be sodium.",
+    "hint": "Think of the Latin name Natrium."
+   },
+   "hi": {
+    "stem": "NaCl में Na क्या दर्शाता है?",
+    "options": [
+     "सोडियम",
+     "पोटैशियम",
+     "ताँबा",
+     "टिन"
+    ],
+    "why": "Na लैटिन नाम Natrium से आया है, इसलिए Na सोडियम है और NaCl सोडियम क्लोराइड यानी साधारण नमक है।",
+    "alternate": "सूत्र तोड़ें: NaCl = Na + Cl। Cl क्लोरीन है, तो धातु Na सोडियम होगी।",
+    "hint": "लैटिन नाम Natrium सोचें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_17_2",
+   "answer": 2,
+   "en": {
+    "stem": "In KCl, which metal does K represent?",
+    "options": [
+     "Sodium",
+     "Copper",
+     "Potassium",
+     "Iron"
+    ],
+    "why": "K comes from the Latin name Kalium, so K is potassium and KCl is potassium chloride.",
+    "alternate": "Copper is Cu and iron is Fe; sodium is Na. The only metal left whose symbol is K is potassium.",
+    "hint": "Think of the Latin name Kalium."
+   },
+   "hi": {
+    "stem": "KCl में K किस धातु का प्रतीक है?",
+    "options": [
+     "सोडियम",
+     "ताँबा",
+     "पोटैशियम",
+     "लोहा"
+    ],
+    "why": "K लैटिन नाम Kalium से आया है, इसलिए K पोटैशियम है और KCl पोटैशियम क्लोराइड है।",
+    "alternate": "ताँबा Cu है, लोहा Fe, सोडियम Na। जिस धातु का प्रतीक K है, वह पोटैशियम ही बचता है।",
+    "hint": "लैटिन नाम Kalium सोचें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_17_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "The symbol K for potassium comes from which Latin name?",
+    "options": [
+     "Natrium",
+     "Cuprum",
+     "Ferrum",
+     "Kalium"
+    ],
+    "why": "Potassium was called Kalium in Latin, which gives the symbol K.",
+    "alternate": "Natrium gives Na (sodium), Cuprum gives Cu (copper), Ferrum gives Fe (iron). Only Kalium starts with K.",
+    "hint": "The Latin name must start with the letter K."
+   },
+   "hi": {
+    "stem": "पोटैशियम का प्रतीक K किस लैटिन नाम से आया है?",
+    "options": [
+     "Natrium",
+     "Cuprum",
+     "Ferrum",
+     "Kalium"
+    ],
+    "why": "लैटिन में पोटैशियम को Kalium कहते थे, इसी से प्रतीक K बना।",
+    "alternate": "Natrium से Na (सोडियम), Cuprum से Cu (ताँबा), Ferrum से Fe (लोहा) बनता है। सिर्फ़ Kalium K से शुरू होता है।",
+    "hint": "लैटिन नाम K अक्षर से शुरू होना चाहिए।"
+   }
+  },
+  {
+   "id": "GK_17_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "In a school laboratory, sodium metal is stored under:",
+    "options": [
+     "Water",
+     "Kerosene",
+     "Dilute hydrochloric acid",
+     "Open air in a dish"
+    ],
+    "why": "Sodium reacts quickly with air and violently with water, so it is kept under kerosene, which does not react with it.",
+    "alternate": "Remove every choice that contains water or air: water, acid solution and open air all react with sodium.",
+    "hint": "It must be a liquid that keeps air and water away."
+   },
+   "hi": {
+    "stem": "स्कूल की प्रयोगशाला में सोडियम धातु को किसमें डुबोकर रखा जाता है?",
+    "options": [
+     "पानी",
+     "केरोसिन",
+     "तनु हाइड्रोक्लोरिक अम्ल",
+     "प्याले में खुली हवा"
+    ],
+    "why": "सोडियम हवा से जल्दी और पानी से तेज़ी से क्रिया करता है, इसलिए उसे केरोसिन में रखते हैं, जो उससे क्रिया नहीं करता।",
+    "alternate": "जिस विकल्प में पानी या हवा है उसे हटाएँ: पानी, अम्ल का घोल और खुली हवा सब सोडियम से क्रिया करते हैं।",
+    "hint": "ऐसा द्रव जो हवा और पानी को दूर रखे।"
+   }
+  },
+  {
+   "id": "GK_17_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Which formula is baking soda?",
+    "options": [
+     "Na2CO3",
+     "NaCl",
+     "KCl",
+     "NaHCO3"
+    ],
+    "why": "Baking soda is sodium hydrogen carbonate, NaHCO3. Na2CO3 is washing soda, NaCl is common salt and KCl is potassium chloride.",
+    "alternate": "The word \"hydrogen\" in its chemical name tells you an H must sit inside the formula: only NaHCO3 has it.",
+    "hint": "Baking soda = sodium hydrogen carbonate."
+   },
+   "hi": {
+    "stem": "बेकिंग सोडा का सूत्र कौन-सा है?",
+    "options": [
+     "Na2CO3",
+     "NaCl",
+     "KCl",
+     "NaHCO3"
+    ],
+    "why": "बेकिंग सोडा सोडियम हाइड्रोजन कार्बोनेट, NaHCO3 है। Na2CO3 धोने का सोडा (washing soda), NaCl साधारण नमक और KCl पोटैशियम क्लोराइड है।",
+    "alternate": "रासायनिक नाम में \"hydrogen\" है, तो सूत्र के अंदर H होना चाहिए: सिर्फ़ NaHCO3 में है।",
+    "hint": "बेकिंग सोडा = सोडियम हाइड्रोजन कार्बोनेट।"
+   }
+  },
+  {
+   "id": "GK_17_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Which element is placed in Group 1 of the periodic table but is NOT an alkali metal?",
+    "options": [
+     "Lithium",
+     "Hydrogen",
+     "Caesium",
+     "Rubidium"
+    ],
+    "why": "Hydrogen has one outer electron like the alkali metals, so it is placed in Group 1, but it is a non-metal gas.",
+    "alternate": "Lithium, caesium and rubidium are all soft reactive metals; only hydrogen is a gas.",
+    "hint": "Look for the one that is not a metal at all."
+   },
+   "hi": {
+    "stem": "कौन-सा तत्व आवर्त सारणी के Group 1 में है पर क्षार धातु नहीं है?",
+    "options": [
+     "लीथियम",
+     "हाइड्रोजन",
+     "सीज़ियम",
+     "रुबिडियम"
+    ],
+    "why": "हाइड्रोजन में क्षार धातुओं की तरह एक बाहरी इलेक्ट्रॉन है, इसलिए वह Group 1 में है, पर वह अधातु गैस है।",
+    "alternate": "लीथियम, सीज़ियम और रुबिडियम सब नरम क्रियाशील धातुएँ हैं; सिर्फ़ हाइड्रोजन गैस है।",
+    "hint": "वह खोजें जो धातु ही नहीं है।"
+   }
+  },
+  {
+   "id": "GK_17_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "An element has the electron arrangement 2, 8, 8, 1. Which element is it?",
+    "options": [
+     "Sodium",
+     "Calcium",
+     "Argon",
+     "Potassium"
+    ],
+    "why": "2 + 8 + 8 + 1 = 19 electrons, atomic number 19, which is potassium. One outer electron also marks an alkali metal.",
+    "alternate": "Sodium is 2, 8, 1 (one shell fewer), calcium is 2, 8, 8, 2 and argon is 2, 8, 8. Only potassium ends in 1 after 2, 8, 8.",
+    "hint": "Add the electrons to get the atomic number."
+   },
+   "hi": {
+    "stem": "एक तत्व का इलेक्ट्रॉन विन्यास 2, 8, 8, 1 है। वह कौन-सा तत्व है?",
+    "options": [
+     "सोडियम",
+     "कैल्शियम",
+     "आर्गन",
+     "पोटैशियम"
+    ],
+    "why": "2 + 8 + 8 + 1 = 19 इलेक्ट्रॉन, यानी परमाणु क्रमांक 19, जो पोटैशियम है। एक बाहरी इलेक्ट्रॉन क्षार धातु की पहचान भी है।",
+    "alternate": "सोडियम 2, 8, 1 है (एक कोश कम), कैल्शियम 2, 8, 8, 2 और आर्गन 2, 8, 8। 2, 8, 8 के बाद 1 सिर्फ़ पोटैशियम में है।",
+    "hint": "इलेक्ट्रॉन जोड़कर परमाणु क्रमांक निकालें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Chemical symbols are the alphabet of chemistry: every formula, from table salt to baking soda, is written with them. Sodium and potassium are also everyday elements in salt, soap, fertiliser and our own nerves. SSC often asks which element a symbol stands for, the Latin origin of Na and K, or how these metals are stored, and the trap is always the letters that do not match the English name.",
+   "examples": [
+    {
+     "text": "NaCl = sodium chloride (common salt)",
+     "note": "Na is sodium, Cl is chlorine; the metal is written first."
+    },
+    {
+     "text": "KCl = potassium chloride",
+     "note": "K comes from Latin Kalium, so K is potassium."
+    },
+    {
+     "text": "NaHCO3 = sodium hydrogen carbonate (baking soda)",
+     "note": "Starts with Na, so it is a sodium compound."
+    },
+    {
+     "text": "Sodium and potassium are kept under kerosene.",
+     "note": "Kerosene keeps air and moisture away from these very reactive metals."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Hydrogen (H) sits at the top of Group 1.",
+     "note": "It has one outer electron too, but it is a gas and not a metal, so it is NOT an alkali metal."
+    },
+    {
+     "text": "S is sulphur, not sodium.",
+     "note": "Students guess S for sodium; sodium is Na. Likewise P is phosphorus, not potassium."
+    }
+   ]
+  },
+  "hi": {
+   "why": "रासायनिक प्रतीक रसायन की वर्णमाला हैं: नमक से लेकर बेकिंग सोडा तक हर सूत्र इन्हीं से लिखा जाता है। सोडियम और पोटैशियम रोज़ की चीज़ों में हैं, जैसे नमक, साबुन, खाद और हमारी तंत्रिकाएँ (nerves)। SSC अक्सर पूछता है कि कोई प्रतीक किस तत्व का है, Na और K का लैटिन स्रोत क्या है, या इन धातुओं को कैसे रखा जाता है। जाल हमेशा वही अक्षर हैं जो अंग्रेज़ी नाम से मेल नहीं खाते।",
+   "examples": [
+    {
+     "text": "NaCl = सोडियम क्लोराइड (साधारण नमक)",
+     "note": "Na सोडियम है, Cl क्लोरीन; धातु पहले लिखी जाती है।"
+    },
+    {
+     "text": "KCl = पोटैशियम क्लोराइड",
+     "note": "K लैटिन Kalium से आया है, इसलिए K पोटैशियम है।"
+    },
+    {
+     "text": "NaHCO3 = सोडियम हाइड्रोजन कार्बोनेट (बेकिंग सोडा)",
+     "note": "Na से शुरू होता है, इसलिए यह सोडियम का यौगिक है।"
+    },
+    {
+     "text": "सोडियम और पोटैशियम केरोसिन में रखे जाते हैं।",
+     "note": "केरोसिन इन बहुत क्रियाशील धातुओं को हवा और नमी से दूर रखता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "हाइड्रोजन (H) Group 1 में सबसे ऊपर है।",
+     "note": "इसमें भी एक बाहरी इलेक्ट्रॉन है, पर यह गैस है, धातु नहीं, इसलिए यह क्षार धातु नहीं है।"
+    },
+    {
+     "text": "S सल्फ़र है, सोडियम नहीं।",
+     "note": "छात्र सोडियम के लिए S सोच लेते हैं; सोडियम Na है। इसी तरह P फ़ॉस्फ़ोरस है, पोटैशियम नहीं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Read a formula symbol by symbol",
+    "parts": [
+     {
+      "text": "Na",
+      "tag": "sodium (Latin Natrium) – the metal"
+     },
+     {
+      "text": "Cl",
+      "tag": "chlorine – the non-metal"
+     },
+     {
+      "text": "= NaCl",
+      "tag": "sodium chloride, common salt"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "सूत्र को प्रतीक-दर-प्रतीक पढ़ें",
+    "parts": [
+     {
+      "text": "Na",
+      "tag": "सोडियम (लैटिन Natrium) – धातु"
+     },
+     {
+      "text": "Cl",
+      "tag": "क्लोरीन – अधातु"
+     },
+     {
+      "text": "= NaCl",
+      "tag": "सोडियम क्लोराइड, साधारण नमक"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "What does K stand for in KCl?",
+    "steps": [
+     "Split: KCl = K + Cl.",
+     "Cl is chlorine, the non-metal.",
+     "K is from Latin Kalium."
+    ],
+    "answer": "Potassium – KCl is potassium chloride."
+   },
+   "hi": {
+    "problem": "KCl में K का अर्थ क्या है?",
+    "steps": [
+     "तोड़ें: KCl = K + Cl।",
+     "Cl क्लोरीन है, अधातु।",
+     "K लैटिन Kalium से है।"
+    ],
+    "answer": "पोटैशियम – KCl पोटैशियम क्लोराइड है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Name the metal in NaOH.",
+    "steps": [
+     "Split: Na + O + H.",
+     "O is oxygen and H is hydrogen; neither is a metal.",
+     "Na is from Latin Natrium."
+    ],
+    "answer": "Sodium – NaOH is sodium hydroxide (caustic soda)."
+   },
+   "hi": {
+    "problem": "NaOH में धातु का नाम बताइए।",
+    "steps": [
+     "तोड़ें: Na + O + H।",
+     "O ऑक्सीजन और H हाइड्रोजन है; दोनों धातु नहीं।",
+     "Na लैटिन Natrium से है।"
+    ],
+    "answer": "सोडियम – NaOH सोडियम हाइड्रॉक्साइड (कास्टिक सोडा) है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Why is sodium stored under kerosene and not in water?",
+    "steps": [
+     "Sodium has one outer electron and gives it away easily.",
+     "So it reacts fast with oxygen and moisture in air.",
+     "With water it forms NaOH and hydrogen gas, which can catch fire."
+    ],
+    "answer": "Kerosene does not react with sodium and keeps air and water away."
+   },
+   "hi": {
+    "problem": "सोडियम को पानी में नहीं, केरोसिन में क्यों रखते हैं?",
+    "steps": [
+     "सोडियम में एक बाहरी इलेक्ट्रॉन है जिसे वह आसानी से देता है।",
+     "इसलिए वह हवा की ऑक्सीजन और नमी से तेज़ क्रिया करता है।",
+     "पानी के साथ यह NaOH और हाइड्रोजन गैस बनाता है, जो आग पकड़ सकती है।"
+    ],
+    "answer": "केरोसिन सोडियम से क्रिया नहीं करता और हवा व पानी को दूर रखता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Element X has electron arrangement 2, 8, 1. Name it and its group.",
+    "steps": [
+     "Total electrons = 2 + 8 + 1 = 11, so atomic number 11.",
+     "Atomic number 11 is sodium.",
+     "One electron in the outer shell means Group 1."
+    ],
+    "answer": "Sodium (Na), an alkali metal of Group 1."
+   },
+   "hi": {
+    "problem": "तत्व X का इलेक्ट्रॉन विन्यास 2, 8, 1 है। उसका नाम और समूह बताइए।",
+    "steps": [
+     "कुल इलेक्ट्रॉन = 2 + 8 + 1 = 11, यानी परमाणु क्रमांक 11।",
+     "परमाणु क्रमांक 11 सोडियम है।",
+     "बाहरी कोश में एक इलेक्ट्रॉन यानी Group 1।"
+    ],
+    "answer": "सोडियम (Na), Group 1 की क्षार धातु।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which of these is NOT an alkali metal: lithium, hydrogen, caesium?",
+    "steps": [
+     "All three are placed in Group 1.",
+     "Alkali metals must be metals.",
+     "Hydrogen is a gas, a non-metal."
+    ],
+    "answer": "Hydrogen – it is in Group 1 but is not a metal."
+   },
+   "hi": {
+    "problem": "इनमें से कौन क्षार धातु नहीं है: लीथियम, हाइड्रोजन, सीज़ियम?",
+    "steps": [
+     "तीनों Group 1 में रखे गए हैं।",
+     "क्षार धातु को धातु होना चाहिए।",
+     "हाइड्रोजन गैस है, अधातु।"
+    ],
+    "answer": "हाइड्रोजन – यह Group 1 में है पर धातु नहीं है।"
+   }
+  }
+ ]
+}

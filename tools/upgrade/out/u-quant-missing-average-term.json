@@ -1,0 +1,450 @@
+{
+ "id": "u-quant-missing-average-term",
+ "subject": "quant",
+ "chapter": "average",
+ "en": {
+  "title": "Average: finding a missing value",
+  "idea": "The average (mean) of some numbers is their total divided by how many there are: average = sum ÷ count. The scores 20, 30 and 40 have sum 90 and count 3, so the average is 30. Think of it as a fair share: if all the marks were pooled and shared equally, each test would get the average.\n\nTurn the formula around and you get the total: sum = average × count. This is the key to missing-value questions. If you know the average and the count, you know the total; take away the values you know, and what is left is the missing one.\n\nMethod: 1) Total = average × number of items. 2) Add the known values. 3) Missing value = total − known sum. The same idea works when someone joins or leaves a group: find the old total and the new total; their difference is the value that joined or left.\n\nIllustration: the mean of four tests is 28, and three scores are 24, 31 and 22. Total = 4 × 28 = 112. Known = 24 + 31 + 22 = 77. Fourth score = 112 − 77 = 35. Check: (24 + 31 + 22 + 35) ÷ 4 = 112 ÷ 4 = 28.",
+  "example": [
+   "The mean of four tests is 28. Three scores are 24, 31 and 22. Find the fourth score.",
+   "Total = 4 × 28 = 112.",
+   "Known = 24 + 31 + 22 = 77.",
+   "Fourth = 112 − 77 = 35.",
+   "35."
+  ]
+ },
+ "hi": {
+  "title": "औसत (Average): छूटा हुआ मान निकालना",
+  "idea": "कुछ संख्याओं का औसत (mean) उनका योग ÷ उनकी गिनती है: औसत = योग ÷ गिनती। अंक 20, 30 और 40 का योग 90 और गिनती 3 है, इसलिए औसत 30 है। इसे बराबर हिस्सा समझें: अगर सारे अंक इकट्ठे करके बराबर बाँटे जाएँ, तो हर परीक्षा को औसत जितना मिलेगा।\n\nसूत्र को उल्टा करें तो योग मिलता है: योग = औसत × गिनती। छूटे मान वाले प्रश्नों की यही कुंजी है। औसत और गिनती पता हैं तो योग पता है; जो मान ज्ञात हैं उन्हें घटाएँ, और जो बचता है वही छूटा हुआ मान है।\n\nतरीका: 1) योग = औसत × संख्याओं की गिनती। 2) ज्ञात मान जोड़ें। 3) छूटा मान = योग − ज्ञात योग। जब कोई समूह में जुड़े या निकले तब भी यही विचार: पुराना योग और नया योग निकालें; उनका अंतर ही वह मान है जो जुड़ा या निकला।\n\nउदाहरण: चार परीक्षाओं का औसत 28 है, और तीन अंक 24, 31 और 22 हैं। योग = 4 × 28 = 112। ज्ञात = 24 + 31 + 22 = 77। चौथा अंक = 112 − 77 = 35। जाँच: (24 + 31 + 22 + 35) ÷ 4 = 112 ÷ 4 = 28।",
+  "example": [
+   "चार परीक्षाओं का औसत 28 है। तीन अंक 24, 31 और 22 हैं। चौथा अंक ज्ञात करें।",
+   "योग = 4 × 28 = 112।",
+   "ज्ञात = 24 + 31 + 22 = 77।",
+   "चौथा = 112 − 77 = 35।",
+   "35।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-05-1",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "The mean of four tests is 28. Three scores are 24, 31, 22. Find the fourth score.",
+    "options": [
+     "32",
+     "21",
+     "28",
+     "35"
+    ],
+    "why": "Total of the four = 4 × 28 = 112. Known = 24 + 31 + 22 = 77. Fourth = 112 − 77 = 35.",
+    "alternate": "Compare each score with 28: −4, +3, −6, which together make −7. The fourth must balance this, so it is 28 + 7 = 35.",
+    "hint": "Average × count gives the total of all four scores. Then take away the three you know."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 28 है। तीन अंक 24, 31, 22 हैं। चौथा अंक निकालें।",
+    "options": [
+     "32",
+     "21",
+     "28",
+     "35"
+    ],
+    "why": "चारों का योग = 4 × 28 = 112। ज्ञात = 24 + 31 + 22 = 77। चौथा = 112 − 77 = 35।",
+    "alternate": "हर अंक की 28 से तुलना करें: −4, +3, −6, जो मिलकर −7 बनते हैं। चौथा अंक इसे बराबर करेगा, इसलिए वह 28 + 7 = 35 है।",
+    "hint": "औसत × गिनती से चारों अंकों का योग मिलता है। फिर ज्ञात तीन अंक घटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-05-2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "The mean of four tests is 30. Three scores are 26, 33, 24. Find the fourth score.",
+    "options": [
+     "37",
+     "30",
+     "23",
+     "34"
+    ],
+    "why": "Total of the four = 4 × 30 = 120. Known = 26 + 33 + 24 = 83. Fourth = 120 − 83 = 37.",
+    "alternate": "Compare each score with 30: −4, +3, −6, which together make −7. The fourth must balance this, so it is 30 + 7 = 37.",
+    "hint": "Average × count gives the total of all four scores. Then take away the three you know."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 30 है। तीन अंक 26, 33, 24 हैं। चौथा अंक निकालें।",
+    "options": [
+     "37",
+     "30",
+     "23",
+     "34"
+    ],
+    "why": "चारों का योग = 4 × 30 = 120। ज्ञात = 26 + 33 + 24 = 83। चौथा = 120 − 83 = 37।",
+    "alternate": "हर अंक की 30 से तुलना करें: −4, +3, −6, जो मिलकर −7 बनते हैं। चौथा अंक इसे बराबर करेगा, इसलिए वह 30 + 7 = 37 है।",
+    "hint": "औसत × गिनती से चारों अंकों का योग मिलता है। फिर ज्ञात तीन अंक घटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-05-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "The mean of four tests is 32. Three scores are 28, 35, 26. Find the fourth score.",
+    "options": [
+     "36",
+     "39",
+     "25",
+     "32"
+    ],
+    "why": "Total of the four = 4 × 32 = 128. Known = 28 + 35 + 26 = 89. Fourth = 128 − 89 = 39.",
+    "alternate": "Compare each score with 32: −4, +3, −6, which together make −7. The fourth must balance this, so it is 32 + 7 = 39.",
+    "hint": "Average × count gives the total of all four scores. Then take away the three you know."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 32 है। तीन अंक 28, 35, 26 हैं। चौथा अंक निकालें।",
+    "options": [
+     "36",
+     "39",
+     "25",
+     "32"
+    ],
+    "why": "चारों का योग = 4 × 32 = 128। ज्ञात = 28 + 35 + 26 = 89। चौथा = 128 − 89 = 39।",
+    "alternate": "हर अंक की 32 से तुलना करें: −4, +3, −6, जो मिलकर −7 बनते हैं। चौथा अंक इसे बराबर करेगा, इसलिए वह 32 + 7 = 39 है।",
+    "hint": "औसत × गिनती से चारों अंकों का योग मिलता है। फिर ज्ञात तीन अंक घटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-20-1",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "The mean of four tests is 34. Three scores are 30, 37, 28. Find the fourth score.",
+    "options": [
+     "41",
+     "34",
+     "27",
+     "38"
+    ],
+    "why": "Total of the four = 4 × 34 = 136. Known = 30 + 37 + 28 = 95. Fourth = 136 − 95 = 41.",
+    "alternate": "Compare each score with 34: −4, +3, −6, which together make −7. The fourth must balance this, so it is 34 + 7 = 41.",
+    "hint": "Average × count gives the total of all four scores. Then take away the three you know."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 34 है। तीन अंक 30, 37, 28 हैं। चौथा अंक निकालें।",
+    "options": [
+     "41",
+     "34",
+     "27",
+     "38"
+    ],
+    "why": "चारों का योग = 4 × 34 = 136। ज्ञात = 30 + 37 + 28 = 95। चौथा = 136 − 95 = 41।",
+    "alternate": "हर अंक की 34 से तुलना करें: −4, +3, −6, जो मिलकर −7 बनते हैं। चौथा अंक इसे बराबर करेगा, इसलिए वह 34 + 7 = 41 है।",
+    "hint": "औसत × गिनती से चारों अंकों का योग मिलता है। फिर ज्ञात तीन अंक घटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-20-2",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The mean of four tests is 36. Three scores are 32, 39, 30. Find the fourth score.",
+    "options": [
+     "40",
+     "43",
+     "29",
+     "36"
+    ],
+    "why": "Total of the four = 4 × 36 = 144. Known = 32 + 39 + 30 = 101. Fourth = 144 − 101 = 43.",
+    "alternate": "Compare each score with 36: −4, +3, −6, which together make −7. The fourth must balance this, so it is 36 + 7 = 43.",
+    "hint": "Average × count gives the total of all four scores. Then take away the three you know."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 36 है। तीन अंक 32, 39, 30 हैं। चौथा अंक निकालें।",
+    "options": [
+     "40",
+     "43",
+     "29",
+     "36"
+    ],
+    "why": "चारों का योग = 4 × 36 = 144। ज्ञात = 32 + 39 + 30 = 101। चौथा = 144 − 101 = 43।",
+    "alternate": "हर अंक की 36 से तुलना करें: −4, +3, −6, जो मिलकर −7 बनते हैं। चौथा अंक इसे बराबर करेगा, इसलिए वह 36 + 7 = 43 है।",
+    "hint": "औसत × गिनती से चारों अंकों का योग मिलता है। फिर ज्ञात तीन अंक घटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-20-3",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The mean of four tests is 38. Three scores are 34, 41, 32. Find the fourth score.",
+    "options": [
+     "38",
+     "31",
+     "45",
+     "42"
+    ],
+    "why": "Total of the four = 4 × 38 = 152. Known = 34 + 41 + 32 = 107. Fourth = 152 − 107 = 45.",
+    "alternate": "Compare each score with 38: −4, +3, −6, which together make −7. The fourth must balance this, so it is 38 + 7 = 45.",
+    "hint": "Average × count gives the total of all four scores. Then take away the three you know."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 38 है। तीन अंक 34, 41, 32 हैं। चौथा अंक निकालें।",
+    "options": [
+     "38",
+     "31",
+     "45",
+     "42"
+    ],
+    "why": "चारों का योग = 4 × 38 = 152। ज्ञात = 34 + 41 + 32 = 107। चौथा = 152 − 107 = 45।",
+    "alternate": "हर अंक की 38 से तुलना करें: −4, +3, −6, जो मिलकर −7 बनते हैं। चौथा अंक इसे बराबर करेगा, इसलिए वह 38 + 7 = 45 है।",
+    "hint": "औसत × गिनती से चारों अंकों का योग मिलता है। फिर ज्ञात तीन अंक घटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-20-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The average weight of 8 boys is 45 kg. When one more boy joins, the average becomes 46 kg. What is the weight of the new boy in kg?",
+    "options": [
+     "46",
+     "50",
+     "54",
+     "55"
+    ],
+    "why": "Old total = 8 × 45 = 360. New total = 9 × 46 = 414. New boy = 414 − 360 = 54.",
+    "alternate": "He brings the new average 46 for himself plus 1 kg for each of the other 8 boys: 46 + 8 × 1 = 54.",
+    "hint": "Find the total weight before and after he joins."
+   },
+   "hi": {
+    "stem": "8 लड़कों का औसत भार 45 kg है। एक और लड़के के जुड़ने पर औसत 46 kg हो जाता है। नए लड़के का भार कितने kg है?",
+    "options": [
+     "46",
+     "50",
+     "54",
+     "55"
+    ],
+    "why": "पुराना योग = 8 × 45 = 360। नया योग = 9 × 46 = 414। नया लड़का = 414 − 360 = 54।",
+    "alternate": "वह नया औसत 46 लाता है और पहले के 8 लड़कों में से हर एक का औसत 1 kg बढ़ाता है, तो उसका भार 46 + 8 × 1 = 54।",
+    "hint": "उसके जुड़ने से पहले और बाद का कुल भार निकालें।"
+   }
+  },
+  {
+   "id": "Maths-20-5",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "The average of 11 numbers is 50. The average of the first 6 is 49 and the average of the last 6 is 52. Find the 6th number.",
+    "options": [
+     "56",
+     "50",
+     "51",
+     "62"
+    ],
+    "why": "First 6 total = 6 × 49 = 294. Last 6 total = 6 × 52 = 312. Adding them counts the 6th number twice: 294 + 312 = 606. All 11 total = 11 × 50 = 550. 6th number = 606 − 550 = 56.",
+    "alternate": "Deviations from 50: first 6 are 6 × (−1) = −6, last 6 are 6 × 2 = +12, all 11 are 0. The 6th is counted twice: 50 + (−6 + 12 − 0) = 56.",
+    "hint": "The 6th number is in both groups of 6. Add the two group totals and subtract the total of all 11."
+   },
+   "hi": {
+    "stem": "11 संख्याओं का औसत 50 है। पहली 6 का औसत 49 और अंतिम 6 का औसत 52 है। 6वीं संख्या ज्ञात करें।",
+    "options": [
+     "56",
+     "50",
+     "51",
+     "62"
+    ],
+    "why": "पहली 6 का योग = 6 × 49 = 294। अंतिम 6 का योग = 6 × 52 = 312। इन्हें जोड़ने पर 6वीं संख्या दो बार गिनी जाती है: 294 + 312 = 606। सभी 11 का योग = 11 × 50 = 550। 6वीं संख्या = 606 − 550 = 56।",
+    "alternate": "50 से विचलन: पहली 6 का 6 × (−1) = −6, अंतिम 6 का 6 × 2 = +12, सभी 11 का 0। 6वीं दो बार गिनी गई: 50 + (−6 + 12 − 0) = 56।",
+    "hint": "6वीं संख्या 6 संख्याओं वाले दोनों समूहों में है। दोनों समूहों का योग जोड़ें और सभी 11 का योग घटाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Averages are used for marks, salaries, runs in cricket, rainfall and prices. SSC CGL, CHSL and MTS papers regularly ask average questions: a missing score, a new person joining a group, or a wrongly copied value. All of them become easy once you switch from the average to the total.",
+   "examples": [
+    {
+     "text": "The average of 5 numbers is 12, so their total is 60.",
+     "note": "Sum = average × count."
+    },
+    {
+     "text": "The average of 3 numbers is 15; two are 10 and 20, so the third = 45 − 30 = 15.",
+     "note": "Total minus the known values."
+    },
+    {
+     "text": "A class of 20 has average 50; a new student joins and the average becomes 51: new marks = 21 × 51 − 20 × 50 = 71.",
+     "note": "New total minus old total gives the newcomer."
+    },
+    {
+     "text": "The average of 4 numbers is 25; remove the number 40, and the rest average (100 − 40) ÷ 3 = 20.",
+     "note": "Remove it from the total, then divide by the new count."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Do not average the known values and guess.",
+     "note": "With mean 28 and known scores 24, 31 and 22, always work with totals: 112 − 77."
+    },
+    {
+     "text": "A wrongly copied value changes the total, not the count.",
+     "note": "If 36 was copied as 63, the true total is 27 less; divide by the same count."
+    }
+   ]
+  },
+  "hi": {
+   "why": "औसत का उपयोग अंकों, वेतन, क्रिकेट के रनों, बारिश और कीमतों में होता है। SSC CGL, CHSL और MTS पेपर में औसत के प्रश्न नियमित रूप से आते हैं: छूटा हुआ अंक, समूह में नया व्यक्ति जुड़ना, या गलत लिखा गया मान। औसत से योग पर जाते ही ये सब आसान हो जाते हैं।",
+   "examples": [
+    {
+     "text": "5 संख्याओं का औसत 12 है, तो उनका योग 60 है।",
+     "note": "योग = औसत × गिनती।"
+    },
+    {
+     "text": "3 संख्याओं का औसत 15 है; दो संख्याएँ 10 और 20 हैं, तो तीसरी = 45 − 30 = 15।",
+     "note": "योग में से ज्ञात मान घटाएँ।"
+    },
+    {
+     "text": "20 छात्रों की कक्षा का औसत 50 है; एक नया छात्र आने पर औसत 51 होता है: नए के अंक = 21 × 51 − 20 × 50 = 71।",
+     "note": "नया योग − पुराना योग = नए छात्र के अंक।"
+    },
+    {
+     "text": "4 संख्याओं का औसत 25 है; संख्या 40 हटाएँ, तो बाकी का औसत (100 − 40) ÷ 3 = 20।",
+     "note": "योग से हटाएँ, फिर नई गिनती से भाग दें।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "ज्ञात मानों का औसत लेकर अंदाज़ा न लगाएँ।",
+     "note": "औसत 28 और ज्ञात अंक 24, 31 और 22 हों, तो हमेशा योग से हल करें: 112 − 77।"
+    },
+    {
+     "text": "गलत लिखा मान योग बदलता है, गिनती नहीं।",
+     "note": "अगर 36 को 63 लिख दिया गया, तो सही योग 27 कम है; उसी गिनती से भाग दें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Finding a missing value from the average",
+    "steps": [
+     "Average × count = total",
+     "Add the known values",
+     "Total − known sum = missing value",
+     "Check: new sum ÷ count = average"
+    ]
+   },
+   "hi": {
+    "caption": "औसत से छूटा मान निकालना",
+    "steps": [
+     "औसत × गिनती = योग",
+     "ज्ञात मान जोड़ें",
+     "योग − ज्ञात योग = छूटा मान",
+     "जाँच: नया योग ÷ गिनती = औसत"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "The mean of four tests is 28. Three scores are 24, 31 and 22. Find the fourth score.",
+    "steps": [
+     "Total = 4 × 28 = 112.",
+     "Known = 24 + 31 + 22 = 77.",
+     "Fourth = 112 − 77 = 35."
+    ],
+    "answer": "35."
+   },
+   "hi": {
+    "problem": "चार परीक्षाओं का औसत 28 है। तीन अंक 24, 31 और 22 हैं। चौथा अंक ज्ञात करें।",
+    "steps": [
+     "योग = 4 × 28 = 112।",
+     "ज्ञात = 24 + 31 + 22 = 77।",
+     "चौथा = 112 − 77 = 35।"
+    ],
+    "answer": "35।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the average of 12, 15, 18, 21 and 24.",
+    "steps": [
+     "Sum = 90.",
+     "Average = 90 ÷ 5 = 18."
+    ],
+    "answer": "18 — the middle value, because the numbers rise evenly."
+   },
+   "hi": {
+    "problem": "12, 15, 18, 21 और 24 का औसत ज्ञात करें।",
+    "steps": [
+     "योग = 90।",
+     "औसत = 90 ÷ 5 = 18।"
+    ],
+    "answer": "18 — बीच वाला मान, क्योंकि संख्याएँ बराबर अंतर से बढ़ती हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The average age of 10 players is 24 years. When the coach joins, the average becomes 25. Find the coach’s age.",
+    "steps": [
+     "Old total = 10 × 24 = 240.",
+     "New total = 11 × 25 = 275.",
+     "Coach = 275 − 240 = 35."
+    ],
+    "answer": "35 years."
+   },
+   "hi": {
+    "problem": "10 खिलाड़ियों की औसत उम्र 24 वर्ष है। कोच के जुड़ने पर औसत 25 हो जाता है। कोच की उम्र ज्ञात करें।",
+    "steps": [
+     "पुराना योग = 10 × 24 = 240।",
+     "नया योग = 11 × 25 = 275।",
+     "कोच = 275 − 240 = 35।"
+    ],
+    "answer": "35 वर्ष।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The average of 25 numbers was found to be 40, but one number 64 was read as 46. Find the correct average.",
+    "steps": [
+     "Wrong total = 25 × 40 = 1000.",
+     "Correct total = 1000 + (64 − 46) = 1018.",
+     "Correct average = 1018 ÷ 25 = 40.72."
+    ],
+    "answer": "40.72."
+   },
+   "hi": {
+    "problem": "25 संख्याओं का औसत 40 निकाला गया, पर एक संख्या 64 को 46 पढ़ा गया। सही औसत ज्ञात करें।",
+    "steps": [
+     "गलत योग = 25 × 40 = 1000।",
+     "सही योग = 1000 + (64 − 46) = 1018।",
+     "सही औसत = 1018 ÷ 25 = 40.72।"
+    ],
+    "answer": "40.72।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A student’s average in 5 tests is 72. What must he score in one more test so that the average of all 6 tests is 74?",
+    "steps": [
+     "Total now = 5 × 72 = 360.",
+     "Total needed = 6 × 74 = 444.",
+     "Score needed = 444 − 360 = 84."
+    ],
+    "answer": "84 marks."
+   },
+   "hi": {
+    "problem": "एक छात्र का 5 परीक्षाओं में औसत 72 है। एक और परीक्षा में उसे कितने अंक चाहिए कि सभी 6 परीक्षाओं का औसत 74 हो?",
+    "steps": [
+     "अभी का योग = 5 × 72 = 360।",
+     "ज़रूरी योग = 6 × 74 = 444।",
+     "ज़रूरी अंक = 444 − 360 = 84।"
+    ],
+    "answer": "84 अंक।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-common-multiples",
+ "subject": "quant",
+ "chapter": "lcm_hcf",
+ "en": {
+  "title": "Common multiples",
+  "idea": "Repeating events first meet again at the smallest positive time divisible by both periods.",
+  "example": [
+   "Two bells ring together now, then every 16 and 24 minutes. After how many minutes do they next coincide?",
+   "The greatest common factor is 8. Divide the product by that factor.",
+   "16 × 24 ÷ 8 = 48"
+  ]
+ },
+ "hi": {
+  "title": "लघुत्तम समापवर्त्य",
+  "idea": "दोहराई जाने वाली घटनाएँ फिर पहली बार उस सबसे छोटे धनात्मक समय पर साथ होंगी जो दोनों अवधियों से विभाजित हो।",
+  "example": [
+   "दो घंटियाँ अभी साथ बजीं। फिर वे हर 16 और 24 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+   "महत्तम समापवर्तक 8 है। गुणनफल को इससे भाग दें।",
+   "16 × 24 ÷ 8 = 48"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-12-1",
+   "answer": 0,
+   "en": {
+    "stem": "Two bells ring together now, then every 4 and 6 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "12",
+     "4",
+     "6",
+     "10"
+    ],
+    "why": "The greatest common factor is 2. Divide the product by that factor.\n4 × 6 ÷ 2 = 12",
+    "alternate": "List multiples of 4 until one is also divisible by 6. Start after the current ring.",
+    "hint": "Repeating events first meet again at the smallest positive time divisible by both periods."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 4 और 6 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "12",
+     "4",
+     "6",
+     "10"
+    ],
+    "why": "महत्तम समापवर्तक 2 है। गुणनफल को इससे भाग दें।\n4 × 6 ÷ 2 = 12",
+    "alternate": "4 के गुणज लिखें जब तक कोई 6 से भी विभाजित न हो। अभी के बाद से गिनें।",
+    "hint": "दोहराई जाने वाली घटनाएँ फिर पहली बार उस सबसे छोटे धनात्मक समय पर साथ होंगी जो दोनों अवधियों से विभाजित हो।"
+   }
+  },
+  {
+   "id": "Maths-12-2",
+   "answer": 1,
+   "en": {
+    "stem": "Two bells ring together now, then every 6 and 9 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "15",
+     "18",
+     "9",
+     "6"
+    ],
+    "why": "The greatest common factor is 3. Divide the product by that factor.\n6 × 9 ÷ 3 = 18",
+    "alternate": "List multiples of 6 until one is also divisible by 9. Start after the current ring.",
+    "hint": "Repeating events first meet again at the smallest positive time divisible by both periods."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 6 और 9 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "15",
+     "18",
+     "9",
+     "6"
+    ],
+    "why": "महत्तम समापवर्तक 3 है। गुणनफल को इससे भाग दें।\n6 × 9 ÷ 3 = 18",
+    "alternate": "6 के गुणज लिखें जब तक कोई 9 से भी विभाजित न हो। अभी के बाद से गिनें।",
+    "hint": "दोहराई जाने वाली घटनाएँ फिर पहली बार उस सबसे छोटे धनात्मक समय पर साथ होंगी जो दोनों अवधियों से विभाजित हो।"
+   }
+  },
+  {
+   "id": "Maths-12-3",
+   "answer": 2,
+   "en": {
+    "stem": "Two bells ring together now, then every 8 and 12 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "8",
+     "12",
+     "24",
+     "20"
+    ],
+    "why": "The greatest common factor is 4. Divide the product by that factor.\n8 × 12 ÷ 4 = 24",
+    "alternate": "List multiples of 8 until one is also divisible by 12. Start after the current ring.",
+    "hint": "Repeating events first meet again at the smallest positive time divisible by both periods."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 8 और 12 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "8",
+     "12",
+     "24",
+     "20"
+    ],
+    "why": "महत्तम समापवर्तक 4 है। गुणनफल को इससे भाग दें।\n8 × 12 ÷ 4 = 24",
+    "alternate": "8 के गुणज लिखें जब तक कोई 12 से भी विभाजित न हो। अभी के बाद से गिनें।",
+    "hint": "दोहराई जाने वाली घटनाएँ फिर पहली बार उस सबसे छोटे धनात्मक समय पर साथ होंगी जो दोनों अवधियों से विभाजित हो।"
+   }
+  },
+  {
+   "id": "Maths-27-1",
+   "answer": 1,
+   "en": {
+    "stem": "Two bells ring together now, then every 10 and 15 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "25",
+     "30",
+     "15",
+     "10"
+    ],
+    "why": "The greatest common factor is 5. Divide the product by that factor.\n10 × 15 ÷ 5 = 30",
+    "alternate": "List multiples of 10 until one is also divisible by 15. Start after the current ring.",
+    "hint": "Repeating events first meet again at the smallest positive time divisible by both periods."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 10 और 15 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "25",
+     "30",
+     "15",
+     "10"
+    ],
+    "why": "महत्तम समापवर्तक 5 है। गुणनफल को इससे भाग दें।\n10 × 15 ÷ 5 = 30",
+    "alternate": "10 के गुणज लिखें जब तक कोई 15 से भी विभाजित न हो। अभी के बाद से गिनें।",
+    "hint": "दोहराई जाने वाली घटनाएँ फिर पहली बार उस सबसे छोटे धनात्मक समय पर साथ होंगी जो दोनों अवधियों से विभाजित हो।"
+   }
+  },
+  {
+   "id": "Maths-27-2",
+   "answer": 2,
+   "en": {
+    "stem": "Two bells ring together now, then every 12 and 18 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "12",
+     "18",
+     "36",
+     "30"
+    ],
+    "why": "The greatest common factor is 6. Divide the product by that factor.\n12 × 18 ÷ 6 = 36",
+    "alternate": "List multiples of 12 until one is also divisible by 18. Start after the current ring.",
+    "hint": "Repeating events first meet again at the smallest positive time divisible by both periods."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 12 और 18 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "12",
+     "18",
+     "36",
+     "30"
+    ],
+    "why": "महत्तम समापवर्तक 6 है। गुणनफल को इससे भाग दें।\n12 × 18 ÷ 6 = 36",
+    "alternate": "12 के गुणज लिखें जब तक कोई 18 से भी विभाजित न हो। अभी के बाद से गिनें।",
+    "hint": "दोहराई जाने वाली घटनाएँ फिर पहली बार उस सबसे छोटे धनात्मक समय पर साथ होंगी जो दोनों अवधियों से विभाजित हो।"
+   }
+  },
+  {
+   "id": "Maths-27-3",
+   "answer": 3,
+   "en": {
+    "stem": "Two bells ring together now, then every 14 and 21 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "35",
+     "21",
+     "14",
+     "42"
+    ],
+    "why": "The greatest common factor is 7. Divide the product by that factor.\n14 × 21 ÷ 7 = 42",
+    "alternate": "List multiples of 14 until one is also divisible by 21. Start after the current ring.",
+    "hint": "Repeating events first meet again at the smallest positive time divisible by both periods."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 14 और 21 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "35",
+     "21",
+     "14",
+     "42"
+    ],
+    "why": "महत्तम समापवर्तक 7 है। गुणनफल को इससे भाग दें।\n14 × 21 ÷ 7 = 42",
+    "alternate": "14 के गुणज लिखें जब तक कोई 21 से भी विभाजित न हो। अभी के बाद से गिनें।",
+    "hint": "दोहराई जाने वाली घटनाएँ फिर पहली बार उस सबसे छोटे धनात्मक समय पर साथ होंगी जो दोनों अवधियों से विभाजित हो।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

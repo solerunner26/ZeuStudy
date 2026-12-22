@@ -1,0 +1,449 @@
+{
+ "id": "u-gk-less-obvious-symbols",
+ "subject": "gk",
+ "chapter": "chemistry",
+ "en": {
+  "title": "Element symbols from Latin names (Pb, Sn and others)",
+  "idea": "Every chemical element has a symbol of one or two letters. The first letter is always a capital and the second is small: H for hydrogen, Ca for calcium, Cl for chlorine. Most symbols come from the English name, so they are easy to guess.\n\nSome symbols look 'wrong' because they come from the element's old Latin (or Greek) name, used by scientists long before English names were fixed. Lead was 'plumbum' in Latin, so its symbol is Pb. Tin was 'stannum', so it is Sn. In the same way: iron Fe (ferrum), copper Cu (cuprum), sodium Na (natrium), potassium K (kalium), mercury Hg (hydrargyrum), silver Ag (argentum), gold Au (aurum), antimony Sb (stibium). Tungsten is W, from its German name 'wolfram'.\n\nMethod: 1) If the symbol does not match the English name, think of the Latin name. 2) Learn them as pairs: Pb–plumbum–lead, Sn–stannum–tin. 3) Check the letter case: Co is cobalt, but CO is carbon monoxide.\n\nMemory aids: a 'plumber' worked with lead pipes in Roman times, so plumbum = lead = Pb. 'Stannum' sounds like 'stainless can' – tin coats iron cans. Common uses also help: lead in car batteries, and solder (a mix of tin and lead) to join wires.",
+  "example": [
+   "A battery label lists Pb. Which metal is inside?",
+   "Pb does not match any English name starting with 'P'.",
+   "Latin plumbum → Pb.",
+   "Lead – car batteries are lead-acid batteries."
+  ]
+ },
+ "hi": {
+  "title": "लैटिन नामों से बने तत्व प्रतीक (Pb, Sn आदि)",
+  "idea": "हर रासायनिक तत्व का एक या दो अक्षर का प्रतीक (symbol) होता है। पहला अक्षर हमेशा बड़ा (capital) और दूसरा छोटा होता है: H हाइड्रोजन, Ca कैल्शियम, Cl क्लोरीन। ज़्यादातर प्रतीक अंग्रेज़ी नाम से बने हैं, इसलिए आसानी से समझ आते हैं।\n\nकुछ प्रतीक 'उल्टे' लगते हैं क्योंकि वे तत्व के पुराने लैटिन (या ग्रीक) नाम से बने हैं, जो वैज्ञानिक अंग्रेज़ी नाम तय होने से बहुत पहले इस्तेमाल करते थे। सीसे (lead) को लैटिन में 'plumbum' कहते थे, इसलिए प्रतीक Pb है। टिन 'stannum' था, इसलिए Sn। इसी तरह: लोहा Fe (ferrum), ताँबा Cu (cuprum), सोडियम Na (natrium), पोटैशियम K (kalium), पारा Hg (hydrargyrum), चाँदी Ag (argentum), सोना Au (aurum), एंटीमनी Sb (stibium)। टंगस्टन का प्रतीक W है, उसके जर्मन नाम 'wolfram' से।\n\nतरीका: 1) अगर प्रतीक अंग्रेज़ी नाम से मेल न खाए, तो लैटिन नाम सोचें। 2) जोड़ियों में याद करें: Pb–plumbum–सीसा, Sn–stannum–टिन। 3) अक्षर का छोटा-बड़ा देखें: Co कोबाल्ट है, पर CO कार्बन मोनोऑक्साइड।\n\nयाद रखने के तरीके: रोमन समय में 'plumber' सीसे के पाइपों से काम करता था, तो plumbum = सीसा = Pb। टिन लोहे के डिब्बों पर परत चढ़ाता है ('stannum' को 'stainless can' से जोड़ें)। उपयोग भी मदद करते हैं: कार की बैटरी में सीसा, और तार जोड़ने वाला सोल्डर (टिन और सीसे का मिश्रण)।",
+  "example": [
+   "बैटरी के लेबल पर Pb लिखा है। अंदर कौन-सी धातु है?",
+   "Pb 'P' से शुरू होने वाले किसी अंग्रेज़ी नाम से मेल नहीं खाता।",
+   "लैटिन plumbum → Pb।",
+   "सीसा – कार की बैटरियाँ लेड-एसिड बैटरी होती हैं।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_20_1",
+   "answer": 0,
+   "en": {
+    "stem": "An element card shows Pb. Which metal is it?",
+    "options": [
+     "Lead",
+     "Tin",
+     "Silver",
+     "Copper"
+    ],
+    "why": "Pb is the symbol of lead, from its Latin name 'plumbum'. Tin is Sn, silver is Ag and copper is Cu.",
+    "alternate": "Think of 'plumber' – lead pipes – Pb.",
+    "hint": "Lead → Pb (from Latin 'plumbum'). Tin → Sn (from Latin 'stannum')."
+   },
+   "hi": {
+    "stem": "एक तत्व कार्ड पर Pb है। यह कौन सी धातु है?",
+    "options": [
+     "सीसा",
+     "टिन",
+     "चाँदी",
+     "ताँबा"
+    ],
+    "why": "Pb सीसे का प्रतीक है, उसके लैटिन नाम 'plumbum' से। टिन Sn है, चाँदी Ag और ताँबा Cu।",
+    "alternate": "'plumber' सोचें – सीसे के पाइप – Pb।",
+    "hint": "सीसा (lead) → Pb (लैटिन 'plumbum' से)। टिन → Sn (लैटिन 'stannum' से)।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_20_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which metal does Sn represent on an alloy chart?",
+    "options": [
+     "Tin",
+     "Lead",
+     "Silver",
+     "Copper"
+    ],
+    "why": "Sn is the symbol of tin, from its Latin name 'stannum'. Lead is Pb, silver Ag and copper Cu.",
+    "alternate": "Remove the metals whose symbols you know (Pb, Ag, Cu); tin is left.",
+    "hint": "Lead → Pb (from Latin 'plumbum'). Tin → Sn (from Latin 'stannum')."
+   },
+   "hi": {
+    "stem": "मिश्रधातु तालिका में Sn किस धातु को दर्शाता है?",
+    "options": [
+     "टिन",
+     "सीसा",
+     "चाँदी",
+     "ताँबा"
+    ],
+    "why": "Sn टिन का प्रतीक है, उसके लैटिन नाम 'stannum' से। सीसा Pb, चाँदी Ag और ताँबा Cu है।",
+    "alternate": "जिन धातुओं के प्रतीक पता हैं (Pb, Ag, Cu) उन्हें हटाएँ; टिन बचता है।",
+    "hint": "सीसा (lead) → Pb (लैटिन 'plumbum' से)। टिन → Sn (लैटिन 'stannum' से)।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_20_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "What is the chemical symbol of sodium?",
+    "options": [
+     "So",
+     "Na",
+     "S",
+     "Sn"
+    ],
+    "why": "Sodium is Na, from its Latin name 'natrium'. S is sulphur, Sn is tin, and 'So' is not an element symbol.",
+    "alternate": "Common salt is sodium chloride, NaCl – the Na in it is sodium.",
+    "hint": "Think of the formula of common salt."
+   },
+   "hi": {
+    "stem": "सोडियम का रासायनिक प्रतीक क्या है?",
+    "options": [
+     "So",
+     "Na",
+     "S",
+     "Sn"
+    ],
+    "why": "सोडियम Na है, उसके लैटिन नाम 'natrium' से। S सल्फर है, Sn टिन है, और 'So' किसी तत्व का प्रतीक नहीं है।",
+    "alternate": "साधारण नमक सोडियम क्लोराइड, NaCl है – इसमें Na सोडियम है।",
+    "hint": "साधारण नमक का सूत्र सोचें।"
+   }
+  },
+  {
+   "id": "GK_20_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The symbol K stands for which element?",
+    "options": [
+     "Krypton",
+     "Calcium",
+     "Phosphorus",
+     "Potassium"
+    ],
+    "why": "K is potassium, from its Latin name 'kalium'. Krypton is Kr, calcium is Ca and phosphorus is P.",
+    "alternate": "A single capital K cannot be krypton, which needs two letters (Kr).",
+    "hint": "It is a Latin-name symbol."
+   },
+   "hi": {
+    "stem": "प्रतीक K किस तत्व को दर्शाता है?",
+    "options": [
+     "क्रिप्टॉन",
+     "कैल्शियम",
+     "फ़ॉस्फ़ोरस",
+     "पोटैशियम"
+    ],
+    "why": "K पोटैशियम है, उसके लैटिन नाम 'kalium' से। क्रिप्टॉन Kr, कैल्शियम Ca और फ़ॉस्फ़ोरस P है।",
+    "alternate": "अकेला K क्रिप्टॉन नहीं हो सकता, उसके दो अक्षर (Kr) हैं।",
+    "hint": "यह लैटिन नाम वाला प्रतीक है।"
+   }
+  },
+  {
+   "id": "GK_20_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Traditional soft solder is an alloy mainly of which metals?",
+    "options": [
+     "Copper and zinc",
+     "Tin and lead",
+     "Copper and tin",
+     "Iron and carbon"
+    ],
+    "why": "Soft solder is mainly tin (Sn) and lead (Pb), which melt at low temperature. Copper and zinc make brass, copper and tin make bronze, and iron and carbon make steel.",
+    "alternate": "Solder must melt easily; tin and lead are the two soft, low-melting metals here.",
+    "hint": "The two metals of this lesson."
+   },
+   "hi": {
+    "stem": "परंपरागत नरम सोल्डर मुख्य रूप से किन धातुओं की मिश्रधातु है?",
+    "options": [
+     "ताँबा और जस्ता",
+     "टिन और सीसा",
+     "ताँबा और टिन",
+     "लोहा और कार्बन"
+    ],
+    "why": "नरम सोल्डर मुख्यतः टिन (Sn) और सीसा (Pb) है, जो कम तापमान पर पिघलते हैं। ताँबा और जस्ता से पीतल, ताँबा और टिन से काँसा, और लोहा और कार्बन से स्टील बनता है।",
+    "alternate": "सोल्डर को आसानी से पिघलना चाहिए; यहाँ टिन और सीसा ही नरम, कम तापमान पर पिघलने वाली धातुएँ हैं।",
+    "hint": "इसी पाठ की दो धातुएँ।"
+   }
+  },
+  {
+   "id": "GK_20_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "The symbol Hg comes from 'hydrargyrum'. Which element is it?",
+    "options": [
+     "Hydrogen",
+     "Helium",
+     "Hafnium",
+     "Mercury"
+    ],
+    "why": "Hydrargyrum means 'liquid silver', the old name of mercury, so Hg is mercury. Hydrogen is H, helium is He and hafnium is Hf.",
+    "alternate": "'Hydr' (water-like) + 'argyrum' (silver): a silvery liquid metal – mercury.",
+    "hint": "Which metal looks like liquid silver?"
+   },
+   "hi": {
+    "stem": "प्रतीक Hg 'hydrargyrum' से आया है। यह कौन-सा तत्व है?",
+    "options": [
+     "हाइड्रोजन",
+     "हीलियम",
+     "हैफ़्नियम",
+     "पारा"
+    ],
+    "why": "hydrargyrum का अर्थ है 'तरल चाँदी', जो पारे का पुराना नाम है, इसलिए Hg पारा है। हाइड्रोजन H, हीलियम He और हैफ़्नियम Hf है।",
+    "alternate": "'Hydr' (पानी जैसा) + 'argyrum' (चाँदी): चाँदी जैसी तरल धातु – पारा।",
+    "hint": "कौन-सी धातु तरल चाँदी जैसी दिखती है?"
+   }
+  },
+  {
+   "id": "GK_20_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Which pair of element and symbol is wrongly matched?",
+    "options": [
+     "Copper – Cu",
+     "Tungsten – Tn",
+     "Antimony – Sb",
+     "Iron – Fe"
+    ],
+    "why": "Tungsten's symbol is W (from 'wolfram'), so 'Tungsten – Tn' is wrong. Cu (cuprum), Sb (stibium) and Fe (ferrum) are all correct.",
+    "alternate": "Check each pair against its old name; the one that only copies the English letters is the trap.",
+    "hint": "One of these symbols does not exist."
+   },
+   "hi": {
+    "stem": "तत्व और प्रतीक की कौन-सी जोड़ी गलत है?",
+    "options": [
+     "ताँबा – Cu",
+     "टंगस्टन – Tn",
+     "एंटीमनी – Sb",
+     "लोहा – Fe"
+    ],
+    "why": "टंगस्टन का प्रतीक W है ('wolfram' से), इसलिए 'टंगस्टन – Tn' गलत है। Cu (cuprum), Sb (stibium) और Fe (ferrum) सब सही हैं।",
+    "alternate": "हर जोड़ी को उसके पुराने नाम से जाँचें; जो केवल अंग्रेज़ी अक्षर उठाती है वही जाल है।",
+    "hint": "इनमें से एक प्रतीक मौजूद ही नहीं है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC asks element symbols in almost every General Science section, and the favourite ones are the Latin-based symbols because students guess them wrongly (Sn is not sodium, K is not krypton). You also meet these symbols on battery labels, alloy charts and in chemical formulas such as PbO or SnCl2.",
+   "examples": [
+    {
+     "text": "Pb = lead (Latin: plumbum)",
+     "note": "The word 'plumber' comes from the same root."
+    },
+    {
+     "text": "Sn = tin (Latin: stannum)",
+     "note": "Not sodium – sodium is Na, from 'natrium'."
+    },
+    {
+     "text": "Fe = iron (Latin: ferrum)",
+     "note": "Hence 'ferrous' things contain iron."
+    },
+    {
+     "text": "K = potassium (Latin: kalium)",
+     "note": "Krypton is Kr, with two letters."
+    },
+    {
+     "text": "Hg = mercury (Greek-Latin: hydrargyrum, 'liquid silver')",
+     "note": "Mercury is the metal that is liquid at room temperature."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: S is sulphur, Na is sodium, Sn is tin.",
+     "note": "Three similar-looking symbols; only Sn is tin."
+    },
+    {
+     "text": "Trap: W is tungsten, not a Latin name.",
+     "note": "W comes from the German 'wolfram'. Do not look for it among Latin names."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC के लगभग हर सामान्य विज्ञान भाग में तत्वों के प्रतीक पूछे जाते हैं, और सबसे पसंदीदा लैटिन वाले प्रतीक हैं क्योंकि विद्यार्थी इन्हें गलत अनुमान लगाते हैं (Sn सोडियम नहीं है, K क्रिप्टॉन नहीं है)। ये प्रतीक बैटरी के लेबल, मिश्रधातु तालिकाओं और PbO या SnCl2 जैसे रासायनिक सूत्रों में भी मिलते हैं।",
+   "examples": [
+    {
+     "text": "Pb = सीसा (लैटिन: plumbum)",
+     "note": "'plumber' शब्द भी इसी मूल से आया है।"
+    },
+    {
+     "text": "Sn = टिन (लैटिन: stannum)",
+     "note": "सोडियम नहीं – सोडियम Na है, 'natrium' से।"
+    },
+    {
+     "text": "Fe = लोहा (लैटिन: ferrum)",
+     "note": "इसीलिए 'ferrous' चीज़ों में लोहा होता है।"
+    },
+    {
+     "text": "K = पोटैशियम (लैटिन: kalium)",
+     "note": "क्रिप्टॉन Kr है, दो अक्षरों वाला।"
+    },
+    {
+     "text": "Hg = पारा (ग्रीक-लैटिन: hydrargyrum, 'तरल चाँदी')",
+     "note": "पारा वह धातु है जो कमरे के तापमान पर तरल है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: S सल्फर, Na सोडियम, Sn टिन।",
+     "note": "तीन मिलते-जुलते प्रतीक; टिन केवल Sn है।"
+    },
+    {
+     "text": "जाल: W टंगस्टन है, यह लैटिन नाम नहीं।",
+     "note": "W जर्मन 'wolfram' से है। इसे लैटिन नामों में न खोजें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "How an odd symbol is built: Latin name → first letters",
+    "parts": [
+     {
+      "text": "Lead",
+      "tag": "English name"
+     },
+     {
+      "text": "plumbum",
+      "tag": "old Latin name"
+     },
+     {
+      "text": "P + b",
+      "tag": "first letter capital, second small"
+     },
+     {
+      "text": "Pb",
+      "tag": "the symbol"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "अनोखा प्रतीक कैसे बनता है: लैटिन नाम → शुरू के अक्षर",
+    "parts": [
+     {
+      "text": "सीसा",
+      "tag": "अंग्रेज़ी/हिंदी नाम"
+     },
+     {
+      "text": "plumbum",
+      "tag": "पुराना लैटिन नाम"
+     },
+     {
+      "text": "P + b",
+      "tag": "पहला अक्षर बड़ा, दूसरा छोटा"
+     },
+     {
+      "text": "Pb",
+      "tag": "प्रतीक"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A battery label lists Pb. Which metal is inside?",
+    "steps": [
+     "Pb does not match any English name starting with 'P'.",
+     "Latin plumbum → Pb."
+    ],
+    "answer": "Lead – car batteries are lead-acid batteries."
+   },
+   "hi": {
+    "problem": "बैटरी के लेबल पर Pb लिखा है। अंदर कौन-सी धातु है?",
+    "steps": [
+     "Pb 'P' से शुरू होने वाले किसी अंग्रेज़ी नाम से मेल नहीं खाता।",
+     "लैटिन plumbum → Pb।"
+    ],
+    "answer": "सीसा – कार की बैटरियाँ लेड-एसिड बैटरी होती हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Write the symbol of tin.",
+    "steps": [
+     "Not 'Ti' – that is titanium.",
+     "Latin name stannum → S + n."
+    ],
+    "answer": "Sn."
+   },
+   "hi": {
+    "problem": "टिन का प्रतीक लिखिए।",
+    "steps": [
+     "'Ti' नहीं – वह टाइटेनियम है।",
+     "लैटिन नाम stannum → S + n।"
+    ],
+    "answer": "Sn।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Solder used to join electric wires is traditionally an alloy of which two metals? Give their symbols.",
+    "steps": [
+     "Solder melts easily; it is made of two soft metals.",
+     "Those are tin and lead."
+    ],
+    "answer": "Tin (Sn) and lead (Pb)."
+   },
+   "hi": {
+    "problem": "बिजली के तार जोड़ने वाला सोल्डर परंपरागत रूप से किन दो धातुओं की मिश्रधातु है? प्रतीक भी बताइए।",
+    "steps": [
+     "सोल्डर आसानी से पिघलता है; यह दो नरम धातुओं से बनता है।",
+     "वे हैं टिन और सीसा।"
+    ],
+    "answer": "टिन (Sn) और सीसा (Pb)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Match: Na, K, Fe → ?",
+    "steps": [
+     "Na – natrium → sodium.",
+     "K – kalium → potassium.",
+     "Fe – ferrum → iron."
+    ],
+    "answer": "Sodium, potassium, iron – all from Latin names."
+   },
+   "hi": {
+    "problem": "मिलान करें: Na, K, Fe → ?",
+    "steps": [
+     "Na – natrium → सोडियम।",
+     "K – kalium → पोटैशियम।",
+     "Fe – ferrum → लोहा।"
+    ],
+    "answer": "सोडियम, पोटैशियम, लोहा – सब लैटिन नामों से।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which is wrongly matched: Cu–copper, Sb–antimony, Sn–sodium, Hg–mercury?",
+    "steps": [
+     "Cu (cuprum) – copper: right.",
+     "Sb (stibium) – antimony: right.",
+     "Hg (hydrargyrum) – mercury: right.",
+     "Sn is tin; sodium is Na."
+    ],
+    "answer": "Sn–sodium is wrong."
+   },
+   "hi": {
+    "problem": "कौन-सी जोड़ी गलत है: Cu–ताँबा, Sb–एंटीमनी, Sn–सोडियम, Hg–पारा?",
+    "steps": [
+     "Cu (cuprum) – ताँबा: सही।",
+     "Sb (stibium) – एंटीमनी: सही।",
+     "Hg (hydrargyrum) – पारा: सही।",
+     "Sn टिन है; सोडियम Na है।"
+    ],
+    "answer": "Sn–सोडियम गलत है।"
+   }
+  }
+ ]
+}

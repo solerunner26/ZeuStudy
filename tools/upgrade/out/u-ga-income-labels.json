@@ -1,0 +1,418 @@
+{
+ "id": "u-ga-income-labels",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Dividend and coupon interest: owner income vs lender income",
+  "idea": "A company can raise money in two ways: by selling shares or by borrowing through bonds. The person who gives the money earns a different kind of income in each case, and the label depends on one question: are you an owner or a lender?\n\nA shareholder is a part-owner of the company. The share of profit paid to shareholders is a dividend. It is paid only when the company declares it, usually out of profits, and it is not guaranteed: in a bad year it may be small or nil. In India dividends are often stated as a percentage of the share's face value: a 50% dividend on a ₹10 share means ₹5 per share.\n\nA bondholder is a lender (creditor) to the company or government. The fixed interest promised on a bond is called coupon interest, set by the coupon rate on the bond's face value. It must be paid on the agreed dates whether the borrower makes a profit or not; failing to pay is a default. A ₹1000 bond with an 8% coupon pays ₹80 a year, or ₹40 every six months if paid half-yearly. If the bond's market price changes, the coupon amount does not change.\n\nMethod: 1) Who receives the money: an owner (shareholder) or a lender (bondholder)? 2) Owner → dividend, depends on profit and declaration. 3) Lender → coupon interest, fixed by contract. 4) For amounts, multiply the rate by the face value.\n\nIllustration: you own 200 shares of face value ₹10 and the company declares a 30% dividend: ₹3 per share, ₹600 in all. One exception: a zero-coupon bond pays no coupon at all; it is sold below face value and repaid at face value, and the difference is the investor's return.",
+  "example": [
+   "You hold 200 shares of face value ₹10. The company declares a 30% dividend. How much do you receive?",
+   "Dividend per share = 30% of ₹10 = ₹3.",
+   "Total = 3 × 200 = ₹600.",
+   "₹600, as dividend income from ownership."
+  ]
+ },
+ "hi": {
+  "title": "लाभांश और कूपन ब्याज: मालिक की आय बनाम ऋणदाता की आय",
+  "idea": "कोई कंपनी दो तरह से पैसा जुटा सकती है: शेयर बेचकर या बॉन्ड के ज़रिए उधार लेकर। पैसा देने वाले को हर मामले में अलग तरह की आय मिलती है, और उसका नाम एक प्रश्न पर टिका है: आप मालिक हैं या ऋणदाता?\n\nशेयरधारक कंपनी का आंशिक मालिक है। शेयरधारकों को दिया जाने वाला लाभ का हिस्सा लाभांश (dividend) है। यह तभी मिलता है जब कंपनी इसकी घोषणा करे, आमतौर पर लाभ से, और यह पक्का नहीं है: बुरे साल में यह कम या शून्य हो सकता है। भारत में लाभांश अक्सर शेयर के अंकित मूल्य (face value) के प्रतिशत में बताया जाता है: ₹10 के शेयर पर 50% लाभांश यानी ₹5 प्रति शेयर।\n\nबॉन्डधारक कंपनी या सरकार का ऋणदाता (creditor) है। बॉन्ड पर वादा किया गया निश्चित ब्याज कूपन ब्याज (coupon interest) कहलाता है, जो बॉन्ड के अंकित मूल्य पर कूपन दर से तय होता है। इसे तय तारीखों पर देना ही होता है, चाहे उधार लेने वाले को लाभ हो या नहीं; न देना डिफ़ॉल्ट है। 8% कूपन वाला ₹1000 का बॉन्ड साल में ₹80 देता है, या छमाही भुगतान हो तो हर छह महीने ₹40। बॉन्ड का बाज़ार भाव बदलने पर भी कूपन राशि नहीं बदलती।\n\nतरीका: 1) पैसा किसे मिल रहा है: मालिक (शेयरधारक) या ऋणदाता (बॉन्डधारक)? 2) मालिक → लाभांश, लाभ और घोषणा पर निर्भर। 3) ऋणदाता → कूपन ब्याज, अनुबंध से तय। 4) राशि के लिए दर को अंकित मूल्य से गुणा करें।\n\nउदाहरण: आपके पास ₹10 अंकित मूल्य के 200 शेयर हैं और कंपनी 30% लाभांश घोषित करती है: ₹3 प्रति शेयर, कुल ₹600। एक अपवाद: शून्य कूपन बॉन्ड (zero-coupon bond) कोई कूपन नहीं देता; यह अंकित मूल्य से कम पर बिकता है और अंकित मूल्य पर चुकाया जाता है, और यही अंतर निवेशक की कमाई है।",
+  "example": [
+   "आपके पास ₹10 अंकित मूल्य के 200 शेयर हैं। कंपनी 30% लाभांश घोषित करती है। आपको कितना मिलेगा?",
+   "प्रति शेयर लाभांश = ₹10 का 30% = ₹3।",
+   "कुल = 3 × 200 = ₹600।",
+   "₹600, स्वामित्व से लाभांश आय।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "Anyone who invests, even through a mutual fund or a small savings bond, receives one of these incomes, and knowing the difference shows which is fixed and which is risky. Governments also pay coupons on their own bonds. SSC and banking exams test the definitions, who receives which income, and simple calculations on face value.",
+   "examples": [
+    {
+     "text": "A 40% dividend on a ₹10 share",
+     "note": "40% of ₹10 = ₹4 per share, paid to the owner."
+    },
+    {
+     "text": "A ₹1000 bond with a 7% coupon",
+     "note": "7% of ₹1000 = ₹70 a year, paid to the lender."
+    },
+    {
+     "text": "A loss-making company skips its dividend",
+     "note": "Allowed: dividends are not guaranteed."
+    },
+    {
+     "text": "A loss-making company still pays its bond coupons",
+     "note": "Required: coupon interest is a contractual promise."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Zero-coupon bond",
+     "note": "Pays no periodic interest; it is issued below face value and repaid at face value."
+    },
+    {
+     "text": "A change in bond price does not change the coupon",
+     "note": "The coupon is fixed on face value; only the yield to a new buyer changes."
+    }
+   ]
+  },
+  "hi": {
+   "why": "जो भी निवेश करता है, म्यूचुअल फ़ंड या छोटे बचत बॉन्ड से भी, उसे इनमें से कोई एक आय मिलती है, और अंतर जानने से पता चलता है कि कौन-सी निश्चित है और कौन-सी जोखिम भरी। सरकारें भी अपने बॉन्ड पर कूपन देती हैं। SSC और बैंकिंग परीक्षाएँ परिभाषाएँ, किसे कौन-सी आय मिलती है, और अंकित मूल्य पर सरल गणनाएँ पूछती हैं।",
+   "examples": [
+    {
+     "text": "₹10 के शेयर पर 40% लाभांश",
+     "note": "₹10 का 40% = ₹4 प्रति शेयर, मालिक को।"
+    },
+    {
+     "text": "7% कूपन वाला ₹1000 का बॉन्ड",
+     "note": "₹1000 का 7% = ₹70 प्रति वर्ष, ऋणदाता को।"
+    },
+    {
+     "text": "घाटे वाली कंपनी लाभांश नहीं देती",
+     "note": "अनुमत: लाभांश पक्का नहीं होता।"
+    },
+    {
+     "text": "घाटे वाली कंपनी फिर भी बॉन्ड कूपन देती है",
+     "note": "ज़रूरी: कूपन ब्याज अनुबंध का वादा है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "शून्य कूपन बॉन्ड",
+     "note": "कोई आवधिक ब्याज नहीं; अंकित मूल्य से कम पर जारी, अंकित मूल्य पर चुकाया जाता है।"
+    },
+    {
+     "text": "बॉन्ड का भाव बदलने से कूपन नहीं बदलता",
+     "note": "कूपन अंकित मूल्य पर तय है; केवल नए खरीदार की प्रतिफल दर (yield) बदलती है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Owner income vs lender income",
+    "left": {
+     "title": "Dividend",
+     "items": [
+      "Paid to shareholders (owners)",
+      "A share of profit, when declared",
+      "Not guaranteed; can be nil",
+      "Often quoted as % of face value"
+     ]
+    },
+    "right": {
+     "title": "Coupon interest",
+     "items": [
+      "Paid to bondholders (lenders)",
+      "Fixed by the coupon rate",
+      "Must be paid even in a loss",
+      "Coupon rate × face value"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "मालिक की आय बनाम ऋणदाता की आय",
+    "left": {
+     "title": "लाभांश",
+     "items": [
+      "शेयरधारकों (मालिकों) को",
+      "लाभ का हिस्सा, घोषणा होने पर",
+      "पक्का नहीं; शून्य हो सकता है",
+      "अक्सर अंकित मूल्य के % में"
+     ]
+    },
+    "right": {
+     "title": "कूपन ब्याज",
+     "items": [
+      "बॉन्डधारकों (ऋणदाताओं) को",
+      "कूपन दर से तय",
+      "घाटे में भी देना होगा",
+      "कूपन दर × अंकित मूल्य"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "You hold 200 shares of face value ₹10. The company declares a 30% dividend. How much do you receive?",
+    "steps": [
+     "Dividend per share = 30% of ₹10 = ₹3.",
+     "Total = 3 × 200 = ₹600."
+    ],
+    "answer": "₹600, as dividend income from ownership."
+   },
+   "hi": {
+    "problem": "आपके पास ₹10 अंकित मूल्य के 200 शेयर हैं। कंपनी 30% लाभांश घोषित करती है। आपको कितना मिलेगा?",
+    "steps": [
+     "प्रति शेयर लाभांश = ₹10 का 30% = ₹3।",
+     "कुल = 3 × 200 = ₹600।"
+    ],
+    "answer": "₹600, स्वामित्व से लाभांश आय।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A bond has face value ₹1000 and an 8% coupon paid yearly. What is the annual coupon?",
+    "steps": [
+     "Coupon = rate × face value.",
+     "8% of 1000 = 80."
+    ],
+    "answer": "₹80 a year."
+   },
+   "hi": {
+    "problem": "एक बॉन्ड का अंकित मूल्य ₹1000 और कूपन 8% है, जो सालाना मिलता है। सालाना कूपन कितना है?",
+    "steps": [
+     "कूपन = दर × अंकित मूल्य।",
+     "1000 का 8% = 80।"
+    ],
+    "answer": "₹80 प्रति वर्ष।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The same 8% bond of ₹1000 pays its coupon half-yearly. How much is each payment?",
+    "steps": [
+     "Yearly coupon = ₹80.",
+     "Two payments a year: 80 ÷ 2 = 40."
+    ],
+    "answer": "₹40 every six months."
+   },
+   "hi": {
+    "problem": "वही ₹1000 का 8% बॉन्ड कूपन छमाही देता है। हर भुगतान कितना है?",
+    "steps": [
+     "सालाना कूपन = ₹80।",
+     "साल में दो भुगतान: 80 ÷ 2 = 40।"
+    ],
+    "answer": "हर छह महीने ₹40।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A company makes a loss this year. Must it pay (a) a dividend to shareholders, (b) coupon interest to bondholders?",
+    "steps": [
+     "Dividend depends on profit and declaration; it can be skipped.",
+     "Coupon is a promise to a lender; missing it is a default."
+    ],
+    "answer": "(a) No; (b) Yes."
+   },
+   "hi": {
+    "problem": "एक कंपनी को इस साल घाटा हुआ। क्या उसे (a) शेयरधारकों को लाभांश, (b) बॉन्डधारकों को कूपन ब्याज देना होगा?",
+    "steps": [
+     "लाभांश लाभ और घोषणा पर निर्भर है; छोड़ा जा सकता है।",
+     "कूपन ऋणदाता से वादा है; न देना डिफ़ॉल्ट है।"
+    ],
+    "answer": "(a) नहीं; (b) हाँ।"
+   }
+  },
+  {
+   "en": {
+    "problem": "An investor buys a ₹1000, 8% bond in the market for ₹900. What coupon does he receive each year?",
+    "steps": [
+     "The coupon is fixed on face value, not on price.",
+     "8% of 1000 = 80."
+    ],
+    "answer": "Still ₹80 a year – the price change does not alter the coupon."
+   },
+   "hi": {
+    "problem": "एक निवेशक बाज़ार से ₹1000 का 8% बॉन्ड ₹900 में खरीदता है। उसे हर साल कितना कूपन मिलेगा?",
+    "steps": [
+     "कूपन अंकित मूल्य पर तय है, भाव पर नहीं।",
+     "1000 का 8% = 80।"
+    ],
+    "answer": "फिर भी ₹80 प्रति वर्ष – भाव बदलने से कूपन नहीं बदलता।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A zero-coupon bond of face value ₹1000 is bought for ₹900 and held until it is repaid. What does the investor earn, and as what?",
+    "steps": [
+     "There is no coupon at all.",
+     "At maturity he receives the face value of ₹1000.",
+     "Gain = 1000 − 900 = 100."
+    ],
+    "answer": "₹100, earned as the discount, not as coupon interest."
+   },
+   "hi": {
+    "problem": "₹1000 अंकित मूल्य का एक शून्य कूपन बॉन्ड ₹900 में खरीदकर चुकाए जाने तक रखा जाता है। निवेशक क्या कमाता है, और किस रूप में?",
+    "steps": [
+     "कोई कूपन नहीं है।",
+     "परिपक्वता पर उसे ₹1000 अंकित मूल्य मिलता है।",
+     "लाभ = 1000 − 900 = 100।"
+    ],
+    "answer": "₹100, छूट (discount) के रूप में, कूपन ब्याज के रूप में नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_23_1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A firm distributes part of its profit to equity owners. Name the payment.",
+    "options": [
+     "Dividend",
+     "Coupon interest"
+    ],
+    "why": "Dividend fits the clue: distribution to shareholders when declared. Compare Coupon interest: contractual interest on a coupon bond.",
+    "alternate": "Swap the clue. If the question were about contractual interest on a coupon bond, choose Coupon interest. Here look for distribution to shareholders when declared.",
+    "hint": "Dividend → distribution to shareholders when declared. Coupon interest → contractual interest on a coupon bond."
+   },
+   "hi": {
+    "stem": "कंपनी लाभ का कुछ हिस्सा शेयरधारकों को बाँटती है। यह भुगतान क्या है?",
+    "options": [
+     "लाभांश",
+     "कूपन ब्याज"
+    ],
+    "why": "लाभांश का संकेत है: घोषणा होने पर शेयरधारकों को वितरण। तुलना करें: कूपन ब्याज — कूपन बॉन्ड पर अनुबंधित ब्याज।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘कूपन बॉन्ड पर अनुबंधित ब्याज’ की, तो उत्तर होता कूपन ब्याज। यहाँ देखें: घोषणा होने पर शेयरधारकों को वितरण।",
+    "hint": "लाभांश → घोषणा होने पर शेयरधारकों को वितरण। कूपन ब्याज → कूपन बॉन्ड पर अनुबंधित ब्याज।"
+   }
+  },
+  {
+   "id": "GA_23_2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Which periodic return is specified by the coupon on a conventional fixed-rate bond?",
+    "options": [
+     "Dividend",
+     "Coupon interest"
+    ],
+    "why": "Coupon interest fits the clue: contractual interest on a coupon bond. Compare Dividend: distribution to shareholders when declared.",
+    "alternate": "Swap the clue. If the question were about distribution to shareholders when declared, choose Dividend. Here look for contractual interest on a coupon bond.",
+    "hint": "Dividend → distribution to shareholders when declared. Coupon interest → contractual interest on a coupon bond."
+   },
+   "hi": {
+    "stem": "पारंपरिक निश्चित दर वाले बॉन्ड का कूपन किस आवधिक आय को बताता है?",
+    "options": [
+     "लाभांश",
+     "कूपन ब्याज"
+    ],
+    "why": "कूपन ब्याज का संकेत है: कूपन बॉन्ड पर अनुबंधित ब्याज। तुलना करें: लाभांश — घोषणा होने पर शेयरधारकों को वितरण।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘घोषणा होने पर शेयरधारकों को वितरण’ की, तो उत्तर होता लाभांश। यहाँ देखें: कूपन बॉन्ड पर अनुबंधित ब्याज।",
+    "hint": "लाभांश → घोषणा होने पर शेयरधारकों को वितरण। कूपन ब्याज → कूपन बॉन्ड पर अनुबंधित ब्याज।"
+   }
+  },
+  {
+   "id": "GA_23_3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "A person who holds a bond issued by a company is the company's:",
+    "options": [
+     "Owner",
+     "Employee",
+     "Lender (creditor)",
+     "Auditor"
+    ],
+    "why": "A bond is a loan to the company, so the bondholder is a lender (creditor) and earns coupon interest. Owners are shareholders.",
+    "alternate": "Shares = ownership; bonds = lending.",
+    "hint": "Does a bond give a share in ownership or a promise of repayment?"
+   },
+   "hi": {
+    "stem": "किसी कंपनी का बॉन्ड रखने वाला व्यक्ति उस कंपनी का है:",
+    "options": [
+     "मालिक",
+     "कर्मचारी",
+     "ऋणदाता (लेनदार)",
+     "लेखापरीक्षक"
+    ],
+    "why": "बॉन्ड कंपनी को दिया गया ऋण है, इसलिए बॉन्डधारक ऋणदाता है और कूपन ब्याज कमाता है। मालिक शेयरधारक होते हैं।",
+    "alternate": "शेयर = स्वामित्व; बॉन्ड = उधार देना।",
+    "hint": "बॉन्ड स्वामित्व में हिस्सा देता है या लौटाने का वादा?"
+   }
+  },
+  {
+   "id": "GA_23_4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A bond with face value ₹1000 has a coupon rate of 6%, paid yearly. What is the annual coupon?",
+    "options": [
+     "₹60",
+     "₹600",
+     "₹6",
+     "₹160"
+    ],
+    "why": "Coupon = 6% of ₹1000 = ₹60. ₹600 and ₹6 misplace the decimal, and ₹160 has no basis.",
+    "alternate": "1% of ₹1000 is ₹10, so 6% is 6 × 10 = ₹60.",
+    "hint": "Coupon rate × face value."
+   },
+   "hi": {
+    "stem": "₹1000 अंकित मूल्य वाले बॉन्ड की कूपन दर 6% है, जो सालाना मिलती है। सालाना कूपन कितना है?",
+    "options": [
+     "₹60",
+     "₹600",
+     "₹6",
+     "₹160"
+    ],
+    "why": "कूपन = ₹1000 का 6% = ₹60। ₹600 और ₹6 में दशमलव गलत जगह है, और ₹160 का कोई आधार नहीं।",
+    "alternate": "₹1000 का 1% ₹10 है, तो 6% = 6 × 10 = ₹60।",
+    "hint": "कूपन दर × अंकित मूल्य।"
+   }
+  },
+  {
+   "id": "GA_23_5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "A company declares a 40% dividend on shares of face value ₹10. What is the dividend per share?",
+    "options": [
+     "₹40",
+     "₹0.4",
+     "₹4",
+     "₹14"
+    ],
+    "why": "40% of ₹10 = ₹4. ₹40 takes 40 as rupees, ₹0.4 is 4% of 10, and ₹14 adds instead of taking a percentage.",
+    "alternate": "10% of ₹10 is ₹1, so 40% is 4 × 1 = ₹4.",
+    "hint": "The percentage is applied to the face value."
+   },
+   "hi": {
+    "stem": "एक कंपनी ₹10 अंकित मूल्य के शेयरों पर 40% लाभांश घोषित करती है। प्रति शेयर लाभांश कितना है?",
+    "options": [
+     "₹40",
+     "₹0.4",
+     "₹4",
+     "₹14"
+    ],
+    "why": "₹10 का 40% = ₹4। ₹40 में 40 को रुपये मान लिया, ₹0.4 तो 10 का 4% है, और ₹14 प्रतिशत लेने की जगह जोड़ना है।",
+    "alternate": "₹10 का 10% ₹1 है, तो 40% = 4 × 1 = ₹4।",
+    "hint": "प्रतिशत अंकित मूल्य पर लगता है।"
+   }
+  },
+  {
+   "id": "GA_23_6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Which statement about dividends and bonds is correct?",
+    "options": [
+     "A zero-coupon bond pays no periodic interest and is issued below face value",
+     "A company must pay a dividend every year even if it makes a loss",
+     "The coupon on a fixed-rate bond rises when the bond's market price rises",
+     "Shareholders must receive their dividend before bondholders receive interest"
+    ],
+    "why": "A zero-coupon bond has no coupon; the investor gains from buying below face value. Dividends are not compulsory, the coupon is fixed on face value, and lenders are paid interest before owners get any dividend.",
+    "alternate": "Remember the order of claims: lenders first, owners last.",
+    "hint": "What does 'zero coupon' mean?"
+   },
+   "hi": {
+    "stem": "लाभांश और बॉन्ड के बारे में कौन-सा कथन सही है?",
+    "options": [
+     "शून्य कूपन बॉन्ड कोई आवधिक ब्याज नहीं देता और अंकित मूल्य से कम पर जारी होता है",
+     "कंपनी को घाटे में भी हर साल लाभांश देना ही होगा",
+     "बॉन्ड का बाज़ार भाव बढ़ने पर निश्चित दर वाले बॉन्ड का कूपन बढ़ जाता है",
+     "बॉन्डधारकों को ब्याज मिलने से पहले शेयरधारकों को लाभांश मिलना ज़रूरी है"
+    ],
+    "why": "शून्य कूपन बॉन्ड में कोई कूपन नहीं; निवेशक अंकित मूल्य से कम पर खरीदकर कमाता है। लाभांश अनिवार्य नहीं, कूपन अंकित मूल्य पर तय है, और मालिकों को लाभांश से पहले ऋणदाताओं को ब्याज मिलता है।",
+    "alternate": "दावों का क्रम याद रखें: पहले ऋणदाता, अंत में मालिक।",
+    "hint": "'शून्य कूपन' का अर्थ क्या है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,435 @@
+{
+ "id": "u-gk-current-and-charge",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Ampere and coulomb: current and charge",
+  "idea": "Electric charge is a basic property of particles: electrons carry negative charge and protons carry positive charge. Its SI unit is the coulomb (C). One electron has a tiny charge of about 1.6 × 10⁻¹⁹ C, so one coulomb is the charge of about 6.25 × 10¹⁸ electrons.\n\nWhen charge moves through a wire, we have an electric current. Current is the rate of flow of charge: how many coulombs pass a point every second. Its SI unit is the ampere (A), which is one of the 7 SI base units. A current of 1 A means 1 coulomb passes each second. Small currents are given in milliampere: 1 mA = 1/1000 A.\n\nThe link is a simple formula: Q = I × t, where Q is charge in coulomb, I is current in ampere and t is time in second. So 1 coulomb = 1 ampere × 1 second, and I = Q ÷ t. Method: 1) Write down which two of Q, I and t are given. 2) Change time into seconds (1 minute = 60 s). 3) Use Q = I × t or I = Q ÷ t and write the unit.\n\nCurrent is measured with an ammeter, which is connected in series so that the same current passes through it. By convention, current is said to flow from the positive terminal to the negative terminal, which is opposite to the direction in which electrons actually move.\n\nIllustration: 2 A for 5 s gives Q = 2 × 5 = 10 C. Memory aid: 'Charge is the water, current is how fast it flows'.",
+  "example": [
+   "A current of 2 A flows for 5 s. How much charge passes?",
+   "Given I = 2 A, t = 5 s.",
+   "Q = I × t = 2 × 5.",
+   "Q = 10 C."
+  ]
+ },
+ "hi": {
+  "title": "ऐम्पियर और कूलॉम: धारा और आवेश",
+  "idea": "विद्युत आवेश (electric charge) कणों का मूल गुण है: इलेक्ट्रॉन पर ऋण आवेश और प्रोटॉन पर धन आवेश होता है। इसका SI मात्रक कूलॉम (C) है। एक इलेक्ट्रॉन का आवेश बहुत छोटा, लगभग 1.6 × 10⁻¹⁹ C है, इसलिए एक कूलॉम लगभग 6.25 × 10¹⁸ इलेक्ट्रॉनों का आवेश है।\n\nजब आवेश तार में चलता है, तो विद्युत धारा (electric current) बनती है। धारा आवेश प्रवाह की दर है: हर सेकंड एक बिंदु से कितने कूलॉम गुज़रते हैं। इसका SI मात्रक ऐम्पियर (A) है, जो 7 SI मूल मात्रकों में से एक है। 1 A धारा का अर्थ है हर सेकंड 1 कूलॉम गुज़रना। छोटी धारा मिलीऐम्पियर में लिखते हैं: 1 mA = 1/1000 A।\n\nदोनों एक सरल सूत्र से जुड़े हैं: Q = I × t, जहाँ Q कूलॉम में आवेश, I ऐम्पियर में धारा और t सेकंड में समय है। तो 1 कूलॉम = 1 ऐम्पियर × 1 सेकंड, और I = Q ÷ t। तरीका: 1) लिखें कि Q, I और t में से कौन-से दो दिए हैं। 2) समय को सेकंड में बदलें (1 मिनट = 60 s)। 3) Q = I × t या I = Q ÷ t लगाएँ और मात्रक लिखें।\n\nधारा ऐमीटर (ammeter) से मापी जाती है, जिसे श्रेणी (series) में जोड़ते हैं ताकि वही धारा उसमें से गुज़रे। परंपरा से धारा धन सिरे से ऋण सिरे की ओर मानी जाती है, जो इलेक्ट्रॉनों की असली चाल की दिशा के उलटी है।\n\nउदाहरण: 2 A धारा 5 s तक चले तो Q = 2 × 5 = 10 C। याद रखने का तरीका: 'आवेश पानी है, धारा उसके बहने की रफ़्तार'।",
+  "example": [
+   "2 A धारा 5 s तक बहती है। कितना आवेश गुज़रता है?",
+   "दिया है I = 2 A, t = 5 s।",
+   "Q = I × t = 2 × 5।",
+   "Q = 10 C।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_25_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which SI base unit measures the rate of flow of charge?",
+    "options": [
+     "coulomb",
+     "kelvin",
+     "ampere",
+     "mole"
+    ],
+    "why": "Current is the rate of flow of charge, and its SI base unit is the ampere.",
+    "alternate": "coulomb is the charge itself (not its rate), kelvin is temperature and mole is amount of substance.",
+    "hint": "Rate of flow of charge = current."
+   },
+   "hi": {
+    "stem": "आवेश प्रवाह की दर किस मूल एसआई मात्रक में मापेंगे?",
+    "options": [
+     "कूलॉम",
+     "केल्विन",
+     "ऐम्पियर",
+     "मोल"
+    ],
+    "why": "धारा आवेश प्रवाह की दर है, और इसका SI मूल मात्रक ऐम्पियर है।",
+    "alternate": "कूलॉम खुद आवेश है (उसकी दर नहीं), केल्विन ताप और मोल पदार्थ की मात्रा है।",
+    "hint": "आवेश प्रवाह की दर = धारा।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_25_2",
+   "answer": 2,
+   "en": {
+    "stem": "A steady current is multiplied by duration. Name the resulting SI unit.",
+    "options": [
+     "ampere",
+     "volt",
+     "coulomb",
+     "mole"
+    ],
+    "why": "Q = I × t: ampere × second = coulomb, the unit of charge.",
+    "alternate": "If current is coulombs per second, multiplying by seconds leaves only coulombs.",
+    "hint": "Current × time = charge."
+   },
+   "hi": {
+    "stem": "स्थिर धारा को समय से गुणा करने पर कौन सा एसआई मात्रक मिलता है?",
+    "options": [
+     "ऐम्पियर",
+     "वोल्ट",
+     "कूलॉम",
+     "मोल"
+    ],
+    "why": "Q = I × t: ऐम्पियर × सेकंड = कूलॉम, आवेश का मात्रक।",
+    "alternate": "धारा कूलॉम प्रति सेकंड है, तो सेकंड से गुणा करने पर सिर्फ़ कूलॉम बचता है।",
+    "hint": "धारा × समय = आवेश।"
+   },
+   "level": 2
+  },
+  {
+   "id": "GK_25_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Which instrument measures electric current?",
+    "options": [
+     "Voltmeter",
+     "Thermometer",
+     "Barometer",
+     "Ammeter"
+    ],
+    "why": "An ammeter (ampere-meter) measures current in ampere. A voltmeter measures potential difference.",
+    "alternate": "The name hides the unit: amp-meter reads amperes.",
+    "hint": "Unit of current + \"meter\"."
+   },
+   "hi": {
+    "stem": "विद्युत धारा किस उपकरण से मापी जाती है?",
+    "options": [
+     "वोल्टमीटर",
+     "थर्मामीटर",
+     "बैरोमीटर",
+     "ऐमीटर"
+    ],
+    "why": "ऐमीटर (ऐम्पियर-मीटर) धारा को ऐम्पियर में मापता है। वोल्टमीटर विभवांतर मापता है।",
+    "alternate": "नाम में मात्रक छिपा है: amp-meter ऐम्पियर पढ़ता है।",
+    "hint": "धारा का मात्रक + \"मीटर\"।"
+   }
+  },
+  {
+   "id": "GK_25_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A current of 2 A flows through a wire for 10 s. How much charge passes?",
+    "options": [
+     "5 C",
+     "20 C",
+     "12 C",
+     "0.2 C"
+    ],
+    "why": "Q = I × t = 2 × 10 = 20 C. Dividing gives the wrong 5 and adding gives the wrong 12.",
+    "alternate": "1 A moves 1 C each second, so 2 A moves 2 C each second; in 10 s that is 20 C.",
+    "hint": "Q = I × t."
+   },
+   "hi": {
+    "stem": "एक तार में 2 A धारा 10 s तक बहती है। कितना आवेश गुज़रता है?",
+    "options": [
+     "5 C",
+     "20 C",
+     "12 C",
+     "0.2 C"
+    ],
+    "why": "Q = I × t = 2 × 10 = 20 C। भाग देने पर गलत 5 और जोड़ने पर गलत 12 आता है।",
+    "alternate": "1 A हर सेकंड 1 C ले जाती है, तो 2 A हर सेकंड 2 C; 10 s में 20 C।",
+    "hint": "Q = I × t।"
+   }
+  },
+  {
+   "id": "GK_25_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "One coulomb is equal to:",
+    "options": [
+     "1 volt × 1 ampere",
+     "1 joule per second",
+     "1 volt per ampere",
+     "1 ampere × 1 second"
+    ],
+    "why": "From Q = I × t, 1 C = 1 A × 1 s. Volt × ampere and joule per second are both the watt; volt per ampere is the ohm.",
+    "alternate": "Charge = current × time, so its unit must include ampere and second.",
+    "hint": "Think Q = I × t."
+   },
+   "hi": {
+    "stem": "एक कूलॉम बराबर है:",
+    "options": [
+     "1 वोल्ट × 1 ऐम्पियर",
+     "1 जूल प्रति सेकंड",
+     "1 वोल्ट प्रति ऐम्पियर",
+     "1 ऐम्पियर × 1 सेकंड"
+    ],
+    "why": "Q = I × t से 1 C = 1 A × 1 s। वोल्ट × ऐम्पियर और जूल प्रति सेकंड दोनों वाट हैं; वोल्ट प्रति ऐम्पियर ओम है।",
+    "alternate": "आवेश = धारा × समय, तो इसके मात्रक में ऐम्पियर और सेकंड होने चाहिए।",
+    "hint": "Q = I × t सोचें।"
+   }
+  },
+  {
+   "id": "GK_25_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "120 C of charge flows through a bulb in 1 minute. What is the current?",
+    "options": [
+     "120 A",
+     "2 A",
+     "60 A",
+     "0.5 A"
+    ],
+    "why": "1 minute = 60 s. I = Q ÷ t = 120 ÷ 60 = 2 A. Forgetting to change minutes gives the wrong 120.",
+    "alternate": "In each second 120 ÷ 60 = 2 coulombs pass, which is 2 A.",
+    "hint": "Change minutes to seconds first."
+   },
+   "hi": {
+    "stem": "एक बल्ब से 1 मिनट में 120 C आवेश गुज़रता है। धारा कितनी है?",
+    "options": [
+     "120 A",
+     "2 A",
+     "60 A",
+     "0.5 A"
+    ],
+    "why": "1 मिनट = 60 s। I = Q ÷ t = 120 ÷ 60 = 2 A। मिनट न बदलने पर गलत 120 आता है।",
+    "alternate": "हर सेकंड 120 ÷ 60 = 2 कूलॉम गुज़रते हैं, यानी 2 A।",
+    "hint": "पहले मिनट को सेकंड में बदलें।"
+   }
+  },
+  {
+   "id": "GK_25_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "The direction of conventional electric current in a wire is:",
+    "options": [
+     "The same as the flow of electrons",
+     "At right angles to the flow of electrons",
+     "Unrelated to the flow of electrons",
+     "Opposite to the flow of electrons"
+    ],
+    "why": "Conventional current flows from the positive terminal to the negative. Electrons are negative and move from negative to positive, so the two directions are opposite.",
+    "alternate": "The convention was fixed before electrons were discovered, and it assumed positive charge moves.",
+    "hint": "Electrons carry negative charge."
+   },
+   "hi": {
+    "stem": "तार में परंपरागत विद्युत धारा की दिशा होती है:",
+    "options": [
+     "इलेक्ट्रॉनों के प्रवाह की दिशा में",
+     "इलेक्ट्रॉनों के प्रवाह के लंबवत",
+     "इलेक्ट्रॉनों के प्रवाह से असंबंधित",
+     "इलेक्ट्रॉनों के प्रवाह के उलटी"
+    ],
+    "why": "परंपरागत धारा धन सिरे से ऋण सिरे की ओर बहती है। इलेक्ट्रॉन ऋणात्मक हैं और ऋण से धन की ओर चलते हैं, इसलिए दोनों दिशाएँ उलटी हैं।",
+    "alternate": "यह परंपरा इलेक्ट्रॉन की खोज से पहले बनी थी और मानती थी कि धन आवेश चलता है।",
+    "hint": "इलेक्ट्रॉन ऋण आवेश ले जाते हैं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Every battery, charger and fuse is described by current: a phone charger gives about 1 to 2 A, and a fuse melts when the current is too high. Charge explains how batteries store and deliver electricity. SSC asks the base unit of current, the unit of charge, the formula Q = I × t, how an ammeter is connected, and the direction of conventional current.",
+   "examples": [
+    {
+     "text": "2 A for 5 s → 10 C",
+     "note": "Q = I × t = 2 × 5."
+    },
+    {
+     "text": "1 C = 1 A × 1 s",
+     "note": "The coulomb is derived from the base units ampere and second."
+    },
+    {
+     "text": "500 mA = 0.5 A",
+     "note": "Divide milliampere by 1000 to get ampere."
+    },
+    {
+     "text": "An ammeter is joined in series with a bulb.",
+     "note": "The whole current must pass through the meter to be counted."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The ampere is a base unit; the coulomb is not.",
+     "note": "Many students think charge is basic, but in SI the coulomb is derived: 1 C = 1 A × 1 s."
+    },
+    {
+     "text": "Time in minutes must be changed to seconds.",
+     "note": "3 A for 2 minutes is 3 × 120 = 360 C, not 3 × 2 = 6 C."
+    }
+   ]
+  },
+  "hi": {
+   "why": "हर बैटरी, चार्जर और फ़्यूज़ धारा से पहचाना जाता है: फ़ोन चार्जर लगभग 1 से 2 A देता है, और ज़्यादा धारा होने पर फ़्यूज़ पिघल जाता है। आवेश बताता है कि बैटरी बिजली कैसे जमा करती और देती है। SSC पूछता है कि धारा का मूल मात्रक क्या है, आवेश का मात्रक, सूत्र Q = I × t, ऐमीटर कैसे जोड़ते हैं, और परंपरागत धारा की दिशा।",
+   "examples": [
+    {
+     "text": "2 A, 5 s तक → 10 C",
+     "note": "Q = I × t = 2 × 5।"
+    },
+    {
+     "text": "1 C = 1 A × 1 s",
+     "note": "कूलॉम मूल मात्रक ऐम्पियर और सेकंड से बना है।"
+    },
+    {
+     "text": "500 mA = 0.5 A",
+     "note": "मिलीऐम्पियर को 1000 से भाग देकर ऐम्पियर मिलता है।"
+    },
+    {
+     "text": "ऐमीटर बल्ब के साथ श्रेणी में जोड़ा जाता है।",
+     "note": "पूरी धारा मीटर से गुज़रनी चाहिए तभी वह गिनी जाएगी।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "ऐम्पियर मूल मात्रक है; कूलॉम नहीं।",
+     "note": "कई छात्र सोचते हैं कि आवेश मूल है, पर SI में कूलॉम व्युत्पन्न है: 1 C = 1 A × 1 s।"
+    },
+    {
+     "text": "मिनट में दिया समय सेकंड में बदलें।",
+     "note": "3 A, 2 मिनट तक = 3 × 120 = 360 C, न कि 3 × 2 = 6 C।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Charge = current × time",
+    "parts": [
+     {
+      "text": "Q",
+      "tag": "charge – coulomb (C)"
+     },
+     {
+      "text": "=",
+      "tag": "equals"
+     },
+     {
+      "text": "I",
+      "tag": "current – ampere (A), a base unit"
+     },
+     {
+      "text": "× t",
+      "tag": "time – second (s)"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "आवेश = धारा × समय",
+    "parts": [
+     {
+      "text": "Q",
+      "tag": "आवेश – कूलॉम (C)"
+     },
+     {
+      "text": "=",
+      "tag": "बराबर"
+     },
+     {
+      "text": "I",
+      "tag": "धारा – ऐम्पियर (A), मूल मात्रक"
+     },
+     {
+      "text": "× t",
+      "tag": "समय – सेकंड (s)"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A current of 2 A flows for 5 s. How much charge passes?",
+    "steps": [
+     "Given I = 2 A, t = 5 s.",
+     "Q = I × t = 2 × 5."
+    ],
+    "answer": "Q = 10 C."
+   },
+   "hi": {
+    "problem": "2 A धारा 5 s तक बहती है। कितना आवेश गुज़रता है?",
+    "steps": [
+     "दिया है I = 2 A, t = 5 s।",
+     "Q = I × t = 2 × 5।"
+    ],
+    "answer": "Q = 10 C।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A current of 3 A flows for 2 minutes. Find the charge.",
+    "steps": [
+     "Change time to seconds: 2 × 60 = 120 s.",
+     "Q = I × t = 3 × 120."
+    ],
+    "answer": "Q = 360 C."
+   },
+   "hi": {
+    "problem": "3 A धारा 2 मिनट तक बहती है। आवेश ज्ञात करें।",
+    "steps": [
+     "समय सेकंड में: 2 × 60 = 120 s।",
+     "Q = I × t = 3 × 120।"
+    ],
+    "answer": "Q = 360 C।"
+   }
+  },
+  {
+   "en": {
+    "problem": "60 C of charge passes a point in 30 s. What is the current?",
+    "steps": [
+     "Given Q = 60 C, t = 30 s.",
+     "I = Q ÷ t = 60 ÷ 30."
+    ],
+    "answer": "I = 2 A."
+   },
+   "hi": {
+    "problem": "30 s में एक बिंदु से 60 C आवेश गुज़रता है। धारा कितनी है?",
+    "steps": [
+     "दिया है Q = 60 C, t = 30 s।",
+     "I = Q ÷ t = 60 ÷ 30।"
+    ],
+    "answer": "I = 2 A।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Write 250 mA in ampere.",
+    "steps": [
+     "1 mA = 1/1000 A.",
+     "250 ÷ 1000 = 0.25."
+    ],
+    "answer": "0.25 A."
+   },
+   "hi": {
+    "problem": "250 mA को ऐम्पियर में लिखें।",
+    "steps": [
+     "1 mA = 1/1000 A।",
+     "250 ÷ 1000 = 0.25।"
+    ],
+    "answer": "0.25 A।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which is the SI base unit: coulomb or ampere?",
+    "steps": [
+     "The 7 base units include the ampere for current.",
+     "The coulomb is made from them: 1 C = 1 A × 1 s."
+    ],
+    "answer": "Ampere; the coulomb is a derived unit."
+   },
+   "hi": {
+    "problem": "SI मूल मात्रक कौन-सा है: कूलॉम या ऐम्पियर?",
+    "steps": [
+     "7 मूल मात्रकों में धारा का ऐम्पियर है।",
+     "कूलॉम इन्हीं से बनता है: 1 C = 1 A × 1 s।"
+    ],
+    "answer": "ऐम्पियर; कूलॉम व्युत्पन्न मात्रक है।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "id": "u-di-part-of-a-total",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Part of a total",
+  "idea": "A part is compared with the whole, including that part itself.",
+  "example": [
+   "Cycle · trips: 81",
+   "Bus · trips: 147",
+   "Walk · trips: 72",
+   "What percentage of all trips were by bus?",
+   "Use all modes to form the base, then convert the bus share to a percentage.",
+   "147 × 100 ÷ (81 + 147 + 72) = 49"
+  ]
+ },
+ "hi": {
+  "title": "कुल में हिस्सा",
+  "idea": "किसी हिस्से की तुलना पूरे समूह से करें। पूरे समूह में वह हिस्सा भी शामिल है।",
+  "example": [
+   "साइकिल · यात्राएँ: 81",
+   "बस · यात्राएँ: 147",
+   "पैदल · यात्राएँ: 72",
+   "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+   "सभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।",
+   "147 × 100 ÷ (81 + 147 + 72) = 49"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-04-1",
+   "answer": 1,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "21",
+     "37",
+     "42",
+     "63"
+    ],
+    "why": "Use all modes to form the base, then convert the bus share to a percentage.\n111 × 100 ÷ (63 + 111 + 126) = 37",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "A part is compared with the whole, including that part itself."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "21",
+     "37",
+     "42",
+     "63"
+    ],
+    "why": "सभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n111 × 100 ÷ (63 + 111 + 126) = 37",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "किसी हिस्से की तुलना पूरे समूह से करें। पूरे समूह में वह हिस्सा भी शामिल है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     63,
+     111,
+     126
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-04-2",
+   "answer": 2,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "49",
+     "61",
+     "39",
+     "22"
+    ],
+    "why": "Use all modes to form the base, then convert the bus share to a percentage.\n117 × 100 ÷ (66 + 117 + 117) = 39",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "A part is compared with the whole, including that part itself."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "49",
+     "61",
+     "39",
+     "22"
+    ],
+    "why": "सभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n117 × 100 ÷ (66 + 117 + 117) = 39",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "किसी हिस्से की तुलना पूरे समूह से करें। पूरे समूह में वह हिस्सा भी शामिल है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     66,
+     117,
+     117
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-04-3",
+   "answer": 3,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "23",
+     "36",
+     "59",
+     "41"
+    ],
+    "why": "Use all modes to form the base, then convert the bus share to a percentage.\n123 × 100 ÷ (69 + 123 + 108) = 41",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "A part is compared with the whole, including that part itself."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "23",
+     "36",
+     "59",
+     "41"
+    ],
+    "why": "सभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n123 × 100 ÷ (69 + 123 + 108) = 41",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "किसी हिस्से की तुलना पूरे समूह से करें। पूरे समूह में वह हिस्सा भी शामिल है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     69,
+     123,
+     108
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-19-1",
+   "answer": 2,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "57",
+     "33",
+     "43",
+     "24"
+    ],
+    "why": "Use all modes to form the base, then convert the bus share to a percentage.\n129 × 100 ÷ (72 + 129 + 99) = 43",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "A part is compared with the whole, including that part itself."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "57",
+     "33",
+     "43",
+     "24"
+    ],
+    "why": "सभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n129 × 100 ÷ (72 + 129 + 99) = 43",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "किसी हिस्से की तुलना पूरे समूह से करें। पूरे समूह में वह हिस्सा भी शामिल है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     72,
+     129,
+     99
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-19-2",
+   "answer": 3,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "25",
+     "30",
+     "55",
+     "45"
+    ],
+    "why": "Use all modes to form the base, then convert the bus share to a percentage.\n135 × 100 ÷ (75 + 135 + 90) = 45",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "A part is compared with the whole, including that part itself."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "25",
+     "30",
+     "55",
+     "45"
+    ],
+    "why": "सभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n135 × 100 ÷ (75 + 135 + 90) = 45",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "किसी हिस्से की तुलना पूरे समूह से करें। पूरे समूह में वह हिस्सा भी शामिल है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     75,
+     135,
+     90
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-19-3",
+   "answer": 0,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "47",
+     "53",
+     "27",
+     "26"
+    ],
+    "why": "Use all modes to form the base, then convert the bus share to a percentage.\n141 × 100 ÷ (78 + 141 + 81) = 47",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "A part is compared with the whole, including that part itself."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "47",
+     "53",
+     "27",
+     "26"
+    ],
+    "why": "सभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n141 × 100 ÷ (78 + 141 + 81) = 47",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "किसी हिस्से की तुलना पूरे समूह से करें। पूरे समूह में वह हिस्सा भी शामिल है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     78,
+     141,
+     81
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

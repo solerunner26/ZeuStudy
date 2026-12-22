@@ -1,0 +1,413 @@
+{
+ "id": "u-gk-rocky-neighbours",
+ "subject": "gk",
+ "chapter": "space",
+ "en": {
+  "title": "The rocky inner planets: Earth and Mars",
+  "idea": "The Sun has 8 planets. In order from the Sun they are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. A common memory line is 'My Very Educated Mother Just Served Us Noodles' – the first letter of each word gives the planet.\n\nThe first four are small, solid planets made of rock and metal, called the inner or terrestrial (Earth-like) planets. The last four are huge giants made mostly of gas and ice. Between the two groups lies the asteroid belt. So if you know the order, you can answer 'which planet is between X and Y' or 'which is just outside Earth' at once.\n\nEarth is the 3rd planet. It has liquid water on its surface, an air layer rich in oxygen and nitrogen, and is the only planet known to have life; it is called the Blue Planet and has one moon. Mars is the 4th planet. Its soil and dust are rich in iron oxide (rust), which makes it look red, so it is called the Red Planet. Mars has two small moons, Phobos and Deimos, and the largest volcano in the solar system, Olympus Mons. India's Mars Orbiter Mission (Mangalyaan) reached Mars orbit in 2014, making India the first country to do so on its first attempt.\n\nMethod: 1) Write the order with the memory line. 2) Count from the Sun: 3rd = Earth, 4th = Mars. 3) Neighbours: just inside Earth is Venus, just outside is Mars.\n\nMemory aid: Mars = Rust = Red.",
+  "example": [
+   "Which planet orbits between Venus and Mars?",
+   "Order: Mercury, Venus, Earth, Mars …",
+   "Venus is 2nd, Mars is 4th.",
+   "Earth – the 3rd planet."
+  ]
+ },
+ "hi": {
+  "title": "भीतरी पथरीले ग्रह: पृथ्वी और मंगल",
+  "idea": "सूर्य के 8 ग्रह हैं। सूर्य से क्रम में: बुध, शुक्र, पृथ्वी, मंगल, बृहस्पति, शनि, अरुण (यूरेनस) और वरुण (नेप्च्यून)। अंग्रेज़ी में याद करने की एक पंक्ति है 'My Very Educated Mother Just Served Us Noodles' – हर शब्द का पहला अक्षर एक ग्रह (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune) बताता है।\n\nपहले चार ग्रह छोटे, ठोस, चट्टान और धातु से बने हैं, जिन्हें भीतरी या पार्थिव (terrestrial, पृथ्वी जैसे) ग्रह कहते हैं। आख़िरी चार विशाल ग्रह हैं, जो ज़्यादातर गैस और बर्फ़ से बने हैं। दोनों समूहों के बीच क्षुद्रग्रह पट्टी (asteroid belt) है। इसलिए क्रम पता हो तो 'X और Y के बीच कौन-सा ग्रह' या 'पृथ्वी के ठीक बाहर कौन' जैसे प्रश्न तुरंत हल होते हैं।\n\nपृथ्वी 3रा ग्रह है। इसकी सतह पर तरल पानी है, ऑक्सीजन और नाइट्रोजन वाली हवा की परत है, और यह जीवन वाला एकमात्र ज्ञात ग्रह है; इसे नीला ग्रह (Blue Planet) कहते हैं और इसका एक चंद्रमा है। मंगल 4था ग्रह है। इसकी मिट्टी और धूल में आयरन ऑक्साइड (जंग) बहुत है, जिससे यह लाल दिखता है, इसलिए इसे लाल ग्रह कहते हैं। मंगल के दो छोटे चंद्रमा हैं, फ़ोबोस और डीमोस, और सौरमंडल का सबसे बड़ा ज्वालामुखी, ओलंपस मॉन्स, यहीं है। भारत का मार्स ऑर्बिटर मिशन (मंगलयान) 2014 में मंगल की कक्षा में पहुँचा, और भारत पहले ही प्रयास में ऐसा करने वाला पहला देश बना।\n\nतरीका: 1) याद-पंक्ति से क्रम लिखें। 2) सूर्य से गिनें: 3रा = पृथ्वी, 4था = मंगल। 3) पड़ोसी: पृथ्वी के ठीक अंदर शुक्र, ठीक बाहर मंगल।\n\nयाद रखने का तरीका: मंगल = जंग (rust) = लाल।",
+  "example": [
+   "शुक्र और मंगल के बीच किस ग्रह की कक्षा है?",
+   "क्रम: बुध, शुक्र, पृथ्वी, मंगल …",
+   "शुक्र 2रा, मंगल 4था।",
+   "पृथ्वी – 3रा ग्रह।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_13_1",
+   "answer": 1,
+   "en": {
+    "stem": "Which planet orbits between Venus and Mars?",
+    "options": [
+     "Venus",
+     "Earth",
+     "Mars",
+     "Saturn"
+    ],
+    "why": "Earth is the 3rd planet, between Venus (2nd) and Mars (4th). Saturn is far beyond, and Venus and Mars are the two ends named in the question.",
+    "alternate": "Use 'My Very Educated Mother': Venus, Earth, Mars – the middle one is Earth.",
+    "hint": "Earth → the 3rd planet from the Sun, between Venus and Mars. Mars → the 4th planet, the reddish 'Red Planet', just outside Earth's orbit."
+   },
+   "hi": {
+    "stem": "शुक्र और मंगल के बीच किस ग्रह की कक्षा है?",
+    "options": [
+     "शुक्र",
+     "पृथ्वी",
+     "मंगल",
+     "शनि"
+    ],
+    "why": "पृथ्वी 3रा ग्रह है, शुक्र (2रा) और मंगल (4था) के बीच। शनि बहुत आगे है, और शुक्र व मंगल तो प्रश्न में दिए दोनों छोर हैं।",
+    "alternate": "'My Very Educated Mother' लगाएँ: Venus, Earth, Mars – बीच में Earth है।",
+    "hint": "पृथ्वी → सूर्य से 3रा ग्रह, शुक्र और मंगल के बीच। मंगल → 4था ग्रह, लालिमा वाला 'लाल ग्रह', पृथ्वी की कक्षा के ठीक बाहर।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_13_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which rocky planet is just outside Earth's orbit?",
+    "options": [
+     "Earth",
+     "Neptune",
+     "Venus",
+     "Mars"
+    ],
+    "why": "Mars, the 4th planet, is the rocky planet just outside Earth's orbit. Venus is just inside; Neptune is a far-off ice giant.",
+    "alternate": "Earth is 3rd, so 'just outside' is the 4th – Mars.",
+    "hint": "Earth → the 3rd planet from the Sun, between Venus and Mars. Mars → the 4th planet, the reddish 'Red Planet', just outside Earth's orbit."
+   },
+   "hi": {
+    "stem": "पृथ्वी की कक्षा के ठीक बाहर कौन सा पथरीला ग्रह है?",
+    "options": [
+     "पृथ्वी",
+     "वरुण",
+     "शुक्र",
+     "मंगल"
+    ],
+    "why": "मंगल, 4था ग्रह, पृथ्वी की कक्षा के ठीक बाहर वाला पथरीला ग्रह है। शुक्र ठीक अंदर है; वरुण बहुत दूर का बर्फ़ीला विशाल ग्रह है।",
+    "alternate": "पृथ्वी 3री है, तो 'ठीक बाहर' 4था – मंगल।",
+    "hint": "पृथ्वी → सूर्य से 3रा ग्रह, शुक्र और मंगल के बीच। मंगल → 4था ग्रह, लालिमा वाला 'लाल ग्रह', पृथ्वी की कक्षा के ठीक बाहर।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_13_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Which planet is called the 'Red Planet'?",
+    "options": [
+     "Jupiter",
+     "Mars",
+     "Venus",
+     "Mercury"
+    ],
+    "why": "Mars looks red because its soil and dust are rich in iron oxide (rust). Jupiter, Venus and Mercury have no such nickname.",
+    "alternate": "Mars = Rust = Red.",
+    "hint": "Rust-coloured soil."
+   },
+   "hi": {
+    "stem": "किस ग्रह को 'लाल ग्रह' कहते हैं?",
+    "options": [
+     "बृहस्पति",
+     "मंगल",
+     "शुक्र",
+     "बुध"
+    ],
+    "why": "मंगल लाल दिखता है क्योंकि उसकी मिट्टी और धूल में आयरन ऑक्साइड (जंग) बहुत है। बृहस्पति, शुक्र और बुध का ऐसा उपनाम नहीं है।",
+    "alternate": "मंगल = जंग = लाल।",
+    "hint": "जंग के रंग की मिट्टी।"
+   }
+  },
+  {
+   "id": "GK_13_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "What are the names of the two moons of Mars?",
+    "options": [
+     "Titan and Rhea",
+     "Io and Europa",
+     "Triton and Nereid",
+     "Phobos and Deimos"
+    ],
+    "why": "Mars has two small moons, Phobos and Deimos. Titan and Rhea are moons of Saturn, Io and Europa of Jupiter, and Triton and Nereid of Neptune.",
+    "alternate": "The other pairs all belong to giant planets far beyond the asteroid belt.",
+    "hint": "Greek words for 'fear' and 'dread'."
+   },
+   "hi": {
+    "stem": "मंगल के दो चंद्रमाओं के नाम क्या हैं?",
+    "options": [
+     "टाइटन और रिया",
+     "आयो और यूरोपा",
+     "ट्राइटन और नेरिड",
+     "फ़ोबोस और डीमोस"
+    ],
+    "why": "मंगल के दो छोटे चंद्रमा हैं, फ़ोबोस और डीमोस। टाइटन और रिया शनि के, आयो और यूरोपा बृहस्पति के, और ट्राइटन और नेरिड वरुण के चंद्रमा हैं।",
+    "alternate": "बाकी सभी जोड़ियाँ क्षुद्रग्रह पट्टी से बहुत आगे के विशाल ग्रहों की हैं।",
+    "hint": "'भय' और 'आतंक' के ग्रीक शब्द।"
+   }
+  },
+  {
+   "id": "GK_13_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Which is the correct order of the inner planets from the Sun?",
+    "options": [
+     "Venus, Mercury, Earth, Mars",
+     "Mercury, Venus, Earth, Mars",
+     "Mercury, Earth, Venus, Mars",
+     "Mars, Earth, Venus, Mercury"
+    ],
+    "why": "From the Sun: Mercury (1st), Venus (2nd), Earth (3rd), Mars (4th). 'Mars, Earth, Venus, Mercury' is the right list read from Mars, i.e. reversed.",
+    "alternate": "'My Very Educated Mother' → Mercury, Venus, Earth, Mars.",
+    "hint": "Use the memory line."
+   },
+   "hi": {
+    "stem": "सूर्य से भीतरी ग्रहों का सही क्रम कौन-सा है?",
+    "options": [
+     "शुक्र, बुध, पृथ्वी, मंगल",
+     "बुध, शुक्र, पृथ्वी, मंगल",
+     "बुध, पृथ्वी, शुक्र, मंगल",
+     "मंगल, पृथ्वी, शुक्र, बुध"
+    ],
+    "why": "सूर्य से: बुध (1), शुक्र (2), पृथ्वी (3), मंगल (4)। आख़िरी विकल्प सही सूची है पर मंगल से उल्टी पढ़ी गई है।",
+    "alternate": "'My Very Educated Mother' → Mercury, Venus, Earth, Mars।",
+    "hint": "याद-पंक्ति लगाएँ।"
+   }
+  },
+  {
+   "id": "GK_13_6",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Mars appears reddish mainly because of:",
+    "options": [
+     "red clouds of sulphur",
+     "its very hot, glowing surface",
+     "red light reflected from oceans",
+     "iron oxide in its soil and dust"
+    ],
+    "why": "Mars's soil and dust are rich in iron oxide, which is reddish like rust. Mars is cold, has no oceans on its surface, and its colour does not come from sulphur clouds.",
+    "alternate": "Think of an old iron gate left in the rain – rust turns it reddish.",
+    "hint": "Rust."
+   },
+   "hi": {
+    "stem": "मंगल मुख्य रूप से किस कारण लाल दिखता है?",
+    "options": [
+     "सल्फ़र के लाल बादल",
+     "उसकी बहुत गर्म, चमकती सतह",
+     "महासागरों से परावर्तित लाल प्रकाश",
+     "उसकी मिट्टी और धूल में आयरन ऑक्साइड"
+    ],
+    "why": "मंगल की मिट्टी और धूल में आयरन ऑक्साइड बहुत है, जो जंग की तरह लाल होता है। मंगल ठंडा है, उसकी सतह पर महासागर नहीं हैं, और उसका रंग सल्फ़र के बादलों से नहीं है।",
+    "alternate": "बारिश में पड़े पुराने लोहे के गेट को सोचें – जंग उसे लाल कर देता है।",
+    "hint": "जंग।"
+   }
+  },
+  {
+   "id": "GK_13_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Which statement about India's Mars Orbiter Mission (Mangalyaan) is correct?",
+    "options": [
+     "It landed a rover on Mars.",
+     "India became the first country to reach Mars orbit on its first attempt.",
+     "It was launched by NASA for India.",
+     "It was sent to orbit Venus."
+    ],
+    "why": "Mangalyaan, launched by ISRO, entered Mars orbit in 2014, and India became the first country to do so on its first attempt. It was an orbiter, not a lander, and it went to Mars, not Venus.",
+    "alternate": "The name says it: 'Mars Orbiter' – it orbits Mars, it does not land.",
+    "hint": "Read the mission's full name carefully."
+   },
+   "hi": {
+    "stem": "भारत के मार्स ऑर्बिटर मिशन (मंगलयान) के बारे में कौन-सा कथन सही है?",
+    "options": [
+     "इसने मंगल पर रोवर उतारा।",
+     "भारत पहले प्रयास में मंगल की कक्षा में पहुँचने वाला पहला देश बना।",
+     "इसे NASA ने भारत के लिए छोड़ा।",
+     "इसे शुक्र की परिक्रमा के लिए भेजा गया।"
+    ],
+    "why": "ISRO द्वारा छोड़ा गया मंगलयान 2014 में मंगल की कक्षा में पहुँचा, और भारत पहले प्रयास में ऐसा करने वाला पहला देश बना। यह ऑर्बिटर था, लैंडर नहीं, और यह मंगल गया, शुक्र नहीं।",
+    "alternate": "नाम ही बताता है: 'मार्स ऑर्बिटर' – मंगल की परिक्रमा, उतरना नहीं।",
+    "hint": "मिशन का पूरा नाम ध्यान से पढ़ें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Planet order, the inner rocky planets, nicknames like Red Planet and Blue Planet, and India's Mangalyaan are standard SSC General Science and current-affairs-linked questions. Knowing the order also helps with questions on the asteroid belt and on which planets have moons.",
+   "examples": [
+    {
+     "text": "Venus – Earth – Mars",
+     "note": "Earth sits between Venus (2nd) and Mars (4th)."
+    },
+    {
+     "text": "Mars looks red.",
+     "note": "Iron oxide (rust) in its soil and dust."
+    },
+    {
+     "text": "Phobos and Deimos",
+     "note": "The two small moons of Mars."
+    },
+    {
+     "text": "Mangalyaan reached Mars orbit in 2014.",
+     "note": "India – first country to succeed on its first attempt."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: Venus, not Mars, is the hottest planet.",
+     "note": "Mars only looks 'fiery'; it is cold. Venus is hottest because of its thick carbon dioxide atmosphere."
+    },
+    {
+     "text": "Trap: Mangalyaan was an orbiter, not a lander.",
+     "note": "It went around Mars; it did not land a rover on the surface."
+    }
+   ]
+  },
+  "hi": {
+   "why": "ग्रहों का क्रम, भीतरी पथरीले ग्रह, लाल ग्रह और नीला ग्रह जैसे उपनाम, और भारत का मंगलयान SSC सामान्य विज्ञान और करंट अफ़ेयर्स से जुड़े सामान्य प्रश्न हैं। क्रम जानने से क्षुद्रग्रह पट्टी और किन ग्रहों के चंद्रमा हैं, ऐसे प्रश्नों में भी मदद मिलती है।",
+   "examples": [
+    {
+     "text": "शुक्र – पृथ्वी – मंगल",
+     "note": "पृथ्वी शुक्र (2रा) और मंगल (4था) के बीच है।"
+    },
+    {
+     "text": "मंगल लाल दिखता है।",
+     "note": "उसकी मिट्टी और धूल में आयरन ऑक्साइड (जंग)।"
+    },
+    {
+     "text": "फ़ोबोस और डीमोस",
+     "note": "मंगल के दो छोटे चंद्रमा।"
+    },
+    {
+     "text": "मंगलयान 2014 में मंगल की कक्षा में पहुँचा।",
+     "note": "भारत – पहले प्रयास में सफल होने वाला पहला देश।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: सबसे गर्म ग्रह शुक्र है, मंगल नहीं।",
+     "note": "मंगल केवल 'आग जैसा' दिखता है; वह ठंडा है। शुक्र अपने घने कार्बन डाइऑक्साइड वायुमंडल के कारण सबसे गर्म है।"
+    },
+    {
+     "text": "जाल: मंगलयान ऑर्बिटर था, लैंडर नहीं।",
+     "note": "यह मंगल के चारों ओर घूमा; इसने सतह पर कोई रोवर नहीं उतारा।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Counting out from the Sun",
+    "steps": [
+     "1 Mercury – closest, smallest",
+     "2 Venus – hottest",
+     "3 Earth – Blue Planet, life, one moon",
+     "4 Mars – Red Planet, two moons",
+     "Then the asteroid belt, then the giant planets"
+    ]
+   },
+   "hi": {
+    "caption": "सूर्य से बाहर की ओर गिनती",
+    "steps": [
+     "1 बुध – सबसे पास, सबसे छोटा",
+     "2 शुक्र – सबसे गर्म",
+     "3 पृथ्वी – नीला ग्रह, जीवन, एक चंद्रमा",
+     "4 मंगल – लाल ग्रह, दो चंद्रमा",
+     "फिर क्षुद्रग्रह पट्टी, फिर विशाल ग्रह"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which planet orbits between Venus and Mars?",
+    "steps": [
+     "Order: Mercury, Venus, Earth, Mars …",
+     "Venus is 2nd, Mars is 4th."
+    ],
+    "answer": "Earth – the 3rd planet."
+   },
+   "hi": {
+    "problem": "शुक्र और मंगल के बीच किस ग्रह की कक्षा है?",
+    "steps": [
+     "क्रम: बुध, शुक्र, पृथ्वी, मंगल …",
+     "शुक्र 2रा, मंगल 4था।"
+    ],
+    "answer": "पृथ्वी – 3रा ग्रह।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Why is Mars called the Red Planet?",
+    "steps": [
+     "Its surface soil and dust contain a lot of iron oxide.",
+     "Iron oxide is rust, which is reddish-brown."
+    ],
+    "answer": "Because of iron oxide (rust) on its surface."
+   },
+   "hi": {
+    "problem": "मंगल को लाल ग्रह क्यों कहते हैं?",
+    "steps": [
+     "इसकी सतह की मिट्टी और धूल में बहुत आयरन ऑक्साइड है।",
+     "आयरन ऑक्साइड जंग है, जो लाल-भूरी होती है।"
+    ],
+    "answer": "इसकी सतह पर आयरन ऑक्साइड (जंग) के कारण।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which of these is not a terrestrial planet: Mercury, Venus, Jupiter, Mars?",
+    "steps": [
+     "Terrestrial = first four, rocky.",
+     "Jupiter is the 5th planet, a gas giant."
+    ],
+    "answer": "Jupiter."
+   },
+   "hi": {
+    "problem": "इनमें कौन पार्थिव ग्रह नहीं है: बुध, शुक्र, बृहस्पति, मंगल?",
+    "steps": [
+     "पार्थिव = पहले चार, पथरीले।",
+     "बृहस्पति 5वाँ ग्रह है, गैस का विशाल ग्रह।"
+    ],
+    "answer": "बृहस्पति।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Name the two moons of Mars.",
+    "steps": [
+     "Earth has 1 moon; Mars has 2 small ones.",
+     "Their names mean 'fear' and 'dread' in Greek."
+    ],
+    "answer": "Phobos and Deimos."
+   },
+   "hi": {
+    "problem": "मंगल के दो चंद्रमाओं के नाम बताइए।",
+    "steps": [
+     "पृथ्वी का 1 चंद्रमा; मंगल के 2 छोटे चंद्रमा।",
+     "ग्रीक में इनके नामों का अर्थ 'भय' और 'आतंक' है।"
+    ],
+    "answer": "फ़ोबोस और डीमोस।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Statement: 'India's Mangalyaan reached Mars orbit on its first attempt in 2014 and landed a rover.' Check it.",
+    "steps": [
+     "Reached orbit in 2014, first attempt – correct.",
+     "It was an orbiter only – no rover."
+    ],
+    "answer": "Partly wrong – the rover part is false."
+   },
+   "hi": {
+    "problem": "कथन: 'भारत का मंगलयान 2014 में पहले प्रयास में मंगल की कक्षा में पहुँचा और एक रोवर उतारा।' जाँचें।",
+    "steps": [
+     "2014 में पहले प्रयास में कक्षा में पहुँचा – सही।",
+     "यह केवल ऑर्बिटर था – कोई रोवर नहीं।"
+    ],
+    "answer": "आंशिक रूप से गलत – रोवर वाला भाग गलत है।"
+   }
+  }
+ ]
+}

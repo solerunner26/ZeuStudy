@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-local-governance",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Local governance",
+  "idea": "Part IX → rural panchayats. Part IXA → municipal government.",
+  "example": [
+   "Clue: municipal government. Match: Part IXA. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "स्थानीय शासन",
+  "idea": "भाग IX → ग्रामीण पंचायतें। भाग IXA → नगरपालिकाओं का शासन।",
+  "example": [
+   "संकेत: नगरपालिकाओं का शासन। सही जोड़ी: भाग IXA। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_10_1",
+   "answer": 3,
+   "en": {
+    "stem": "A village studies the constitutional framework for its Gram Sabha.",
+    "options": [
+     "Part IV",
+     "State List",
+     "Part IXA",
+     "Part IX"
+    ],
+    "why": "Part IX fits the clue: rural panchayats. Compare Part IXA: municipal government.",
+    "alternate": "Swap the clue. If the question were about municipal government, choose Part IXA. Here look for rural panchayats.",
+    "hint": "Part IX → rural panchayats. Part IXA → municipal government."
+   },
+   "hi": {
+    "stem": "गाँव अपनी ग्राम सभा का संवैधानिक ढाँचा पढ़ता है।",
+    "options": [
+     "भाग IV",
+     "राज्य सूची",
+     "भाग IXA",
+     "भाग IX"
+    ],
+    "why": "भाग IX का संकेत है: ग्रामीण पंचायतें। तुलना करें: भाग IXA — नगरपालिकाओं का शासन।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘नगरपालिकाओं का शासन’ की, तो उत्तर होता भाग IXA। यहाँ देखें: ग्रामीण पंचायतें।",
+    "hint": "भाग IX → ग्रामीण पंचायतें। भाग IXA → नगरपालिकाओं का शासन।"
+   }
+  },
+  {
+   "id": "GA_10_2",
+   "answer": 2,
+   "en": {
+    "stem": "Which part sets out the framework for municipal corporations?",
+    "options": [
+     "Part IX",
+     "Finance Commission",
+     "Part IXA",
+     "Consolidated Fund"
+    ],
+    "why": "Part IXA fits the clue: municipal government. Compare Part IX: rural panchayats.",
+    "alternate": "Swap the clue. If the question were about rural panchayats, choose Part IX. Here look for municipal government.",
+    "hint": "Part IX → rural panchayats. Part IXA → municipal government."
+   },
+   "hi": {
+    "stem": "नगर निगमों का संवैधानिक ढाँचा किस भाग में है?",
+    "options": [
+     "भाग IX",
+     "वित्त आयोग",
+     "भाग IXA",
+     "संचित निधि"
+    ],
+    "why": "भाग IXA का संकेत है: नगरपालिकाओं का शासन। तुलना करें: भाग IX — ग्रामीण पंचायतें।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘ग्रामीण पंचायतें’ की, तो उत्तर होता भाग IX। यहाँ देखें: नगरपालिकाओं का शासन।",
+    "hint": "भाग IX → ग्रामीण पंचायतें। भाग IXA → नगरपालिकाओं का शासन।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-compound-growth",
+ "subject": "quant",
+ "chapter": "interest",
+ "en": {
+  "title": "Compound growth",
+  "idea": "When interest compounds, each year's closing balance becomes the next year's starting amount.",
+  "example": [
+   "₹1200 compounds at 10% annually for 2 years. What is the balance in rupees?",
+   "After year one the balance is ₹1320. Apply the growth factor again.",
+   "1200 × 110 ÷ 100 × 110 ÷ 100 = 1452"
+  ]
+ },
+ "hi": {
+  "title": "चक्रवृद्धि",
+  "idea": "चक्रवृद्धि में हर साल की अंतिम रकम अगले साल की शुरुआती रकम बनती है।",
+  "example": [
+   "₹1200 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+   "पहले वर्ष के बाद राशि ₹1320 है। उस पर फिर से वृद्धि लगाएँ।",
+   "1200 × 110 ÷ 100 × 110 ÷ 100 = 1452"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-07-1",
+   "answer": 1,
+   "en": {
+    "stem": "₹600 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "126",
+     "726",
+     "660",
+     "720"
+    ],
+    "why": "After year one the balance is ₹660. Apply the growth factor again.\n600 × 110 ÷ 100 × 110 ÷ 100 = 726",
+    "alternate": "Simply adding the two rates misses the interest earned on earlier interest.",
+    "hint": "When interest compounds, each year's closing balance becomes the next year's starting amount."
+   },
+   "hi": {
+    "stem": "₹600 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "126",
+     "726",
+     "660",
+     "720"
+    ],
+    "why": "पहले वर्ष के बाद राशि ₹660 है। उस पर फिर से वृद्धि लगाएँ।\n600 × 110 ÷ 100 × 110 ÷ 100 = 726",
+    "alternate": "दोनों दरों को सीधे जोड़ने से पहले साल के ब्याज पर मिलने वाला ब्याज छूट जाता है।",
+    "hint": "चक्रवृद्धि में हर साल की अंतिम रकम अगले साल की शुरुआती रकम बनती है।"
+   }
+  },
+  {
+   "id": "Maths-07-2",
+   "answer": 2,
+   "en": {
+    "stem": "₹700 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "840",
+     "770",
+     "847",
+     "147"
+    ],
+    "why": "After year one the balance is ₹770. Apply the growth factor again.\n700 × 110 ÷ 100 × 110 ÷ 100 = 847",
+    "alternate": "Simply adding the two rates misses the interest earned on earlier interest.",
+    "hint": "When interest compounds, each year's closing balance becomes the next year's starting amount."
+   },
+   "hi": {
+    "stem": "₹700 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "840",
+     "770",
+     "847",
+     "147"
+    ],
+    "why": "पहले वर्ष के बाद राशि ₹770 है। उस पर फिर से वृद्धि लगाएँ।\n700 × 110 ÷ 100 × 110 ÷ 100 = 847",
+    "alternate": "दोनों दरों को सीधे जोड़ने से पहले साल के ब्याज पर मिलने वाला ब्याज छूट जाता है।",
+    "hint": "चक्रवृद्धि में हर साल की अंतिम रकम अगले साल की शुरुआती रकम बनती है।"
+   }
+  },
+  {
+   "id": "Maths-07-3",
+   "answer": 3,
+   "en": {
+    "stem": "₹800 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "168",
+     "880",
+     "960",
+     "968"
+    ],
+    "why": "After year one the balance is ₹880. Apply the growth factor again.\n800 × 110 ÷ 100 × 110 ÷ 100 = 968",
+    "alternate": "Simply adding the two rates misses the interest earned on earlier interest.",
+    "hint": "When interest compounds, each year's closing balance becomes the next year's starting amount."
+   },
+   "hi": {
+    "stem": "₹800 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "168",
+     "880",
+     "960",
+     "968"
+    ],
+    "why": "पहले वर्ष के बाद राशि ₹880 है। उस पर फिर से वृद्धि लगाएँ।\n800 × 110 ÷ 100 × 110 ÷ 100 = 968",
+    "alternate": "दोनों दरों को सीधे जोड़ने से पहले साल के ब्याज पर मिलने वाला ब्याज छूट जाता है।",
+    "hint": "चक्रवृद्धि में हर साल की अंतिम रकम अगले साल की शुरुआती रकम बनती है।"
+   }
+  },
+  {
+   "id": "Maths-22-1",
+   "answer": 2,
+   "en": {
+    "stem": "₹900 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "1080",
+     "990",
+     "1089",
+     "189"
+    ],
+    "why": "After year one the balance is ₹990. Apply the growth factor again.\n900 × 110 ÷ 100 × 110 ÷ 100 = 1089",
+    "alternate": "Simply adding the two rates misses the interest earned on earlier interest.",
+    "hint": "When interest compounds, each year's closing balance becomes the next year's starting amount."
+   },
+   "hi": {
+    "stem": "₹900 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "1080",
+     "990",
+     "1089",
+     "189"
+    ],
+    "why": "पहले वर्ष के बाद राशि ₹990 है। उस पर फिर से वृद्धि लगाएँ।\n900 × 110 ÷ 100 × 110 ÷ 100 = 1089",
+    "alternate": "दोनों दरों को सीधे जोड़ने से पहले साल के ब्याज पर मिलने वाला ब्याज छूट जाता है।",
+    "hint": "चक्रवृद्धि में हर साल की अंतिम रकम अगले साल की शुरुआती रकम बनती है।"
+   }
+  },
+  {
+   "id": "Maths-22-2",
+   "answer": 3,
+   "en": {
+    "stem": "₹1000 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "210",
+     "1100",
+     "1200",
+     "1210"
+    ],
+    "why": "After year one the balance is ₹1100. Apply the growth factor again.\n1000 × 110 ÷ 100 × 110 ÷ 100 = 1210",
+    "alternate": "Simply adding the two rates misses the interest earned on earlier interest.",
+    "hint": "When interest compounds, each year's closing balance becomes the next year's starting amount."
+   },
+   "hi": {
+    "stem": "₹1000 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "210",
+     "1100",
+     "1200",
+     "1210"
+    ],
+    "why": "पहले वर्ष के बाद राशि ₹1100 है। उस पर फिर से वृद्धि लगाएँ।\n1000 × 110 ÷ 100 × 110 ÷ 100 = 1210",
+    "alternate": "दोनों दरों को सीधे जोड़ने से पहले साल के ब्याज पर मिलने वाला ब्याज छूट जाता है।",
+    "hint": "चक्रवृद्धि में हर साल की अंतिम रकम अगले साल की शुरुआती रकम बनती है।"
+   }
+  },
+  {
+   "id": "Maths-22-3",
+   "answer": 0,
+   "en": {
+    "stem": "₹1100 compounds at 10% annually for 2 years. What is the balance in rupees?",
+    "options": [
+     "1331",
+     "1320",
+     "1210",
+     "231"
+    ],
+    "why": "After year one the balance is ₹1210. Apply the growth factor again.\n1100 × 110 ÷ 100 × 110 ÷ 100 = 1331",
+    "alternate": "Simply adding the two rates misses the interest earned on earlier interest.",
+    "hint": "When interest compounds, each year's closing balance becomes the next year's starting amount."
+   },
+   "hi": {
+    "stem": "₹1100 पर 2 वर्ष तक 10% वार्षिक चक्रवृद्धि ब्याज मिलता है। अंतिम राशि कितने रुपये है?",
+    "options": [
+     "1331",
+     "1320",
+     "1210",
+     "231"
+    ],
+    "why": "पहले वर्ष के बाद राशि ₹1210 है। उस पर फिर से वृद्धि लगाएँ।\n1100 × 110 ÷ 100 × 110 ÷ 100 = 1331",
+    "alternate": "दोनों दरों को सीधे जोड़ने से पहले साल के ब्याज पर मिलने वाला ब्याज छूट जाता है।",
+    "hint": "चक्रवृद्धि में हर साल की अंतिम रकम अगले साल की शुरुआती रकम बनती है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

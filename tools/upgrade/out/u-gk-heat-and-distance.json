@@ -1,0 +1,439 @@
+{
+ "id": "u-gk-heat-and-distance",
+ "subject": "gk",
+ "chapter": "space",
+ "en": {
+  "title": "Mercury and Venus: closest and hottest",
+  "idea": "Mercury and Venus are the two planets closer to the Sun than the Earth. Both are small rocky planets and neither has a moon. SSC loves them because the closest planet is not the hottest one, and the reason teaches a real idea: the greenhouse effect.\n\nMercury is the 1st planet, the closest to the Sun. It is also the smallest planet. Because it is closest, it moves fastest and has the shortest year: it goes round the Sun in about 88 Earth days. Mercury has almost no atmosphere, so it cannot hold heat. Its sunlit side becomes very hot, but its night side becomes extremely cold.\n\nVenus is the 2nd planet. It is almost the same size as the Earth, so it is called Earth's twin, and it is the brightest planet in our sky, seen as the 'morning star' or 'evening star'. Venus has a very thick atmosphere made mostly of carbon dioxide. Sunlight warms the surface, but the carbon dioxide traps the heat and does not let it escape: a runaway greenhouse effect. So Venus has the hottest surface of all planets, over 450 °C, hotter than Mercury even though it is farther from the Sun. Venus also spins very slowly and in the opposite direction to most planets, so on Venus the Sun rises in the west.\n\nMethod: 1) Closest, smallest, shortest year (88 days) → Mercury. 2) Hottest, thick carbon dioxide, Earth's twin, brightest, spins backwards → Venus. 3) If asked 'why is Venus hotter?', answer with the greenhouse effect, not distance.\n\nMemory aid: 'Mercury is the Messenger (fast and near); Venus wears a heavy Veil (thick atmosphere that traps heat)'.",
+  "example": [
+   "Which planet has the shortest year?",
+   "A year is one trip round the Sun.",
+   "The closest planet has the shortest path and moves fastest.",
+   "Mercury – about 88 Earth days."
+  ]
+ },
+ "hi": {
+  "title": "बुध और शुक्र: सबसे निकट और सबसे गर्म",
+  "idea": "बुध (Mercury) और शुक्र (Venus) वे दो ग्रह हैं जो पृथ्वी से ज़्यादा सूर्य के निकट हैं। दोनों छोटे चट्टानी ग्रह हैं और किसी का भी कोई उपग्रह नहीं है। SSC इन्हें बहुत पूछता है क्योंकि सबसे निकट ग्रह सबसे गर्म नहीं है, और इसका कारण एक असली विचार सिखाता है: ग्रीनहाउस प्रभाव (greenhouse effect)।\n\nबुध 1st ग्रह है, सूर्य के सबसे निकट। यह सबसे छोटा ग्रह भी है। सबसे निकट होने के कारण यह सबसे तेज़ चलता है और इसका वर्ष सबसे छोटा है: यह लगभग 88 पृथ्वी-दिनों में सूर्य का चक्कर लगाता है। बुध पर लगभग कोई वायुमंडल नहीं है, इसलिए यह गर्मी रोक नहीं पाता। इसकी धूप वाली तरफ़ बहुत गर्म होती है, पर रात वाली तरफ़ बेहद ठंडी हो जाती है।\n\nशुक्र 2nd ग्रह है। यह लगभग पृथ्वी के आकार का है, इसलिए इसे पृथ्वी की जुड़वाँ (Earth's twin) कहते हैं, और यह हमारे आकाश का सबसे चमकीला ग्रह है, जो 'भोर का तारा' या 'साँझ का तारा' दिखता है। शुक्र का वायुमंडल बहुत घना है और मुख्यतः कार्बन डाइऑक्साइड से बना है। धूप सतह को गर्म करती है, पर कार्बन डाइऑक्साइड गर्मी को फँसा लेती है और बाहर नहीं जाने देती: बेकाबू ग्रीनहाउस प्रभाव। इसलिए शुक्र की सतह सभी ग्रहों में सबसे गर्म है, 450 °C से ज़्यादा, सूर्य से दूर होकर भी बुध से ज़्यादा गर्म। शुक्र बहुत धीरे और ज़्यादातर ग्रहों से उलटी दिशा में घूमता है, इसलिए शुक्र पर सूर्य पश्चिम में उगता है।\n\nतरीका: 1) सबसे निकट, सबसे छोटा, सबसे छोटा वर्ष (88 दिन) → बुध। 2) सबसे गर्म, घनी कार्बन डाइऑक्साइड, पृथ्वी की जुड़वाँ, सबसे चमकीला, उलटा घूमता → शुक्र। 3) अगर पूछा जाए 'शुक्र ज़्यादा गर्म क्यों?', तो उत्तर ग्रीनहाउस प्रभाव है, दूरी नहीं।\n\nयाद रखने का तरीका: 'बुध तेज़ दूत है (तेज़ और निकट); शुक्र ने भारी घूँघट ओढ़ा है (गर्मी रोकने वाला घना वायुमंडल)'।",
+  "example": [
+   "किस ग्रह का वर्ष सबसे छोटा है?",
+   "वर्ष सूर्य का एक चक्कर है।",
+   "सबसे निकट ग्रह का रास्ता सबसे छोटा है और वह सबसे तेज़ चलता है।",
+   "बुध – लगभग 88 पृथ्वी-दिन।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_12_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which planet has the shortest orbital year around the Sun?",
+    "options": [
+     "Neptune",
+     "Venus",
+     "Mars",
+     "Mercury"
+    ],
+    "why": "Mercury is closest to the Sun, so it has the shortest orbit and goes round in about 88 Earth days, the shortest year.",
+    "alternate": "Venus takes about 225 days and Mars about 687 days; Neptune, the farthest, takes the longest of all.",
+    "hint": "Nearest planet, shortest path."
+   },
+   "hi": {
+    "stem": "सूर्य का चक्कर सबसे कम समय में कौन सा ग्रह लगाता है?",
+    "options": [
+     "वरुण",
+     "शुक्र",
+     "मंगल",
+     "बुध"
+    ],
+    "why": "बुध सूर्य के सबसे निकट है, इसलिए इसकी कक्षा सबसे छोटी है और यह लगभग 88 पृथ्वी-दिनों में चक्कर लगाता है, जो सबसे छोटा वर्ष है।",
+    "alternate": "शुक्र लगभग 225 दिन और मंगल लगभग 687 दिन लेता है; सबसे दूर वरुण सबसे ज़्यादा समय लेता है।",
+    "hint": "सबसे निकट ग्रह, सबसे छोटा रास्ता।"
+   },
+   "level": 2
+  },
+  {
+   "id": "GK_12_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which planet is hotter at the surface despite orbiting farther out than Mercury?",
+    "options": [
+     "Venus",
+     "Mercury",
+     "Neptune",
+     "Mars"
+    ],
+    "why": "Venus is the hottest planet because its thick carbon dioxide atmosphere traps heat by a strong greenhouse effect.",
+    "alternate": "The stem says \"farther out than Mercury\", so the answer cannot be Mercury itself; Mars and Neptune are cold.",
+    "hint": "Heavy veil of carbon dioxide."
+   },
+   "hi": {
+    "stem": "बुध से दूर होकर भी किस ग्रह की सतह उससे गर्म है?",
+    "options": [
+     "शुक्र",
+     "बुध",
+     "वरुण",
+     "मंगल"
+    ],
+    "why": "शुक्र सबसे गर्म ग्रह है क्योंकि इसका घना कार्बन डाइऑक्साइड वायुमंडल प्रबल ग्रीनहाउस प्रभाव से गर्मी फँसाता है।",
+    "alternate": "प्रश्न में लिखा है \"बुध से दूर\", तो उत्तर खुद बुध नहीं हो सकता; मंगल और वरुण ठंडे हैं।",
+    "hint": "कार्बन डाइऑक्साइड का भारी घूँघट।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_12_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Which planet is closest to the Sun?",
+    "options": [
+     "Venus",
+     "Earth",
+     "Mars",
+     "Mercury"
+    ],
+    "why": "Mercury is the 1st planet from the Sun.",
+    "alternate": "\"My Very Educated Mother…\": the first word stands for Mercury.",
+    "hint": "The first planet in the memory line."
+   },
+   "hi": {
+    "stem": "सूर्य के सबसे निकट कौन-सा ग्रह है?",
+    "options": [
+     "शुक्र",
+     "पृथ्वी",
+     "मंगल",
+     "बुध"
+    ],
+    "why": "बुध सूर्य से 1st ग्रह है।",
+    "alternate": "\"My Very Educated Mother…\": पहला शब्द बुध (Mercury) का है।",
+    "hint": "याद की पंक्ति का पहला ग्रह।"
+   }
+  },
+  {
+   "id": "GK_12_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Venus is hotter than Mercury mainly because:",
+    "options": [
+     "It is closer to the Sun",
+     "Its thick carbon dioxide atmosphere traps heat",
+     "It has many active volcanoes erupting all the time",
+     "It has no atmosphere at all"
+    ],
+    "why": "The greenhouse effect of Venus's thick carbon dioxide atmosphere keeps its surface hotter than Mercury's.",
+    "alternate": "Venus is farther from the Sun than Mercury, so distance cannot be the reason; and it is Mercury that has almost no atmosphere.",
+    "hint": "Greenhouse effect."
+   },
+   "hi": {
+    "stem": "शुक्र, बुध से ज़्यादा गर्म मुख्यतः किस कारण है?",
+    "options": [
+     "यह सूर्य के ज़्यादा निकट है",
+     "इसका घना कार्बन डाइऑक्साइड वायुमंडल गर्मी फँसाता है",
+     "इस पर कई ज्वालामुखी लगातार फटते रहते हैं",
+     "इसका कोई वायुमंडल ही नहीं है"
+    ],
+    "why": "शुक्र के घने कार्बन डाइऑक्साइड वायुमंडल का ग्रीनहाउस प्रभाव इसकी सतह को बुध से ज़्यादा गर्म रखता है।",
+    "alternate": "शुक्र सूर्य से बुध से ज़्यादा दूर है, तो दूरी कारण नहीं हो सकती; और लगभग बिना वायुमंडल वाला तो बुध है।",
+    "hint": "ग्रीनहाउस प्रभाव।"
+   }
+  },
+  {
+   "id": "GK_12_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Which planet is often called Earth's twin?",
+    "options": [
+     "Mars",
+     "Mercury",
+     "Neptune",
+     "Venus"
+    ],
+    "why": "Venus is nearly the same size and mass as the Earth, so it is called Earth's twin.",
+    "alternate": "Mars is often linked with Earth for possible life, but it is only about half Earth's width.",
+    "hint": "Twin = same size."
+   },
+   "hi": {
+    "stem": "किस ग्रह को अक्सर पृथ्वी की जुड़वाँ कहा जाता है?",
+    "options": [
+     "मंगल",
+     "बुध",
+     "वरुण",
+     "शुक्र"
+    ],
+    "why": "शुक्र लगभग पृथ्वी जितने आकार और द्रव्यमान का है, इसलिए इसे पृथ्वी की जुड़वाँ कहते हैं।",
+    "alternate": "जीवन की संभावना के कारण मंगल की चर्चा होती है, पर वह पृथ्वी से लगभग आधा चौड़ा है।",
+    "hint": "जुड़वाँ = समान आकार।"
+   }
+  },
+  {
+   "id": "GK_12_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "How long does Mercury take to go once round the Sun?",
+    "options": [
+     "About 365 days",
+     "About 88 days",
+     "About 225 days",
+     "About 687 days"
+    ],
+    "why": "Mercury's year is about 88 Earth days. 365 days is the Earth, 225 days is Venus and 687 days is Mars.",
+    "alternate": "The closest planet must have the shortest year, so pick the smallest number.",
+    "hint": "Shortest year of all."
+   },
+   "hi": {
+    "stem": "बुध को सूर्य का एक चक्कर लगाने में कितना समय लगता है?",
+    "options": [
+     "लगभग 365 दिन",
+     "लगभग 88 दिन",
+     "लगभग 225 दिन",
+     "लगभग 687 दिन"
+    ],
+    "why": "बुध का वर्ष लगभग 88 पृथ्वी-दिन है। 365 दिन पृथ्वी, 225 दिन शुक्र और 687 दिन मंगल का है।",
+    "alternate": "सबसे निकट ग्रह का वर्ष सबसे छोटा होगा, तो सबसे छोटी संख्या चुनें।",
+    "hint": "सबसे छोटा वर्ष।"
+   }
+  },
+  {
+   "id": "GK_12_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Which two planets have no natural moon?",
+    "options": [
+     "Mars and Venus",
+     "Earth and Mercury",
+     "Uranus and Neptune",
+     "Mercury and Venus"
+    ],
+    "why": "Mercury and Venus have no moons. Earth has one, Mars has two, and Uranus and Neptune have many.",
+    "alternate": "Remove any pair with the Earth (it has the Moon) or Mars (it has two moons); the outer giants all have many moons.",
+    "hint": "The two innermost planets."
+   },
+   "hi": {
+    "stem": "किन दो ग्रहों का कोई प्राकृतिक उपग्रह नहीं है?",
+    "options": [
+     "मंगल और शुक्र",
+     "पृथ्वी और बुध",
+     "अरुण और वरुण",
+     "बुध और शुक्र"
+    ],
+    "why": "बुध और शुक्र का कोई उपग्रह नहीं। पृथ्वी का एक, मंगल के दो, और अरुण व वरुण के कई उपग्रह हैं।",
+    "alternate": "पृथ्वी (चंद्रमा है) या मंगल (दो उपग्रह) वाली जोड़ी हटाएँ; बाहरी दानवों के सबके कई उपग्रह हैं।",
+    "hint": "दो सबसे भीतरी ग्रह।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Mercury and Venus show that distance alone does not decide temperature; an atmosphere can matter more. The same greenhouse effect, on a much smaller scale, keeps the Earth warm and is behind today's climate change. SSC asks the closest planet, the hottest planet and why, Earth's twin, the brightest planet, which planets have no moon and the length of Mercury's year.",
+   "examples": [
+    {
+     "text": "Mercury – closest to the Sun, year of about 88 days",
+     "note": "Being nearest, it travels fastest round the shortest path."
+    },
+    {
+     "text": "Venus – hottest planet surface",
+     "note": "Its thick carbon dioxide atmosphere traps heat."
+    },
+    {
+     "text": "Venus – Earth's twin",
+     "note": "Its size and mass are close to those of the Earth."
+    },
+    {
+     "text": "Mercury and Venus – no moons",
+     "note": "They are the only two planets without a natural satellite."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Closest is not hottest.",
+     "note": "Mercury is closest, but Venus is hotter because of its greenhouse atmosphere."
+    },
+    {
+     "text": "Venus is called a \"star\" but is a planet.",
+     "note": "It shines by reflecting sunlight; \"morning star\" is only a popular name."
+    }
+   ]
+  },
+  "hi": {
+   "why": "बुध और शुक्र दिखाते हैं कि सिर्फ़ दूरी तापमान तय नहीं करती; वायुमंडल ज़्यादा महत्वपूर्ण हो सकता है। यही ग्रीनहाउस प्रभाव, बहुत छोटे स्तर पर, पृथ्वी को गर्म रखता है और आज के जलवायु परिवर्तन के पीछे है। SSC पूछता है कि सबसे निकट ग्रह कौन है, सबसे गर्म ग्रह और क्यों, पृथ्वी की जुड़वाँ, सबसे चमकीला ग्रह, किन ग्रहों का उपग्रह नहीं, और बुध का वर्ष कितना लंबा है।",
+   "examples": [
+    {
+     "text": "बुध – सूर्य के सबसे निकट, वर्ष लगभग 88 दिन",
+     "note": "सबसे निकट होने से यह सबसे छोटे रास्ते पर सबसे तेज़ चलता है।"
+    },
+    {
+     "text": "शुक्र – सबसे गर्म ग्रहीय सतह",
+     "note": "इसका घना कार्बन डाइऑक्साइड वायुमंडल गर्मी फँसाता है।"
+    },
+    {
+     "text": "शुक्र – पृथ्वी की जुड़वाँ",
+     "note": "इसका आकार और द्रव्यमान पृथ्वी के करीब है।"
+    },
+    {
+     "text": "बुध और शुक्र – कोई उपग्रह नहीं",
+     "note": "ये अकेले दो ग्रह हैं जिनका कोई प्राकृतिक उपग्रह नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "सबसे निकट, सबसे गर्म नहीं।",
+     "note": "बुध सबसे निकट है, पर ग्रीनहाउस वायुमंडल के कारण शुक्र ज़्यादा गर्म है।"
+    },
+    {
+     "text": "शुक्र को \"तारा\" कहते हैं पर यह ग्रह है।",
+     "note": "यह सूर्य का प्रकाश परावर्तित करके चमकता है; \"भोर का तारा\" सिर्फ़ लोक नाम है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Closest versus hottest",
+    "left": {
+     "title": "Mercury – 1st planet",
+     "items": [
+      "Closest to the Sun",
+      "Smallest planet",
+      "Year: about 88 days",
+      "Almost no atmosphere"
+     ]
+    },
+    "right": {
+     "title": "Venus – 2nd planet",
+     "items": [
+      "Hottest surface: over 450 °C",
+      "Thick carbon dioxide atmosphere",
+      "Earth's twin; brightest planet",
+      "Spins backwards: Sun rises in the west"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "सबसे निकट बनाम सबसे गर्म",
+    "left": {
+     "title": "बुध – 1st ग्रह",
+     "items": [
+      "सूर्य के सबसे निकट",
+      "सबसे छोटा ग्रह",
+      "वर्ष: लगभग 88 दिन",
+      "लगभग कोई वायुमंडल नहीं"
+     ]
+    },
+    "right": {
+     "title": "शुक्र – 2nd ग्रह",
+     "items": [
+      "सबसे गर्म सतह: 450 °C से ज़्यादा",
+      "घना कार्बन डाइऑक्साइड वायुमंडल",
+      "पृथ्वी की जुड़वाँ; सबसे चमकीला ग्रह",
+      "उलटा घूमता है: सूर्य पश्चिम में उगता है"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which planet has the shortest year?",
+    "steps": [
+     "A year is one trip round the Sun.",
+     "The closest planet has the shortest path and moves fastest."
+    ],
+    "answer": "Mercury – about 88 Earth days."
+   },
+   "hi": {
+    "problem": "किस ग्रह का वर्ष सबसे छोटा है?",
+    "steps": [
+     "वर्ष सूर्य का एक चक्कर है।",
+     "सबसे निकट ग्रह का रास्ता सबसे छोटा है और वह सबसे तेज़ चलता है।"
+    ],
+    "answer": "बुध – लगभग 88 पृथ्वी-दिन।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Venus is farther from the Sun than Mercury. Why is it hotter?",
+    "steps": [
+     "Mercury has almost no atmosphere, so heat escapes.",
+     "Venus has a thick carbon dioxide atmosphere.",
+     "Carbon dioxide traps heat: the greenhouse effect."
+    ],
+    "answer": "Its greenhouse atmosphere traps heat, so its surface is the hottest."
+   },
+   "hi": {
+    "problem": "शुक्र, बुध से सूर्य से ज़्यादा दूर है। फिर भी ज़्यादा गर्म क्यों है?",
+    "steps": [
+     "बुध पर लगभग वायुमंडल नहीं, इसलिए गर्मी निकल जाती है।",
+     "शुक्र पर घना कार्बन डाइऑक्साइड वायुमंडल है।",
+     "कार्बन डाइऑक्साइड गर्मी फँसाती है: ग्रीनहाउस प्रभाव।"
+    ],
+    "answer": "इसका ग्रीनहाउस वायुमंडल गर्मी रोकता है, इसलिए इसकी सतह सबसे गर्म है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which planet is called Earth's twin, and why?",
+    "steps": [
+     "Compare sizes of the rocky planets.",
+     "Venus is nearly the same size and mass as the Earth."
+    ],
+    "answer": "Venus – similar in size, not in conditions."
+   },
+   "hi": {
+    "problem": "किस ग्रह को पृथ्वी की जुड़वाँ कहते हैं, और क्यों?",
+    "steps": [
+     "चट्टानी ग्रहों के आकार की तुलना करें।",
+     "शुक्र लगभग पृथ्वी जितना बड़ा और भारी है।"
+    ],
+    "answer": "शुक्र – आकार में समान, परिस्थितियों में नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "On which planet does the Sun rise in the west?",
+    "steps": [
+     "The Sun seems to rise on the side the planet spins towards.",
+     "Venus spins in the opposite direction to the Earth."
+    ],
+    "answer": "Venus."
+   },
+   "hi": {
+    "problem": "किस ग्रह पर सूर्य पश्चिम में उगता है?",
+    "steps": [
+     "ग्रह जिस ओर घूमता है, सूर्य उसी ओर उगता दिखता है।",
+     "शुक्र पृथ्वी से उलटी दिशा में घूमता है।"
+    ],
+    "answer": "शुक्र।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which two planets have no natural moon?",
+    "steps": [
+     "Earth has one moon and Mars has two.",
+     "The giant planets have many moons.",
+     "Only the two innermost planets have none."
+    ],
+    "answer": "Mercury and Venus."
+   },
+   "hi": {
+    "problem": "किन दो ग्रहों का कोई प्राकृतिक उपग्रह नहीं है?",
+    "steps": [
+     "पृथ्वी का एक और मंगल के दो उपग्रह हैं।",
+     "विशाल ग्रहों के कई उपग्रह हैं।",
+     "सिर्फ़ दो सबसे भीतरी ग्रहों का कोई नहीं।"
+    ],
+    "answer": "बुध और शुक्र।"
+   }
+  }
+ ]
+}

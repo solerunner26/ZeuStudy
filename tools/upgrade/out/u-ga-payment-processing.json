@@ -1,0 +1,435 @@
+{
+ "id": "u-ga-payment-processing",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "NEFT and RTGS: batches or one by one",
+  "idea": "When you send money from your bank account to someone in another bank, the two banks must settle: money moves from your bank's account to the other bank's account at the RBI. The RBI runs two main systems for this, and they differ in how they settle.\n\nNEFT (National Electronic Funds Transfer) collects transfers and settles them in batches, every half hour. In each batch the banks' dues are netted (deferred net settlement): only the difference each bank owes is moved. NEFT has no minimum or maximum amount and has worked 24x7, all year, since December 2019.\n\nRTGS (Real Time Gross Settlement) settles each transfer on its own, immediately. 'Real time' means at once; 'gross' means the full amount of each payment, not a netted total. It is meant for large payments: the minimum is ₹2 lakh and there is no upper limit. RTGS has worked 24x7 since December 2020.\n\nMethod: 1) Batches, half-hourly, any amount, net settlement → NEFT. 2) One by one, instant, gross, ₹2 lakh or more → RTGS. 3) Both are owned and run by the RBI; IMPS and UPI are run by NPCI. Illustration: rent of ₹5,000 can go by NEFT, settling in the next batch, but not by RTGS (below ₹2 lakh). A company paying ₹50 lakh to a supplier at once uses RTGS.",
+  "example": [
+   "Which RBI system settles transfers in batches?",
+   "Batches mean transfers are collected and settled together.",
+   "NEFT does this every half hour.",
+   "NEFT."
+  ]
+ },
+ "hi": {
+  "title": "NEFT और RTGS: समूह में या एक-एक करके",
+  "idea": "जब आप अपने बैंक खाते से किसी दूसरे बैंक के व्यक्ति को पैसा भेजते हैं, तो दोनों बैंकों का निपटान (settlement) होना ज़रूरी है: पैसा RBI में आपके बैंक के खाते से दूसरे बैंक के खाते में जाता है। इसके लिए RBI दो मुख्य प्रणालियाँ चलाता है, और उनके निपटान का तरीका अलग है।\n\nNEFT (National Electronic Funds Transfer) अंतरणों को इकट्ठा करके हर आधे घंटे पर समूहों (batches) में निपटाता है। हर batch में बैंकों के लेन-देन का शुद्ध हिसाब (deferred net settlement) होता है: हर बैंक पर जो अंतर बकाया है, केवल वही जाता है। NEFT में कोई न्यूनतम या अधिकतम राशि नहीं है और यह दिसंबर 2019 से पूरे साल 24x7 चलता है।\n\nRTGS (Real Time Gross Settlement) हर अंतरण को अलग से, तुरंत निपटाता है। 'Real time' यानी उसी समय; 'gross' यानी हर भुगतान की पूरी राशि, शुद्ध जोड़ नहीं। यह बड़े भुगतानों के लिए है: न्यूनतम ₹2 लाख और कोई ऊपरी सीमा नहीं। RTGS दिसंबर 2020 से 24x7 चलता है।\n\nतरीका: 1) batch, हर आधे घंटे, कोई भी राशि, शुद्ध निपटान → NEFT। 2) एक-एक करके, तुरंत, सकल (gross), ₹2 लाख या अधिक → RTGS। 3) दोनों RBI के हैं और वही चलाता है; IMPS और UPI को NPCI चलाता है। उदाहरण: ₹5,000 का किराया NEFT से जा सकता है, जो अगले batch में निपटेगा, पर RTGS से नहीं (₹2 लाख से कम)। किसी सप्लायर को तुरंत ₹50 लाख देने वाली कंपनी RTGS का उपयोग करती है।",
+  "example": [
+   "कौन सी RBI प्रणाली अंतरणों को batch में निपटाती है?",
+   "Batch यानी अंतरण इकट्ठा करके साथ निपटाए जाते हैं।",
+   "NEFT हर आधे घंटे पर ऐसा करता है।",
+   "NEFT।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_17_1",
+   "answer": 1,
+   "en": {
+    "stem": "The system processes a collection of transfers together. Which RBI system is this?",
+    "options": [
+     "RTGS",
+     "NEFT"
+    ],
+    "why": "NEFT groups transfers into half-hourly batches and settles them together.",
+    "alternate": "RTGS does the opposite: each transfer is settled on its own, at once.",
+    "hint": "'A collection together' = batches."
+   },
+   "hi": {
+    "stem": "कई अंतरण एक साथ समूह में निपटते हैं। यह किस प्रणाली की विशेषता है?",
+    "options": [
+     "आरटीजीएस",
+     "एनईएफटी"
+    ],
+    "why": "NEFT अंतरणों को हर आधे घंटे के batch में इकट्ठा करके साथ निपटाता है।",
+    "alternate": "RTGS इसका उल्टा करता है: हर अंतरण अलग से, तुरंत निपटता है।",
+    "hint": "'एक साथ समूह' = batch।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_17_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which system settles transfers one by one in real time on a gross basis?",
+    "options": [
+     "RTGS",
+     "NEFT"
+    ],
+    "why": "Real time (at once) + gross (each payment in full) = RTGS.",
+    "alternate": "The name itself says it: Real Time Gross Settlement.",
+    "hint": "Expand the short form RTGS."
+   },
+   "hi": {
+    "stem": "किस प्रणाली में हर अंतरण का उसी समय अलग सकल निपटान होता है?",
+    "options": [
+     "आरटीजीएस",
+     "एनईएफटी"
+    ],
+    "why": "उसी समय + सकल (हर भुगतान पूरा) = RTGS।",
+    "alternate": "नाम ही बताता है: Real Time Gross Settlement।",
+    "hint": "RTGS का पूरा रूप सोचें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_17_3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "In RTGS, the word 'gross' means:",
+    "options": [
+     "Only large banks can use it",
+     "Payments are netted in batches",
+     "Each payment is settled individually in full",
+     "The amount includes bank charges"
+    ],
+    "why": "Gross settlement means every payment is settled on its own for its full amount.",
+    "alternate": "Netting in batches is the NEFT method – the opposite of gross.",
+    "hint": "Gross is the opposite of net."
+   },
+   "hi": {
+    "stem": "RTGS में 'gross' शब्द का अर्थ है:",
+    "options": [
+     "केवल बड़े बैंक इसका उपयोग कर सकते हैं",
+     "भुगतानों का batch में शुद्ध हिसाब होता है",
+     "हर भुगतान अलग से पूरा निपटाया जाता है",
+     "राशि में बैंक शुल्क शामिल है"
+    ],
+    "why": "सकल निपटान का अर्थ है हर भुगतान अपनी पूरी राशि के लिए अलग से निपटता है।",
+    "alternate": "batch में शुद्ध हिसाब NEFT का तरीका है – सकल का उल्टा।",
+    "hint": "Gross, net का उल्टा है।"
+   }
+  },
+  {
+   "id": "GA_17_4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "The minimum amount for an RTGS transaction is:",
+    "options": [
+     "₹2 lakh",
+     "₹1 lakh",
+     "₹5 lakh",
+     "₹50,000"
+    ],
+    "why": "RTGS is for large payments; its minimum is ₹2 lakh, with no upper limit.",
+    "alternate": "NEFT has no minimum at all, so small amounts go by NEFT.",
+    "hint": "Think 'two lakh and above'."
+   },
+   "hi": {
+    "stem": "RTGS लेन-देन की न्यूनतम राशि है:",
+    "options": [
+     "₹2 लाख",
+     "₹1 लाख",
+     "₹5 लाख",
+     "₹50,000"
+    ],
+    "why": "RTGS बड़े भुगतानों के लिए है; न्यूनतम ₹2 लाख, ऊपरी सीमा नहीं।",
+    "alternate": "NEFT में कोई न्यूनतम नहीं, इसलिए छोटी राशियाँ NEFT से जाती हैं।",
+    "hint": "'दो लाख और ऊपर' याद रखें।"
+   }
+  },
+  {
+   "id": "GA_17_5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "NEFT and RTGS are operated by:",
+    "options": [
+     "NPCI",
+     "State Bank of India",
+     "Reserve Bank of India",
+     "SEBI"
+    ],
+    "why": "Both are owned and operated by the RBI.",
+    "alternate": "NPCI runs UPI and IMPS, which is why it is a tempting wrong choice.",
+    "hint": "Settlement between banks happens in accounts at the central bank."
+   },
+   "hi": {
+    "stem": "NEFT और RTGS को कौन चलाता है?",
+    "options": [
+     "NPCI",
+     "भारतीय स्टेट बैंक",
+     "भारतीय रिज़र्व बैंक",
+     "SEBI"
+    ],
+    "why": "दोनों RBI के हैं और वही इन्हें चलाता है।",
+    "alternate": "NPCI, UPI और IMPS चलाता है, इसलिए यह ग़लत विकल्प लुभाता है।",
+    "hint": "बैंकों के बीच निपटान केंद्रीय बैंक के खातों में होता है।"
+   }
+  },
+  {
+   "id": "GA_17_6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Which statement about NEFT is correct?",
+    "options": [
+     "It settles transactions in half-hourly batches",
+     "It has a minimum limit of ₹2 lakh",
+     "It works only on bank working days",
+     "It settles each transaction individually in real time"
+    ],
+    "why": "NEFT uses half-hourly batches with net settlement.",
+    "alternate": "The ₹2 lakh minimum and real-time settlement belong to RTGS; NEFT has run 24x7 since 2019.",
+    "hint": "Remove the facts that belong to RTGS."
+   },
+   "hi": {
+    "stem": "NEFT के बारे में कौन सा कथन सही है?",
+    "options": [
+     "यह लेन-देन हर आधे घंटे के batch में निपटाता है",
+     "इसकी न्यूनतम सीमा ₹2 लाख है",
+     "यह केवल बैंक के कार्य दिवसों पर चलता है",
+     "यह हर लेन-देन अलग से उसी समय निपटाता है"
+    ],
+    "why": "NEFT हर आधे घंटे के batch में शुद्ध निपटान करता है।",
+    "alternate": "₹2 लाख न्यूनतम और उसी समय निपटान RTGS के हैं; NEFT 2019 से 24x7 चलता है।",
+    "hint": "जो तथ्य RTGS के हैं, उन्हें हटा दें।"
+   }
+  },
+  {
+   "id": "GA_17_7",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "In the same NEFT batch, Bank P must pay Bank Q ₹9 crore and Bank Q must pay Bank P ₹6 crore. Under net settlement, what moves?",
+    "options": [
+     "₹15 crore from P to Q",
+     "₹9 crore from P to Q and ₹6 crore from Q to P",
+     "₹3 crore from P to Q",
+     "₹3 crore from Q to P"
+    ],
+    "why": "Net = 9 − 6 = 3, and P owes more, so ₹3 crore moves from P to Q.",
+    "alternate": "Moving both full amounts would be gross settlement, as in RTGS.",
+    "hint": "Subtract, then check who owes more."
+   },
+   "hi": {
+    "stem": "एक ही NEFT batch में बैंक P को बैंक Q को ₹9 करोड़ और बैंक Q को बैंक P को ₹6 करोड़ देने हैं। शुद्ध निपटान में क्या जाएगा?",
+    "options": [
+     "P से Q को ₹15 करोड़",
+     "P से Q को ₹9 करोड़ और Q से P को ₹6 करोड़",
+     "P से Q को ₹3 करोड़",
+     "Q से P को ₹3 करोड़"
+    ],
+    "why": "शुद्ध = 9 − 6 = 3, और P पर ज़्यादा बकाया है, इसलिए ₹3 करोड़ P से Q को जाते हैं।",
+    "alternate": "दोनों पूरी राशियाँ भेजना सकल निपटान होता, जैसे RTGS में।",
+    "hint": "घटाएँ, फिर देखें किस पर ज़्यादा बकाया है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Every online bank transfer you make uses one of these systems, so knowing them helps you choose the right one and understand delays. They are also basic to how the RBI keeps payments safe. SSC banking questions ask which system settles in batches, what 'gross' means, the RTGS minimum, and who operates each system.",
+   "examples": [
+    {
+     "text": "Sending ₹1,000 by NEFT",
+     "note": "Allowed – NEFT has no minimum amount."
+    },
+    {
+     "text": "₹10 lakh to be settled immediately",
+     "note": "RTGS – instant, one-by-one gross settlement."
+    },
+    {
+     "text": "Transfers grouped and settled every half hour",
+     "note": "That is how NEFT works."
+    },
+    {
+     "text": "Each payment settled as soon as it arrives",
+     "note": "That is how RTGS works."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "IMPS and UPI are also instant, but the RBI does not run them.",
+     "note": "They are run by NPCI (National Payments Corporation of India)."
+    },
+    {
+     "text": "RTGS has a minimum but no maximum; NEFT has neither.",
+     "note": "Students often think NEFT has an upper limit – it does not."
+    },
+    {
+     "text": "'Gross' does not mean 'large'.",
+     "note": "It means each payment is settled in full on its own, not netted against others."
+    }
+   ]
+  },
+  "hi": {
+   "why": "आपका हर ऑनलाइन बैंक अंतरण इनमें से किसी प्रणाली से होता है, इसलिए इन्हें जानने से सही प्रणाली चुनना और देरी समझना आसान होता है। ये RBI की सुरक्षित भुगतान व्यवस्था का आधार भी हैं। SSC बैंकिंग में पूछा जाता है कि कौन सी प्रणाली batch में निपटाती है, 'gross' का अर्थ क्या है, RTGS की न्यूनतम राशि क्या है और कौन किसे चलाता है।",
+   "examples": [
+    {
+     "text": "NEFT से ₹1,000 भेजना",
+     "note": "हो सकता है – NEFT में कोई न्यूनतम राशि नहीं।"
+    },
+    {
+     "text": "₹10 लाख तुरंत निपटाने हैं",
+     "note": "RTGS – तुरंत, एक-एक करके सकल निपटान।"
+    },
+    {
+     "text": "हर आधे घंटे पर समूह में निपटते अंतरण",
+     "note": "NEFT ऐसे ही काम करता है।"
+    },
+    {
+     "text": "हर भुगतान आते ही निपटाया जाना",
+     "note": "RTGS ऐसे ही काम करता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "IMPS और UPI भी तुरंत होते हैं, पर इन्हें RBI नहीं चलाता।",
+     "note": "इन्हें NPCI (National Payments Corporation of India) चलाता है।"
+    },
+    {
+     "text": "RTGS में न्यूनतम सीमा है पर अधिकतम नहीं; NEFT में दोनों नहीं।",
+     "note": "छात्र अक्सर सोचते हैं कि NEFT की ऊपरी सीमा है – ऐसा नहीं है।"
+    },
+    {
+     "text": "'Gross' का अर्थ 'बड़ा' नहीं है।",
+     "note": "इसका अर्थ है हर भुगतान अलग से पूरा निपटता है, दूसरों से घटा-जोड़कर नहीं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two RBI settlement systems",
+    "left": {
+     "title": "NEFT",
+     "items": [
+      "Half-hourly batches",
+      "Net settlement",
+      "No minimum, no maximum",
+      "24x7 since 2019"
+     ]
+    },
+    "right": {
+     "title": "RTGS",
+     "items": [
+      "Each payment, in real time",
+      "Gross settlement",
+      "Minimum ₹2 lakh, no maximum",
+      "24x7 since 2020"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "RBI की दो निपटान प्रणालियाँ",
+    "left": {
+     "title": "NEFT",
+     "items": [
+      "हर आधे घंटे के batch",
+      "शुद्ध (net) निपटान",
+      "न न्यूनतम, न अधिकतम",
+      "2019 से 24x7"
+     ]
+    },
+    "right": {
+     "title": "RTGS",
+     "items": [
+      "हर भुगतान, उसी समय",
+      "सकल (gross) निपटान",
+      "न्यूनतम ₹2 लाख, अधिकतम नहीं",
+      "2020 से 24x7"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which RBI system settles transfers in batches?",
+    "steps": [
+     "Batches mean transfers are collected and settled together.",
+     "NEFT does this every half hour."
+    ],
+    "answer": "NEFT."
+   },
+   "hi": {
+    "problem": "कौन सी RBI प्रणाली अंतरणों को batch में निपटाती है?",
+    "steps": [
+     "Batch यानी अंतरण इकट्ठा करके साथ निपटाए जाते हैं।",
+     "NEFT हर आधे घंटे पर ऐसा करता है।"
+    ],
+    "answer": "NEFT।"
+   }
+  },
+  {
+   "en": {
+    "problem": "You must send ₹1.5 lakh. Can you use RTGS?",
+    "steps": [
+     "RTGS minimum is ₹2 lakh.",
+     "₹1.5 lakh is below that."
+    ],
+    "answer": "No – use NEFT (or IMPS/UPI) instead."
+   },
+   "hi": {
+    "problem": "आपको ₹1.5 लाख भेजने हैं। क्या RTGS का उपयोग कर सकते हैं?",
+    "steps": [
+     "RTGS की न्यूनतम राशि ₹2 लाख है।",
+     "₹1.5 लाख उससे कम है।"
+    ],
+    "answer": "नहीं – इसकी जगह NEFT (या IMPS/UPI) का उपयोग करें।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A firm must pay ₹3 crore and wants it settled at once. Which system?",
+    "steps": [
+     "Large amount, needed immediately.",
+     "Real-time, one-by-one settlement is RTGS."
+    ],
+    "answer": "RTGS."
+   },
+   "hi": {
+    "problem": "एक फ़र्म को ₹3 करोड़ देने हैं और वह तुरंत निपटान चाहती है। कौन सी प्रणाली?",
+    "steps": [
+     "बड़ी राशि, तुरंत चाहिए।",
+     "उसी समय, एक-एक करके निपटान RTGS है।"
+    ],
+    "answer": "RTGS।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Bank A owes Bank B ₹10 crore and Bank B owes Bank A ₹7 crore. What moves under net and under gross settlement?",
+    "steps": [
+     "Net: 10 − 7 = 3, so only ₹3 crore moves from A to B.",
+     "Gross: each payment moves in full – ₹10 crore A to B and ₹7 crore B to A."
+    ],
+    "answer": "Net (NEFT style) moves ₹3 crore; gross (RTGS style) moves both full amounts."
+   },
+   "hi": {
+    "problem": "बैंक A पर बैंक B के ₹10 करोड़ और बैंक B पर बैंक A के ₹7 करोड़ बकाया हैं। शुद्ध और सकल निपटान में क्या जाएगा?",
+    "steps": [
+     "शुद्ध: 10 − 7 = 3, यानी केवल ₹3 करोड़ A से B को।",
+     "सकल: हर भुगतान पूरा जाता है – ₹10 करोड़ A से B और ₹7 करोड़ B से A।"
+    ],
+    "answer": "शुद्ध (NEFT की तरह) में ₹3 करोड़; सकल (RTGS की तरह) में दोनों पूरी राशियाँ।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Who operates NEFT and RTGS?",
+    "steps": [
+     "Both settle money between banks' accounts at the central bank.",
+     "India's central bank is the RBI."
+    ],
+    "answer": "The Reserve Bank of India."
+   },
+   "hi": {
+    "problem": "NEFT और RTGS को कौन चलाता है?",
+    "steps": [
+     "दोनों केंद्रीय बैंक में बैंकों के खातों के बीच पैसा निपटाते हैं।",
+     "भारत का केंद्रीय बैंक RBI है।"
+    ],
+    "answer": "भारतीय रिज़र्व बैंक।"
+   }
+  }
+ ]
+}

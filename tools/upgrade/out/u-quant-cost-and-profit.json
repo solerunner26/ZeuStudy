@@ -1,0 +1,468 @@
+{
+ "id": "u-quant-cost-and-profit",
+ "subject": "quant",
+ "chapter": "profit_loss",
+ "en": {
+  "title": "Profit and loss: finding the cost price",
+  "idea": "Cost price (CP) is what the seller paid for an item; selling price (SP) is what the buyer pays. If SP is more than CP, the difference is profit; if SP is less, the difference is loss. Profit % and loss % are always worked out on the cost price: profit % = profit ÷ CP × 100.\n\nSo treat the CP as 100%. A 25% profit means SP = 100% + 25% = 125% of CP. A 20% loss means SP = 80% of CP. Going forward: SP = CP × (100 + profit %) ÷ 100. Going back from SP to CP: CP = SP × 100 ÷ (100 + profit %), or SP × 100 ÷ (100 − loss %) for a loss.\n\nMethod: 1) Decide what is 100%: always the cost price. 2) Write SP as a percentage of CP. 3) If you know CP, multiply to get SP; if you know SP, divide to come back to 100%. Never take the profit percentage of the selling price.\n\nIllustration: a lamp sells for ₹200 at a 25% profit. SP is 125% of CP, so 1% of CP = 200 ÷ 125 = 1.6 and CP = 1.6 × 100 = ₹160. Check: 25% of 160 = 40, and 160 + 40 = 200. The common wrong answer is 200 − 50 = ₹150, which takes 25% of the selling price.",
+  "example": [
+   "A lamp sells for ₹200 at a 25% profit on cost. What was its cost?",
+   "SP = 125% of CP.",
+   "CP = 200 × 100 ÷ 125.",
+   "= 20000 ÷ 125 = 160.",
+   "₹160 — 25% of 160 is 40, and 160 + 40 = 200."
+  ]
+ },
+ "hi": {
+  "title": "लाभ और हानि: क्रय मूल्य (Cost price) निकालना",
+  "idea": "क्रय मूल्य (Cost price, CP) वह है जो विक्रेता ने चीज़ के लिए दिया; विक्रय मूल्य (Selling price, SP) वह है जो खरीदार देता है। अगर SP, CP से ज़्यादा है तो अंतर लाभ (profit) है; अगर कम है तो अंतर हानि (loss) है। लाभ % और हानि % हमेशा क्रय मूल्य पर निकलते हैं: लाभ % = लाभ ÷ CP × 100।\n\nइसलिए CP को 100% मानें। 25% लाभ का अर्थ है SP = 100% + 25% = CP का 125%। 20% हानि का अर्थ है SP = CP का 80%। आगे जाना: SP = CP × (100 + लाभ %) ÷ 100। SP से वापस CP पर: CP = SP × 100 ÷ (100 + लाभ %), और हानि के लिए SP × 100 ÷ (100 − हानि %)।\n\nतरीका: 1) तय करें कि 100% क्या है: हमेशा क्रय मूल्य। 2) SP को CP के प्रतिशत में लिखें। 3) CP पता है तो गुणा करके SP निकालें; SP पता है तो भाग देकर 100% पर लौटें। लाभ प्रतिशत कभी विक्रय मूल्य पर न लें।\n\nउदाहरण: एक लैंप 25% लाभ पर ₹200 में बिकता है। SP, CP का 125% है, तो CP का 1% = 200 ÷ 125 = 1.6 और CP = 1.6 × 100 = ₹160। जाँच: 160 का 25% = 40, और 160 + 40 = 200। आम गलत उत्तर 200 − 50 = ₹150 है, जिसमें 25% विक्रय मूल्य पर लिया गया।",
+  "example": [
+   "एक लैंप लागत पर 25% लाभ के साथ ₹200 में बिकता है। उसकी लागत क्या थी?",
+   "SP = CP का 125%।",
+   "CP = 200 × 100 ÷ 125।",
+   "= 20000 ÷ 125 = 160।",
+   "₹160 — 160 का 25% = 40, और 160 + 40 = 200।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-03-1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "A lamp sells for ₹200 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "150",
+     "160",
+     "40",
+     "200"
+    ],
+    "why": "SP is 125% of CP, so CP = 200 × 100 ÷ 125 = 160. Check: 25% of 160 = 40, and 160 + 40 = 200.",
+    "alternate": "A 25% profit adds 1/4 of CP, so SP = 5/4 of CP and CP = 200 × 4 ÷ 5 = 160.",
+    "hint": "Profit % is counted on the cost price, so the cost is the 100%. Do not take 25% of the selling price."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹200 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "150",
+     "160",
+     "40",
+     "200"
+    ],
+    "why": "SP, CP का 125% है, तो CP = 200 × 100 ÷ 125 = 160। जाँच: 160 का 25% = 40, और 160 + 40 = 200।",
+    "alternate": "25% लाभ में CP का 1/4 जुड़ता है, तो SP = CP का 5/4 और CP = 200 × 4 ÷ 5 = 160।",
+    "hint": "लाभ % क्रय मूल्य पर गिना जाता है, इसलिए लागत 100% है। विक्रय मूल्य का 25% न लें।"
+   }
+  },
+  {
+   "id": "Maths-03-2",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "A lamp sells for ₹250 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "250",
+     "50",
+     "200",
+     "187"
+    ],
+    "why": "SP is 125% of CP, so CP = 250 × 100 ÷ 125 = 200. Check: 25% of 200 = 50, and 200 + 50 = 250.",
+    "alternate": "A 25% profit adds 1/4 of CP, so SP = 5/4 of CP and CP = 250 × 4 ÷ 5 = 200.",
+    "hint": "Profit % is counted on the cost price, so the cost is the 100%. Do not take 25% of the selling price."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹250 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "250",
+     "50",
+     "200",
+     "187"
+    ],
+    "why": "SP, CP का 125% है, तो CP = 250 × 100 ÷ 125 = 200। जाँच: 200 का 25% = 50, और 200 + 50 = 250।",
+    "alternate": "25% लाभ में CP का 1/4 जुड़ता है, तो SP = CP का 5/4 और CP = 250 × 4 ÷ 5 = 200।",
+    "hint": "लाभ % क्रय मूल्य पर गिना जाता है, इसलिए लागत 100% है। विक्रय मूल्य का 25% न लें।"
+   }
+  },
+  {
+   "id": "Maths-03-3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "A lamp sells for ₹300 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "225",
+     "60",
+     "300",
+     "240"
+    ],
+    "why": "SP is 125% of CP, so CP = 300 × 100 ÷ 125 = 240. Check: 25% of 240 = 60, and 240 + 60 = 300.",
+    "alternate": "A 25% profit adds 1/4 of CP, so SP = 5/4 of CP and CP = 300 × 4 ÷ 5 = 240.",
+    "hint": "Profit % is counted on the cost price, so the cost is the 100%. Do not take 25% of the selling price."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹300 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "225",
+     "60",
+     "300",
+     "240"
+    ],
+    "why": "SP, CP का 125% है, तो CP = 300 × 100 ÷ 125 = 240। जाँच: 240 का 25% = 60, और 240 + 60 = 300।",
+    "alternate": "25% लाभ में CP का 1/4 जुड़ता है, तो SP = CP का 5/4 और CP = 300 × 4 ÷ 5 = 240।",
+    "hint": "लाभ % क्रय मूल्य पर गिना जाता है, इसलिए लागत 100% है। विक्रय मूल्य का 25% न लें।"
+   }
+  },
+  {
+   "id": "Maths-18-1",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "A lamp sells for ₹350 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "350",
+     "70",
+     "280",
+     "262"
+    ],
+    "why": "SP is 125% of CP, so CP = 350 × 100 ÷ 125 = 280. Check: 25% of 280 = 70, and 280 + 70 = 350.",
+    "alternate": "A 25% profit adds 1/4 of CP, so SP = 5/4 of CP and CP = 350 × 4 ÷ 5 = 280.",
+    "hint": "Profit % is counted on the cost price, so the cost is the 100%. Do not take 25% of the selling price."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹350 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "350",
+     "70",
+     "280",
+     "262"
+    ],
+    "why": "SP, CP का 125% है, तो CP = 350 × 100 ÷ 125 = 280। जाँच: 280 का 25% = 70, और 280 + 70 = 350।",
+    "alternate": "25% लाभ में CP का 1/4 जुड़ता है, तो SP = CP का 5/4 और CP = 350 × 4 ÷ 5 = 280।",
+    "hint": "लाभ % क्रय मूल्य पर गिना जाता है, इसलिए लागत 100% है। विक्रय मूल्य का 25% न लें।"
+   }
+  },
+  {
+   "id": "Maths-18-2",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "A lamp sells for ₹400 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "300",
+     "80",
+     "400",
+     "320"
+    ],
+    "why": "SP is 125% of CP, so CP = 400 × 100 ÷ 125 = 320. Check: 25% of 320 = 80, and 320 + 80 = 400.",
+    "alternate": "A 25% profit adds 1/4 of CP, so SP = 5/4 of CP and CP = 400 × 4 ÷ 5 = 320.",
+    "hint": "Profit % is counted on the cost price, so the cost is the 100%. Do not take 25% of the selling price."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹400 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "300",
+     "80",
+     "400",
+     "320"
+    ],
+    "why": "SP, CP का 125% है, तो CP = 400 × 100 ÷ 125 = 320। जाँच: 320 का 25% = 80, और 320 + 80 = 400।",
+    "alternate": "25% लाभ में CP का 1/4 जुड़ता है, तो SP = CP का 5/4 और CP = 400 × 4 ÷ 5 = 320।",
+    "hint": "लाभ % क्रय मूल्य पर गिना जाता है, इसलिए लागत 100% है। विक्रय मूल्य का 25% न लें।"
+   }
+  },
+  {
+   "id": "Maths-18-3",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A lamp sells for ₹450 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "360",
+     "450",
+     "90",
+     "337"
+    ],
+    "why": "SP is 125% of CP, so CP = 450 × 100 ÷ 125 = 360. Check: 25% of 360 = 90, and 360 + 90 = 450.",
+    "alternate": "A 25% profit adds 1/4 of CP, so SP = 5/4 of CP and CP = 450 × 4 ÷ 5 = 360.",
+    "hint": "Profit % is counted on the cost price, so the cost is the 100%. Do not take 25% of the selling price."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹450 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "360",
+     "450",
+     "90",
+     "337"
+    ],
+    "why": "SP, CP का 125% है, तो CP = 450 × 100 ÷ 125 = 360। जाँच: 360 का 25% = 90, और 360 + 90 = 450।",
+    "alternate": "25% लाभ में CP का 1/4 जुड़ता है, तो SP = CP का 5/4 और CP = 450 × 4 ÷ 5 = 360।",
+    "hint": "लाभ % क्रय मूल्य पर गिना जाता है, इसलिए लागत 100% है। विक्रय मूल्य का 25% न लें।"
+   }
+  },
+  {
+   "id": "Maths-18-4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "An article bought for ₹640 is sold for ₹800. Find the profit percentage.",
+    "options": [
+     "25%",
+     "20%",
+     "16%",
+     "160%"
+    ],
+    "why": "Profit = 800 − 640 = 160. Profit % = 160 ÷ 640 × 100 = 25.",
+    "alternate": "SP ÷ CP = 800 ÷ 640 = 1.25, so SP is 125% of CP: a 25% profit.",
+    "hint": "Divide the profit by the cost price, not by the selling price."
+   },
+   "hi": {
+    "stem": "₹640 में खरीदी वस्तु ₹800 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+    "options": [
+     "25%",
+     "20%",
+     "16%",
+     "160%"
+    ],
+    "why": "लाभ = 800 − 640 = 160। लाभ % = 160 ÷ 640 × 100 = 25।",
+    "alternate": "SP ÷ CP = 800 ÷ 640 = 1.25, यानी SP, CP का 125% है: 25% लाभ।",
+    "hint": "लाभ को क्रय मूल्य से भाग दें, विक्रय मूल्य से नहीं।"
+   }
+  },
+  {
+   "id": "Maths-18-5",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "By selling a watch for ₹1140, a shopkeeper loses 5%. For how much should he sell it to gain 5%?",
+    "options": [
+     "1254",
+     "1197",
+     "1260",
+     "1200"
+    ],
+    "why": "1140 is 95% of CP, so CP = 1140 × 100 ÷ 95 = 1200. For a 5% gain, SP = 1200 × 105 ÷ 100 = 1260.",
+    "alternate": "Go straight from 95% to 105%: 1140 × 105 ÷ 95 = 1260.",
+    "hint": "Find the cost price first; both percentages are on the cost, not on ₹1140."
+   },
+   "hi": {
+    "stem": "एक घड़ी ₹1140 में बेचने पर दुकानदार को 5% हानि होती है। 5% लाभ के लिए उसे कितने में बेचनी चाहिए?",
+    "options": [
+     "1254",
+     "1197",
+     "1260",
+     "1200"
+    ],
+    "why": "1140, CP का 95% है, तो CP = 1140 × 100 ÷ 95 = 1200। 5% लाभ के लिए SP = 1200 × 105 ÷ 100 = 1260।",
+    "alternate": "सीधे 95% से 105% पर जाएँ: 1140 × 105 ÷ 95 = 1260।",
+    "hint": "पहले क्रय मूल्य निकालें; दोनों प्रतिशत लागत पर हैं, ₹1140 पर नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Every shopkeeper, trader and business uses profit and loss to set prices. SSC CGL, CHSL and MTS papers regularly ask questions from this chapter: find the cost, the profit percentage, or the price needed for a target profit. The most tested trap is taking the percentage on the selling price instead of the cost price.",
+   "examples": [
+    {
+     "text": "CP ₹400, SP ₹500: profit ₹100 = 25%.",
+     "note": "100 ÷ 400 × 100 = 25; divide by the cost, not by 500."
+    },
+    {
+     "text": "CP ₹800, loss 10%: SP = 800 × 90 ÷ 100 = ₹720.",
+     "note": "A 10% loss leaves 90% of the CP."
+    },
+    {
+     "text": "SP ₹330 at 10% profit: CP = 330 × 100 ÷ 110 = ₹300.",
+     "note": "SP is 110% of CP; scale it back to 100%."
+    },
+    {
+     "text": "SP ₹450 at 10% loss: CP = 450 × 100 ÷ 90 = ₹500.",
+     "note": "For a loss, SP is 90% of CP."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Profit % is on CP, not on SP.",
+     "note": "For ₹200 at 25% profit, CP is ₹160, not 200 − 50 = ₹150."
+    },
+    {
+     "text": "Same SP, x% profit on one item and x% loss on the other: always a loss overall.",
+     "note": "Two items sold at ₹120 each, one at 20% profit (CP 100) and one at 20% loss (CP 150): total CP 250, total SP 240, loss ₹10."
+    }
+   ]
+  },
+  "hi": {
+   "why": "हर दुकानदार, व्यापारी और कारोबार कीमत तय करने में लाभ-हानि का उपयोग करता है। SSC CGL, CHSL और MTS पेपर में इस अध्याय से नियमित रूप से प्रश्न आते हैं: क्रय मूल्य, लाभ प्रतिशत, या किसी लक्ष्य लाभ के लिए कीमत निकालना। सबसे ज़्यादा पूछा जाने वाला जाल है प्रतिशत को क्रय मूल्य के बजाय विक्रय मूल्य पर लेना।",
+   "examples": [
+    {
+     "text": "CP ₹400, SP ₹500: लाभ ₹100 = 25%।",
+     "note": "100 ÷ 400 × 100 = 25; क्रय मूल्य से भाग दें, 500 से नहीं।"
+    },
+    {
+     "text": "CP ₹800, हानि 10%: SP = 800 × 90 ÷ 100 = ₹720।",
+     "note": "10% हानि के बाद CP का 90% बचता है।"
+    },
+    {
+     "text": "SP ₹330, 10% लाभ पर: CP = 330 × 100 ÷ 110 = ₹300।",
+     "note": "SP, CP का 110% है; उसे 100% पर वापस लाएँ।"
+    },
+    {
+     "text": "SP ₹450, 10% हानि पर: CP = 450 × 100 ÷ 90 = ₹500।",
+     "note": "हानि में SP, CP का 90% होता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "लाभ % CP पर है, SP पर नहीं।",
+     "note": "25% लाभ पर ₹200 के लिए CP ₹160 है, 200 − 50 = ₹150 नहीं।"
+    },
+    {
+     "text": "एक जैसा SP, एक चीज़ पर x% लाभ और दूसरी पर x% हानि: कुल मिलाकर हमेशा हानि।",
+     "note": "दो चीज़ें हर एक ₹120 में बिकीं, एक 20% लाभ पर (CP 100) और एक 20% हानि पर (CP 150): कुल CP 250, कुल SP 240, हानि ₹10।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Lamp sold for ₹200 at 25% profit",
+    "left": {
+     "title": "Right: percent of CP",
+     "items": [
+      "CP = 100%, SP = 125%",
+      "CP = 200 × 100 ÷ 125",
+      "CP = 160 (160 + 40 = 200)"
+     ]
+    },
+    "right": {
+     "title": "Wrong: percent of SP",
+     "items": [
+      "25% of 200 = 50",
+      "200 − 50 = 150",
+      "Check fails: 150 + 37.5 = 187.5"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "लैंप 25% लाभ पर ₹200 में बिका",
+    "left": {
+     "title": "सही: CP का प्रतिशत",
+     "items": [
+      "CP = 100%, SP = 125%",
+      "CP = 200 × 100 ÷ 125",
+      "CP = 160 (160 + 40 = 200)"
+     ]
+    },
+    "right": {
+     "title": "गलत: SP का प्रतिशत",
+     "items": [
+      "200 का 25% = 50",
+      "200 − 50 = 150",
+      "जाँच विफल: 150 + 37.5 = 187.5"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A lamp sells for ₹200 at a 25% profit on cost. What was its cost?",
+    "steps": [
+     "SP = 125% of CP.",
+     "CP = 200 × 100 ÷ 125.",
+     "= 20000 ÷ 125 = 160."
+    ],
+    "answer": "₹160 — 25% of 160 is 40, and 160 + 40 = 200."
+   },
+   "hi": {
+    "problem": "एक लैंप लागत पर 25% लाभ के साथ ₹200 में बिकता है। उसकी लागत क्या थी?",
+    "steps": [
+     "SP = CP का 125%।",
+     "CP = 200 × 100 ÷ 125।",
+     "= 20000 ÷ 125 = 160।"
+    ],
+    "answer": "₹160 — 160 का 25% = 40, और 160 + 40 = 200।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A book bought for ₹250 is sold for ₹300. Find the profit percentage.",
+    "steps": [
+     "Profit = 300 − 250 = 50.",
+     "Profit % = 50 ÷ 250 × 100 = 20."
+    ],
+    "answer": "20% — divide by the cost price ₹250."
+   },
+   "hi": {
+    "problem": "₹250 में खरीदी किताब ₹300 में बेची गई। लाभ प्रतिशत ज्ञात करें।",
+    "steps": [
+     "लाभ = 300 − 250 = 50।",
+     "लाभ % = 50 ÷ 250 × 100 = 20।"
+    ],
+    "answer": "20% — क्रय मूल्य ₹250 से भाग दें।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A phone costing ₹12000 is sold at a loss of 15%. Find the selling price.",
+    "steps": [
+     "SP = 100% − 15% = 85% of CP.",
+     "12000 × 85 ÷ 100 = 10200."
+    ],
+    "answer": "₹10200."
+   },
+   "hi": {
+    "problem": "₹12000 का फ़ोन 15% हानि पर बेचा गया। विक्रय मूल्य ज्ञात करें।",
+    "steps": [
+     "SP = 100% − 15% = CP का 85%।",
+     "12000 × 85 ÷ 100 = 10200।"
+    ],
+    "answer": "₹10200।"
+   }
+  },
+  {
+   "en": {
+    "problem": "By selling a chair for ₹720, a man loses 10%. At what price should he sell it to gain 10%?",
+    "steps": [
+     "720 = 90% of CP, so CP = 720 × 100 ÷ 90 = 800.",
+     "New SP = 800 × 110 ÷ 100 = 880."
+    ],
+    "answer": "₹880."
+   },
+   "hi": {
+    "problem": "एक कुर्सी ₹720 में बेचने पर व्यक्ति को 10% हानि होती है। 10% लाभ के लिए उसे किस कीमत पर बेचना चाहिए?",
+    "steps": [
+     "720 = CP का 90%, तो CP = 720 × 100 ÷ 90 = 800।",
+     "नया SP = 800 × 110 ÷ 100 = 880।"
+    ],
+    "answer": "₹880।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Two fans are sold for ₹960 each, one at 20% profit and the other at 20% loss. Find the overall profit or loss.",
+    "steps": [
+     "CP of first = 960 × 100 ÷ 120 = 800.",
+     "CP of second = 960 × 100 ÷ 80 = 1200.",
+     "Total CP = 2000, total SP = 1920.",
+     "Loss = 80, and 80 ÷ 2000 × 100 = 4."
+    ],
+    "answer": "A loss of ₹80, that is 4%."
+   },
+   "hi": {
+    "problem": "दो पंखे हर एक ₹960 में बिके, एक 20% लाभ पर और दूसरा 20% हानि पर। कुल लाभ या हानि ज्ञात करें।",
+    "steps": [
+     "पहले का CP = 960 × 100 ÷ 120 = 800।",
+     "दूसरे का CP = 960 × 100 ÷ 80 = 1200।",
+     "कुल CP = 2000, कुल SP = 1920।",
+     "हानि = 80, और 80 ÷ 2000 × 100 = 4।"
+    ],
+    "answer": "₹80 की हानि, यानी 4%।"
+   }
+  }
+ ]
+}

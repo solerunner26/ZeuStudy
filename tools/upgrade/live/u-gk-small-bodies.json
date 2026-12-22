@@ -1,0 +1,73 @@
+{
+ "id": "u-gk-small-bodies",
+ "subject": "gk",
+ "chapter": "space",
+ "en": {
+  "title": "Small bodies",
+  "idea": "Asteroid belt → a concentration of objects between Mars and Jupiter. Kuiper belt → an icy region beyond Neptune.",
+  "example": [
+   "Clue: an icy region beyond Neptune. Match: Kuiper belt. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "छोटे खगोलीय पिंड",
+  "idea": "क्षुद्रग्रह पट्टी → मंगल और बृहस्पति के बीच पिंडों का जमाव। काइपर पट्टी → वरुण के पार बर्फीला क्षेत्र।",
+  "example": [
+   "संकेत: वरुण के पार बर्फीला क्षेत्र। सही जोड़ी: काइपर पट्टी। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_16_1",
+   "answer": 1,
+   "en": {
+    "stem": "Where does the dwarf planet Ceres orbit?",
+    "options": [
+     "Kuiper belt",
+     "Asteroid belt"
+    ],
+    "why": "Asteroid belt fits the clue: a concentration of objects between Mars and Jupiter. Compare Kuiper belt: an icy region beyond Neptune.",
+    "alternate": "Swap the clue. If the question were about an icy region beyond Neptune, choose Kuiper belt. Here look for a concentration of objects between Mars and Jupiter.",
+    "hint": "Asteroid belt → a concentration of objects between Mars and Jupiter. Kuiper belt → an icy region beyond Neptune."
+   },
+   "hi": {
+    "stem": "बौना ग्रह सीरीस किस पट्टी में परिक्रमा करता है?",
+    "options": [
+     "काइपर पट्टी",
+     "क्षुद्रग्रह पट्टी"
+    ],
+    "why": "क्षुद्रग्रह पट्टी का संकेत है: मंगल और बृहस्पति के बीच पिंडों का जमाव। तुलना करें: काइपर पट्टी — वरुण के पार बर्फीला क्षेत्र।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘वरुण के पार बर्फीला क्षेत्र’ की, तो उत्तर होता काइपर पट्टी। यहाँ देखें: मंगल और बृहस्पति के बीच पिंडों का जमाव।",
+    "hint": "क्षुद्रग्रह पट्टी → मंगल और बृहस्पति के बीच पिंडों का जमाव। काइपर पट्टी → वरुण के पार बर्फीला क्षेत्र।"
+   }
+  },
+  {
+   "id": "GK_16_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which outer belt is home to Pluto?",
+    "options": [
+     "Kuiper belt",
+     "Asteroid belt"
+    ],
+    "why": "Kuiper belt fits the clue: an icy region beyond Neptune. Compare Asteroid belt: a concentration of objects between Mars and Jupiter.",
+    "alternate": "Swap the clue. If the question were about a concentration of objects between Mars and Jupiter, choose Asteroid belt. Here look for an icy region beyond Neptune.",
+    "hint": "Asteroid belt → a concentration of objects between Mars and Jupiter. Kuiper belt → an icy region beyond Neptune."
+   },
+   "hi": {
+    "stem": "प्लूटो किस बाहरी पट्टी का सदस्य है?",
+    "options": [
+     "काइपर पट्टी",
+     "क्षुद्रग्रह पट्टी"
+    ],
+    "why": "काइपर पट्टी का संकेत है: वरुण के पार बर्फीला क्षेत्र। तुलना करें: क्षुद्रग्रह पट्टी — मंगल और बृहस्पति के बीच पिंडों का जमाव।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘मंगल और बृहस्पति के बीच पिंडों का जमाव’ की, तो उत्तर होता क्षुद्रग्रह पट्टी। यहाँ देखें: वरुण के पार बर्फीला क्षेत्र।",
+    "hint": "क्षुद्रग्रह पट्टी → मंगल और बृहस्पति के बीच पिंडों का जमाव। काइपर पट्टी → वरुण के पार बर्फीला क्षेत्र।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

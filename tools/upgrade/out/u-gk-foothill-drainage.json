@@ -1,0 +1,395 @@
+{
+ "id": "u-gk-foothill-drainage",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "Bhabar and terai: belts at the foot of the Himalayas",
+  "idea": "When rivers rush down from the Himalayas onto the plains, they suddenly slow down. A slow river cannot carry heavy material, so it drops the biggest pieces first: boulders and pebbles fall right at the foot of the mountains, and finer sand and silt are carried further south. This sorting creates belts of land parallel to the Shiwalik hills.\n\nThe first belt, right at the foot of the Shiwaliks, is the bhabar. It is a narrow strip, about 8 to 16 km wide, made of pebbles and boulders. Water sinks easily through the gaps between pebbles (the belt is porous), so small streams disappear underground here and their beds look dry.\n\nJust south of the bhabar is the terai. Here the ground becomes finer and the water that sank in the bhabar comes back to the surface. The streams re-emerge, so the land is wet, swampy and marshy. The terai was once covered with thick forest full of wildlife; much of it has been cleared for farms and settlements, but parks such as Dudhwa National Park still protect part of it. South of the terai begin the alluvial plains of bhangar and khadar.\n\nMethod for any question: 1) Picture the order from the mountains southward: Shiwalik hills → bhabar → terai → alluvial plain. 2) Streams vanishing, pebbles, dry, porous → bhabar. 3) Streams reappearing, wet, marshy, forest → terai.\n\nMemory aid: 'Bhabar = Bajri (gravel) that drinks the water; Terai = Tar (wet) where it comes back'.",
+  "example": [
+   "A hiker below the Shiwaliks sees a stream disappear into a bed of pebbles. Which belt is she in?",
+   "Pebbles and a vanishing stream are the clues.",
+   "The porous belt at the foot of the Shiwaliks swallows streams.",
+   "Bhabar."
+  ]
+ },
+ "hi": {
+  "title": "भाबर और तराई: हिमालय की तलहटी की पट्टियाँ",
+  "idea": "जब नदियाँ हिमालय से तेज़ी से उतरकर मैदान में आती हैं, तो अचानक धीमी हो जाती हैं। धीमी नदी भारी पदार्थ नहीं ढो पाती, इसलिए वह सबसे बड़े टुकड़े पहले गिरा देती है: शिलाखंड और कंकड़ पहाड़ों की ठीक तलहटी में गिरते हैं, और बारीक रेत व गाद आगे दक्षिण तक जाती है। इस छँटाई से शिवालिक पहाड़ियों के समानांतर ज़मीन की पट्टियाँ बनती हैं।\n\nपहली पट्टी, शिवालिक की ठीक तलहटी में, भाबर (bhabar) है। यह संकरी पट्टी है, लगभग 8 से 16 km चौड़ी, जो कंकड़ों और शिलाखंडों से बनी है। कंकड़ों के बीच की खाली जगहों से पानी आसानी से नीचे चला जाता है (यह पट्टी छिद्रयुक्त, porous है), इसलिए छोटी धाराएँ यहाँ ज़मीन के अंदर गायब हो जाती हैं और उनकी तली सूखी दिखती है।\n\nभाबर के ठीक दक्षिण में तराई (terai) है। यहाँ ज़मीन बारीक हो जाती है और भाबर में समाया पानी फिर सतह पर आ जाता है। धाराएँ दोबारा उभरती हैं, इसलिए ज़मीन गीली, दलदली (swampy, marshy) है। तराई पहले घने जंगलों और वन्यजीवों से भरी थी; इसका बड़ा हिस्सा खेतों और बस्तियों के लिए साफ़ कर दिया गया, पर दुधवा राष्ट्रीय उद्यान जैसे पार्क अब भी इसका कुछ भाग बचाए हुए हैं। तराई के दक्षिण में बांगर और खादर का जलोढ़ मैदान शुरू होता है।\n\nहर प्रश्न का तरीका: 1) पहाड़ों से दक्षिण की ओर क्रम सोचें: शिवालिक पहाड़ियाँ → भाबर → तराई → जलोढ़ मैदान। 2) धाराएँ गायब, कंकड़, सूखा, छिद्रयुक्त → भाबर। 3) धाराएँ फिर उभरीं, गीला, दलदली, जंगल → तराई।\n\nयाद रखने का तरीका: 'भाबर = बजरी जो पानी पी जाती है; तराई = तर (गीली) जहाँ पानी लौट आता है'।",
+  "example": [
+   "शिवालिक के नीचे एक यात्री देखती है कि धारा कंकड़ों में गायब हो गई। वह किस पट्टी में है?",
+   "कंकड़ और गायब होती धारा संकेत हैं।",
+   "शिवालिक की तलहटी की छिद्रयुक्त पट्टी धाराओं को निगलती है।",
+   "भाबर।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_02_1",
+   "answer": 2,
+   "en": {
+    "stem": "A walker below the Shiwaliks sees streams vanish into gravel. Name the belt.",
+    "options": [
+     "Eastern Ghats",
+     "Coromandel",
+     "Bhabar",
+     "Terai"
+    ],
+    "why": "Streams vanishing into gravel just below the Shiwaliks is the mark of the bhabar, a porous belt of pebbles.",
+    "alternate": "In the terai, streams come back up rather than vanish; Coromandel and the Eastern Ghats are far to the south.",
+    "hint": "Gravel that drinks the water."
+   },
+   "hi": {
+    "stem": "शिवालिक के नीचे धाराएँ बजरी में लुप्त हो जाती हैं। पट्टी पहचानें।",
+    "options": [
+     "पूर्वी घाट",
+     "कोरोमंडल",
+     "भाबर",
+     "तराई"
+    ],
+    "why": "शिवालिक के ठीक नीचे बजरी में धाराओं का गायब होना भाबर की पहचान है, जो कंकड़ों की छिद्रयुक्त पट्टी है।",
+    "alternate": "तराई में धाराएँ गायब नहीं, फिर उभरती हैं; कोरोमंडल और पूर्वी घाट बहुत दक्षिण में हैं।",
+    "hint": "बजरी जो पानी पी जाती है।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_02_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which wet belt lies just south of the porous foothill strip?",
+    "options": [
+     "Khadar",
+     "Bhabar",
+     "Eastern Ghats",
+     "Terai"
+    ],
+    "why": "South of the porous bhabar, streams re-emerge and make the wet, marshy terai.",
+    "alternate": "The bhabar is the porous strip itself, khadar is river floodplain soil further south, and the Eastern Ghats are in the peninsula.",
+    "hint": "Where does the hidden water come back?"
+   },
+   "hi": {
+    "stem": "कंकरीली पादपर्वतीय पट्टी के ठीक दक्षिण में कौन सा आर्द्र क्षेत्र है?",
+    "options": [
+     "खादर",
+     "भाबर",
+     "पूर्वी घाट",
+     "तराई"
+    ],
+    "why": "छिद्रयुक्त भाबर के दक्षिण में धाराएँ फिर उभरती हैं और गीली, दलदली तराई बनाती हैं।",
+    "alternate": "भाबर खुद छिद्रयुक्त पट्टी है, खादर और दक्षिण में नदी के बाढ़ मैदान की मिट्टी है, और पूर्वी घाट प्रायद्वीप में हैं।",
+    "hint": "छिपा पानी कहाँ लौटता है?"
+   },
+   "level": 2
+  },
+  {
+   "id": "GK_02_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "What happens to small streams in the bhabar belt?",
+    "options": [
+     "They form large waterfalls",
+     "They sink into the pebbles and disappear",
+     "They freeze into glaciers",
+     "They form deltas"
+    ],
+    "why": "The bhabar is made of porous pebbles and boulders, so stream water seeps in and flows underground.",
+    "alternate": "Deltas form at the sea and glaciers high in the mountains, not at the foothills.",
+    "hint": "Think of water poured on gravel."
+   },
+   "hi": {
+    "stem": "भाबर पट्टी में छोटी धाराओं का क्या होता है?",
+    "options": [
+     "वे बड़े जलप्रपात बनाती हैं",
+     "वे कंकड़ों में धँसकर गायब हो जाती हैं",
+     "वे जमकर हिमनद बन जाती हैं",
+     "वे डेल्टा बनाती हैं"
+    ],
+    "why": "भाबर छिद्रयुक्त कंकड़ों और शिलाखंडों से बना है, इसलिए धारा का पानी रिसकर ज़मीन के नीचे बहता है।",
+    "alternate": "डेल्टा समुद्र के पास और हिमनद ऊँचे पहाड़ों में बनते हैं, तलहटी में नहीं।",
+    "hint": "बजरी पर डाले पानी की सोचें।"
+   }
+  },
+  {
+   "id": "GK_02_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Going south from the Shiwalik hills, which order is correct?",
+    "options": [
+     "Terai → bhabar → alluvial plain",
+     "Alluvial plain → terai → bhabar",
+     "Bhabar → alluvial plain → terai",
+     "Bhabar → terai → alluvial plain"
+    ],
+    "why": "Pebbles drop first at the foothills (bhabar), the water re-emerges next (terai), and then the wide alluvial plain begins.",
+    "alternate": "Water must vanish before it can re-emerge, so bhabar must come before terai.",
+    "hint": "Heaviest material falls first."
+   },
+   "hi": {
+    "stem": "शिवालिक पहाड़ियों से दक्षिण की ओर जाते हुए कौन-सा क्रम सही है?",
+    "options": [
+     "तराई → भाबर → जलोढ़ मैदान",
+     "जलोढ़ मैदान → तराई → भाबर",
+     "भाबर → जलोढ़ मैदान → तराई",
+     "भाबर → तराई → जलोढ़ मैदान"
+    ],
+    "why": "तलहटी में पहले कंकड़ गिरते हैं (भाबर), फिर पानी उभरता है (तराई), और फिर चौड़ा जलोढ़ मैदान शुरू होता है।",
+    "alternate": "पानी पहले गायब होगा तभी फिर उभरेगा, इसलिए भाबर तराई से पहले।",
+    "hint": "सबसे भारी पदार्थ पहले गिरता है।"
+   }
+  },
+  {
+   "id": "GK_02_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The bhabar belt along the foot of the Shiwaliks is about how wide?",
+    "options": [
+     "80 to 160 km",
+     "8 to 16 km",
+     "800 km",
+     "1 to 2 m"
+    ],
+    "why": "The bhabar is a narrow belt about 8 to 16 km wide, running parallel to the Shiwalik slopes.",
+    "alternate": "It is described as a narrow strip, so the very wide figures cannot fit, and a belt of 1 to 2 m would be no belt at all.",
+    "hint": "A narrow strip, a few kilometres wide."
+   },
+   "hi": {
+    "stem": "शिवालिक की तलहटी के साथ भाबर पट्टी लगभग कितनी चौड़ी है?",
+    "options": [
+     "80 से 160 km",
+     "8 से 16 km",
+     "800 km",
+     "1 से 2 m"
+    ],
+    "why": "भाबर लगभग 8 से 16 km चौड़ी संकरी पट्टी है, जो शिवालिक की ढलानों के समानांतर चलती है।",
+    "alternate": "इसे संकरी पट्टी कहा जाता है, इसलिए बहुत बड़ी संख्याएँ ठीक नहीं, और 1 से 2 m की पट्टी तो पट्टी ही नहीं होगी।",
+    "hint": "संकरी पट्टी, कुछ किलोमीटर चौड़ी।"
+   }
+  },
+  {
+   "id": "GK_02_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Why do streams disappear in the bhabar?",
+    "options": [
+     "The heat there makes all the water evaporate",
+     "The streams are blocked by dams",
+     "The streams freeze in winter",
+     "The belt is made of porous pebbles and boulders laid down by rivers"
+    ],
+    "why": "Water sinks through the gaps between the pebbles and flows underground, then reappears in the terai.",
+    "alternate": "If the water had evaporated or frozen, it could not come back in the terai just south of it.",
+    "hint": "The answer is in what the ground is made of."
+   },
+   "hi": {
+    "stem": "भाबर में धाराएँ क्यों गायब हो जाती हैं?",
+    "options": [
+     "वहाँ की गर्मी से सारा पानी भाप बन जाता है",
+     "धाराएँ बाँधों से रोकी जाती हैं",
+     "धाराएँ सर्दी में जम जाती हैं",
+     "पट्टी नदियों द्वारा जमा छिद्रयुक्त कंकड़ों और शिलाखंडों से बनी है"
+    ],
+    "why": "पानी कंकड़ों के बीच की खाली जगहों से नीचे जाता है और भूमिगत बहकर तराई में फिर निकलता है।",
+    "alternate": "अगर पानी भाप बनता या जमता, तो ठीक दक्षिण में तराई में लौट नहीं सकता।",
+    "hint": "उत्तर इसमें है कि ज़मीन किससे बनी है।"
+   }
+  },
+  {
+   "id": "GK_02_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Which description fits the terai?",
+    "options": [
+     "A dry belt of gravel where streams vanish",
+     "A wet, swampy, marshy belt that was once thickly forested",
+     "A high snow-covered range with the loftiest peaks",
+     "A coastal strip of lagoons and backwaters"
+    ],
+    "why": "In the terai the streams re-emerge, so the land is wet and marshy; it was covered by thick forest full of wildlife.",
+    "alternate": "The dry gravel belt is the bhabar, the snowy range is the Himadri and the lagoon coast is Malabar.",
+    "hint": "Terai = tar, wet."
+   },
+   "hi": {
+    "stem": "कौन-सा वर्णन तराई पर ठीक बैठता है?",
+    "options": [
+     "बजरी की सूखी पट्टी जहाँ धाराएँ गायब होती हैं",
+     "गीली, दलदली पट्टी जो कभी घने जंगल से ढकी थी",
+     "सबसे ऊँची चोटियों वाली बर्फ़ से ढकी श्रेणी",
+     "लैगून और कयाल वाली तटीय पट्टी"
+    ],
+    "why": "तराई में धाराएँ फिर उभरती हैं, इसलिए ज़मीन गीली और दलदली है; यह वन्यजीवों से भरे घने जंगल से ढकी थी।",
+    "alternate": "सूखी बजरी पट्टी भाबर है, बर्फ़ीली श्रेणी हिमाद्रि और लैगून वाला तट मालाबार।",
+    "hint": "तराई = तर, गीली।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "These belts explain why some Himalayan streams seem to vanish and why the land just south of them turns into marsh and forest. They matter for farming, flood control and wildlife reserves along the Nepal border. SSC asks which belt swallows streams, which is marshy, the order from the Shiwaliks to the plains, and mixes them up with bhangar and khadar.",
+   "examples": [
+    {
+     "text": "A stream flows out of the hills and vanishes into gravel → bhabar",
+     "note": "Porous pebbles let the water sink underground."
+    },
+    {
+     "text": "Wet, marshy forest land south of the gravel belt → terai",
+     "note": "The hidden water comes back to the surface."
+    },
+    {
+     "text": "Bhabar width: about 8 to 16 km",
+     "note": "It is a narrow strip along the foot of the Shiwaliks."
+    },
+    {
+     "text": "Dudhwa National Park lies in the terai.",
+     "note": "The wet terai forests are rich in wildlife."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Bhabar sounds like bhangar but is different.",
+     "note": "Bhabar is a pebble belt at the foothills; bhangar is old alluvium out on the plains."
+    },
+    {
+     "text": "The streams in bhabar are not dried up for good.",
+     "note": "They only flow underground and reappear in the terai; students wrongly say they evaporate."
+    }
+   ]
+  },
+  "hi": {
+   "why": "ये पट्टियाँ बताती हैं कि हिमालय की कुछ धाराएँ क्यों गायब होती लगती हैं और उनके ठीक दक्षिण की ज़मीन दलदल और जंगल क्यों बन जाती है। नेपाल सीमा के साथ खेती, बाढ़ नियंत्रण और वन्यजीव अभयारण्यों के लिए ये महत्वपूर्ण हैं। SSC पूछता है कि कौन-सी पट्टी धाराओं को निगलती है, कौन दलदली है, शिवालिक से मैदान तक का क्रम, और इन्हें बांगर-खादर से उलझा देता है।",
+   "examples": [
+    {
+     "text": "पहाड़ियों से निकली धारा बजरी में गायब हो जाती है → भाबर",
+     "note": "छिद्रयुक्त कंकड़ पानी को ज़मीन के अंदर जाने देते हैं।"
+    },
+    {
+     "text": "बजरी पट्टी के दक्षिण में गीली, दलदली जंगली ज़मीन → तराई",
+     "note": "छिपा हुआ पानी फिर सतह पर आ जाता है।"
+    },
+    {
+     "text": "भाबर की चौड़ाई: लगभग 8 से 16 km",
+     "note": "यह शिवालिक की तलहटी के साथ एक संकरी पट्टी है।"
+    },
+    {
+     "text": "दुधवा राष्ट्रीय उद्यान तराई में है।",
+     "note": "तराई के गीले जंगल वन्यजीवों से भरपूर हैं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "भाबर, बांगर जैसा सुनाई देता है पर अलग है।",
+     "note": "भाबर तलहटी में कंकड़ों की पट्टी है; बांगर मैदान का पुराना जलोढ़ है।"
+    },
+    {
+     "text": "भाबर की धाराएँ हमेशा के लिए नहीं सूखतीं।",
+     "note": "वे सिर्फ़ ज़मीन के नीचे बहती हैं और तराई में फिर उभरती हैं; छात्र गलती से कहते हैं कि वे भाप बन जाती हैं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "From the mountains to the plains",
+    "steps": [
+     "Shiwalik hills – rivers come down fast",
+     "Bhabar – pebbles; streams sink and vanish",
+     "Terai – streams re-emerge; wet, marshy forest",
+     "Alluvial plain – bhangar and khadar"
+    ]
+   },
+   "hi": {
+    "caption": "पहाड़ों से मैदान तक",
+    "steps": [
+     "शिवालिक पहाड़ियाँ – नदियाँ तेज़ी से उतरती हैं",
+     "भाबर – कंकड़; धाराएँ धँसकर गायब",
+     "तराई – धाराएँ फिर उभरती हैं; गीला, दलदली जंगल",
+     "जलोढ़ मैदान – बांगर और खादर"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A hiker below the Shiwaliks sees a stream disappear into a bed of pebbles. Which belt is she in?",
+    "steps": [
+     "Pebbles and a vanishing stream are the clues.",
+     "The porous belt at the foot of the Shiwaliks swallows streams."
+    ],
+    "answer": "Bhabar."
+   },
+   "hi": {
+    "problem": "शिवालिक के नीचे एक यात्री देखती है कि धारा कंकड़ों में गायब हो गई। वह किस पट्टी में है?",
+    "steps": [
+     "कंकड़ और गायब होती धारा संकेत हैं।",
+     "शिवालिक की तलहटी की छिद्रयुक्त पट्टी धाराओं को निगलती है।"
+    ],
+    "answer": "भाबर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Why do streams vanish in the bhabar?",
+    "steps": [
+     "Rivers drop their heaviest load, pebbles and boulders, at the foothills.",
+     "Water seeps through the gaps between pebbles."
+    ],
+    "answer": "The belt is porous, so the water flows underground."
+   },
+   "hi": {
+    "problem": "भाबर में धाराएँ गायब क्यों होती हैं?",
+    "steps": [
+     "नदियाँ अपना सबसे भारी भार, कंकड़ और शिलाखंड, तलहटी में गिरा देती हैं।",
+     "पानी कंकड़ों के बीच की खाली जगहों से रिस जाता है।"
+    ],
+    "answer": "पट्टी छिद्रयुक्त है, इसलिए पानी ज़मीन के नीचे बहता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Where does the water lost in the bhabar come back, and what land does it make?",
+    "steps": [
+     "South of the bhabar the ground is finer.",
+     "The underground water rises to the surface there."
+    ],
+    "answer": "In the terai, making wet, swampy, marshy land."
+   },
+   "hi": {
+    "problem": "भाबर में खोया पानी कहाँ लौटता है, और कैसी ज़मीन बनाता है?",
+    "steps": [
+     "भाबर के दक्षिण में ज़मीन बारीक है।",
+     "वहाँ भूमिगत पानी सतह पर आ जाता है।"
+    ],
+    "answer": "तराई में, जहाँ गीली, दलदली ज़मीन बनती है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Arrange from north to south: terai, Shiwalik hills, alluvial plain, bhabar.",
+    "steps": [
+     "The mountains come first.",
+     "Heavy pebbles drop at their foot: bhabar.",
+     "Water re-emerges next: terai; then the wide plain."
+    ],
+    "answer": "Shiwalik hills → bhabar → terai → alluvial plain."
+   },
+   "hi": {
+    "problem": "उत्तर से दक्षिण क्रम में रखें: तराई, शिवालिक पहाड़ियाँ, जलोढ़ मैदान, भाबर।",
+    "steps": [
+     "पहाड़ सबसे पहले।",
+     "भारी कंकड़ उनकी तलहटी में: भाबर।",
+     "उसके बाद पानी फिर उभरता है: तराई; फिर चौड़ा मैदान।"
+    ],
+    "answer": "शिवालिक पहाड़ियाँ → भाबर → तराई → जलोढ़ मैदान।"
+   }
+  }
+ ]
+}

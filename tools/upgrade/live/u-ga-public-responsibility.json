@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-public-responsibility",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Public responsibility",
+  "idea": "Part IV → directions to the State in policy making. Part IVA → fundamental duties of citizens.",
+  "example": [
+   "Clue: fundamental duties of citizens. Match: Part IVA. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "सार्वजनिक दायित्व",
+  "idea": "भाग IV → नीति निर्माण में राज्य के लिए निदेश। भाग IVA → नागरिकों के मूल कर्तव्य।",
+  "example": [
+   "संकेत: नागरिकों के मूल कर्तव्य। सही जोड़ी: भाग IVA। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_06_1",
+   "answer": 2,
+   "en": {
+    "stem": "Find the Directive Principles in the Constitution.",
+    "options": [
+     "CAG",
+     "Lok Sabha",
+     "Part IV",
+     "Part IVA"
+    ],
+    "why": "Part IV fits the clue: directions to the State in policy making. Compare Part IVA: fundamental duties of citizens.",
+    "alternate": "Swap the clue. If the question were about fundamental duties of citizens, choose Part IVA. Here look for directions to the State in policy making.",
+    "hint": "Part IV → directions to the State in policy making. Part IVA → fundamental duties of citizens."
+   },
+   "hi": {
+    "stem": "संविधान में राज्य के नीति निदेशक तत्व खोजिए।",
+    "options": [
+     "नियंत्रक एवं महालेखापरीक्षक",
+     "लोक सभा",
+     "भाग IV",
+     "भाग IVA"
+    ],
+    "why": "भाग IV का संकेत है: नीति निर्माण में राज्य के लिए निदेश। तुलना करें: भाग IVA — नागरिकों के मूल कर्तव्य।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘नागरिकों के मूल कर्तव्य’ की, तो उत्तर होता भाग IVA। यहाँ देखें: नीति निर्माण में राज्य के लिए निदेश।",
+    "hint": "भाग IV → नीति निर्माण में राज्य के लिए निदेश। भाग IVA → नागरिकों के मूल कर्तव्य।"
+   }
+  },
+  {
+   "id": "GA_06_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which part lists the citizen's duty to develop scientific temper?",
+    "options": [
+     "Part IVA",
+     "CAG",
+     "Rajya Sabha",
+     "Part IV"
+    ],
+    "why": "Part IVA fits the clue: fundamental duties of citizens. Compare Part IV: directions to the State in policy making.",
+    "alternate": "Swap the clue. If the question were about directions to the State in policy making, choose Part IV. Here look for fundamental duties of citizens.",
+    "hint": "Part IV → directions to the State in policy making. Part IVA → fundamental duties of citizens."
+   },
+   "hi": {
+    "stem": "वैज्ञानिक दृष्टिकोण विकसित करने का नागरिक कर्तव्य किस भाग में है?",
+    "options": [
+     "भाग IVA",
+     "नियंत्रक एवं महालेखापरीक्षक",
+     "राज्य सभा",
+     "भाग IV"
+    ],
+    "why": "भाग IVA का संकेत है: नागरिकों के मूल कर्तव्य। तुलना करें: भाग IV — नीति निर्माण में राज्य के लिए निदेश।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘नीति निर्माण में राज्य के लिए निदेश’ की, तो उत्तर होता भाग IV। यहाँ देखें: नागरिकों के मूल कर्तव्य।",
+    "hint": "भाग IV → नीति निर्माण में राज्य के लिए निदेश। भाग IVA → नागरिकों के मूल कर्तव्य।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

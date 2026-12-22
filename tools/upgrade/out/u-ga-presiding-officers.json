@@ -1,0 +1,449 @@
+{
+ "id": "u-ga-presiding-officers",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Speaker of Lok Sabha and Chairman of Rajya Sabha",
+  "idea": "Every House of Parliament needs a presiding officer to run its meetings: give members the floor, keep order, put questions to vote and interpret the rules. The two Houses get their presiding officers in different ways.\n\nLok Sabha: its members elect a Speaker and a Deputy Speaker from among themselves (Article 93). The Speaker presides over the House; decides whether a bill is a Money Bill, and that decision is final (Article 110); presides over a joint sitting of the two Houses; and votes only to break a tie, which is called a casting vote. When the Lok Sabha is dissolved, the Speaker does not leave office until just before the new House first meets.\n\nRajya Sabha: the Vice-President of India is its Chairman by virtue of that office, that is, ex officio (Article 64). The Vice-President is not a member of the Rajya Sabha, so has no ordinary vote, only a casting vote in a tie. The Rajya Sabha elects a Deputy Chairman from among its own members, who presides when the Chairman is absent.\n\nMethod: 1) Lower House, chosen by its own members → Speaker. 2) Upper House, chair because of another office → Vice-President as Chairman. 3) Money Bill certificate or joint sitting → Speaker. Illustration: a bill only about taxes is certified as a Money Bill by the Speaker; a Rajya Sabha debate is chaired by the Vice-President or, in his absence, the Deputy Chairman.",
+  "example": [
+   "Who presides over the Rajya Sabha?",
+   "The Rajya Sabha's Chairman holds the post because of another office.",
+   "That office is the Vice-President of India.",
+   "The Vice-President, as ex officio Chairman."
+  ]
+ },
+ "hi": {
+  "title": "लोक सभा अध्यक्ष और राज्य सभा के सभापति",
+  "idea": "संसद के हर सदन को बैठक चलाने के लिए एक पीठासीन अधिकारी (presiding officer) चाहिए: सदस्यों को बोलने देना, व्यवस्था रखना, प्रश्नों पर मतदान कराना और नियमों की व्याख्या करना। दोनों सदनों को उनके पीठासीन अधिकारी अलग तरह से मिलते हैं।\n\nलोक सभा: इसके सदस्य अपने में से एक अध्यक्ष (Speaker) और एक उपाध्यक्ष (Deputy Speaker) चुनते हैं (अनुच्छेद 93)। अध्यक्ष सदन की अध्यक्षता करता है; तय करता है कि कोई विधेयक धन विधेयक (Money Bill) है या नहीं, और यह फ़ैसला अंतिम होता है (अनुच्छेद 110); दोनों सदनों की संयुक्त बैठक (joint sitting) की अध्यक्षता करता है; और केवल बराबरी तोड़ने के लिए वोट देता है, जिसे निर्णायक मत (casting vote) कहते हैं। लोक सभा भंग होने पर भी अध्यक्ष नई लोक सभा की पहली बैठक से ठीक पहले तक पद पर रहता है।\n\nराज्य सभा: भारत का उपराष्ट्रपति अपने पद के कारण, यानी पदेन (ex officio), इसका सभापति (Chairman) होता है (अनुच्छेद 64)। उपराष्ट्रपति राज्य सभा का सदस्य नहीं होता, इसलिए उसका साधारण वोट नहीं होता, केवल बराबरी पर निर्णायक मत होता है। राज्य सभा अपने सदस्यों में से एक उपसभापति (Deputy Chairman) चुनती है, जो सभापति की अनुपस्थिति में अध्यक्षता करता है।\n\nतरीका: 1) निचला सदन, अपने सदस्यों द्वारा चुना गया → अध्यक्ष। 2) ऊपरी सदन, दूसरे पद के कारण अध्यक्षता → उपराष्ट्रपति, सभापति के रूप में। 3) धन विधेयक का प्रमाणपत्र या संयुक्त बैठक → अध्यक्ष। उदाहरण: केवल करों वाले विधेयक को अध्यक्ष धन विधेयक प्रमाणित करता है; राज्य सभा की बहस की अध्यक्षता उपराष्ट्रपति या उनकी अनुपस्थिति में उपसभापति करता है।",
+  "example": [
+   "राज्य सभा की अध्यक्षता कौन करता है?",
+   "राज्य सभा का सभापति दूसरे पद के कारण यह पद रखता है।",
+   "वह पद भारत का उपराष्ट्रपति है।",
+   "उपराष्ट्रपति, पदेन सभापति के रूप में।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_08_1",
+   "answer": 0,
+   "en": {
+    "stem": "Who normally chairs the upper House by virtue of another office?",
+    "options": [
+     "Vice-President",
+     "Part IX",
+     "Speaker",
+     "CAG"
+    ],
+    "why": "The Vice-President is the ex officio Chairman of the Rajya Sabha – chair by virtue of another office.",
+    "alternate": "The Speaker chairs the lower House and is elected by it; the CAG is an auditor.",
+    "hint": "'By virtue of another office' = ex officio."
+   },
+   "hi": {
+    "stem": "दूसरे पद के कारण उच्च सदन की अध्यक्षता सामान्यतः कौन करता है?",
+    "options": [
+     "उपराष्ट्रपति",
+     "भाग IX",
+     "लोक सभा अध्यक्ष",
+     "नियंत्रक एवं महालेखापरीक्षक"
+    ],
+    "why": "उपराष्ट्रपति राज्य सभा का पदेन सभापति है – दूसरे पद के कारण अध्यक्षता।",
+    "alternate": "अध्यक्ष निचले सदन की अध्यक्षता करता है और उसी द्वारा चुना जाता है; CAG लेखा परीक्षक है।",
+    "hint": "'दूसरे पद के कारण' = पदेन।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_08_2",
+   "answer": 2,
+   "en": {
+    "stem": "Which officer certifies a Money Bill in the lower House?",
+    "options": [
+     "Finance Commission",
+     "Part IV",
+     "Speaker",
+     "Vice-President"
+    ],
+    "why": "The Speaker decides and certifies whether a bill is a Money Bill, and the decision is final (Article 110).",
+    "alternate": "The Vice-President chairs the upper House, where Money Bills cannot even be introduced.",
+    "hint": "Who presides over the lower House?"
+   },
+   "hi": {
+    "stem": "निचले सदन में धन विधेयक को प्रमाणित कौन करता है?",
+    "options": [
+     "वित्त आयोग",
+     "भाग IV",
+     "लोक सभा अध्यक्ष",
+     "उपराष्ट्रपति"
+    ],
+    "why": "अध्यक्ष तय और प्रमाणित करता है कि विधेयक धन विधेयक है या नहीं, और यह फ़ैसला अंतिम है (अनुच्छेद 110)।",
+    "alternate": "उपराष्ट्रपति ऊपरी सदन की अध्यक्षता करता है, जहाँ धन विधेयक पेश ही नहीं हो सकते।",
+    "hint": "निचले सदन की अध्यक्षता कौन करता है?"
+   },
+   "level": 2
+  },
+  {
+   "id": "GA_08_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "The Speaker of the Lok Sabha is elected by:",
+    "options": [
+     "The President",
+     "The members of the Lok Sabha",
+     "Both Houses of Parliament together",
+     "The Council of Ministers"
+    ],
+    "why": "Article 93: the Lok Sabha chooses two of its members as Speaker and Deputy Speaker.",
+    "alternate": "The President only appoints a temporary pro tem Speaker, not the Speaker.",
+    "hint": "The House chooses its own chair."
+   },
+   "hi": {
+    "stem": "लोक सभा अध्यक्ष को कौन चुनता है?",
+    "options": [
+     "राष्ट्रपति",
+     "लोक सभा के सदस्य",
+     "संसद के दोनों सदन मिलकर",
+     "मंत्रिपरिषद"
+    ],
+    "why": "अनुच्छेद 93: लोक सभा अपने दो सदस्यों को अध्यक्ष और उपाध्यक्ष चुनती है।",
+    "alternate": "राष्ट्रपति केवल अस्थायी प्रोटेम अध्यक्ष नियुक्त करते हैं, अध्यक्ष नहीं।",
+    "hint": "सदन अपना अध्यक्ष ख़ुद चुनता है।"
+   }
+  },
+  {
+   "id": "GA_08_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Who presides over a joint sitting of the two Houses of Parliament?",
+    "options": [
+     "The President",
+     "The Vice-President",
+     "The Prime Minister",
+     "The Speaker of the Lok Sabha"
+    ],
+    "why": "The Speaker presides over a joint sitting; the President only summons it.",
+    "alternate": "The Vice-President is a tempting choice because he chairs a House, but at a joint sitting the Speaker presides.",
+    "hint": "The presiding officer of the larger House."
+   },
+   "hi": {
+    "stem": "संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+    "options": [
+     "राष्ट्रपति",
+     "उपराष्ट्रपति",
+     "प्रधानमंत्री",
+     "लोक सभा अध्यक्ष"
+    ],
+    "why": "संयुक्त बैठक की अध्यक्षता अध्यक्ष करता है; राष्ट्रपति केवल उसे बुलाते हैं।",
+    "alternate": "उपराष्ट्रपति लुभाता है क्योंकि वह एक सदन का सभापति है, पर संयुक्त बैठक में अध्यक्ष ही अध्यक्षता करता है।",
+    "hint": "बड़े सदन का पीठासीन अधिकारी।"
+   }
+  },
+  {
+   "id": "GA_08_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The Deputy Chairman of the Rajya Sabha is elected by:",
+    "options": [
+     "The Lok Sabha",
+     "The members of the Rajya Sabha",
+     "The President",
+     "The Vice-President"
+    ],
+    "why": "The Rajya Sabha elects one of its own members as Deputy Chairman.",
+    "alternate": "Only the Chairman comes from outside (the Vice-President); the deputy is from inside the House.",
+    "hint": "Unlike the Chairman, the deputy is a member of the House."
+   },
+   "hi": {
+    "stem": "राज्य सभा के उपसभापति को कौन चुनता है?",
+    "options": [
+     "लोक सभा",
+     "राज्य सभा के सदस्य",
+     "राष्ट्रपति",
+     "उपराष्ट्रपति"
+    ],
+    "why": "राज्य सभा अपने ही एक सदस्य को उपसभापति चुनती है।",
+    "alternate": "केवल सभापति बाहर से आता है (उपराष्ट्रपति); उपसभापति सदन के भीतर से होता है।",
+    "hint": "सभापति के विपरीत, उपसभापति सदन का सदस्य होता है।"
+   }
+  },
+  {
+   "id": "GA_08_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Which statement is correct?",
+    "options": [
+     "The Vice-President votes in the Rajya Sabha like any member",
+     "The Speaker vacates office as soon as the Lok Sabha is dissolved",
+     "The Deputy Speaker is appointed by the President",
+     "The Speaker's decision that a bill is a Money Bill is final"
+    ],
+    "why": "Article 110 makes the Speaker's decision on a Money Bill final.",
+    "alternate": "The Vice-President has only a casting vote, the Speaker stays after dissolution, and the Deputy Speaker is elected by the House.",
+    "hint": "Test each statement against what you learned."
+   },
+   "hi": {
+    "stem": "कौन सा कथन सही है?",
+    "options": [
+     "उपराष्ट्रपति राज्य सभा में किसी भी सदस्य की तरह वोट देता है",
+     "लोक सभा भंग होते ही अध्यक्ष पद छोड़ देता है",
+     "उपाध्यक्ष को राष्ट्रपति नियुक्त करते हैं",
+     "विधेयक धन विधेयक है, यह अध्यक्ष का फ़ैसला अंतिम है"
+    ],
+    "why": "अनुच्छेद 110 धन विधेयक पर अध्यक्ष का फ़ैसला अंतिम बनाता है।",
+    "alternate": "उपराष्ट्रपति का केवल निर्णायक मत है, भंग होने के बाद भी अध्यक्ष रहता है, और उपाध्यक्ष को सदन चुनता है।",
+    "hint": "हर कथन को सीखी बातों से जाँचें।"
+   }
+  },
+  {
+   "id": "GA_08_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "In the Rajya Sabha, the Chairman can vote:",
+    "options": [
+     "On every motion, as a member",
+     "Only in case of a tie",
+     "Never",
+     "Only on Money Bills"
+    ],
+    "why": "The Chairman is not a member of the Rajya Sabha, so he votes only to break a tie.",
+    "alternate": "'Never' is wrong because the casting vote exists; Money Bills are not even introduced in the Rajya Sabha.",
+    "hint": "Is the Vice-President a member of the Rajya Sabha?"
+   },
+   "hi": {
+    "stem": "राज्य सभा में सभापति कब वोट दे सकता है?",
+    "options": [
+     "हर प्रस्ताव पर, सदस्य के रूप में",
+     "केवल बराबरी की स्थिति में",
+     "कभी नहीं",
+     "केवल धन विधेयकों पर"
+    ],
+    "why": "सभापति राज्य सभा का सदस्य नहीं है, इसलिए वह केवल बराबरी तोड़ने के लिए वोट देता है।",
+    "alternate": "'कभी नहीं' ग़लत है क्योंकि निर्णायक मत होता है; धन विधेयक राज्य सभा में पेश ही नहीं होते।",
+    "hint": "क्या उपराष्ट्रपति राज्य सभा का सदस्य है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "The presiding officers decide how debates run, which bills count as Money Bills and, under the anti-defection law, whether members are disqualified – so they often appear in political news. SSC asks who chairs which House, who elects whom, who certifies a Money Bill, who presides over a joint sitting and when the casting vote is used.",
+   "examples": [
+    {
+     "text": "The Speaker certifies a bill as a Money Bill.",
+     "note": "The Speaker's decision on this is final."
+    },
+    {
+     "text": "The Vice-President chairs the Rajya Sabha.",
+     "note": "As ex officio Chairman, by virtue of being Vice-President."
+    },
+    {
+     "text": "The Deputy Chairman presides in the Rajya Sabha when the Chairman is absent.",
+     "note": "The Deputy Chairman is elected by the Rajya Sabha from its members."
+    },
+    {
+     "text": "The Speaker presides over a joint sitting of both Houses.",
+     "note": "Not the Vice-President, even though both Houses are present."
+    },
+    {
+     "text": "The Speaker votes when the votes are tied.",
+     "note": "This casting vote breaks the tie."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The Chairman of the Rajya Sabha is not a member of the Rajya Sabha.",
+     "note": "That is why the Chairman has no ordinary vote, only a casting vote."
+    },
+    {
+     "text": "A pro tem Speaker is only temporary.",
+     "note": "Appointed by the President for the first sitting of a new Lok Sabha, to swear in members and hold the Speaker's election."
+    },
+    {
+     "text": "The Speaker does not leave office when the Lok Sabha is dissolved.",
+     "note": "He stays until just before the first meeting of the new House (Article 94)."
+    }
+   ]
+  },
+  "hi": {
+   "why": "पीठासीन अधिकारी तय करते हैं कि बहस कैसे चले, कौन सा विधेयक धन विधेयक है और दल-बदल क़ानून में सदस्य अयोग्य हैं या नहीं – इसलिए वे राजनीतिक ख़बरों में अक्सर आते हैं। SSC पूछता है कि कौन किस सदन की अध्यक्षता करता है, कौन किसे चुनता है, धन विधेयक कौन प्रमाणित करता है, संयुक्त बैठक कौन चलाता है और निर्णायक मत कब दिया जाता है।",
+   "examples": [
+    {
+     "text": "अध्यक्ष किसी विधेयक को धन विधेयक प्रमाणित करता है।",
+     "note": "इस पर अध्यक्ष का फ़ैसला अंतिम है।"
+    },
+    {
+     "text": "उपराष्ट्रपति राज्य सभा की अध्यक्षता करता है।",
+     "note": "पदेन सभापति के रूप में, उपराष्ट्रपति होने के कारण।"
+    },
+    {
+     "text": "सभापति की अनुपस्थिति में उपसभापति राज्य सभा की अध्यक्षता करता है।",
+     "note": "उपसभापति को राज्य सभा अपने सदस्यों में से चुनती है।"
+    },
+    {
+     "text": "अध्यक्ष दोनों सदनों की संयुक्त बैठक की अध्यक्षता करता है।",
+     "note": "उपराष्ट्रपति नहीं, भले ही दोनों सदन मौजूद हों।"
+    },
+    {
+     "text": "मत बराबर होने पर अध्यक्ष वोट देता है।",
+     "note": "यह निर्णायक मत बराबरी तोड़ता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "राज्य सभा का सभापति राज्य सभा का सदस्य नहीं है।",
+     "note": "इसीलिए सभापति का साधारण वोट नहीं, केवल निर्णायक मत होता है।"
+    },
+    {
+     "text": "प्रोटेम अध्यक्ष (pro tem Speaker) केवल अस्थायी होता है।",
+     "note": "राष्ट्रपति नई लोक सभा की पहली बैठक के लिए नियुक्त करते हैं, ताकि सदस्यों को शपथ दिलाई जाए और अध्यक्ष का चुनाव हो।"
+    },
+    {
+     "text": "लोक सभा भंग होने पर अध्यक्ष पद नहीं छोड़ता।",
+     "note": "वह नई लोक सभा की पहली बैठक से ठीक पहले तक रहता है (अनुच्छेद 94)।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Who presides over each House",
+    "left": {
+     "title": "Lok Sabha – Speaker",
+     "items": [
+      "Elected by Lok Sabha members",
+      "Certifies Money Bills – final",
+      "Presides over joint sitting",
+      "Deputy: Deputy Speaker"
+     ]
+    },
+    "right": {
+     "title": "Rajya Sabha – Chairman",
+     "items": [
+      "Vice-President, ex officio",
+      "Not a member; casting vote only",
+      "Deputy Chairman elected by members"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "कौन किस सदन की अध्यक्षता करता है",
+    "left": {
+     "title": "लोक सभा – अध्यक्ष",
+     "items": [
+      "लोक सभा के सदस्य चुनते हैं",
+      "धन विधेयक प्रमाणित करता है – अंतिम",
+      "संयुक्त बैठक की अध्यक्षता",
+      "सहायक: उपाध्यक्ष"
+     ]
+    },
+    "right": {
+     "title": "राज्य सभा – सभापति",
+     "items": [
+      "उपराष्ट्रपति, पदेन",
+      "सदस्य नहीं; केवल निर्णायक मत",
+      "उपसभापति को सदस्य चुनते हैं"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Who presides over the Rajya Sabha?",
+    "steps": [
+     "The Rajya Sabha's Chairman holds the post because of another office.",
+     "That office is the Vice-President of India."
+    ],
+    "answer": "The Vice-President, as ex officio Chairman."
+   },
+   "hi": {
+    "problem": "राज्य सभा की अध्यक्षता कौन करता है?",
+    "steps": [
+     "राज्य सभा का सभापति दूसरे पद के कारण यह पद रखता है।",
+     "वह पद भारत का उपराष्ट्रपति है।"
+    ],
+    "answer": "उपराष्ट्रपति, पदेन सभापति के रूप में।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A dispute arises over whether a bill is a Money Bill. Who decides?",
+    "steps": [
+     "Money Bills start only in the Lok Sabha.",
+     "Article 110: the Speaker decides, and the decision is final."
+    ],
+    "answer": "The Speaker of the Lok Sabha."
+   },
+   "hi": {
+    "problem": "विवाद है कि कोई विधेयक धन विधेयक है या नहीं। फ़ैसला कौन करेगा?",
+    "steps": [
+     "धन विधेयक केवल लोक सभा में शुरू होते हैं।",
+     "अनुच्छेद 110: अध्यक्ष तय करता है, और फ़ैसला अंतिम है।"
+    ],
+    "answer": "लोक सभा अध्यक्ष।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Who presides over a joint sitting of the two Houses?",
+    "steps": [
+     "A joint sitting is held to end a deadlock on an ordinary bill.",
+     "The Speaker presides, not the Vice-President."
+    ],
+    "answer": "The Speaker of the Lok Sabha."
+   },
+   "hi": {
+    "problem": "दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+    "steps": [
+     "संयुक्त बैठक साधारण विधेयक पर गतिरोध ख़त्म करने के लिए होती है।",
+     "अध्यक्ष अध्यक्षता करता है, उपराष्ट्रपति नहीं।"
+    ],
+    "answer": "लोक सभा अध्यक्ष।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A vote in the Lok Sabha ends 200 for and 200 against. What happens?",
+    "steps": [
+     "The votes are tied.",
+     "The Speaker does not vote in the first instance but has a casting vote in a tie (Article 100)."
+    ],
+    "answer": "The Speaker's casting vote decides it."
+   },
+   "hi": {
+    "problem": "लोक सभा में मतदान 200 पक्ष और 200 विपक्ष में ख़त्म होता है। क्या होगा?",
+    "steps": [
+     "मत बराबर हैं।",
+     "अध्यक्ष पहले वोट नहीं देता, पर बराबरी पर उसका निर्णायक मत होता है (अनुच्छेद 100)।"
+    ],
+    "answer": "अध्यक्ष का निर्णायक मत फ़ैसला करता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The Lok Sabha is dissolved in March and the new House first meets in June. Who is Speaker in April?",
+    "steps": [
+     "Dissolution does not end the Speaker's office.",
+     "He stays until just before the new House's first meeting."
+    ],
+    "answer": "The same Speaker continues."
+   },
+   "hi": {
+    "problem": "लोक सभा मार्च में भंग होती है और नई लोक सभा जून में पहली बार बैठती है। अप्रैल में अध्यक्ष कौन है?",
+    "steps": [
+     "भंग होने से अध्यक्ष का पद ख़त्म नहीं होता।",
+     "वह नई लोक सभा की पहली बैठक से ठीक पहले तक रहता है।"
+    ],
+    "answer": "वही अध्यक्ष बना रहता है।"
+   }
+  }
+ ]
+}

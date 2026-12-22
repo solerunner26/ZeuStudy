@@ -1,0 +1,424 @@
+{
+ "id": "u-ga-equality",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Right to Equality: Articles 14 to 18",
+  "idea": "Equality means the State must not treat people unfairly because of who they are. The Constitution puts the Right to Equality in Articles 14 to 18, and each Article covers a different area.\n\nArticle 14 says the State shall not deny to any person equality before the law or the equal protection of the laws within India. 'Any person' includes citizens, foreigners and even companies. Equality before the law (an idea from Britain) means no one is above the law. Equal protection of the laws (an idea from the USA) means people in similar situations are treated alike. This allows reasonable classification: the State may treat groups differently, for example by giving special help to farmers or senior citizens, if the difference is sensible and linked to the law's purpose.\n\nArticle 15 forbids discrimination against citizens only on grounds of religion, race, caste, sex or place of birth, including access to shops, hotels, wells and public places; special provisions for women, children and backward classes are allowed. Article 16 gives citizens equality of opportunity in public employment; Article 16(4) allows reservation for backward classes. Article 17 abolishes untouchability and makes its practice an offence. Article 18 abolishes titles, but military and academic distinctions are allowed.\n\nMethod: 1) Is the person anyone, including a foreigner? → Article 14. 2) A citizen facing discrimination in general life? → Article 15. 3) A government job? → Article 16. 4) Untouchability → Article 17. Titles → Article 18. Illustration: a foreign tourist denied a fair hearing by police can rely on Article 14, but a foreigner cannot claim a government job under Article 16.",
+  "example": [
+   "A foreign tourist says the police treated him unequally under the law. Which Article can he use?",
+   "He is not a citizen.",
+   "Article 14 protects 'any person'.",
+   "Article 14."
+  ]
+ },
+ "hi": {
+  "title": "समानता का अधिकार: अनुच्छेद 14 से 18",
+  "idea": "समानता का अर्थ है कि राज्य किसी के साथ उसकी पहचान के कारण अन्याय न करे। संविधान ने समानता का अधिकार अनुच्छेद 14 से 18 में रखा है, और हर अनुच्छेद अलग क्षेत्र देखता है।\n\nअनुच्छेद 14 कहता है कि राज्य भारत में किसी व्यक्ति को विधि के समक्ष समता (equality before law) या विधियों के समान संरक्षण (equal protection of laws) से वंचित नहीं करेगा। 'किसी व्यक्ति' में नागरिक, विदेशी और कंपनियाँ भी आती हैं। विधि के समक्ष समता (ब्रिटेन से लिया विचार) का अर्थ है कोई कानून से ऊपर नहीं। विधियों का समान संरक्षण (अमेरिका से लिया विचार) का अर्थ है समान स्थिति वाले लोगों से समान व्यवहार। इससे उचित वर्गीकरण (reasonable classification) की अनुमति मिलती है: राज्य समूहों से अलग व्यवहार कर सकता है, जैसे किसानों या वरिष्ठ नागरिकों को विशेष मदद, अगर अंतर समझदारी भरा हो और कानून के उद्देश्य से जुड़ा हो।\n\nअनुच्छेद 15 नागरिकों के साथ केवल धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर भेदभाव रोकता है, जिसमें दुकानों, होटलों, कुओं और सार्वजनिक स्थानों तक पहुँच शामिल है; महिलाओं, बच्चों और पिछड़े वर्गों के लिए विशेष प्रावधान की अनुमति है। अनुच्छेद 16 नागरिकों को सरकारी नौकरी में अवसर की समानता देता है; अनुच्छेद 16(4) पिछड़े वर्गों के लिए आरक्षण की अनुमति देता है। अनुच्छेद 17 अस्पृश्यता का अंत करता है और उसका पालन अपराध बनाता है। अनुच्छेद 18 उपाधियों का अंत करता है, पर सैन्य और शैक्षिक सम्मान की अनुमति है।\n\nतरीका: 1) व्यक्ति कोई भी है, विदेशी भी? → अनुच्छेद 14। 2) नागरिक के साथ सामान्य जीवन में भेदभाव? → अनुच्छेद 15। 3) सरकारी नौकरी? → अनुच्छेद 16। 4) अस्पृश्यता → अनुच्छेद 17। उपाधियाँ → अनुच्छेद 18। उदाहरण: पुलिस किसी विदेशी पर्यटक की निष्पक्ष सुनवाई न करे तो वह अनुच्छेद 14 का सहारा ले सकता है, पर विदेशी अनुच्छेद 16 के तहत सरकारी नौकरी का दावा नहीं कर सकता।",
+  "example": [
+   "एक विदेशी पर्यटक कहता है कि पुलिस ने कानून के तहत उससे असमान व्यवहार किया। वह कौन-सा अनुच्छेद उपयोग कर सकता है?",
+   "वह नागरिक नहीं है।",
+   "अनुच्छेद 14 'किसी व्यक्ति' की रक्षा करता है।",
+   "अनुच्छेद 14।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "Equality is the base of a fair society: it is why the law applies to a minister and a farmer alike, why no shop can turn someone away for their caste, and why government jobs are open to all citizens on merit with reservation for backward classes. SSC often asks which Article fits a situation and who it protects: every person or only citizens.",
+   "examples": [
+    {
+     "text": "Article 14 — equality before law and equal protection of laws",
+     "note": "Available to every person, including foreigners."
+    },
+    {
+     "text": "Article 15 — no discrimination on religion, race, caste, sex or place of birth",
+     "note": "Citizens only; covers shops, hotels and public places."
+    },
+    {
+     "text": "Article 16 — equal opportunity in public employment",
+     "note": "Citizens only; Article 16(4) allows reservation for backward classes."
+    },
+    {
+     "text": "Article 17 — abolition of untouchability",
+     "note": "Its practice in any form is an offence."
+    },
+    {
+     "text": "Article 18 — abolition of titles",
+     "note": "Military and academic distinctions are still allowed."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Equal treatment does not mean identical treatment.",
+     "note": "Reasonable classification is allowed if it is sensible and linked to the purpose of the law."
+    },
+    {
+     "text": "National awards such as the Bharat Ratna are not banned titles.",
+     "note": "The Supreme Court held they are allowed, but must not be used as a prefix or suffix to a name."
+    }
+   ]
+  },
+  "hi": {
+   "why": "समानता एक न्यायपूर्ण समाज की नींव है: इसी कारण कानून मंत्री और किसान पर एक जैसा लागू होता है, कोई दुकान जाति के कारण किसी को लौटा नहीं सकती, और सरकारी नौकरियाँ योग्यता पर सभी नागरिकों के लिए खुली हैं, पिछड़े वर्गों के आरक्षण के साथ। SSC अक्सर पूछता है कि किसी स्थिति पर कौन-सा अनुच्छेद लगेगा और वह किसकी रक्षा करता है: हर व्यक्ति की या केवल नागरिकों की।",
+   "examples": [
+    {
+     "text": "अनुच्छेद 14 — विधि के समक्ष समता और विधियों का समान संरक्षण",
+     "note": "हर व्यक्ति को उपलब्ध, विदेशियों को भी।"
+    },
+    {
+     "text": "अनुच्छेद 15 — धर्म, मूलवंश, जाति, लिंग या जन्मस्थान पर भेदभाव नहीं",
+     "note": "केवल नागरिक; दुकानें, होटल और सार्वजनिक स्थान शामिल।"
+    },
+    {
+     "text": "अनुच्छेद 16 — सरकारी नौकरी में समान अवसर",
+     "note": "केवल नागरिक; अनुच्छेद 16(4) पिछड़े वर्गों के आरक्षण की अनुमति देता है।"
+    },
+    {
+     "text": "अनुच्छेद 17 — अस्पृश्यता का अंत",
+     "note": "किसी भी रूप में इसका पालन अपराध है।"
+    },
+    {
+     "text": "अनुच्छेद 18 — उपाधियों का अंत",
+     "note": "सैन्य और शैक्षिक सम्मान अब भी अनुमत हैं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "समान व्यवहार का अर्थ एक जैसा व्यवहार नहीं।",
+     "note": "उचित वर्गीकरण की अनुमति है अगर वह समझदारी भरा हो और कानून के उद्देश्य से जुड़ा हो।"
+    },
+    {
+     "text": "भारत रत्न जैसे राष्ट्रीय सम्मान प्रतिबंधित उपाधियाँ नहीं हैं।",
+     "note": "सर्वोच्च न्यायालय ने कहा ये अनुमत हैं, पर नाम के आगे या पीछे नहीं लगाए जा सकते।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "The Right to Equality, Article by Article",
+    "parts": [
+     {
+      "text": "14",
+      "tag": "equal before law – any person"
+     },
+     {
+      "text": "15",
+      "tag": "no discrimination – citizens"
+     },
+     {
+      "text": "16",
+      "tag": "public jobs – citizens"
+     },
+     {
+      "text": "17",
+      "tag": "untouchability abolished"
+     },
+     {
+      "text": "18",
+      "tag": "titles abolished"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "समानता का अधिकार, अनुच्छेद-दर-अनुच्छेद",
+    "parts": [
+     {
+      "text": "14",
+      "tag": "कानून के समक्ष समान – हर व्यक्ति"
+     },
+     {
+      "text": "15",
+      "tag": "भेदभाव नहीं – नागरिक"
+     },
+     {
+      "text": "16",
+      "tag": "सरकारी नौकरी – नागरिक"
+     },
+     {
+      "text": "17",
+      "tag": "अस्पृश्यता का अंत"
+     },
+     {
+      "text": "18",
+      "tag": "उपाधियों का अंत"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A foreign tourist says the police treated him unequally under the law. Which Article can he use?",
+    "steps": [
+     "He is not a citizen.",
+     "Article 14 protects 'any person'."
+    ],
+    "answer": "Article 14."
+   },
+   "hi": {
+    "problem": "एक विदेशी पर्यटक कहता है कि पुलिस ने कानून के तहत उससे असमान व्यवहार किया। वह कौन-सा अनुच्छेद उपयोग कर सकता है?",
+    "steps": [
+     "वह नागरिक नहीं है।",
+     "अनुच्छेद 14 'किसी व्यक्ति' की रक्षा करता है।"
+    ],
+    "answer": "अनुच्छेद 14।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A citizen is refused a state government job only because he was born in another state. Which Article is violated?",
+    "steps": [
+     "The matter is public employment.",
+     "Article 16 bars discrimination in public jobs, including on place of birth."
+    ],
+    "answer": "Article 16."
+   },
+   "hi": {
+    "problem": "एक नागरिक को केवल इसलिए राज्य सरकार की नौकरी नहीं दी जाती कि वह दूसरे राज्य में जन्मा है। कौन-सा अनुच्छेद टूटा?",
+    "steps": [
+     "मामला सरकारी नौकरी का है।",
+     "अनुच्छेद 16 सरकारी नौकरी में भेदभाव रोकता है, जन्मस्थान के आधार पर भी।"
+    ],
+    "answer": "अनुच्छेद 16।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A restaurant refuses to serve a customer because of his caste. Which Article is violated?",
+    "steps": [
+     "It is discrimination on caste.",
+     "Access to shops, restaurants and hotels is covered by Article 15."
+    ],
+    "answer": "Article 15 (and if it is untouchability, Article 17 too)."
+   },
+   "hi": {
+    "problem": "एक रेस्तराँ किसी ग्राहक को उसकी जाति के कारण भोजन देने से मना करता है। कौन-सा अनुच्छेद टूटा?",
+    "steps": [
+     "यह जाति पर भेदभाव है।",
+     "दुकानों, रेस्तराँ और होटलों तक पहुँच अनुच्छेद 15 में है।"
+    ],
+    "answer": "अनुच्छेद 15 (और अगर अस्पृश्यता है, तो अनुच्छेद 17 भी)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The government reserves some posts for backward classes. Does this break the equality of opportunity in Article 16?",
+    "steps": [
+     "Article 16 gives equal opportunity in public jobs.",
+     "Article 16(4) itself allows reservation for backward classes not adequately represented."
+    ],
+    "answer": "No – reservation is permitted by Article 16(4)."
+   },
+   "hi": {
+    "problem": "सरकार कुछ पद पिछड़े वर्गों के लिए आरक्षित करती है। क्या इससे अनुच्छेद 16 का अवसर की समानता टूटती है?",
+    "steps": [
+     "अनुच्छेद 16 सरकारी नौकरी में समान अवसर देता है।",
+     "अनुच्छेद 16(4) स्वयं पर्याप्त प्रतिनिधित्व न पाने वाले पिछड़े वर्गों के लिए आरक्षण की अनुमति देता है।"
+    ],
+    "answer": "नहीं – आरक्षण की अनुमति अनुच्छेद 16(4) देता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Is the Bharat Ratna a 'title' banned by Article 18?",
+    "steps": [
+     "Article 18 abolishes titles, except military and academic distinctions.",
+     "The Supreme Court held national awards are not titles in this sense.",
+     "But they must not be used as a prefix or suffix to a name."
+    ],
+    "answer": "No – it is allowed, but cannot be used as part of a name."
+   },
+   "hi": {
+    "problem": "क्या भारत रत्न अनुच्छेद 18 द्वारा प्रतिबंधित 'उपाधि' है?",
+    "steps": [
+     "अनुच्छेद 18 उपाधियों का अंत करता है, सैन्य और शैक्षिक सम्मान को छोड़कर।",
+     "सर्वोच्च न्यायालय ने कहा कि राष्ट्रीय सम्मान इस अर्थ में उपाधि नहीं हैं।",
+     "पर इन्हें नाम के आगे या पीछे नहीं लगाया जा सकता।"
+    ],
+    "answer": "नहीं – यह अनुमत है, पर नाम का हिस्सा नहीं बनाया जा सकता।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_01_1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "A visitor asks if equal protection extends beyond citizens.",
+    "options": [
+     "Article 19",
+     "Article 14",
+     "Article 16",
+     "Article 114"
+    ],
+    "why": "Article 14 fits the clue: equality before law for every person. Compare Article 16: equal opportunity for citizens in public employment.",
+    "alternate": "Swap the clue. If the question were about equal opportunity for citizens in public employment, choose Article 16. Here look for equality before law for every person.",
+    "hint": "Article 14 → equality before law for every person. Article 16 → equal opportunity for citizens in public employment."
+   },
+   "hi": {
+    "stem": "एक विदेशी यात्री भी कानून का समान संरक्षण चाहता है।",
+    "options": [
+     "अनुच्छेद 19",
+     "अनुच्छेद 14",
+     "अनुच्छेद 16",
+     "अनुच्छेद 114"
+    ],
+    "why": "अनुच्छेद 14 का संकेत है: हर व्यक्ति की कानून के समक्ष समानता। तुलना करें: अनुच्छेद 16 — सरकारी नौकरी में नागरिकों को समान अवसर।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सरकारी नौकरी में नागरिकों को समान अवसर’ की, तो उत्तर होता अनुच्छेद 16। यहाँ देखें: हर व्यक्ति की कानून के समक्ष समानता।",
+    "hint": "अनुच्छेद 14 → हर व्यक्ति की कानून के समक्ष समानता। अनुच्छेद 16 → सरकारी नौकरी में नागरिकों को समान अवसर।"
+   }
+  },
+  {
+   "id": "GA_01_2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A citizen challenges unequal access to a state job.",
+    "options": [
+     "Article 16",
+     "Article 19",
+     "Article 114",
+     "Article 14"
+    ],
+    "why": "Article 16 fits the clue: equal opportunity for citizens in public employment. Compare Article 14: equality before law for every person.",
+    "alternate": "Swap the clue. If the question were about equality before law for every person, choose Article 14. Here look for equal opportunity for citizens in public employment.",
+    "hint": "Article 14 → equality before law for every person. Article 16 → equal opportunity for citizens in public employment."
+   },
+   "hi": {
+    "stem": "एक नागरिक सरकारी भर्ती में असमान अवसर को चुनौती देता है।",
+    "options": [
+     "अनुच्छेद 16",
+     "अनुच्छेद 19",
+     "अनुच्छेद 114",
+     "अनुच्छेद 14"
+    ],
+    "why": "अनुच्छेद 16 का संकेत है: सरकारी नौकरी में नागरिकों को समान अवसर। तुलना करें: अनुच्छेद 14 — हर व्यक्ति की कानून के समक्ष समानता।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘हर व्यक्ति की कानून के समक्ष समानता’ की, तो उत्तर होता अनुच्छेद 14। यहाँ देखें: सरकारी नौकरी में नागरिकों को समान अवसर।",
+    "hint": "अनुच्छेद 14 → हर व्यक्ति की कानून के समक्ष समानता। अनुच्छेद 16 → सरकारी नौकरी में नागरिकों को समान अवसर।"
+   }
+  },
+  {
+   "id": "GA_01_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Which Article of the Constitution abolishes untouchability?",
+    "options": [
+     "Article 14",
+     "Article 17",
+     "Article 18",
+     "Article 15"
+    ],
+    "why": "Article 17 abolishes untouchability and makes its practice an offence. Article 14 is equality before law, 15 non-discrimination, 18 abolition of titles.",
+    "alternate": "Count through 14 to 18: law, discrimination, jobs, untouchability, titles.",
+    "hint": "It sits between public jobs and titles."
+   },
+   "hi": {
+    "stem": "संविधान का कौन-सा अनुच्छेद अस्पृश्यता का अंत करता है?",
+    "options": [
+     "अनुच्छेद 14",
+     "अनुच्छेद 17",
+     "अनुच्छेद 18",
+     "अनुच्छेद 15"
+    ],
+    "why": "अनुच्छेद 17 अस्पृश्यता का अंत करता है और उसका पालन अपराध बनाता है। अनुच्छेद 14 विधि के समक्ष समता, 15 भेदभाव निषेध, 18 उपाधियों का अंत है।",
+    "alternate": "14 से 18 तक गिनें: कानून, भेदभाव, नौकरी, अस्पृश्यता, उपाधियाँ।",
+    "hint": "यह सरकारी नौकरी और उपाधियों के बीच है।"
+   }
+  },
+  {
+   "id": "GA_01_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Articles 14 to 18 of the Constitution deal with the Right to:",
+    "options": [
+     "Freedom",
+     "Freedom of Religion",
+     "Constitutional Remedies",
+     "Equality"
+    ],
+    "why": "Articles 14 to 18 form the Right to Equality. Freedom is Articles 19 to 22, Freedom of Religion 25 to 28, Constitutional Remedies Article 32.",
+    "alternate": "Part III opens with equality, then freedom, then rights against exploitation.",
+    "hint": "Article 14 begins this group."
+   },
+   "hi": {
+    "stem": "संविधान के अनुच्छेद 14 से 18 किस अधिकार से जुड़े हैं?",
+    "options": [
+     "स्वतंत्रता",
+     "धार्मिक स्वतंत्रता",
+     "संवैधानिक उपचार",
+     "समानता"
+    ],
+    "why": "अनुच्छेद 14 से 18 समानता का अधिकार हैं। स्वतंत्रता 19 से 22, धार्मिक स्वतंत्रता 25 से 28, संवैधानिक उपचार अनुच्छेद 32 है।",
+    "alternate": "भाग III समानता से शुरू होता है, फिर स्वतंत्रता, फिर शोषण के विरुद्ध अधिकार।",
+    "hint": "अनुच्छेद 14 इस समूह की शुरुआत है।"
+   }
+  },
+  {
+   "id": "GA_01_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The idea of 'equality before the law' in Article 14 is taken from:",
+    "options": [
+     "The USA",
+     "Britain",
+     "Ireland",
+     "Canada"
+    ],
+    "why": "'Equality before the law' comes from the British idea of the rule of law. The other half of Article 14, 'equal protection of the laws', comes from the USA.",
+    "alternate": "Pair them: before the law – Britain; equal protection – USA.",
+    "hint": "Think of the rule of law tradition."
+   },
+   "hi": {
+    "stem": "अनुच्छेद 14 में 'विधि के समक्ष समता' का विचार कहाँ से लिया गया है?",
+    "options": [
+     "अमेरिका",
+     "ब्रिटेन",
+     "आयरलैंड",
+     "कनाडा"
+    ],
+    "why": "'विधि के समक्ष समता' विधि के शासन के ब्रिटिश विचार से है। अनुच्छेद 14 का दूसरा भाग, 'विधियों का समान संरक्षण', अमेरिका से है।",
+    "alternate": "जोड़ी बनाएँ: विधि के समक्ष – ब्रिटेन; समान संरक्षण – अमेरिका।",
+    "hint": "विधि के शासन की परंपरा सोचें।"
+   }
+  },
+  {
+   "id": "GA_01_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Which statement about the Right to Equality is correct?",
+    "options": [
+     "Article 16 gives equal opportunity in government jobs to foreigners too",
+     "Article 15 protects all persons, including foreigners",
+     "Article 18 bans military and academic distinctions",
+     "Article 14 applies to every person, including foreigners"
+    ],
+    "why": "Article 14 uses 'any person', so foreigners are covered. Articles 15 and 16 protect citizens only, and Article 18 allows military and academic distinctions.",
+    "alternate": "Check each Article's wording: 'any person' (14) or 'citizen' (15, 16).",
+    "hint": "Which Article covers persons, not just citizens?"
+   },
+   "hi": {
+    "stem": "समानता के अधिकार के बारे में कौन-सा कथन सही है?",
+    "options": [
+     "अनुच्छेद 16 विदेशियों को भी सरकारी नौकरी में समान अवसर देता है",
+     "अनुच्छेद 15 सभी व्यक्तियों की रक्षा करता है, विदेशियों की भी",
+     "अनुच्छेद 18 सैन्य और शैक्षिक सम्मानों पर रोक लगाता है",
+     "अनुच्छेद 14 हर व्यक्ति पर लागू है, विदेशियों पर भी"
+    ],
+    "why": "अनुच्छेद 14 में 'किसी व्यक्ति' शब्द है, इसलिए विदेशी भी शामिल हैं। अनुच्छेद 15 और 16 केवल नागरिकों की रक्षा करते हैं, और अनुच्छेद 18 सैन्य और शैक्षिक सम्मानों की अनुमति देता है।",
+    "alternate": "हर अनुच्छेद का शब्द देखें: 'कोई व्यक्ति' (14) या 'नागरिक' (15, 16)।",
+    "hint": "कौन-सा अनुच्छेद केवल नागरिक नहीं, हर व्यक्ति के लिए है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,413 @@
+{
+ "id": "u-gk-radiation-quantities",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Radiation units: becquerel, gray and sievert",
+  "idea": "Some atoms are unstable. Their nuclei break down (decay) on their own and give out radiation. This is radioactivity, discovered by Henri Becquerel in 1896. To talk about radiation safely we must measure two different things: how active the source is, and how much radiation a body actually receives.\n\nThe activity of a source is the number of nuclei that decay every second. Its SI unit is the becquerel (Bq): 1 Bq = 1 decay per second. The older unit is the curie. The absorbed dose is the radiation energy absorbed by each kilogram of matter, such as body tissue. Its SI unit is the gray (Gy): 1 Gy = 1 joule per kilogram. Because some radiations harm living tissue more than others for the same energy, doctors also use the sievert (Sv) for the equivalent dose – the biological effect. The sievert is also J/kg, but it is weighted for harm.\n\nMethod: 1) About the source – 'decays per second', 'activity' → becquerel. 2) About energy absorbed per kg of matter → gray. 3) About health risk or biological effect on people → sievert. 4) For numbers: dose in Gy = energy in J ÷ mass in kg.\n\nIllustration: a 50 kg patient absorbs 0.5 J from an X-ray treatment. Dose = 0.5 ÷ 50 = 0.01 Gy. Also, activity falls by half every half-life: a 800 Bq sample with a half-life of 2 days is 400 Bq after 2 days and 200 Bq after 4 days.\n\nMemory aid: Becquerel = the source's Beat (decays per second); Gray = Gets absorbed by the body; Sievert = Safety of people.",
+  "example": [
+   "A 50 kg patient absorbs 0.5 J of radiation energy. Find the absorbed dose.",
+   "Dose = energy ÷ mass.",
+   "0.5 ÷ 50 = 0.01.",
+   "0.01 Gy – absorbed dose is in gray."
+  ]
+ },
+ "hi": {
+  "title": "विकिरण के मात्रक: बेकरेल, ग्रे और सीवर्ट",
+  "idea": "कुछ परमाणु अस्थिर होते हैं। उनके नाभिक अपने-आप टूटते (decay) हैं और विकिरण छोड़ते हैं। इसे रेडियोधर्मिता (radioactivity) कहते हैं, जिसकी खोज हेनरी बेकरेल ने 1896 में की। विकिरण के बारे में सुरक्षित रूप से बात करने के लिए दो अलग चीज़ें मापनी होती हैं: स्रोत कितना सक्रिय है, और शरीर को असल में कितना विकिरण मिला।\n\nस्रोत की सक्रियता (activity) यानी हर सेकंड कितने नाभिक टूटते हैं। इसका SI मात्रक बेकरेल (Bq) है: 1 Bq = प्रति सेकंड 1 क्षय। पुराना मात्रक क्यूरी है। अवशोषित खुराक (absorbed dose) यानी किसी पदार्थ, जैसे शरीर के ऊतक, के हर किलोग्राम ने कितनी विकिरण ऊर्जा सोखी। इसका SI मात्रक ग्रे (Gy) है: 1 Gy = 1 जूल प्रति किलोग्राम। एक जितनी ऊर्जा पर भी कुछ विकिरण जीवित ऊतक को दूसरों से ज़्यादा नुकसान करते हैं, इसलिए डॉक्टर समतुल्य खुराक (equivalent dose) – जैविक असर – के लिए सीवर्ट (Sv) भी इस्तेमाल करते हैं। सीवर्ट भी J/kg है, पर नुकसान के हिसाब से तौला गया।\n\nतरीका: 1) स्रोत के बारे में – 'प्रति सेकंड क्षय', 'सक्रियता' → बेकरेल। 2) पदार्थ के प्रति kg सोखी ऊर्जा → ग्रे। 3) लोगों पर स्वास्थ्य जोखिम या जैविक असर → सीवर्ट। 4) संख्या में: Gy में खुराक = J में ऊर्जा ÷ kg में द्रव्यमान।\n\nउदाहरण: 50 kg का मरीज़ X-ray इलाज से 0.5 J ऊर्जा सोखता है। खुराक = 0.5 ÷ 50 = 0.01 Gy। साथ ही, हर अर्ध-आयु (half-life) में सक्रियता आधी होती है: 2 दिन की अर्ध-आयु वाला 800 Bq का नमूना 2 दिन बाद 400 Bq और 4 दिन बाद 200 Bq रह जाता है।\n\nयाद रखने का तरीका: Becquerel = स्रोत की धड़कन (Beat, प्रति सेकंड क्षय); Gray = शरीर में Gets absorbed (सोखा गया); Sievert = लोगों की Safety (सुरक्षा)।",
+  "example": [
+   "50 kg का मरीज़ 0.5 J विकिरण ऊर्जा सोखता है। अवशोषित खुराक ज्ञात करें।",
+   "खुराक = ऊर्जा ÷ द्रव्यमान।",
+   "0.5 ÷ 50 = 0.01।",
+   "0.01 Gy – अवशोषित खुराक ग्रे में होती है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_30_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which special SI unit reports radioactive decays per second?",
+    "options": [
+     "ampere",
+     "lumen",
+     "becquerel",
+     "gray"
+    ],
+    "why": "Decays per second is the activity of a source, and its SI unit is the becquerel (1 Bq = 1 decay per second). Gray is absorbed dose, lumen is light and ampere is current.",
+    "alternate": "The question is about the source itself, not the body – so becquerel.",
+    "hint": "becquerel (Bq) → activity: how many nuclei decay each second in a radioactive source. gray (Gy) → absorbed dose: joules of radiation energy absorbed per kilogram."
+   },
+   "hi": {
+    "stem": "प्रति सेकंड रेडियोधर्मी क्षय किस विशेष एसआई मात्रक में व्यक्त होते हैं?",
+    "options": [
+     "ऐम्पियर",
+     "ल्यूमेन",
+     "बेकरेल",
+     "ग्रे"
+    ],
+    "why": "प्रति सेकंड क्षय स्रोत की सक्रियता है, और इसका SI मात्रक बेकरेल है (1 Bq = प्रति सेकंड 1 क्षय)। ग्रे अवशोषित खुराक है, ल्यूमेन प्रकाश और ऐम्पियर धारा।",
+    "alternate": "प्रश्न स्रोत के बारे में है, शरीर के नहीं – इसलिए बेकरेल।",
+    "hint": "बेकरेल (Bq) → सक्रियता: रेडियोधर्मी स्रोत में हर सेकंड कितने नाभिक टूटते हैं। ग्रे (Gy) → अवशोषित खुराक: प्रति किलोग्राम कितने जूल विकिरण ऊर्जा सोखी गई।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_30_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which named unit describes absorbed radiation dose in joules per kilogram?",
+    "options": [
+     "ohm",
+     "becquerel",
+     "pascal",
+     "gray"
+    ],
+    "why": "Joules per kilogram of absorbed radiation is the absorbed dose, measured in gray. Becquerel is activity of the source; ohm and pascal are unrelated.",
+    "alternate": "Energy taken in by matter → Gets absorbed → Gray.",
+    "hint": "becquerel (Bq) → activity: how many nuclei decay each second in a radioactive source. gray (Gy) → absorbed dose: joules of radiation energy absorbed per kilogram."
+   },
+   "hi": {
+    "stem": "जूल प्रति किलोग्राम में अवशोषित विकिरण खुराक का विशेष मात्रक कौन सा है?",
+    "options": [
+     "ओम",
+     "बेकरेल",
+     "पास्कल",
+     "ग्रे"
+    ],
+    "why": "प्रति किलोग्राम सोखी विकिरण के जूल अवशोषित खुराक है, जो ग्रे में मापी जाती है। बेकरेल स्रोत की सक्रियता है; ओम और पास्कल से इसका संबंध नहीं।",
+    "alternate": "पदार्थ द्वारा ली गई ऊर्जा → Gets absorbed → Gray।",
+    "hint": "बेकरेल (Bq) → सक्रियता: रेडियोधर्मी स्रोत में हर सेकंड कितने नाभिक टूटते हैं। ग्रे (Gy) → अवशोषित खुराक: प्रति किलोग्राम कितने जूल विकिरण ऊर्जा सोखी गई।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_30_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "The SI unit named after Henri Becquerel measures:",
+    "options": [
+     "activity of a radioactive source",
+     "absorbed dose",
+     "equivalent dose",
+     "luminous flux"
+    ],
+    "why": "The becquerel measures activity – decays per second of a radioactive source. Absorbed dose is gray, equivalent dose is sievert and luminous flux is lumen.",
+    "alternate": "Becquerel discovered radioactivity, so his unit describes how radioactive a source is.",
+    "hint": "It describes the source, not the body."
+   },
+   "hi": {
+    "stem": "हेनरी बेकरेल के नाम पर रखा SI मात्रक क्या मापता है?",
+    "options": [
+     "रेडियोधर्मी स्रोत की सक्रियता",
+     "अवशोषित खुराक",
+     "समतुल्य खुराक",
+     "ज्योति फ्लक्स"
+    ],
+    "why": "बेकरेल सक्रियता – रेडियोधर्मी स्रोत के प्रति सेकंड क्षय – मापता है। अवशोषित खुराक ग्रे, समतुल्य खुराक सीवर्ट और ज्योति फ्लक्स ल्यूमेन है।",
+    "alternate": "बेकरेल ने रेडियोधर्मिता खोजी, तो उनका मात्रक बताता है कि स्रोत कितना रेडियोधर्मी है।",
+    "hint": "यह स्रोत के बारे में है, शरीर के नहीं।"
+   }
+  },
+  {
+   "id": "GK_30_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "A 60 kg person absorbs 3 J of radiation energy. The absorbed dose is:",
+    "options": [
+     "180 Gy",
+     "20 Gy",
+     "0.05 Gy",
+     "63 Gy"
+    ],
+    "why": "Dose = energy ÷ mass = 3 ÷ 60 = 0.05 Gy. 180 comes from multiplying, 20 from dividing mass by energy and 63 from adding.",
+    "alternate": "Check: 0.05 J per kg × 60 kg = 3 J.",
+    "hint": "Gray = joule per kilogram."
+   },
+   "hi": {
+    "stem": "60 kg का व्यक्ति 3 J विकिरण ऊर्जा सोखता है। अवशोषित खुराक है:",
+    "options": [
+     "180 Gy",
+     "20 Gy",
+     "0.05 Gy",
+     "63 Gy"
+    ],
+    "why": "खुराक = ऊर्जा ÷ द्रव्यमान = 3 ÷ 60 = 0.05 Gy। 180 गुणा करने से, 20 द्रव्यमान को ऊर्जा से भाग देने से और 63 जोड़ने से आता है।",
+    "alternate": "जाँच: 0.05 J प्रति kg × 60 kg = 3 J।",
+    "hint": "ग्रे = जूल प्रति किलोग्राम।"
+   }
+  },
+  {
+   "id": "GK_30_5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Which unit is used to express the biological effect (equivalent dose) of radiation on people?",
+    "options": [
+     "sievert",
+     "gray",
+     "becquerel",
+     "curie"
+    ],
+    "why": "The sievert is the unit of equivalent dose, which accounts for how harmful each kind of radiation is to living tissue. Gray is plain absorbed energy; becquerel and curie measure source activity.",
+    "alternate": "Health/safety of people → Sievert = Safety.",
+    "hint": "Two choices measure the source, not the person."
+   },
+   "hi": {
+    "stem": "लोगों पर विकिरण का जैविक असर (समतुल्य खुराक) किस मात्रक में बताया जाता है?",
+    "options": [
+     "सीवर्ट",
+     "ग्रे",
+     "बेकरेल",
+     "क्यूरी"
+    ],
+    "why": "सीवर्ट समतुल्य खुराक का मात्रक है, जो यह भी गिनता है कि हर तरह का विकिरण जीवित ऊतक के लिए कितना हानिकारक है। ग्रे केवल सोखी ऊर्जा है; बेकरेल और क्यूरी स्रोत की सक्रियता मापते हैं।",
+    "alternate": "लोगों की सेहत/सुरक्षा → Sievert = Safety।",
+    "hint": "दो विकल्प स्रोत को मापते हैं, व्यक्ति को नहीं।"
+   }
+  },
+  {
+   "id": "GK_30_6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "A sample's activity is 1600 Bq and its half-life is 3 hours. What will its activity be after 9 hours?",
+    "options": [
+     "400 Bq",
+     "800 Bq",
+     "200 Bq",
+     "100 Bq"
+    ],
+    "why": "9 ÷ 3 = 3 half-lives. 1600 → 800 → 400 → 200 Bq. 400 stops one halving early, 100 goes one halving too far.",
+    "alternate": "After 3 half-lives the amount is 1 ÷ 8 of the start: 1600 ÷ 8 = 200.",
+    "hint": "Count how many half-lives fit in 9 hours."
+   },
+   "hi": {
+    "stem": "एक नमूने की सक्रियता 1600 Bq और अर्ध-आयु 3 घंटे है। 9 घंटे बाद सक्रियता कितनी होगी?",
+    "options": [
+     "400 Bq",
+     "800 Bq",
+     "200 Bq",
+     "100 Bq"
+    ],
+    "why": "9 ÷ 3 = 3 अर्ध-आयु। 1600 → 800 → 400 → 200 Bq। 400 पर एक बार कम आधा किया, 100 पर एक बार ज़्यादा।",
+    "alternate": "3 अर्ध-आयु के बाद शुरू का 1 ÷ 8 बचता है: 1600 ÷ 8 = 200।",
+    "hint": "गिनें कि 9 घंटों में कितनी अर्ध-आयु आती हैं।"
+   }
+  },
+  {
+   "id": "GK_30_7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Which pair is correctly matched?",
+    "options": [
+     "Absorbed dose – gray",
+     "Activity – sievert",
+     "Equivalent dose – becquerel",
+     "Activity – gray"
+    ],
+    "why": "Absorbed dose is measured in gray (J/kg). Activity is in becquerel and equivalent dose is in sievert, so the other three pairs are mixed up.",
+    "alternate": "Fix each unit first: Bq – source, Gy – absorbed, Sv – safety; then look for the matching pair.",
+    "hint": "Use the memory aid B-G-S."
+   },
+   "hi": {
+    "stem": "कौन-सी जोड़ी सही है?",
+    "options": [
+     "अवशोषित खुराक – ग्रे",
+     "सक्रियता – सीवर्ट",
+     "समतुल्य खुराक – बेकरेल",
+     "सक्रियता – ग्रे"
+    ],
+    "why": "अवशोषित खुराक ग्रे (J/kg) में मापी जाती है। सक्रियता बेकरेल में और समतुल्य खुराक सीवर्ट में होती है, इसलिए बाकी तीनों जोड़ियाँ उलझी हुई हैं।",
+    "alternate": "पहले हर मात्रक तय करें: Bq – स्रोत, Gy – सोखा, Sv – सुरक्षा; फिर सही जोड़ी देखें।",
+    "hint": "B-G-S याद रखने का तरीका लगाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC science asks which named unit measures radioactivity and which measures absorbed dose, often with becquerel, gray, sievert and curie in the options. In real life these units are used in hospitals (X-ray, cancer radiotherapy), nuclear power plants, and in checking food or water after a radiation leak.",
+   "examples": [
+    {
+     "text": "A source shows 500 decays every second → 500 Bq.",
+     "note": "Activity counts decays per second."
+    },
+    {
+     "text": "2 J absorbed by 1 kg of tissue → 2 Gy.",
+     "note": "Gray = joule per kilogram."
+    },
+    {
+     "text": "A radiation worker's safety limit is stated in millisievert (mSv).",
+     "note": "Health effect on people → sievert."
+    },
+    {
+     "text": "Henri Becquerel – discovered radioactivity (1896).",
+     "note": "The unit of activity is named after him."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: gray and sievert have the same base unit (J/kg).",
+     "note": "Gray is physical energy absorbed; sievert is that dose weighted for harm to living tissue."
+    },
+    {
+     "text": "Trap: curie is not the SI unit.",
+     "note": "Curie is an older unit of activity; the SI unit is the becquerel."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC विज्ञान में पूछा जाता है कि कौन-सा नामित मात्रक रेडियोधर्मिता मापता है और कौन अवशोषित खुराक, अक्सर बेकरेल, ग्रे, सीवर्ट और क्यूरी विकल्पों में रखकर। असल जीवन में ये मात्रक अस्पतालों (X-ray, कैंसर रेडियोथेरेपी), परमाणु बिजलीघरों और विकिरण रिसाव के बाद भोजन या पानी की जाँच में इस्तेमाल होते हैं।",
+   "examples": [
+    {
+     "text": "एक स्रोत में हर सेकंड 500 क्षय → 500 Bq।",
+     "note": "सक्रियता प्रति सेकंड क्षय गिनती है।"
+    },
+    {
+     "text": "1 kg ऊतक ने 2 J सोखे → 2 Gy।",
+     "note": "ग्रे = जूल प्रति किलोग्राम।"
+    },
+    {
+     "text": "विकिरण कर्मचारी की सुरक्षा सीमा मिलीसीवर्ट (mSv) में बताई जाती है।",
+     "note": "लोगों पर स्वास्थ्य असर → सीवर्ट।"
+    },
+    {
+     "text": "हेनरी बेकरेल – रेडियोधर्मिता की खोज (1896)।",
+     "note": "सक्रियता का मात्रक उन्हीं के नाम पर है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: ग्रे और सीवर्ट का मूल मात्रक एक ही है (J/kg)।",
+     "note": "ग्रे भौतिक रूप से सोखी ऊर्जा है; सीवर्ट वही खुराक है जिसे जीवित ऊतक के नुकसान के हिसाब से तौला गया।"
+    },
+    {
+     "text": "जाल: क्यूरी SI मात्रक नहीं है।",
+     "note": "क्यूरी सक्रियता का पुराना मात्रक है; SI मात्रक बेकरेल है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "From the source to the person",
+    "steps": [
+     "Source decays → activity in becquerel (decays per second)",
+     "Radiation travels and hits the body",
+     "Energy absorbed per kg → gray (J/kg)",
+     "Weighted for harm to tissue → sievert"
+    ]
+   },
+   "hi": {
+    "caption": "स्रोत से व्यक्ति तक",
+    "steps": [
+     "स्रोत का क्षय → सक्रियता बेकरेल में (प्रति सेकंड क्षय)",
+     "विकिरण चलकर शरीर पर पड़ता है",
+     "प्रति kg सोखी ऊर्जा → ग्रे (J/kg)",
+     "ऊतक के नुकसान के हिसाब से → सीवर्ट"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A 50 kg patient absorbs 0.5 J of radiation energy. Find the absorbed dose.",
+    "steps": [
+     "Dose = energy ÷ mass.",
+     "0.5 ÷ 50 = 0.01."
+    ],
+    "answer": "0.01 Gy – absorbed dose is in gray."
+   },
+   "hi": {
+    "problem": "50 kg का मरीज़ 0.5 J विकिरण ऊर्जा सोखता है। अवशोषित खुराक ज्ञात करें।",
+    "steps": [
+     "खुराक = ऊर्जा ÷ द्रव्यमान।",
+     "0.5 ÷ 50 = 0.01।"
+    ],
+    "answer": "0.01 Gy – अवशोषित खुराक ग्रे में होती है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A Geiger counter records 300 decays per second from a source. What is its activity?",
+    "steps": [
+     "Activity = decays per second.",
+     "1 Bq = 1 decay per second."
+    ],
+    "answer": "300 Bq."
+   },
+   "hi": {
+    "problem": "गाइगर काउंटर एक स्रोत से प्रति सेकंड 300 क्षय दर्ज करता है। सक्रियता कितनी है?",
+    "steps": [
+     "सक्रियता = प्रति सेकंड क्षय।",
+     "1 Bq = प्रति सेकंड 1 क्षय।"
+    ],
+    "answer": "300 Bq।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A report says a worker received '2 mSv'. Which unit is this, and what does it describe?",
+    "steps": [
+     "Sv is the symbol of sievert; m means milli (one-thousandth).",
+     "Sievert is used for effect on health."
+    ],
+    "answer": "Millisievert – the equivalent (biological) dose to the worker."
+   },
+   "hi": {
+    "problem": "एक रिपोर्ट में लिखा है कि कर्मचारी को '2 mSv' मिला। यह कौन-सा मात्रक है और क्या बताता है?",
+    "steps": [
+     "Sv सीवर्ट का प्रतीक है; m यानी मिली (हज़ारवाँ भाग)।",
+     "सीवर्ट स्वास्थ्य पर असर के लिए है।"
+    ],
+    "answer": "मिलीसीवर्ट – कर्मचारी को मिली समतुल्य (जैविक) खुराक।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A sample has activity 800 Bq and a half-life of 2 days. What is its activity after 6 days?",
+    "steps": [
+     "6 days ÷ 2 days = 3 half-lives.",
+     "800 → 400 → 200 → 100."
+    ],
+    "answer": "100 Bq."
+   },
+   "hi": {
+    "problem": "एक नमूने की सक्रियता 800 Bq और अर्ध-आयु 2 दिन है। 6 दिन बाद सक्रियता कितनी होगी?",
+    "steps": [
+     "6 दिन ÷ 2 दिन = 3 अर्ध-आयु।",
+     "800 → 400 → 200 → 100।"
+    ],
+    "answer": "100 Bq।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Match: becquerel, gray, sievert with activity, absorbed dose, equivalent dose.",
+    "steps": [
+     "Source decays per second → becquerel – activity.",
+     "Energy per kg → gray – absorbed dose.",
+     "Harm to people → sievert – equivalent dose."
+    ],
+    "answer": "Bq – activity; Gy – absorbed dose; Sv – equivalent dose."
+   },
+   "hi": {
+    "problem": "मिलान करें: बेकरेल, ग्रे, सीवर्ट को सक्रियता, अवशोषित खुराक, समतुल्य खुराक से।",
+    "steps": [
+     "स्रोत के प्रति सेकंड क्षय → बेकरेल – सक्रियता।",
+     "प्रति kg ऊर्जा → ग्रे – अवशोषित खुराक।",
+     "लोगों को नुकसान → सीवर्ट – समतुल्य खुराक।"
+    ],
+    "answer": "Bq – सक्रियता; Gy – अवशोषित खुराक; Sv – समतुल्य खुराक।"
+   }
+  }
+ ]
+}

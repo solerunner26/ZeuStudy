@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-age-difference",
+ "subject": "quant",
+ "chapter": "ages",
+ "en": {
+  "title": "Age difference",
+  "idea": "Both people age at the same pace. The difference stays fixed while the sum grows twice as fast.",
+  "example": [
+   "Mina is 11 years older than Tara. In 4 years their ages will total 57. How old is Tara now?",
+   "Subtract 8 years to return to today's sum. Remove the gap, then split equally.",
+   "(57 − 2 × 4 − 11) ÷ 2 = 19"
+  ]
+ },
+ "hi": {
+  "title": "आयु का अंतर",
+  "idea": "दोनों की उम्र एक ही चाल से बढ़ती है। अंतर स्थिर रहता है और योग दोगुनी चाल से बढ़ता है।",
+  "example": [
+   "मीना तारा से 11 वर्ष बड़ी है। 4 वर्ष बाद दोनों की उम्र का योग 57 होगा। तारा की अभी उम्र कितनी है?",
+   "आज का योग पाने के लिए 8 वर्ष घटाएँ। अंतर हटाकर बराबर बाँटें।",
+   "(57 − 2 × 4 − 11) ÷ 2 = 19"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-15-1",
+   "answer": 1,
+   "en": {
+    "stem": "Mina is 5 years older than Tara. In 4 years their ages will total 39. How old is Tara now?",
+    "options": [
+     "22",
+     "13",
+     "17",
+     "18"
+    ],
+    "why": "Subtract 8 years to return to today's sum. Remove the gap, then split equally.\n(39 − 2 × 4 − 5) ÷ 2 = 13",
+    "alternate": "Alternatively find Tara's future age first, then count back the elapsed years.",
+    "hint": "Both people age at the same pace. The difference stays fixed while the sum grows twice as fast."
+   },
+   "hi": {
+    "stem": "मीना तारा से 5 वर्ष बड़ी है। 4 वर्ष बाद दोनों की उम्र का योग 39 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "22",
+     "13",
+     "17",
+     "18"
+    ],
+    "why": "आज का योग पाने के लिए 8 वर्ष घटाएँ। अंतर हटाकर बराबर बाँटें।\n(39 − 2 × 4 − 5) ÷ 2 = 13",
+    "alternate": "चाहें तो तारा की भविष्य की उम्र पहले निकालें और फिर बीते वर्ष घटाएँ।",
+    "hint": "दोनों की उम्र एक ही चाल से बढ़ती है। अंतर स्थिर रहता है और योग दोगुनी चाल से बढ़ता है।"
+   }
+  },
+  {
+   "id": "Maths-15-2",
+   "answer": 2,
+   "en": {
+    "stem": "Mina is 6 years older than Tara. In 5 years their ages will total 44. How old is Tara now?",
+    "options": [
+     "20",
+     "19",
+     "14",
+     "25"
+    ],
+    "why": "Subtract 10 years to return to today's sum. Remove the gap, then split equally.\n(44 − 2 × 5 − 6) ÷ 2 = 14",
+    "alternate": "Alternatively find Tara's future age first, then count back the elapsed years.",
+    "hint": "Both people age at the same pace. The difference stays fixed while the sum grows twice as fast."
+   },
+   "hi": {
+    "stem": "मीना तारा से 6 वर्ष बड़ी है। 5 वर्ष बाद दोनों की उम्र का योग 44 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "20",
+     "19",
+     "14",
+     "25"
+    ],
+    "why": "आज का योग पाने के लिए 10 वर्ष घटाएँ। अंतर हटाकर बराबर बाँटें।\n(44 − 2 × 5 − 6) ÷ 2 = 14",
+    "alternate": "चाहें तो तारा की भविष्य की उम्र पहले निकालें और फिर बीते वर्ष घटाएँ।",
+    "hint": "दोनों की उम्र एक ही चाल से बढ़ती है। अंतर स्थिर रहता है और योग दोगुनी चाल से बढ़ता है।"
+   }
+  },
+  {
+   "id": "Maths-15-3",
+   "answer": 3,
+   "en": {
+    "stem": "Mina is 7 years older than Tara. In 3 years their ages will total 43. How old is Tara now?",
+    "options": [
+     "25",
+     "18",
+     "22",
+     "15"
+    ],
+    "why": "Subtract 6 years to return to today's sum. Remove the gap, then split equally.\n(43 − 2 × 3 − 7) ÷ 2 = 15",
+    "alternate": "Alternatively find Tara's future age first, then count back the elapsed years.",
+    "hint": "Both people age at the same pace. The difference stays fixed while the sum grows twice as fast."
+   },
+   "hi": {
+    "stem": "मीना तारा से 7 वर्ष बड़ी है। 3 वर्ष बाद दोनों की उम्र का योग 43 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "25",
+     "18",
+     "22",
+     "15"
+    ],
+    "why": "आज का योग पाने के लिए 6 वर्ष घटाएँ। अंतर हटाकर बराबर बाँटें।\n(43 − 2 × 3 − 7) ÷ 2 = 15",
+    "alternate": "चाहें तो तारा की भविष्य की उम्र पहले निकालें और फिर बीते वर्ष घटाएँ।",
+    "hint": "दोनों की उम्र एक ही चाल से बढ़ती है। अंतर स्थिर रहता है और योग दोगुनी चाल से बढ़ता है।"
+   }
+  },
+  {
+   "id": "Maths-30-1",
+   "answer": 2,
+   "en": {
+    "stem": "Mina is 8 years older than Tara. In 4 years their ages will total 48. How old is Tara now?",
+    "options": [
+     "24",
+     "20",
+     "16",
+     "28"
+    ],
+    "why": "Subtract 8 years to return to today's sum. Remove the gap, then split equally.\n(48 − 2 × 4 − 8) ÷ 2 = 16",
+    "alternate": "Alternatively find Tara's future age first, then count back the elapsed years.",
+    "hint": "Both people age at the same pace. The difference stays fixed while the sum grows twice as fast."
+   },
+   "hi": {
+    "stem": "मीना तारा से 8 वर्ष बड़ी है। 4 वर्ष बाद दोनों की उम्र का योग 48 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "24",
+     "20",
+     "16",
+     "28"
+    ],
+    "why": "आज का योग पाने के लिए 8 वर्ष घटाएँ। अंतर हटाकर बराबर बाँटें।\n(48 − 2 × 4 − 8) ÷ 2 = 16",
+    "alternate": "चाहें तो तारा की भविष्य की उम्र पहले निकालें और फिर बीते वर्ष घटाएँ।",
+    "hint": "दोनों की उम्र एक ही चाल से बढ़ती है। अंतर स्थिर रहता है और योग दोगुनी चाल से बढ़ता है।"
+   }
+  },
+  {
+   "id": "Maths-30-2",
+   "answer": 3,
+   "en": {
+    "stem": "Mina is 9 years older than Tara. In 5 years their ages will total 53. How old is Tara now?",
+    "options": [
+     "31",
+     "22",
+     "26",
+     "17"
+    ],
+    "why": "Subtract 10 years to return to today's sum. Remove the gap, then split equally.\n(53 − 2 × 5 − 9) ÷ 2 = 17",
+    "alternate": "Alternatively find Tara's future age first, then count back the elapsed years.",
+    "hint": "Both people age at the same pace. The difference stays fixed while the sum grows twice as fast."
+   },
+   "hi": {
+    "stem": "मीना तारा से 9 वर्ष बड़ी है। 5 वर्ष बाद दोनों की उम्र का योग 53 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "31",
+     "22",
+     "26",
+     "17"
+    ],
+    "why": "आज का योग पाने के लिए 10 वर्ष घटाएँ। अंतर हटाकर बराबर बाँटें।\n(53 − 2 × 5 − 9) ÷ 2 = 17",
+    "alternate": "चाहें तो तारा की भविष्य की उम्र पहले निकालें और फिर बीते वर्ष घटाएँ।",
+    "hint": "दोनों की उम्र एक ही चाल से बढ़ती है। अंतर स्थिर रहता है और योग दोगुनी चाल से बढ़ता है।"
+   }
+  },
+  {
+   "id": "Maths-30-3",
+   "answer": 0,
+   "en": {
+    "stem": "Mina is 10 years older than Tara. In 3 years their ages will total 52. How old is Tara now?",
+    "options": [
+     "18",
+     "28",
+     "21",
+     "31"
+    ],
+    "why": "Subtract 6 years to return to today's sum. Remove the gap, then split equally.\n(52 − 2 × 3 − 10) ÷ 2 = 18",
+    "alternate": "Alternatively find Tara's future age first, then count back the elapsed years.",
+    "hint": "Both people age at the same pace. The difference stays fixed while the sum grows twice as fast."
+   },
+   "hi": {
+    "stem": "मीना तारा से 10 वर्ष बड़ी है। 3 वर्ष बाद दोनों की उम्र का योग 52 होगा। तारा की अभी उम्र कितनी है?",
+    "options": [
+     "18",
+     "28",
+     "21",
+     "31"
+    ],
+    "why": "आज का योग पाने के लिए 6 वर्ष घटाएँ। अंतर हटाकर बराबर बाँटें।\n(52 − 2 × 3 − 10) ÷ 2 = 18",
+    "alternate": "चाहें तो तारा की भविष्य की उम्र पहले निकालें और फिर बीते वर्ष घटाएँ।",
+    "hint": "दोनों की उम्र एक ही चाल से बढ़ती है। अंतर स्थिर रहता है और योग दोगुनी चाल से बढ़ता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

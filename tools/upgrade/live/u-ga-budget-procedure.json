@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-budget-procedure",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Budget procedure",
+  "idea": "Article 112 → annual financial statement of the Union. Article 114 → appropriation bills for withdrawals from the Consolidated Fund.",
+  "example": [
+   "Clue: appropriation bills for withdrawals from the Consolidated Fund. Match: Article 114. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "बजट प्रक्रिया",
+  "idea": "अनुच्छेद 112 → संघ का वार्षिक वित्तीय विवरण। अनुच्छेद 114 → संचित निधि से निकासी के विनियोग विधेयक।",
+  "example": [
+   "संकेत: संचित निधि से निकासी के विनियोग विधेयक। सही जोड़ी: अनुच्छेद 114। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_14_1",
+   "answer": 0,
+   "en": {
+    "stem": "Where is the requirement to present estimated Union receipts and expenditure?",
+    "options": [
+     "Article 112",
+     "Article 21",
+     "Article 114",
+     "Article 25"
+    ],
+    "why": "Article 112 fits the clue: annual financial statement of the Union. Compare Article 114: appropriation bills for withdrawals from the Consolidated Fund.",
+    "alternate": "Swap the clue. If the question were about appropriation bills for withdrawals from the Consolidated Fund, choose Article 114. Here look for annual financial statement of the Union.",
+    "hint": "Article 112 → annual financial statement of the Union. Article 114 → appropriation bills for withdrawals from the Consolidated Fund."
+   },
+   "hi": {
+    "stem": "संघ की अनुमानित प्राप्तियाँ और व्यय प्रस्तुत करने का प्रावधान कहाँ है?",
+    "options": [
+     "अनुच्छेद 112",
+     "अनुच्छेद 21",
+     "अनुच्छेद 114",
+     "अनुच्छेद 25"
+    ],
+    "why": "अनुच्छेद 112 का संकेत है: संघ का वार्षिक वित्तीय विवरण। तुलना करें: अनुच्छेद 114 — संचित निधि से निकासी के विनियोग विधेयक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘संचित निधि से निकासी के विनियोग विधेयक’ की, तो उत्तर होता अनुच्छेद 114। यहाँ देखें: संघ का वार्षिक वित्तीय विवरण।",
+    "hint": "अनुच्छेद 112 → संघ का वार्षिक वित्तीय विवरण। अनुच्छेद 114 → संचित निधि से निकासी के विनियोग विधेयक।"
+   }
+  },
+  {
+   "id": "GA_14_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which provision specifically deals with Union Appropriation Bills?",
+    "options": [
+     "Article 114",
+     "Article 112",
+     "Article 226",
+     "Article 21"
+    ],
+    "why": "Article 114 fits the clue: appropriation bills for withdrawals from the Consolidated Fund. Compare Article 112: annual financial statement of the Union.",
+    "alternate": "Swap the clue. If the question were about annual financial statement of the Union, choose Article 112. Here look for appropriation bills for withdrawals from the Consolidated Fund.",
+    "hint": "Article 112 → annual financial statement of the Union. Article 114 → appropriation bills for withdrawals from the Consolidated Fund."
+   },
+   "hi": {
+    "stem": "संघ के विनियोग विधेयकों का विशेष प्रावधान कहाँ है?",
+    "options": [
+     "अनुच्छेद 114",
+     "अनुच्छेद 112",
+     "अनुच्छेद 226",
+     "अनुच्छेद 21"
+    ],
+    "why": "अनुच्छेद 114 का संकेत है: संचित निधि से निकासी के विनियोग विधेयक। तुलना करें: अनुच्छेद 112 — संघ का वार्षिक वित्तीय विवरण।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘संघ का वार्षिक वित्तीय विवरण’ की, तो उत्तर होता अनुच्छेद 112। यहाँ देखें: संचित निधि से निकासी के विनियोग विधेयक।",
+    "hint": "अनुच्छेद 112 → संघ का वार्षिक वित्तीय विवरण। अनुच्छेद 114 → संचित निधि से निकासी के विनियोग विधेयक।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

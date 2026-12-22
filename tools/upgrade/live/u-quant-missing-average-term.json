@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-missing-average-term",
+ "subject": "quant",
+ "chapter": "average",
+ "en": {
+  "title": "Missing average term",
+  "idea": "The mean is the equal share if every score were pooled. Rebuild the total before finding a missing score.",
+  "example": [
+   "The mean of four tests is 40. Three scores are 36, 43, 34. Find the fourth score.",
+   "The four tests total 160. Remove the known scores.",
+   "4 × 40 − (36 + 43 + 34) = 47"
+  ]
+ },
+ "hi": {
+  "title": "औसत से लुप्त मान",
+  "idea": "सभी अंक बराबर बाँटने पर औसत मिलता है। गायब अंक के लिए पहले कुल निकालें।",
+  "example": [
+   "चार टेस्ट का औसत 40 है। तीन अंक 36, 43, 34 हैं। चौथा अंक निकालें।",
+   "चारों का कुल 160 है। इसमें से ज्ञात अंक घटाएँ।",
+   "4 × 40 − (36 + 43 + 34) = 47"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-05-1",
+   "answer": 3,
+   "en": {
+    "stem": "The mean of four tests is 28. Three scores are 24, 31, 22. Find the fourth score.",
+    "options": [
+     "32",
+     "21",
+     "28",
+     "35"
+    ],
+    "why": "The four tests total 112. Remove the known scores.\n4 × 28 − (24 + 31 + 22) = 35",
+    "alternate": "Scores below the mean need matching surpluses above it. Add the deficits and subtract any surplus.",
+    "hint": "The mean is the equal share if every score were pooled. Rebuild the total before finding a missing score."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 28 है। तीन अंक 24, 31, 22 हैं। चौथा अंक निकालें।",
+    "options": [
+     "32",
+     "21",
+     "28",
+     "35"
+    ],
+    "why": "चारों का कुल 112 है। इसमें से ज्ञात अंक घटाएँ।\n4 × 28 − (24 + 31 + 22) = 35",
+    "alternate": "औसत से कम अंकों की कमी जोड़ें और अतिरिक्त अंक घटाएँ। चौथे अंक से यही कमी पूरी होगी।",
+    "hint": "सभी अंक बराबर बाँटने पर औसत मिलता है। गायब अंक के लिए पहले कुल निकालें।"
+   }
+  },
+  {
+   "id": "Maths-05-2",
+   "answer": 0,
+   "en": {
+    "stem": "The mean of four tests is 30. Three scores are 26, 33, 24. Find the fourth score.",
+    "options": [
+     "37",
+     "30",
+     "23",
+     "34"
+    ],
+    "why": "The four tests total 120. Remove the known scores.\n4 × 30 − (26 + 33 + 24) = 37",
+    "alternate": "Scores below the mean need matching surpluses above it. Add the deficits and subtract any surplus.",
+    "hint": "The mean is the equal share if every score were pooled. Rebuild the total before finding a missing score."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 30 है। तीन अंक 26, 33, 24 हैं। चौथा अंक निकालें।",
+    "options": [
+     "37",
+     "30",
+     "23",
+     "34"
+    ],
+    "why": "चारों का कुल 120 है। इसमें से ज्ञात अंक घटाएँ।\n4 × 30 − (26 + 33 + 24) = 37",
+    "alternate": "औसत से कम अंकों की कमी जोड़ें और अतिरिक्त अंक घटाएँ। चौथे अंक से यही कमी पूरी होगी।",
+    "hint": "सभी अंक बराबर बाँटने पर औसत मिलता है। गायब अंक के लिए पहले कुल निकालें।"
+   }
+  },
+  {
+   "id": "Maths-05-3",
+   "answer": 1,
+   "en": {
+    "stem": "The mean of four tests is 32. Three scores are 28, 35, 26. Find the fourth score.",
+    "options": [
+     "36",
+     "39",
+     "25",
+     "32"
+    ],
+    "why": "The four tests total 128. Remove the known scores.\n4 × 32 − (28 + 35 + 26) = 39",
+    "alternate": "Scores below the mean need matching surpluses above it. Add the deficits and subtract any surplus.",
+    "hint": "The mean is the equal share if every score were pooled. Rebuild the total before finding a missing score."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 32 है। तीन अंक 28, 35, 26 हैं। चौथा अंक निकालें।",
+    "options": [
+     "36",
+     "39",
+     "25",
+     "32"
+    ],
+    "why": "चारों का कुल 128 है। इसमें से ज्ञात अंक घटाएँ।\n4 × 32 − (28 + 35 + 26) = 39",
+    "alternate": "औसत से कम अंकों की कमी जोड़ें और अतिरिक्त अंक घटाएँ। चौथे अंक से यही कमी पूरी होगी।",
+    "hint": "सभी अंक बराबर बाँटने पर औसत मिलता है। गायब अंक के लिए पहले कुल निकालें।"
+   }
+  },
+  {
+   "id": "Maths-20-1",
+   "answer": 0,
+   "en": {
+    "stem": "The mean of four tests is 34. Three scores are 30, 37, 28. Find the fourth score.",
+    "options": [
+     "41",
+     "34",
+     "27",
+     "38"
+    ],
+    "why": "The four tests total 136. Remove the known scores.\n4 × 34 − (30 + 37 + 28) = 41",
+    "alternate": "Scores below the mean need matching surpluses above it. Add the deficits and subtract any surplus.",
+    "hint": "The mean is the equal share if every score were pooled. Rebuild the total before finding a missing score."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 34 है। तीन अंक 30, 37, 28 हैं। चौथा अंक निकालें।",
+    "options": [
+     "41",
+     "34",
+     "27",
+     "38"
+    ],
+    "why": "चारों का कुल 136 है। इसमें से ज्ञात अंक घटाएँ।\n4 × 34 − (30 + 37 + 28) = 41",
+    "alternate": "औसत से कम अंकों की कमी जोड़ें और अतिरिक्त अंक घटाएँ। चौथे अंक से यही कमी पूरी होगी।",
+    "hint": "सभी अंक बराबर बाँटने पर औसत मिलता है। गायब अंक के लिए पहले कुल निकालें।"
+   }
+  },
+  {
+   "id": "Maths-20-2",
+   "answer": 1,
+   "en": {
+    "stem": "The mean of four tests is 36. Three scores are 32, 39, 30. Find the fourth score.",
+    "options": [
+     "40",
+     "43",
+     "29",
+     "36"
+    ],
+    "why": "The four tests total 144. Remove the known scores.\n4 × 36 − (32 + 39 + 30) = 43",
+    "alternate": "Scores below the mean need matching surpluses above it. Add the deficits and subtract any surplus.",
+    "hint": "The mean is the equal share if every score were pooled. Rebuild the total before finding a missing score."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 36 है। तीन अंक 32, 39, 30 हैं। चौथा अंक निकालें।",
+    "options": [
+     "40",
+     "43",
+     "29",
+     "36"
+    ],
+    "why": "चारों का कुल 144 है। इसमें से ज्ञात अंक घटाएँ।\n4 × 36 − (32 + 39 + 30) = 43",
+    "alternate": "औसत से कम अंकों की कमी जोड़ें और अतिरिक्त अंक घटाएँ। चौथे अंक से यही कमी पूरी होगी।",
+    "hint": "सभी अंक बराबर बाँटने पर औसत मिलता है। गायब अंक के लिए पहले कुल निकालें।"
+   }
+  },
+  {
+   "id": "Maths-20-3",
+   "answer": 2,
+   "en": {
+    "stem": "The mean of four tests is 38. Three scores are 34, 41, 32. Find the fourth score.",
+    "options": [
+     "38",
+     "31",
+     "45",
+     "42"
+    ],
+    "why": "The four tests total 152. Remove the known scores.\n4 × 38 − (34 + 41 + 32) = 45",
+    "alternate": "Scores below the mean need matching surpluses above it. Add the deficits and subtract any surplus.",
+    "hint": "The mean is the equal share if every score were pooled. Rebuild the total before finding a missing score."
+   },
+   "hi": {
+    "stem": "चार टेस्ट का औसत 38 है। तीन अंक 34, 41, 32 हैं। चौथा अंक निकालें।",
+    "options": [
+     "38",
+     "31",
+     "45",
+     "42"
+    ],
+    "why": "चारों का कुल 152 है। इसमें से ज्ञात अंक घटाएँ।\n4 × 38 − (34 + 41 + 32) = 45",
+    "alternate": "औसत से कम अंकों की कमी जोड़ें और अतिरिक्त अंक घटाएँ। चौथे अंक से यही कमी पूरी होगी।",
+    "hint": "सभी अंक बराबर बाँटने पर औसत मिलता है। गायब अंक के लिए पहले कुल निकालें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

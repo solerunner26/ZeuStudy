@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-radiation-quantities",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Radiation quantities",
+  "idea": "becquerel → activity of a radionuclide. gray → absorbed dose as energy per unit mass.",
+  "example": [
+   "Clue: absorbed dose as energy per unit mass. Match: gray. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "विकिरण राशियाँ",
+  "idea": "बेकरेल → रेडियोन्यूक्लाइड की सक्रियता। ग्रे → प्रति इकाई द्रव्यमान अवशोषित ऊर्जा के रूप में खुराक।",
+  "example": [
+   "संकेत: प्रति इकाई द्रव्यमान अवशोषित ऊर्जा के रूप में खुराक। सही जोड़ी: ग्रे। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_30_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which special SI unit reports radioactive decays per second?",
+    "options": [
+     "ampere",
+     "lumen",
+     "becquerel",
+     "gray"
+    ],
+    "why": "becquerel fits the clue: activity of a radionuclide. Compare gray: absorbed dose as energy per unit mass.",
+    "alternate": "Swap the clue. If the question were about absorbed dose as energy per unit mass, choose gray. Here look for activity of a radionuclide.",
+    "hint": "becquerel → activity of a radionuclide. gray → absorbed dose as energy per unit mass."
+   },
+   "hi": {
+    "stem": "प्रति सेकंड रेडियोधर्मी क्षय किस विशेष एसआई मात्रक में व्यक्त होते हैं?",
+    "options": [
+     "ऐम्पियर",
+     "ल्यूमेन",
+     "बेकरेल",
+     "ग्रे"
+    ],
+    "why": "बेकरेल का संकेत है: रेडियोन्यूक्लाइड की सक्रियता। तुलना करें: ग्रे — प्रति इकाई द्रव्यमान अवशोषित ऊर्जा के रूप में खुराक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘प्रति इकाई द्रव्यमान अवशोषित ऊर्जा के रूप में खुराक’ की, तो उत्तर होता ग्रे। यहाँ देखें: रेडियोन्यूक्लाइड की सक्रियता।",
+    "hint": "बेकरेल → रेडियोन्यूक्लाइड की सक्रियता। ग्रे → प्रति इकाई द्रव्यमान अवशोषित ऊर्जा के रूप में खुराक।"
+   }
+  },
+  {
+   "id": "GK_30_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which named unit describes absorbed radiation dose in joules per kilogram?",
+    "options": [
+     "ohm",
+     "becquerel",
+     "pascal",
+     "gray"
+    ],
+    "why": "gray fits the clue: absorbed dose as energy per unit mass. Compare becquerel: activity of a radionuclide.",
+    "alternate": "Swap the clue. If the question were about activity of a radionuclide, choose becquerel. Here look for absorbed dose as energy per unit mass.",
+    "hint": "becquerel → activity of a radionuclide. gray → absorbed dose as energy per unit mass."
+   },
+   "hi": {
+    "stem": "जूल प्रति किलोग्राम में अवशोषित विकिरण खुराक का विशेष मात्रक कौन सा है?",
+    "options": [
+     "ओम",
+     "बेकरेल",
+     "पास्कल",
+     "ग्रे"
+    ],
+    "why": "ग्रे का संकेत है: प्रति इकाई द्रव्यमान अवशोषित ऊर्जा के रूप में खुराक। तुलना करें: बेकरेल — रेडियोन्यूक्लाइड की सक्रियता।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘रेडियोन्यूक्लाइड की सक्रियता’ की, तो उत्तर होता बेकरेल। यहाँ देखें: प्रति इकाई द्रव्यमान अवशोषित ऊर्जा के रूप में खुराक।",
+    "hint": "बेकरेल → रेडियोन्यूक्लाइड की सक्रियता। ग्रे → प्रति इकाई द्रव्यमान अवशोषित ऊर्जा के रूप में खुराक।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

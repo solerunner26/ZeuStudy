@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-payment-processing",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Payment processing",
+  "idea": "NEFT → grouping transfers into batches. RTGS → continuous individual gross settlement.",
+  "example": [
+   "Clue: continuous individual gross settlement. Match: RTGS. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "भुगतान प्रक्रिया",
+  "idea": "एनईएफटी → अंतरणों को समूहों में निपटाना। आरटीजीएस → प्रत्येक लेनदेन का अलग सकल निपटान।",
+  "example": [
+   "संकेत: प्रत्येक लेनदेन का अलग सकल निपटान। सही जोड़ी: आरटीजीएस। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_17_1",
+   "answer": 1,
+   "en": {
+    "stem": "The system processes a collection of transfers together. Which RBI system is this?",
+    "options": [
+     "RTGS",
+     "NEFT"
+    ],
+    "why": "NEFT fits the clue: grouping transfers into batches. Compare RTGS: continuous individual gross settlement.",
+    "alternate": "Swap the clue. If the question were about continuous individual gross settlement, choose RTGS. Here look for grouping transfers into batches.",
+    "hint": "NEFT → grouping transfers into batches. RTGS → continuous individual gross settlement."
+   },
+   "hi": {
+    "stem": "कई अंतरण एक साथ समूह में निपटते हैं। यह किस प्रणाली की विशेषता है?",
+    "options": [
+     "आरटीजीएस",
+     "एनईएफटी"
+    ],
+    "why": "एनईएफटी का संकेत है: अंतरणों को समूहों में निपटाना। तुलना करें: आरटीजीएस — प्रत्येक लेनदेन का अलग सकल निपटान।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘प्रत्येक लेनदेन का अलग सकल निपटान’ की, तो उत्तर होता आरटीजीएस। यहाँ देखें: अंतरणों को समूहों में निपटाना।",
+    "hint": "एनईएफटी → अंतरणों को समूहों में निपटाना। आरटीजीएस → प्रत्येक लेनदेन का अलग सकल निपटान।"
+   }
+  },
+  {
+   "id": "GA_17_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which system settles transfers one by one in real time on a gross basis?",
+    "options": [
+     "RTGS",
+     "NEFT"
+    ],
+    "why": "RTGS fits the clue: continuous individual gross settlement. Compare NEFT: grouping transfers into batches.",
+    "alternate": "Swap the clue. If the question were about grouping transfers into batches, choose NEFT. Here look for continuous individual gross settlement.",
+    "hint": "NEFT → grouping transfers into batches. RTGS → continuous individual gross settlement."
+   },
+   "hi": {
+    "stem": "किस प्रणाली में हर अंतरण का उसी समय अलग सकल निपटान होता है?",
+    "options": [
+     "आरटीजीएस",
+     "एनईएफटी"
+    ],
+    "why": "आरटीजीएस का संकेत है: प्रत्येक लेनदेन का अलग सकल निपटान। तुलना करें: एनईएफटी — अंतरणों को समूहों में निपटाना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘अंतरणों को समूहों में निपटाना’ की, तो उत्तर होता एनईएफटी। यहाँ देखें: प्रत्येक लेनदेन का अलग सकल निपटान।",
+    "hint": "एनईएफटी → अंतरणों को समूहों में निपटाना। आरटीजीएस → प्रत्येक लेनदेन का अलग सकल निपटान।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "id": "u-di-select-relevant-rows",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Select relevant rows",
+  "idea": "Underline the categories named in the question. A table often gives more data than you need.",
+  "example": [
+   "Mon · parcels: 19",
+   "Tue · parcels: 51",
+   "Wed · parcels: 33",
+   "How many parcels were sent on Monday and Wednesday together?",
+   "Only the first and last rows belong in the sum.",
+   "19 + 33 = 52"
+  ]
+ },
+ "hi": {
+  "title": "सही पंक्तियाँ चुनना",
+  "idea": "प्रश्न में माँगी गई श्रेणियाँ पहचानें। तालिका में ज़रूरत से ज़्यादा जानकारी भी होती है।",
+  "example": [
+   "सोम · पार्सल: 19",
+   "मंगल · पार्सल: 51",
+   "बुध · पार्सल: 33",
+   "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+   "योग में केवल पहली और अंतिम पंक्ति आएँगी।",
+   "19 + 33 = 52"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-01-1",
+   "answer": 0,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "34",
+     "67",
+     "54",
+     "46"
+    ],
+    "why": "Only the first and last rows belong in the sum.\n13 + 21 = 34",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Underline the categories named in the question. A table often gives more data than you need."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "34",
+     "67",
+     "54",
+     "46"
+    ],
+    "why": "योग में केवल पहली और अंतिम पंक्ति आएँगी।\n13 + 21 = 34",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "प्रश्न में माँगी गई श्रेणियाँ पहचानें। तालिका में ज़रूरत से ज़्यादा जानकारी भी होती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     13,
+     33,
+     21
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   }
+  },
+  {
+   "id": "DI-01-2",
+   "answer": 1,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "50",
+     "37",
+     "59",
+     "73"
+    ],
+    "why": "Only the first and last rows belong in the sum.\n14 + 23 = 37",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Underline the categories named in the question. A table often gives more data than you need."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "50",
+     "37",
+     "59",
+     "73"
+    ],
+    "why": "योग में केवल पहली और अंतिम पंक्ति आएँगी।\n14 + 23 = 37",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "प्रश्न में माँगी गई श्रेणियाँ पहचानें। तालिका में ज़रूरत से ज़्यादा जानकारी भी होती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     14,
+     36,
+     23
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   }
+  },
+  {
+   "id": "DI-01-3",
+   "answer": 2,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "79",
+     "64",
+     "40",
+     "54"
+    ],
+    "why": "Only the first and last rows belong in the sum.\n15 + 25 = 40",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Underline the categories named in the question. A table often gives more data than you need."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "79",
+     "64",
+     "40",
+     "54"
+    ],
+    "why": "योग में केवल पहली और अंतिम पंक्ति आएँगी।\n15 + 25 = 40",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "प्रश्न में माँगी गई श्रेणियाँ पहचानें। तालिका में ज़रूरत से ज़्यादा जानकारी भी होती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     15,
+     39,
+     25
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   }
+  },
+  {
+   "id": "DI-16-1",
+   "answer": 1,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "58",
+     "43",
+     "69",
+     "85"
+    ],
+    "why": "Only the first and last rows belong in the sum.\n16 + 27 = 43",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Underline the categories named in the question. A table often gives more data than you need."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "58",
+     "43",
+     "69",
+     "85"
+    ],
+    "why": "योग में केवल पहली और अंतिम पंक्ति आएँगी।\n16 + 27 = 43",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "प्रश्न में माँगी गई श्रेणियाँ पहचानें। तालिका में ज़रूरत से ज़्यादा जानकारी भी होती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     16,
+     42,
+     27
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   }
+  },
+  {
+   "id": "DI-16-2",
+   "answer": 2,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "91",
+     "74",
+     "46",
+     "62"
+    ],
+    "why": "Only the first and last rows belong in the sum.\n17 + 29 = 46",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Underline the categories named in the question. A table often gives more data than you need."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "91",
+     "74",
+     "46",
+     "62"
+    ],
+    "why": "योग में केवल पहली और अंतिम पंक्ति आएँगी।\n17 + 29 = 46",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "प्रश्न में माँगी गई श्रेणियाँ पहचानें। तालिका में ज़रूरत से ज़्यादा जानकारी भी होती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     17,
+     45,
+     29
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   }
+  },
+  {
+   "id": "DI-16-3",
+   "answer": 3,
+   "en": {
+    "stem": "How many parcels were sent on Monday and Wednesday together?",
+    "options": [
+     "66",
+     "79",
+     "97",
+     "49"
+    ],
+    "why": "Only the first and last rows belong in the sum.\n18 + 31 = 49",
+    "alternate": "Add all three days, then remove Tuesday to check.",
+    "hint": "Underline the categories named in the question. A table often gives more data than you need."
+   },
+   "hi": {
+    "stem": "सोमवार और बुधवार को मिलाकर कितने पार्सल भेजे गए?",
+    "options": [
+     "66",
+     "79",
+     "97",
+     "49"
+    ],
+    "why": "योग में केवल पहली और अंतिम पंक्ति आएँगी।\n18 + 31 = 49",
+    "alternate": "जाँच के लिए तीनों दिन जोड़कर मंगलवार घटाएँ।",
+    "hint": "प्रश्न में माँगी गई श्रेणियाँ पहचानें। तालिका में ज़रूरत से ज़्यादा जानकारी भी होती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     18,
+     48,
+     31
+    ],
+    "en": [
+     "Mon (parcels)",
+     "Tue (parcels)",
+     "Wed (parcels)"
+    ],
+    "hi": [
+     "सोम (पार्सल)",
+     "मंगल (पार्सल)",
+     "बुध (पार्सल)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

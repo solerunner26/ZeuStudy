@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-discount",
+ "subject": "quant",
+ "chapter": "profit_loss",
+ "en": {
+  "title": "Discount",
+  "idea": "The amount paid and the saving together make the marked price. A discount reduces what you pay.",
+  "example": [
+   "A bag marked ₹1200 has a 5% discount. How many rupees do you pay?",
+   "You pay 95% of the marked price.",
+   "1200 × (100 − 5) ÷ 100 = 1140"
+  ]
+ },
+ "hi": {
+  "title": "छूट",
+  "idea": "चुकाई रकम और बचत जोड़कर अंकित मूल्य मिलता है। छूट से भुगतान कम होता है।",
+  "example": [
+   "₹1200 के बैग पर 5% छूट है। कितने रुपये चुकाएँगे?",
+   "आप अंकित मूल्य का 95% चुकाते हैं।",
+   "1200 × (100 − 5) ÷ 100 = 1140"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-02-1",
+   "answer": 2,
+   "en": {
+    "stem": "A bag marked ₹600 has a 5% discount. How many rupees do you pay?",
+    "options": [
+     "600",
+     "30",
+     "570",
+     "630"
+    ],
+    "why": "You pay 95% of the marked price.\n600 × (100 − 5) ÷ 100 = 570",
+    "alternate": "First find the saving ₹30, then subtract it. Do not report the saving as the bill.",
+    "hint": "The amount paid and the saving together make the marked price. A discount reduces what you pay."
+   },
+   "hi": {
+    "stem": "₹600 के बैग पर 5% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "600",
+     "30",
+     "570",
+     "630"
+    ],
+    "why": "आप अंकित मूल्य का 95% चुकाते हैं।\n600 × (100 − 5) ÷ 100 = 570",
+    "alternate": "पहले ₹30 की बचत निकालकर उसे घटाएँ। बचत ही बिल नहीं है।",
+    "hint": "चुकाई रकम और बचत जोड़कर अंकित मूल्य मिलता है। छूट से भुगतान कम होता है।"
+   }
+  },
+  {
+   "id": "Maths-02-2",
+   "answer": 3,
+   "en": {
+    "stem": "A bag marked ₹700 has a 10% discount. How many rupees do you pay?",
+    "options": [
+     "770",
+     "70",
+     "700",
+     "630"
+    ],
+    "why": "You pay 90% of the marked price.\n700 × (100 − 10) ÷ 100 = 630",
+    "alternate": "First find the saving ₹70, then subtract it. Do not report the saving as the bill.",
+    "hint": "The amount paid and the saving together make the marked price. A discount reduces what you pay."
+   },
+   "hi": {
+    "stem": "₹700 के बैग पर 10% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "770",
+     "70",
+     "700",
+     "630"
+    ],
+    "why": "आप अंकित मूल्य का 90% चुकाते हैं।\n700 × (100 − 10) ÷ 100 = 630",
+    "alternate": "पहले ₹70 की बचत निकालकर उसे घटाएँ। बचत ही बिल नहीं है।",
+    "hint": "चुकाई रकम और बचत जोड़कर अंकित मूल्य मिलता है। छूट से भुगतान कम होता है।"
+   }
+  },
+  {
+   "id": "Maths-02-3",
+   "answer": 0,
+   "en": {
+    "stem": "A bag marked ₹800 has a 15% discount. How many rupees do you pay?",
+    "options": [
+     "680",
+     "800",
+     "120",
+     "920"
+    ],
+    "why": "You pay 85% of the marked price.\n800 × (100 − 15) ÷ 100 = 680",
+    "alternate": "First find the saving ₹120, then subtract it. Do not report the saving as the bill.",
+    "hint": "The amount paid and the saving together make the marked price. A discount reduces what you pay."
+   },
+   "hi": {
+    "stem": "₹800 के बैग पर 15% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "680",
+     "800",
+     "120",
+     "920"
+    ],
+    "why": "आप अंकित मूल्य का 85% चुकाते हैं।\n800 × (100 − 15) ÷ 100 = 680",
+    "alternate": "पहले ₹120 की बचत निकालकर उसे घटाएँ। बचत ही बिल नहीं है।",
+    "hint": "चुकाई रकम और बचत जोड़कर अंकित मूल्य मिलता है। छूट से भुगतान कम होता है।"
+   }
+  },
+  {
+   "id": "Maths-17-1",
+   "answer": 3,
+   "en": {
+    "stem": "A bag marked ₹900 has a 20% discount. How many rupees do you pay?",
+    "options": [
+     "1080",
+     "180",
+     "900",
+     "720"
+    ],
+    "why": "You pay 80% of the marked price.\n900 × (100 − 20) ÷ 100 = 720",
+    "alternate": "First find the saving ₹180, then subtract it. Do not report the saving as the bill.",
+    "hint": "The amount paid and the saving together make the marked price. A discount reduces what you pay."
+   },
+   "hi": {
+    "stem": "₹900 के बैग पर 20% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "1080",
+     "180",
+     "900",
+     "720"
+    ],
+    "why": "आप अंकित मूल्य का 80% चुकाते हैं।\n900 × (100 − 20) ÷ 100 = 720",
+    "alternate": "पहले ₹180 की बचत निकालकर उसे घटाएँ। बचत ही बिल नहीं है।",
+    "hint": "चुकाई रकम और बचत जोड़कर अंकित मूल्य मिलता है। छूट से भुगतान कम होता है।"
+   }
+  },
+  {
+   "id": "Maths-17-2",
+   "answer": 0,
+   "en": {
+    "stem": "A bag marked ₹1000 has a 25% discount. How many rupees do you pay?",
+    "options": [
+     "750",
+     "1000",
+     "250",
+     "1250"
+    ],
+    "why": "You pay 75% of the marked price.\n1000 × (100 − 25) ÷ 100 = 750",
+    "alternate": "First find the saving ₹250, then subtract it. Do not report the saving as the bill.",
+    "hint": "The amount paid and the saving together make the marked price. A discount reduces what you pay."
+   },
+   "hi": {
+    "stem": "₹1000 के बैग पर 25% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "750",
+     "1000",
+     "250",
+     "1250"
+    ],
+    "why": "आप अंकित मूल्य का 75% चुकाते हैं।\n1000 × (100 − 25) ÷ 100 = 750",
+    "alternate": "पहले ₹250 की बचत निकालकर उसे घटाएँ। बचत ही बिल नहीं है।",
+    "hint": "चुकाई रकम और बचत जोड़कर अंकित मूल्य मिलता है। छूट से भुगतान कम होता है।"
+   }
+  },
+  {
+   "id": "Maths-17-3",
+   "answer": 1,
+   "en": {
+    "stem": "A bag marked ₹1100 has a 30% discount. How many rupees do you pay?",
+    "options": [
+     "1430",
+     "770",
+     "330",
+     "1100"
+    ],
+    "why": "You pay 70% of the marked price.\n1100 × (100 − 30) ÷ 100 = 770",
+    "alternate": "First find the saving ₹330, then subtract it. Do not report the saving as the bill.",
+    "hint": "The amount paid and the saving together make the marked price. A discount reduces what you pay."
+   },
+   "hi": {
+    "stem": "₹1100 के बैग पर 30% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "1430",
+     "770",
+     "330",
+     "1100"
+    ],
+    "why": "आप अंकित मूल्य का 70% चुकाते हैं।\n1100 × (100 − 30) ÷ 100 = 770",
+    "alternate": "पहले ₹330 की बचत निकालकर उसे घटाएँ। बचत ही बिल नहीं है।",
+    "hint": "चुकाई रकम और बचत जोड़कर अंकित मूल्य मिलता है। छूट से भुगतान कम होता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

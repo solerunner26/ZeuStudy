@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-government-expenditure",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Government expenditure",
+  "idea": "Revenue expenditure → routine spending without creating assets or reducing liabilities. Capital expenditure → asset creation or reduction in liabilities.",
+  "example": [
+   "Clue: asset creation or reduction in liabilities. Match: Capital expenditure. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "सरकारी व्यय",
+  "idea": "राजस्व व्यय → परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च। पूँजीगत व्यय → संपत्ति निर्माण या दायित्व में कमी।",
+  "example": [
+   "संकेत: संपत्ति निर्माण या दायित्व में कमी। सही जोड़ी: पूँजीगत व्यय। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_25_1",
+   "answer": 0,
+   "en": {
+    "stem": "A department pays routine office electricity bills. Classify this spending.",
+    "options": [
+     "Revenue expenditure",
+     "Capital expenditure"
+    ],
+    "why": "Revenue expenditure fits the clue: routine spending without creating assets or reducing liabilities. Compare Capital expenditure: asset creation or reduction in liabilities.",
+    "alternate": "Swap the clue. If the question were about asset creation or reduction in liabilities, choose Capital expenditure. Here look for routine spending without creating assets or reducing liabilities.",
+    "hint": "Revenue expenditure → routine spending without creating assets or reducing liabilities. Capital expenditure → asset creation or reduction in liabilities."
+   },
+   "hi": {
+    "stem": "विभाग कार्यालय का नियमित बिजली बिल चुकाता है। खर्च पहचानें।",
+    "options": [
+     "राजस्व व्यय",
+     "पूँजीगत व्यय"
+    ],
+    "why": "राजस्व व्यय का संकेत है: परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च। तुलना करें: पूँजीगत व्यय — संपत्ति निर्माण या दायित्व में कमी।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘संपत्ति निर्माण या दायित्व में कमी’ की, तो उत्तर होता पूँजीगत व्यय। यहाँ देखें: परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च।",
+    "hint": "राजस्व व्यय → परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च। पूँजीगत व्यय → संपत्ति निर्माण या दायित्व में कमी।"
+   }
+  },
+  {
+   "id": "GA_25_2",
+   "answer": 0,
+   "en": {
+    "stem": "A ministry constructs its own permanent office building. Classify this outlay.",
+    "options": [
+     "Capital expenditure",
+     "Revenue expenditure"
+    ],
+    "why": "Capital expenditure fits the clue: asset creation or reduction in liabilities. Compare Revenue expenditure: routine spending without creating assets or reducing liabilities.",
+    "alternate": "Swap the clue. If the question were about routine spending without creating assets or reducing liabilities, choose Revenue expenditure. Here look for asset creation or reduction in liabilities.",
+    "hint": "Revenue expenditure → routine spending without creating assets or reducing liabilities. Capital expenditure → asset creation or reduction in liabilities."
+   },
+   "hi": {
+    "stem": "मंत्रालय अपना स्थायी कार्यालय भवन बनाता है। यह कौन सा व्यय है?",
+    "options": [
+     "पूँजीगत व्यय",
+     "राजस्व व्यय"
+    ],
+    "why": "पूँजीगत व्यय का संकेत है: संपत्ति निर्माण या दायित्व में कमी। तुलना करें: राजस्व व्यय — परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च’ की, तो उत्तर होता राजस्व व्यय। यहाँ देखें: संपत्ति निर्माण या दायित्व में कमी।",
+    "hint": "राजस्व व्यय → परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च। पूँजीगत व्यय → संपत्ति निर्माण या दायित्व में कमी।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

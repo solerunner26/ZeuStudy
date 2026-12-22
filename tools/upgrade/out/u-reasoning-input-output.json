@@ -1,0 +1,473 @@
+{
+ "id": "u-reasoning-input-output",
+ "subject": "reasoning",
+ "chapter": "input_output",
+ "en": {
+  "title": "Input–output: applying a machine rule",
+  "idea": "In an input–output question a 'machine' takes a number (the input), does the same fixed operations to it and gives a result (the output). Every input goes through exactly the same rule. Your job is to read or find the rule and apply it to a new input.\n\nOrder matters. 'Rule: × 3, + 2' means first multiply by 3, then add 2. With 7: 7 × 3 = 21, then 21 + 2 = 23. If you add first, (7 + 2) × 3 = 27, which is a different answer. So always follow the steps from left to right, as printed.\n\nMethod: 1) Read the rule and note the order of the steps. 2) Check it on the given pair, to be sure you read it correctly. 3) Apply the same steps to the new input, starting from the new input and not from the first output. 4) Check by working backward: undo the last step first (subtract 2, then divide by 3).\n\nIf the rule is not printed, find it from the pairs. Compare each output with its input: is it about double, about triple? Try that multiplication, then see what must be added or subtracted, and test the rule on every pair. Example: 4 → 9 and 6 → 13. Try × 2: 4 × 2 = 8, so add 1 to get 9; check 6 × 2 + 1 = 13. The rule is × 2, + 1.",
+  "example": [
+   "Rule: × 2, + 1. What is the output for 6?",
+   "Step 1: 6 × 2 = 12.",
+   "Step 2: 12 + 1 = 13.",
+   "13 – multiply first, then add."
+  ]
+ },
+ "hi": {
+  "title": "इनपुट–आउटपुट: मशीन का नियम लगाना",
+  "idea": "इनपुट–आउटपुट प्रश्न में एक 'मशीन' एक संख्या (इनपुट) लेती है, उस पर तय काम करती है और परिणाम (आउटपुट) देती है। हर इनपुट पर बिल्कुल वही नियम लगता है। आपको नियम पढ़ना या खोजना है और उसे नए इनपुट पर लगाना है।\n\nक्रम ज़रूरी है। 'नियम: × 3, + 2' का अर्थ है पहले 3 से गुणा, फिर 2 जोड़ना। 7 के साथ: 7 × 3 = 21, फिर 21 + 2 = 23। अगर पहले जोड़ें तो (7 + 2) × 3 = 27, जो अलग उत्तर है। इसलिए काम हमेशा छपे क्रम में, बाएँ से दाएँ करें।\n\nतरीका: 1) नियम पढ़ें और कामों का क्रम देखें। 2) दिए गए जोड़े पर नियम जाँचें, ताकि पढ़ने में गलती न हो। 3) वही काम नए इनपुट पर करें; नए इनपुट से शुरू करें, पहले आउटपुट से नहीं। 4) उलटा चलकर जाँचें: पहले आखिरी काम उलटें (2 घटाएँ, फिर 3 से भाग दें)।\n\nअगर नियम छपा न हो, तो जोड़ों से खोजें। हर आउटपुट की इनपुट से तुलना करें: लगभग दोगुना है या तिगुना? वह गुणा आज़माएँ, फिर देखें कितना जोड़ना या घटाना है, और नियम हर जोड़े पर जाँचें। उदाहरण: 4 → 9 और 6 → 13। × 2 आज़माएँ: 4 × 2 = 8, तो 9 के लिए 1 जोड़ें; जाँच 6 × 2 + 1 = 13। नियम है × 2, + 1।",
+  "example": [
+   "नियम: × 2, + 1। 6 का आउटपुट क्या है?",
+   "चरण 1: 6 × 2 = 12।",
+   "चरण 2: 12 + 1 = 13।",
+   "13 – पहले गुणा, फिर जोड़।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-09-1",
+   "answer": 3,
+   "en": {
+    "stem": "Rule: × 2. Complete 5 → 10 • 9 → ?",
+    "options": [
+     "20",
+     "17",
+     "19",
+     "18"
+    ],
+    "why": "Apply the rule to the new input: 9 × 2 = 18. (Check the given pair: 5 × 2 = 10.)",
+    "alternate": "Work backward: 18 ÷ 2 = 9, which is the input, so the answer fits.",
+    "hint": "Use the new input 9, not the first output 10."
+   },
+   "hi": {
+    "stem": "नियम: × 2। पूरा करें 5 → 10 • 9 → ?",
+    "options": [
+     "20",
+     "17",
+     "19",
+     "18"
+    ],
+    "why": "नियम नए इनपुट पर लगाएँ: 9 × 2 = 18। (दिए जोड़े की जाँच: 5 × 2 = 10।)",
+    "alternate": "उलटी जाँच: 18 ÷ 2 = 9, जो इनपुट है, इसलिए उत्तर सही है।",
+    "hint": "नया इनपुट 9 लें, पहला आउटपुट 10 नहीं।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-09-2",
+   "answer": 0,
+   "en": {
+    "stem": "Rule: × 2. Complete 6 → 12 • 10 → ?",
+    "options": [
+     "20",
+     "22",
+     "19",
+     "21"
+    ],
+    "why": "Apply the rule to the new input: 10 × 2 = 20. (Check the given pair: 6 × 2 = 12.)",
+    "alternate": "Work backward: 20 ÷ 2 = 10, which is the input, so the answer fits.",
+    "hint": "Use the new input 10, not the first output 12."
+   },
+   "hi": {
+    "stem": "नियम: × 2। पूरा करें 6 → 12 • 10 → ?",
+    "options": [
+     "20",
+     "22",
+     "19",
+     "21"
+    ],
+    "why": "नियम नए इनपुट पर लगाएँ: 10 × 2 = 20। (दिए जोड़े की जाँच: 6 × 2 = 12।)",
+    "alternate": "उलटी जाँच: 20 ÷ 2 = 10, जो इनपुट है, इसलिए उत्तर सही है।",
+    "hint": "नया इनपुट 10 लें, पहला आउटपुट 12 नहीं।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-19-1",
+   "answer": 0,
+   "en": {
+    "stem": "Rule: × 3, + 2. Complete 7 → 23 • 11 → ?",
+    "options": [
+     "35",
+     "36",
+     "37",
+     "34"
+    ],
+    "why": "Step 1: 11 × 3 = 33. Step 2: 33 + 2 = 35. (Check the given pair: 7 × 3 = 21, 21 + 2 = 23.)",
+    "alternate": "Work backward from 35: undo the last step first (35 − 2 = 33), then 33 ÷ 3 = 11.",
+    "hint": "Multiply first, then add 2, starting from the new input 11."
+   },
+   "hi": {
+    "stem": "नियम: × 3, + 2। पूरा करें 7 → 23 • 11 → ?",
+    "options": [
+     "35",
+     "36",
+     "37",
+     "34"
+    ],
+    "why": "चरण 1: 11 × 3 = 33। चरण 2: 33 + 2 = 35। (दिए जोड़े की जाँच: 7 × 3 = 21, 21 + 2 = 23।)",
+    "alternate": "35 से उलटा चलें: पहले आखिरी काम उलटें (35 − 2 = 33), फिर 33 ÷ 3 = 11।",
+    "hint": "नए इनपुट 11 से शुरू करें: पहले गुणा, फिर 2 जोड़ें।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-19-2",
+   "answer": 3,
+   "en": {
+    "stem": "Rule: × 3, + 2. Complete 8 → 26 • 12 → ?",
+    "options": [
+     "40",
+     "37",
+     "39",
+     "38"
+    ],
+    "why": "Step 1: 12 × 3 = 36. Step 2: 36 + 2 = 38. (Check the given pair: 8 × 3 = 24, 24 + 2 = 26.)",
+    "alternate": "Work backward from 38: undo the last step first (38 − 2 = 36), then 36 ÷ 3 = 12.",
+    "hint": "Multiply first, then add 2, starting from the new input 12."
+   },
+   "hi": {
+    "stem": "नियम: × 3, + 2। पूरा करें 8 → 26 • 12 → ?",
+    "options": [
+     "40",
+     "37",
+     "39",
+     "38"
+    ],
+    "why": "चरण 1: 12 × 3 = 36। चरण 2: 36 + 2 = 38। (दिए जोड़े की जाँच: 8 × 3 = 24, 24 + 2 = 26।)",
+    "alternate": "38 से उलटा चलें: पहले आखिरी काम उलटें (38 − 2 = 36), फिर 36 ÷ 3 = 12।",
+    "hint": "नए इनपुट 12 से शुरू करें: पहले गुणा, फिर 2 जोड़ें।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-29-1",
+   "answer": 1,
+   "en": {
+    "stem": "Rule: × 4, − 3. Complete 9 → 33 • 13 → ?",
+    "options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "why": "Step 1: 13 × 4 = 52. Step 2: 52 − 3 = 49. (Check the given pair: 9 × 4 = 36, 36 − 3 = 33.)",
+    "alternate": "Work backward from 49: undo the last step first (49 + 3 = 52), then 52 ÷ 4 = 13.",
+    "hint": "Multiply first, then subtract 3, starting from the new input 13."
+   },
+   "hi": {
+    "stem": "नियम: × 4, − 3। पूरा करें 9 → 33 • 13 → ?",
+    "options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "why": "चरण 1: 13 × 4 = 52। चरण 2: 52 − 3 = 49। (दिए जोड़े की जाँच: 9 × 4 = 36, 36 − 3 = 33।)",
+    "alternate": "49 से उलटा चलें: पहले आखिरी काम उलटें (49 + 3 = 52), फिर 52 ÷ 4 = 13।",
+    "hint": "नए इनपुट 13 से शुरू करें: पहले गुणा, फिर 3 घटाएँ।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-29-2",
+   "answer": 1,
+   "en": {
+    "stem": "Rule: × 4, − 3. Complete 10 → 37 • 14 → ?",
+    "options": [
+     "55",
+     "53",
+     "54",
+     "52"
+    ],
+    "why": "Step 1: 14 × 4 = 56. Step 2: 56 − 3 = 53. (Check the given pair: 10 × 4 = 40, 40 − 3 = 37.)",
+    "alternate": "Work backward from 53: undo the last step first (53 + 3 = 56), then 56 ÷ 4 = 14.",
+    "hint": "Multiply first, then subtract 3, starting from the new input 14."
+   },
+   "hi": {
+    "stem": "नियम: × 4, − 3। पूरा करें 10 → 37 • 14 → ?",
+    "options": [
+     "55",
+     "53",
+     "54",
+     "52"
+    ],
+    "why": "चरण 1: 14 × 4 = 56। चरण 2: 56 − 3 = 53। (दिए जोड़े की जाँच: 10 × 4 = 40, 40 − 3 = 37।)",
+    "alternate": "53 से उलटा चलें: पहले आखिरी काम उलटें (53 + 3 = 56), फिर 56 ÷ 4 = 14।",
+    "hint": "नए इनपुट 14 से शुरू करें: पहले गुणा, फिर 3 घटाएँ।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-29-3",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "A machine gives 4 → 13 and 7 → 22. Using the same rule, what is the output for 12?",
+    "options": [
+     "38",
+     "31",
+     "36",
+     "37"
+    ],
+    "why": "Find the rule: 4 × 3 = 12, 12 + 1 = 13; check 7 × 3 = 21, 21 + 1 = 22. So the rule is × 3, + 1. For 12: 12 × 3 = 36, 36 + 1 = 37.",
+    "alternate": "When the input goes up by 3 (4 to 7), the output goes up by 9 (13 to 22), so each 1 of input adds 3. From 7 to 12 is 5 more, so 22 + 5 × 3 = 37.",
+    "hint": "The outputs are about three times the inputs. What must be added after multiplying by 3?"
+   },
+   "hi": {
+    "stem": "एक मशीन 4 → 13 और 7 → 22 देती है। उसी नियम से 12 का आउटपुट क्या होगा?",
+    "options": [
+     "38",
+     "31",
+     "36",
+     "37"
+    ],
+    "why": "नियम खोजें: 4 × 3 = 12, 12 + 1 = 13; जाँच 7 × 3 = 21, 21 + 1 = 22। नियम है × 3, + 1। 12 के लिए: 12 × 3 = 36, 36 + 1 = 37।",
+    "alternate": "इनपुट 3 बढ़ने पर (4 से 7) आउटपुट 9 बढ़ता है (13 से 22), यानी इनपुट के हर 1 पर 3 बढ़ता है। 7 से 12 तक 5 अधिक है, इसलिए 22 + 5 × 3 = 37।",
+    "hint": "आउटपुट इनपुट के लगभग तीन गुने हैं। 3 से गुणा करने के बाद कितना जोड़ना होगा?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Input–output machines test whether you can follow a rule exactly, step by step, which is the core skill of SSC reasoning. Short versions ask for one output; longer SSC versions rearrange words and numbers step by step with the same idea: find the rule, then apply it the same way every time. The habit of checking a rule on known data before using it also helps in office work and data entry.",
+   "examples": [
+    {
+     "text": "Rule × 5: 4 → 20",
+     "note": "One step only: 4 × 5 = 20."
+    },
+    {
+     "text": "Rule × 3, + 2: 7 → 23",
+     "note": "Multiply first: 7 × 3 = 21, then add: 21 + 2 = 23."
+    },
+    {
+     "text": "Rule + 2, × 3: 7 → 27",
+     "note": "Same numbers, other order: (7 + 2) × 3 = 27. The order changes the answer."
+    },
+    {
+     "text": "Rule × 4, − 3: 10 → 37",
+     "note": "10 × 4 = 40, then 40 − 3 = 37."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Rule × 2: 5 → 10, 9 → 18 (not 20)",
+     "note": "Apply the rule to the new input 9, not to the earlier output 10. 10 × 2 = 20 is the trap."
+    },
+    {
+     "text": "Backward check: 35 − 2 = 33, 33 ÷ 3 = 11",
+     "note": "To undo × 3, + 2, undo the last step first: subtract 2, then divide by 3."
+    }
+   ]
+  },
+  "hi": {
+   "why": "इनपुट–आउटपुट मशीनें जाँचती हैं कि आप नियम को कदम-दर-कदम ठीक वैसे ही लगा पाते हैं या नहीं, जो SSC reasoning का मूल कौशल है। छोटे प्रश्न एक आउटपुट पूछते हैं; SSC के लंबे प्रश्न शब्दों और संख्याओं को कदम-दर-कदम सजाते हैं, पर विचार वही है: नियम खोजो, फिर हर बार वैसे ही लगाओ। किसी नियम को पहले ज्ञात आँकड़ों पर जाँचने की आदत दफ़्तर के काम और डेटा एंट्री में भी काम आती है।",
+   "examples": [
+    {
+     "text": "नियम × 5: 4 → 20",
+     "note": "केवल एक काम: 4 × 5 = 20।"
+    },
+    {
+     "text": "नियम × 3, + 2: 7 → 23",
+     "note": "पहले गुणा: 7 × 3 = 21, फिर जोड़: 21 + 2 = 23।"
+    },
+    {
+     "text": "नियम + 2, × 3: 7 → 27",
+     "note": "वही संख्याएँ, उलटा क्रम: (7 + 2) × 3 = 27। क्रम बदलने से उत्तर बदल जाता है।"
+    },
+    {
+     "text": "नियम × 4, − 3: 10 → 37",
+     "note": "10 × 4 = 40, फिर 40 − 3 = 37।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "नियम × 2: 5 → 10, 9 → 18 (20 नहीं)",
+     "note": "नियम नए इनपुट 9 पर लगाएँ, पिछले आउटपुट 10 पर नहीं। 10 × 2 = 20 जाल है।"
+    },
+    {
+     "text": "उलटी जाँच: 35 − 2 = 33, 33 ÷ 3 = 11",
+     "note": "× 3, + 2 को उलटने के लिए पहले आखिरी काम उलटें: 2 घटाएँ, फिर 3 से भाग दें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Rule × 3, + 2 applied to the input 11",
+    "parts": [
+     {
+      "text": "11",
+      "tag": "input"
+     },
+     {
+      "text": "× 3",
+      "tag": "step 1: multiply"
+     },
+     {
+      "text": "= 33",
+      "tag": "after step 1"
+     },
+     {
+      "text": "+ 2",
+      "tag": "step 2: add"
+     },
+     {
+      "text": "= 35",
+      "tag": "output"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "इनपुट 11 पर नियम × 3, + 2",
+    "parts": [
+     {
+      "text": "11",
+      "tag": "इनपुट"
+     },
+     {
+      "text": "× 3",
+      "tag": "चरण 1: गुणा"
+     },
+     {
+      "text": "= 33",
+      "tag": "चरण 1 के बाद"
+     },
+     {
+      "text": "+ 2",
+      "tag": "चरण 2: जोड़"
+     },
+     {
+      "text": "= 35",
+      "tag": "आउटपुट"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Rule: × 2, + 1. What is the output for 6?",
+    "steps": [
+     "Step 1: 6 × 2 = 12.",
+     "Step 2: 12 + 1 = 13."
+    ],
+    "answer": "13 – multiply first, then add."
+   },
+   "hi": {
+    "problem": "नियम: × 2, + 1। 6 का आउटपुट क्या है?",
+    "steps": [
+     "चरण 1: 6 × 2 = 12।",
+     "चरण 2: 12 + 1 = 13।"
+    ],
+    "answer": "13 – पहले गुणा, फिर जोड़।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Rule: × 3, − 4. What is the output for 9?",
+    "steps": [
+     "Step 1: 9 × 3 = 27.",
+     "Step 2: 27 − 4 = 23."
+    ],
+    "answer": "23 – the subtraction comes after the multiplication."
+   },
+   "hi": {
+    "problem": "नियम: × 3, − 4। 9 का आउटपुट क्या है?",
+    "steps": [
+     "चरण 1: 9 × 3 = 27।",
+     "चरण 2: 27 − 4 = 23।"
+    ],
+    "answer": "23 – घटाव गुणा के बाद होता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Rule: + 3, × 2. What is the output for 7?",
+    "steps": [
+     "Here the addition comes first: 7 + 3 = 10.",
+     "Then 10 × 2 = 20.",
+     "Doing × 2 first would give 7 × 2 + 3 = 17, which is wrong."
+    ],
+    "answer": "20 – follow the printed order."
+   },
+   "hi": {
+    "problem": "नियम: + 3, × 2। 7 का आउटपुट क्या है?",
+    "steps": [
+     "यहाँ जोड़ पहले है: 7 + 3 = 10।",
+     "फिर 10 × 2 = 20।",
+     "पहले × 2 करने पर 7 × 2 + 3 = 17 मिलेगा, जो गलत है।"
+    ],
+    "answer": "20 – छपे क्रम का पालन करें।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A machine gives 3 → 7 and 5 → 11. What does it give for 8?",
+    "steps": [
+     "Outputs are about double: try × 2.",
+     "3 × 2 = 6, so add 1 to get 7.",
+     "Check: 5 × 2 + 1 = 11. Rule: × 2, + 1.",
+     "For 8: 8 × 2 = 16, 16 + 1 = 17."
+    ],
+    "answer": "17 – the rule must fit every given pair."
+   },
+   "hi": {
+    "problem": "एक मशीन 3 → 7 और 5 → 11 देती है। 8 के लिए क्या देगी?",
+    "steps": [
+     "आउटपुट लगभग दोगुने हैं: × 2 आज़माएँ।",
+     "3 × 2 = 6, तो 7 के लिए 1 जोड़ें।",
+     "जाँच: 5 × 2 + 1 = 11। नियम: × 2, + 1।",
+     "8 के लिए: 8 × 2 = 16, 16 + 1 = 17।"
+    ],
+    "answer": "17 – नियम हर दिए जोड़े पर सही बैठना चाहिए।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Rule: × 4, − 3. The output is 45. What was the input?",
+    "steps": [
+     "Undo the last step first: 45 + 3 = 48.",
+     "Undo × 4: 48 ÷ 4 = 12.",
+     "Check: 12 × 4 = 48, 48 − 3 = 45."
+    ],
+    "answer": "12 – work backward in reverse order."
+   },
+   "hi": {
+    "problem": "नियम: × 4, − 3। आउटपुट 45 है। इनपुट क्या था?",
+    "steps": [
+     "पहले आखिरी काम उलटें: 45 + 3 = 48।",
+     "× 4 उलटें: 48 ÷ 4 = 12।",
+     "जाँच: 12 × 4 = 48, 48 − 3 = 45।"
+    ],
+    "answer": "12 – उलटे क्रम में पीछे चलें।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A machine gives 2 → 11 and 4 → 17. What does it give for 10?",
+    "steps": [
+     "Input up by 2 (2 to 4), output up by 6 (11 to 17): each 1 of input adds 3, so try × 3.",
+     "2 × 3 = 6, so add 5 to get 11.",
+     "Check: 4 × 3 + 5 = 17. Rule: × 3, + 5.",
+     "For 10: 10 × 3 = 30, 30 + 5 = 35."
+    ],
+    "answer": "35 – find the multiplier from how fast the output grows."
+   },
+   "hi": {
+    "problem": "एक मशीन 2 → 11 और 4 → 17 देती है। 10 के लिए क्या देगी?",
+    "steps": [
+     "इनपुट 2 बढ़ा (2 से 4), आउटपुट 6 बढ़ा (11 से 17): इनपुट के हर 1 पर 3, तो × 3 आज़माएँ।",
+     "2 × 3 = 6, तो 11 के लिए 5 जोड़ें।",
+     "जाँच: 4 × 3 + 5 = 17। नियम: × 3, + 5।",
+     "10 के लिए: 10 × 3 = 30, 30 + 5 = 35।"
+    ],
+    "answer": "35 – आउटपुट कितनी तेज़ी से बढ़ता है, उससे गुणक खोजें।"
+   }
+  }
+ ]
+}

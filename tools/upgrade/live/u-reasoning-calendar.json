@@ -1,0 +1,193 @@
+{
+ "id": "u-reasoning-calendar",
+ "subject": "reasoning",
+ "chapter": "calendar",
+ "en": {
+  "title": "Calendar",
+  "idea": "Weekdays repeat after 7 days. Remove complete weeks, then move in the requested direction.",
+  "example": [
+   "Monday + 8 days = Tuesday"
+  ]
+ },
+ "hi": {
+  "title": "सप्ताह चक्र",
+  "idea": "हर 7 दिन बाद वही वार आता है। पूरे सप्ताह हटाकर बची दूरी सही दिशा में चलें।",
+  "example": [
+   "सोमवार + 8 दिन = मंगलवार"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-05-1",
+   "answer": 1,
+   "en": {
+    "stem": "Today is Friday. Which weekday is 9 days later?",
+    "options": [
+     "Saturday",
+     "Sunday",
+     "Monday",
+     "Tuesday"
+    ],
+    "why": "9 = 7 × 1 + 2. Move 2 days later to Sunday.",
+    "alternate": "Count tomorrow as the first day forward, not today.",
+    "hint": "Weekdays repeat after 7 days. Remove complete weeks, then move in the requested direction."
+   },
+   "hi": {
+    "stem": "आज शुक्रवार है। 9 दिन बाद कौन सा वार होगा?",
+    "options": [
+     "शनिवार",
+     "रविवार",
+     "सोमवार",
+     "मंगलवार"
+    ],
+    "why": "9 = 7 × 1 + 2। 2 दिन बाद जाने पर रविवार आता है।",
+    "alternate": "आगे गिनते समय कल से शुरुआत करें, आज से नहीं।",
+    "hint": "हर 7 दिन बाद वही वार आता है। पूरे सप्ताह हटाकर बची दूरी सही दिशा में चलें।"
+   }
+  },
+  {
+   "id": "reasoning-05-2",
+   "answer": 1,
+   "en": {
+    "stem": "Today is Saturday. Which weekday is 10 days later?",
+    "options": [
+     "Wednesday",
+     "Tuesday",
+     "Thursday",
+     "Monday"
+    ],
+    "why": "10 = 7 × 1 + 3. Move 3 days later to Tuesday.",
+    "alternate": "Count tomorrow as the first day forward, not today.",
+    "hint": "Weekdays repeat after 7 days. Remove complete weeks, then move in the requested direction."
+   },
+   "hi": {
+    "stem": "आज शनिवार है। 10 दिन बाद कौन सा वार होगा?",
+    "options": [
+     "बुधवार",
+     "मंगलवार",
+     "गुरुवार",
+     "सोमवार"
+    ],
+    "why": "10 = 7 × 1 + 3। 3 दिन बाद जाने पर मंगलवार आता है।",
+    "alternate": "आगे गिनते समय कल से शुरुआत करें, आज से नहीं।",
+    "hint": "हर 7 दिन बाद वही वार आता है। पूरे सप्ताह हटाकर बची दूरी सही दिशा में चलें।"
+   }
+  },
+  {
+   "id": "reasoning-15-1",
+   "answer": 1,
+   "en": {
+    "stem": "Today is Sunday. Which weekday is 17 days earlier?",
+    "options": [
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday"
+    ],
+    "why": "17 = 7 × 2 + 3. Move 3 days earlier to Thursday.",
+    "alternate": "Count tomorrow as the first day forward, not today.",
+    "hint": "Weekdays repeat after 7 days. Remove complete weeks, then move in the requested direction."
+   },
+   "hi": {
+    "stem": "आज रविवार है। 17 दिन पहले कौन सा वार होगा?",
+    "options": [
+     "बुधवार",
+     "गुरुवार",
+     "शुक्रवार",
+     "शनिवार"
+    ],
+    "why": "17 = 7 × 2 + 3। 3 दिन पहले जाने पर गुरुवार आता है।",
+    "alternate": "आगे गिनते समय कल से शुरुआत करें, आज से नहीं।",
+    "hint": "हर 7 दिन बाद वही वार आता है। पूरे सप्ताह हटाकर बची दूरी सही दिशा में चलें।"
+   }
+  },
+  {
+   "id": "reasoning-15-2",
+   "answer": 3,
+   "en": {
+    "stem": "Today is Monday. Which weekday is 18 days earlier?",
+    "options": [
+     "Wednesday",
+     "Saturday",
+     "Friday",
+     "Thursday"
+    ],
+    "why": "18 = 7 × 2 + 4. Move 4 days earlier to Thursday.",
+    "alternate": "Count tomorrow as the first day forward, not today.",
+    "hint": "Weekdays repeat after 7 days. Remove complete weeks, then move in the requested direction."
+   },
+   "hi": {
+    "stem": "आज सोमवार है। 18 दिन पहले कौन सा वार होगा?",
+    "options": [
+     "बुधवार",
+     "शनिवार",
+     "शुक्रवार",
+     "गुरुवार"
+    ],
+    "why": "18 = 7 × 2 + 4। 4 दिन पहले जाने पर गुरुवार आता है।",
+    "alternate": "आगे गिनते समय कल से शुरुआत करें, आज से नहीं।",
+    "hint": "हर 7 दिन बाद वही वार आता है। पूरे सप्ताह हटाकर बची दूरी सही दिशा में चलें।"
+   }
+  },
+  {
+   "id": "reasoning-25-1",
+   "answer": 0,
+   "en": {
+    "stem": "Today is Tuesday. Which weekday is 53 days later?",
+    "options": [
+     "Saturday",
+     "Monday",
+     "Sunday",
+     "Friday"
+    ],
+    "why": "53 = 7 × 7 + 4. Move 4 days later to Saturday.",
+    "alternate": "Count tomorrow as the first day forward, not today.",
+    "hint": "Weekdays repeat after 7 days. Remove complete weeks, then move in the requested direction."
+   },
+   "hi": {
+    "stem": "आज मंगलवार है। 53 दिन बाद कौन सा वार होगा?",
+    "options": [
+     "शनिवार",
+     "सोमवार",
+     "रविवार",
+     "शुक्रवार"
+    ],
+    "why": "53 = 7 × 7 + 4। 4 दिन बाद जाने पर शनिवार आता है।",
+    "alternate": "आगे गिनते समय कल से शुरुआत करें, आज से नहीं।",
+    "hint": "हर 7 दिन बाद वही वार आता है। पूरे सप्ताह हटाकर बची दूरी सही दिशा में चलें।"
+   }
+  },
+  {
+   "id": "reasoning-25-2",
+   "answer": 1,
+   "en": {
+    "stem": "Today is Wednesday. Which weekday is 56 days later?",
+    "options": [
+     "Thursday",
+     "Wednesday",
+     "Tuesday",
+     "Friday"
+    ],
+    "why": "56 = 7 × 8 + 0. Move 0 days later to Wednesday.",
+    "alternate": "Count tomorrow as the first day forward, not today.",
+    "hint": "Weekdays repeat after 7 days. Remove complete weeks, then move in the requested direction."
+   },
+   "hi": {
+    "stem": "आज बुधवार है। 56 दिन बाद कौन सा वार होगा?",
+    "options": [
+     "गुरुवार",
+     "बुधवार",
+     "मंगलवार",
+     "शुक्रवार"
+    ],
+    "why": "56 = 7 × 8 + 0। 0 दिन बाद जाने पर बुधवार आता है।",
+    "alternate": "आगे गिनते समय कल से शुरुआत करें, आज से नहीं।",
+    "hint": "हर 7 दिन बाद वही वार आता है। पूरे सप्ताह हटाकर बची दूरी सही दिशा में चलें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

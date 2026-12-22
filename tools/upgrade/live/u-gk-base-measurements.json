@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-base-measurements",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Base measurements",
+  "idea": "metre → SI base unit of length. kilogram → SI base unit of mass.",
+  "example": [
+   "Clue: SI base unit of mass. Match: kilogram. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "मूल माप",
+  "idea": "मीटर → लंबाई का मूल एसआई मात्रक। किलोग्राम → द्रव्यमान का मूल एसआई मात्रक।",
+  "example": [
+   "संकेत: द्रव्यमान का मूल एसआई मात्रक। सही जोड़ी: किलोग्राम। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_21_1",
+   "answer": 1,
+   "en": {
+    "stem": "Which SI base unit measures the length of a running track?",
+    "options": [
+     "kilogram",
+     "metre",
+     "tesla",
+     "ampere"
+    ],
+    "why": "metre fits the clue: SI base unit of length. Compare kilogram: SI base unit of mass.",
+    "alternate": "Swap the clue. If the question were about SI base unit of mass, choose kilogram. Here look for SI base unit of length.",
+    "hint": "metre → SI base unit of length. kilogram → SI base unit of mass."
+   },
+   "hi": {
+    "stem": "दौड़ पथ की लंबाई किस मूल एसआई मात्रक में मापेंगे?",
+    "options": [
+     "किलोग्राम",
+     "मीटर",
+     "टेस्ला",
+     "ऐम्पियर"
+    ],
+    "why": "मीटर का संकेत है: लंबाई का मूल एसआई मात्रक। तुलना करें: किलोग्राम — द्रव्यमान का मूल एसआई मात्रक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘द्रव्यमान का मूल एसआई मात्रक’ की, तो उत्तर होता किलोग्राम। यहाँ देखें: लंबाई का मूल एसआई मात्रक।",
+    "hint": "मीटर → लंबाई का मूल एसआई मात्रक। किलोग्राम → द्रव्यमान का मूल एसआई मात्रक।"
+   }
+  },
+  {
+   "id": "GK_21_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which SI base unit describes a parcel's mass?",
+    "options": [
+     "metre",
+     "joule",
+     "becquerel",
+     "kilogram"
+    ],
+    "why": "kilogram fits the clue: SI base unit of mass. Compare metre: SI base unit of length.",
+    "alternate": "Swap the clue. If the question were about SI base unit of length, choose metre. Here look for SI base unit of mass.",
+    "hint": "metre → SI base unit of length. kilogram → SI base unit of mass."
+   },
+   "hi": {
+    "stem": "पार्सल का द्रव्यमान किस मूल एसआई मात्रक में लिखेंगे?",
+    "options": [
+     "मीटर",
+     "जूल",
+     "बेकरेल",
+     "किलोग्राम"
+    ],
+    "why": "किलोग्राम का संकेत है: द्रव्यमान का मूल एसआई मात्रक। तुलना करें: मीटर — लंबाई का मूल एसआई मात्रक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘लंबाई का मूल एसआई मात्रक’ की, तो उत्तर होता मीटर। यहाँ देखें: द्रव्यमान का मूल एसआई मात्रक।",
+    "hint": "मीटर → लंबाई का मूल एसआई मात्रक। किलोग्राम → द्रव्यमान का मूल एसआई मात्रक।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

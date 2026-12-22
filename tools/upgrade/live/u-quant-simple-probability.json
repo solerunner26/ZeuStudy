@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-simple-probability",
+ "subject": "quant",
+ "chapter": "probability",
+ "en": {
+  "title": "Simple probability",
+  "idea": "For equally likely outcomes, divide favorable outcomes by all possible outcomes.",
+  "example": [
+   "A bag has 29 red and 71 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+   "Count both colors in the denominator.",
+   "29 × 100 ÷ (29 + 71) = 29"
+  ]
+ },
+ "hi": {
+  "title": "सरल प्रायिकता",
+  "idea": "जब सभी परिणाम समान रूप से संभव हों तो अनुकूल परिणामों को कुल परिणामों से भाग दें।",
+  "example": [
+   "थैले में 29 लाल और 71 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+   "हर में दोनों रंगों के टोकन गिनें।",
+   "29 × 100 ÷ (29 + 71) = 29"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-14-1",
+   "answer": 2,
+   "en": {
+    "stem": "A bag has 17 red and 83 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "83",
+     "50",
+     "17",
+     "22"
+    ],
+    "why": "Count both colors in the denominator.\n17 × 100 ÷ (17 + 83) = 17",
+    "alternate": "Red tokens are fewer than blue, so red must be less likely than an even split.",
+    "hint": "For equally likely outcomes, divide favorable outcomes by all possible outcomes."
+   },
+   "hi": {
+    "stem": "थैले में 17 लाल और 83 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "83",
+     "50",
+     "17",
+     "22"
+    ],
+    "why": "हर में दोनों रंगों के टोकन गिनें।\n17 × 100 ÷ (17 + 83) = 17",
+    "alternate": "लाल टोकन नीले से कम हैं। इसलिए लाल की संभावना आधे से कम होगी।",
+    "hint": "जब सभी परिणाम समान रूप से संभव हों तो अनुकूल परिणामों को कुल परिणामों से भाग दें।"
+   }
+  },
+  {
+   "id": "Maths-14-2",
+   "answer": 3,
+   "en": {
+    "stem": "A bag has 19 red and 81 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "24",
+     "50",
+     "81",
+     "19"
+    ],
+    "why": "Count both colors in the denominator.\n19 × 100 ÷ (19 + 81) = 19",
+    "alternate": "Red tokens are fewer than blue, so red must be less likely than an even split.",
+    "hint": "For equally likely outcomes, divide favorable outcomes by all possible outcomes."
+   },
+   "hi": {
+    "stem": "थैले में 19 लाल और 81 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "24",
+     "50",
+     "81",
+     "19"
+    ],
+    "why": "हर में दोनों रंगों के टोकन गिनें।\n19 × 100 ÷ (19 + 81) = 19",
+    "alternate": "लाल टोकन नीले से कम हैं। इसलिए लाल की संभावना आधे से कम होगी।",
+    "hint": "जब सभी परिणाम समान रूप से संभव हों तो अनुकूल परिणामों को कुल परिणामों से भाग दें।"
+   }
+  },
+  {
+   "id": "Maths-14-3",
+   "answer": 0,
+   "en": {
+    "stem": "A bag has 21 red and 79 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "21",
+     "79",
+     "50",
+     "26"
+    ],
+    "why": "Count both colors in the denominator.\n21 × 100 ÷ (21 + 79) = 21",
+    "alternate": "Red tokens are fewer than blue, so red must be less likely than an even split.",
+    "hint": "For equally likely outcomes, divide favorable outcomes by all possible outcomes."
+   },
+   "hi": {
+    "stem": "थैले में 21 लाल और 79 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "21",
+     "79",
+     "50",
+     "26"
+    ],
+    "why": "हर में दोनों रंगों के टोकन गिनें।\n21 × 100 ÷ (21 + 79) = 21",
+    "alternate": "लाल टोकन नीले से कम हैं। इसलिए लाल की संभावना आधे से कम होगी।",
+    "hint": "जब सभी परिणाम समान रूप से संभव हों तो अनुकूल परिणामों को कुल परिणामों से भाग दें।"
+   }
+  },
+  {
+   "id": "Maths-29-1",
+   "answer": 3,
+   "en": {
+    "stem": "A bag has 23 red and 77 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "28",
+     "50",
+     "77",
+     "23"
+    ],
+    "why": "Count both colors in the denominator.\n23 × 100 ÷ (23 + 77) = 23",
+    "alternate": "Red tokens are fewer than blue, so red must be less likely than an even split.",
+    "hint": "For equally likely outcomes, divide favorable outcomes by all possible outcomes."
+   },
+   "hi": {
+    "stem": "थैले में 23 लाल और 77 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "28",
+     "50",
+     "77",
+     "23"
+    ],
+    "why": "हर में दोनों रंगों के टोकन गिनें।\n23 × 100 ÷ (23 + 77) = 23",
+    "alternate": "लाल टोकन नीले से कम हैं। इसलिए लाल की संभावना आधे से कम होगी।",
+    "hint": "जब सभी परिणाम समान रूप से संभव हों तो अनुकूल परिणामों को कुल परिणामों से भाग दें।"
+   }
+  },
+  {
+   "id": "Maths-29-2",
+   "answer": 0,
+   "en": {
+    "stem": "A bag has 25 red and 75 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "25",
+     "75",
+     "50",
+     "30"
+    ],
+    "why": "Count both colors in the denominator.\n25 × 100 ÷ (25 + 75) = 25",
+    "alternate": "Red tokens are fewer than blue, so red must be less likely than an even split.",
+    "hint": "For equally likely outcomes, divide favorable outcomes by all possible outcomes."
+   },
+   "hi": {
+    "stem": "थैले में 25 लाल और 75 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "25",
+     "75",
+     "50",
+     "30"
+    ],
+    "why": "हर में दोनों रंगों के टोकन गिनें।\n25 × 100 ÷ (25 + 75) = 25",
+    "alternate": "लाल टोकन नीले से कम हैं। इसलिए लाल की संभावना आधे से कम होगी।",
+    "hint": "जब सभी परिणाम समान रूप से संभव हों तो अनुकूल परिणामों को कुल परिणामों से भाग दें।"
+   }
+  },
+  {
+   "id": "Maths-29-3",
+   "answer": 1,
+   "en": {
+    "stem": "A bag has 27 red and 73 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "32",
+     "27",
+     "50",
+     "73"
+    ],
+    "why": "Count both colors in the denominator.\n27 × 100 ÷ (27 + 73) = 27",
+    "alternate": "Red tokens are fewer than blue, so red must be less likely than an even split.",
+    "hint": "For equally likely outcomes, divide favorable outcomes by all possible outcomes."
+   },
+   "hi": {
+    "stem": "थैले में 27 लाल और 73 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "32",
+     "27",
+     "50",
+     "73"
+    ],
+    "why": "हर में दोनों रंगों के टोकन गिनें।\n27 × 100 ÷ (27 + 73) = 27",
+    "alternate": "लाल टोकन नीले से कम हैं। इसलिए लाल की संभावना आधे से कम होगी।",
+    "hint": "जब सभी परिणाम समान रूप से संभव हों तो अनुकूल परिणामों को कुल परिणामों से भाग दें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

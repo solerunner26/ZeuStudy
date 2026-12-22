@@ -1,0 +1,311 @@
+{
+ "id": "u-di-weighted-totals",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Weighted totals",
+  "idea": "Frequencies count people, not points. Each category contributes its value once per person.",
+  "example": [
+   "1 pt · people: 12",
+   "2 pt · people: 15",
+   "3 pt · people: 17",
+   "Find the total points scored by the group.",
+   "Multiply the headcount in each row by its points, then add.",
+   "12 + 2 × 15 + 3 × 17 = 93"
+  ]
+ },
+ "hi": {
+  "title": "भारित योग",
+  "idea": "आवृत्ति व्यक्तियों को गिनती है, अंकों को नहीं। हर व्यक्ति अपनी श्रेणी के अंक जोड़ता है।",
+  "example": [
+   "1 अंक · लोग: 12",
+   "2 अंक · लोग: 15",
+   "3 अंक · लोग: 17",
+   "पूरे समूह के कुल अंक निकालें।",
+   "हर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।",
+   "12 + 2 × 15 + 3 × 17 = 93"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-15-1",
+   "answer": 2,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "24",
+     "40",
+     "39",
+     "20"
+    ],
+    "why": "Multiply the headcount in each row by its points, then add.\n6 + 2 × 9 + 3 × 5 = 39",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Frequencies count people, not points. Each category contributes its value once per person."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "24",
+     "40",
+     "39",
+     "20"
+    ],
+    "why": "हर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n6 + 2 × 9 + 3 × 5 = 39",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "आवृत्ति व्यक्तियों को गिनती है, अंकों को नहीं। हर व्यक्ति अपनी श्रेणी के अंक जोड़ता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     6,
+     9,
+     5
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   }
+  },
+  {
+   "id": "DI-15-2",
+   "answer": 3,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "24",
+     "27",
+     "28",
+     "48"
+    ],
+    "why": "Multiply the headcount in each row by its points, then add.\n7 + 2 × 10 + 3 × 7 = 48",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Frequencies count people, not points. Each category contributes its value once per person."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "24",
+     "27",
+     "28",
+     "48"
+    ],
+    "why": "हर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n7 + 2 × 10 + 3 × 7 = 48",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "आवृत्ति व्यक्तियों को गिनती है, अंकों को नहीं। हर व्यक्ति अपनी श्रेणी के अंक जोड़ता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     7,
+     10,
+     7
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   }
+  },
+  {
+   "id": "DI-15-3",
+   "answer": 0,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "57",
+     "30",
+     "56",
+     "28"
+    ],
+    "why": "Multiply the headcount in each row by its points, then add.\n8 + 2 × 11 + 3 × 9 = 57",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Frequencies count people, not points. Each category contributes its value once per person."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "57",
+     "30",
+     "56",
+     "28"
+    ],
+    "why": "हर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n8 + 2 × 11 + 3 × 9 = 57",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "आवृत्ति व्यक्तियों को गिनती है, अंकों को नहीं। हर व्यक्ति अपनी श्रेणी के अंक जोड़ता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     8,
+     11,
+     9
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   }
+  },
+  {
+   "id": "DI-30-1",
+   "answer": 3,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "32",
+     "64",
+     "33",
+     "66"
+    ],
+    "why": "Multiply the headcount in each row by its points, then add.\n9 + 2 × 12 + 3 × 11 = 66",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Frequencies count people, not points. Each category contributes its value once per person."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "32",
+     "64",
+     "33",
+     "66"
+    ],
+    "why": "हर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n9 + 2 × 12 + 3 × 11 = 66",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "आवृत्ति व्यक्तियों को गिनती है, अंकों को नहीं। हर व्यक्ति अपनी श्रेणी के अंक जोड़ता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     9,
+     12,
+     11
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   }
+  },
+  {
+   "id": "DI-30-2",
+   "answer": 0,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "75",
+     "49",
+     "72",
+     "36"
+    ],
+    "why": "Multiply the headcount in each row by its points, then add.\n10 + 2 × 13 + 3 × 13 = 75",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Frequencies count people, not points. Each category contributes its value once per person."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "75",
+     "49",
+     "72",
+     "36"
+    ],
+    "why": "हर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n10 + 2 × 13 + 3 × 13 = 75",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "आवृत्ति व्यक्तियों को गिनती है, अंकों को नहीं। हर व्यक्ति अपनी श्रेणी के अंक जोड़ता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     10,
+     13,
+     13
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   }
+  },
+  {
+   "id": "DI-30-3",
+   "answer": 1,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "40",
+     "84",
+     "80",
+     "39"
+    ],
+    "why": "Multiply the headcount in each row by its points, then add.\n11 + 2 × 14 + 3 × 15 = 84",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Frequencies count people, not points. Each category contributes its value once per person."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "40",
+     "84",
+     "80",
+     "39"
+    ],
+    "why": "हर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n11 + 2 × 14 + 3 × 15 = 84",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "आवृत्ति व्यक्तियों को गिनती है, अंकों को नहीं। हर व्यक्ति अपनी श्रेणी के अंक जोड़ता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     11,
+     14,
+     15
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

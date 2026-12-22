@@ -1,0 +1,311 @@
+{
+ "id": "u-di-chart-scale",
+ "subject": "di",
+ "chapter": "di_bars",
+ "en": {
+  "title": "Chart scale",
+  "idea": "Read the scale before using the labels. Convert only once, either before or after adding.",
+  "example": [
+   "A · hundreds: 19",
+   "B · hundreds: 14",
+   "C · hundreds: 29",
+   "The chart shows books in hundreds. How many individual books do B and C hold together?",
+   "Add the chart readings and multiply by 100 to get individual books.",
+   "(14 + 29) × 100 = 4300"
+  ]
+ },
+ "hi": {
+  "title": "चार्ट का पैमाना",
+  "idea": "संख्या पढ़ने से पहले पैमाना देखें। इकाई एक बार बदलें, जोड़ने से पहले या बाद में।",
+  "example": [
+   "A · सैकड़े: 19",
+   "B · सैकड़े: 14",
+   "C · सैकड़े: 29",
+   "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+   "चार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।",
+   "(14 + 29) × 100 = 4300"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-10-1",
+   "answer": 3,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "25",
+     "3800",
+     "900",
+     "2500"
+    ],
+    "why": "Add the chart readings and multiply by 100 to get individual books.\n(8 + 17) × 100 = 2500",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Read the scale before using the labels. Convert only once, either before or after adding."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "25",
+     "3800",
+     "900",
+     "2500"
+    ],
+    "why": "चार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(8 + 17) × 100 = 2500",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "संख्या पढ़ने से पहले पैमाना देखें। इकाई एक बार बदलें, जोड़ने से पहले या बाद में।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     13,
+     8,
+     17
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   }
+  },
+  {
+   "id": "DI-10-2",
+   "answer": 0,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "2800",
+     "1000",
+     "4200",
+     "28"
+    ],
+    "why": "Add the chart readings and multiply by 100 to get individual books.\n(9 + 19) × 100 = 2800",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Read the scale before using the labels. Convert only once, either before or after adding."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "2800",
+     "1000",
+     "4200",
+     "28"
+    ],
+    "why": "चार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(9 + 19) × 100 = 2800",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "संख्या पढ़ने से पहले पैमाना देखें। इकाई एक बार बदलें, जोड़ने से पहले या बाद में।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     14,
+     9,
+     19
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   }
+  },
+  {
+   "id": "DI-10-3",
+   "answer": 1,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "31",
+     "3100",
+     "4600",
+     "1100"
+    ],
+    "why": "Add the chart readings and multiply by 100 to get individual books.\n(10 + 21) × 100 = 3100",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Read the scale before using the labels. Convert only once, either before or after adding."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "31",
+     "3100",
+     "4600",
+     "1100"
+    ],
+    "why": "चार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(10 + 21) × 100 = 3100",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "संख्या पढ़ने से पहले पैमाना देखें। इकाई एक बार बदलें, जोड़ने से पहले या बाद में।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     15,
+     10,
+     21
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   }
+  },
+  {
+   "id": "DI-25-1",
+   "answer": 0,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "3400",
+     "1200",
+     "5000",
+     "34"
+    ],
+    "why": "Add the chart readings and multiply by 100 to get individual books.\n(11 + 23) × 100 = 3400",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Read the scale before using the labels. Convert only once, either before or after adding."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "3400",
+     "1200",
+     "5000",
+     "34"
+    ],
+    "why": "चार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(11 + 23) × 100 = 3400",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "संख्या पढ़ने से पहले पैमाना देखें। इकाई एक बार बदलें, जोड़ने से पहले या बाद में।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     16,
+     11,
+     23
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   }
+  },
+  {
+   "id": "DI-25-2",
+   "answer": 1,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "37",
+     "3700",
+     "5400",
+     "1300"
+    ],
+    "why": "Add the chart readings and multiply by 100 to get individual books.\n(12 + 25) × 100 = 3700",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Read the scale before using the labels. Convert only once, either before or after adding."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "37",
+     "3700",
+     "5400",
+     "1300"
+    ],
+    "why": "चार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(12 + 25) × 100 = 3700",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "संख्या पढ़ने से पहले पैमाना देखें। इकाई एक बार बदलें, जोड़ने से पहले या बाद में।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     17,
+     12,
+     25
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   }
+  },
+  {
+   "id": "DI-25-3",
+   "answer": 2,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "1400",
+     "5800",
+     "4000",
+     "40"
+    ],
+    "why": "Add the chart readings and multiply by 100 to get individual books.\n(13 + 27) × 100 = 4000",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Read the scale before using the labels. Convert only once, either before or after adding."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "1400",
+     "5800",
+     "4000",
+     "40"
+    ],
+    "why": "चार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(13 + 27) × 100 = 4000",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "संख्या पढ़ने से पहले पैमाना देखें। इकाई एक बार बदलें, जोड़ने से पहले या बाद में।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     18,
+     13,
+     27
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

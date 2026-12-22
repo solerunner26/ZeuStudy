@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-simple-interest",
+ "subject": "quant",
+ "chapter": "interest",
+ "en": {
+  "title": "Simple interest",
+  "idea": "Simple interest uses the original principal every year. Each year's addition is the same.",
+  "example": [
+   "₹2400 earns 11% simple interest annually for 3 years. Find only the interest in rupees.",
+   "Each year earns ₹264. Multiply by the years.",
+   "2400 × 11 × 3 ÷ 100 = 792"
+  ]
+ },
+ "hi": {
+  "title": "साधारण ब्याज",
+  "idea": "साधारण ब्याज हर साल मूल रकम पर लगता है। हर साल बराबर राशि जुड़ती है।",
+  "example": [
+   "₹2400 पर 11% सालाना साधारण ब्याज 3 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+   "हर वर्ष ₹264 मिलते हैं। इसे वर्षों से गुणा करें।",
+   "2400 × 11 × 3 ÷ 100 = 792"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-06-1",
+   "answer": 2,
+   "en": {
+    "stem": "₹1200 earns 5% simple interest annually for 3 years. Find only the interest in rupees.",
+    "options": [
+     "60",
+     "1380",
+     "180",
+     "360"
+    ],
+    "why": "Each year earns ₹60. Multiply by the years.\n1200 × 5 × 3 ÷ 100 = 180",
+    "alternate": "Do not add the principal unless asked for the final balance.",
+    "hint": "Simple interest uses the original principal every year. Each year's addition is the same."
+   },
+   "hi": {
+    "stem": "₹1200 पर 5% सालाना साधारण ब्याज 3 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "60",
+     "1380",
+     "180",
+     "360"
+    ],
+    "why": "हर वर्ष ₹60 मिलते हैं। इसे वर्षों से गुणा करें।\n1200 × 5 × 3 ÷ 100 = 180",
+    "alternate": "मूलधन तभी जोड़ें जब अंत में कुल रकम पूछी जाए।",
+    "hint": "साधारण ब्याज हर साल मूल रकम पर लगता है। हर साल बराबर राशि जुड़ती है।"
+   }
+  },
+  {
+   "id": "Maths-06-2",
+   "answer": 3,
+   "en": {
+    "stem": "₹1400 earns 6% simple interest annually for 4 years. Find only the interest in rupees.",
+    "options": [
+     "672",
+     "1736",
+     "84",
+     "336"
+    ],
+    "why": "Each year earns ₹84. Multiply by the years.\n1400 × 6 × 4 ÷ 100 = 336",
+    "alternate": "Do not add the principal unless asked for the final balance.",
+    "hint": "Simple interest uses the original principal every year. Each year's addition is the same."
+   },
+   "hi": {
+    "stem": "₹1400 पर 6% सालाना साधारण ब्याज 4 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "672",
+     "1736",
+     "84",
+     "336"
+    ],
+    "why": "हर वर्ष ₹84 मिलते हैं। इसे वर्षों से गुणा करें।\n1400 × 6 × 4 ÷ 100 = 336",
+    "alternate": "मूलधन तभी जोड़ें जब अंत में कुल रकम पूछी जाए।",
+    "hint": "साधारण ब्याज हर साल मूल रकम पर लगता है। हर साल बराबर राशि जुड़ती है।"
+   }
+  },
+  {
+   "id": "Maths-06-3",
+   "answer": 0,
+   "en": {
+    "stem": "₹1600 earns 7% simple interest annually for 2 years. Find only the interest in rupees.",
+    "options": [
+     "224",
+     "112",
+     "1824",
+     "448"
+    ],
+    "why": "Each year earns ₹112. Multiply by the years.\n1600 × 7 × 2 ÷ 100 = 224",
+    "alternate": "Do not add the principal unless asked for the final balance.",
+    "hint": "Simple interest uses the original principal every year. Each year's addition is the same."
+   },
+   "hi": {
+    "stem": "₹1600 पर 7% सालाना साधारण ब्याज 2 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "224",
+     "112",
+     "1824",
+     "448"
+    ],
+    "why": "हर वर्ष ₹112 मिलते हैं। इसे वर्षों से गुणा करें।\n1600 × 7 × 2 ÷ 100 = 224",
+    "alternate": "मूलधन तभी जोड़ें जब अंत में कुल रकम पूछी जाए।",
+    "hint": "साधारण ब्याज हर साल मूल रकम पर लगता है। हर साल बराबर राशि जुड़ती है।"
+   }
+  },
+  {
+   "id": "Maths-21-1",
+   "answer": 3,
+   "en": {
+    "stem": "₹1800 earns 8% simple interest annually for 3 years. Find only the interest in rupees.",
+    "options": [
+     "864",
+     "2232",
+     "144",
+     "432"
+    ],
+    "why": "Each year earns ₹144. Multiply by the years.\n1800 × 8 × 3 ÷ 100 = 432",
+    "alternate": "Do not add the principal unless asked for the final balance.",
+    "hint": "Simple interest uses the original principal every year. Each year's addition is the same."
+   },
+   "hi": {
+    "stem": "₹1800 पर 8% सालाना साधारण ब्याज 3 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "864",
+     "2232",
+     "144",
+     "432"
+    ],
+    "why": "हर वर्ष ₹144 मिलते हैं। इसे वर्षों से गुणा करें।\n1800 × 8 × 3 ÷ 100 = 432",
+    "alternate": "मूलधन तभी जोड़ें जब अंत में कुल रकम पूछी जाए।",
+    "hint": "साधारण ब्याज हर साल मूल रकम पर लगता है। हर साल बराबर राशि जुड़ती है।"
+   }
+  },
+  {
+   "id": "Maths-21-2",
+   "answer": 0,
+   "en": {
+    "stem": "₹2000 earns 9% simple interest annually for 4 years. Find only the interest in rupees.",
+    "options": [
+     "720",
+     "180",
+     "2720",
+     "1440"
+    ],
+    "why": "Each year earns ₹180. Multiply by the years.\n2000 × 9 × 4 ÷ 100 = 720",
+    "alternate": "Do not add the principal unless asked for the final balance.",
+    "hint": "Simple interest uses the original principal every year. Each year's addition is the same."
+   },
+   "hi": {
+    "stem": "₹2000 पर 9% सालाना साधारण ब्याज 4 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "720",
+     "180",
+     "2720",
+     "1440"
+    ],
+    "why": "हर वर्ष ₹180 मिलते हैं। इसे वर्षों से गुणा करें।\n2000 × 9 × 4 ÷ 100 = 720",
+    "alternate": "मूलधन तभी जोड़ें जब अंत में कुल रकम पूछी जाए।",
+    "hint": "साधारण ब्याज हर साल मूल रकम पर लगता है। हर साल बराबर राशि जुड़ती है।"
+   }
+  },
+  {
+   "id": "Maths-21-3",
+   "answer": 1,
+   "en": {
+    "stem": "₹2200 earns 10% simple interest annually for 2 years. Find only the interest in rupees.",
+    "options": [
+     "880",
+     "440",
+     "2640",
+     "220"
+    ],
+    "why": "Each year earns ₹220. Multiply by the years.\n2200 × 10 × 2 ÷ 100 = 440",
+    "alternate": "Do not add the principal unless asked for the final balance.",
+    "hint": "Simple interest uses the original principal every year. Each year's addition is the same."
+   },
+   "hi": {
+    "stem": "₹2200 पर 10% सालाना साधारण ब्याज 2 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "880",
+     "440",
+     "2640",
+     "220"
+    ],
+    "why": "हर वर्ष ₹220 मिलते हैं। इसे वर्षों से गुणा करें।\n2200 × 10 × 2 ÷ 100 = 440",
+    "alternate": "मूलधन तभी जोड़ें जब अंत में कुल रकम पूछी जाए।",
+    "hint": "साधारण ब्याज हर साल मूल रकम पर लगता है। हर साल बराबर राशि जुड़ती है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

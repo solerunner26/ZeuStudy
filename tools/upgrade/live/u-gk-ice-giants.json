@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-ice-giants",
+ "subject": "gk",
+ "chapter": "space",
+ "en": {
+  "title": "Ice giants",
+  "idea": "Uranus → an extreme axial tilt that puts the planet on its side. Neptune → the outermost of the eight planets.",
+  "example": [
+   "Clue: the outermost of the eight planets. Match: Neptune. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "बर्फीले दानव",
+  "idea": "अरुण → अक्ष का अत्यधिक झुकाव जिससे ग्रह करवट पर दिखता है। वरुण → आठ ग्रहों में सबसे बाहरी।",
+  "example": [
+   "संकेत: आठ ग्रहों में सबसे बाहरी। सही जोड़ी: वरुण। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_15_1",
+   "answer": 3,
+   "en": {
+    "stem": "Name the seventh planet from the Sun.",
+    "options": [
+     "Jupiter",
+     "Neptune",
+     "Earth",
+     "Uranus"
+    ],
+    "why": "Uranus fits the clue: an extreme axial tilt that puts the planet on its side. Compare Neptune: the outermost of the eight planets.",
+    "alternate": "Swap the clue. If the question were about the outermost of the eight planets, choose Neptune. Here look for an extreme axial tilt that puts the planet on its side.",
+    "hint": "Uranus → an extreme axial tilt that puts the planet on its side. Neptune → the outermost of the eight planets."
+   },
+   "hi": {
+    "stem": "सूर्य से सातवें ग्रह का नाम बताइए।",
+    "options": [
+     "बृहस्पति",
+     "वरुण",
+     "पृथ्वी",
+     "अरुण"
+    ],
+    "why": "अरुण का संकेत है: अक्ष का अत्यधिक झुकाव जिससे ग्रह करवट पर दिखता है। तुलना करें: वरुण — आठ ग्रहों में सबसे बाहरी।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘आठ ग्रहों में सबसे बाहरी’ की, तो उत्तर होता वरुण। यहाँ देखें: अक्ष का अत्यधिक झुकाव जिससे ग्रह करवट पर दिखता है।",
+    "hint": "अरुण → अक्ष का अत्यधिक झुकाव जिससे ग्रह करवट पर दिखता है। वरुण → आठ ग्रहों में सबसे बाहरी।"
+   }
+  },
+  {
+   "id": "GK_15_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which ice giant orbits beyond Uranus?",
+    "options": [
+     "Saturn",
+     "Neptune",
+     "Venus",
+     "Uranus"
+    ],
+    "why": "Neptune fits the clue: the outermost of the eight planets. Compare Uranus: an extreme axial tilt that puts the planet on its side.",
+    "alternate": "Swap the clue. If the question were about an extreme axial tilt that puts the planet on its side, choose Uranus. Here look for the outermost of the eight planets.",
+    "hint": "Uranus → an extreme axial tilt that puts the planet on its side. Neptune → the outermost of the eight planets."
+   },
+   "hi": {
+    "stem": "अरुण की कक्षा के पार कौन सा बर्फीला ग्रह है?",
+    "options": [
+     "शनि",
+     "वरुण",
+     "शुक्र",
+     "अरुण"
+    ],
+    "why": "वरुण का संकेत है: आठ ग्रहों में सबसे बाहरी। तुलना करें: अरुण — अक्ष का अत्यधिक झुकाव जिससे ग्रह करवट पर दिखता है।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘अक्ष का अत्यधिक झुकाव जिससे ग्रह करवट पर दिखता है’ की, तो उत्तर होता अरुण। यहाँ देखें: आठ ग्रहों में सबसे बाहरी।",
+    "hint": "अरुण → अक्ष का अत्यधिक झुकाव जिससे ग्रह करवट पर दिखता है। वरुण → आठ ग्रहों में सबसे बाहरी।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,415 @@
+{
+ "id": "u-gk-buddhist-sites",
+ "subject": "gk",
+ "chapter": "history_culture",
+ "en": {
+  "title": "Buddhist sites: the Buddha's life on the map",
+  "idea": "Gautama Buddha, the founder of Buddhism, lived in the Ganga plains about 2500 years ago. The places linked with the four great events of his life became the holiest Buddhist sites, and later rulers, especially the Mauryan emperor Ashoka, built stupas and pillars to honour them. A stupa is a dome-shaped mound built over relics.\n\nThe four great events and their places, in order of his life: 1) Birth at Lumbini (today in Nepal). 2) Enlightenment under the Bodhi tree at Bodh Gaya in Bihar; the Mahabodhi Temple complex stands there. 3) First sermon, 'turning the wheel of Dharma', at Sarnath near Varanasi in Uttar Pradesh. Ashoka's Lion Capital found at Sarnath is now India's National Emblem. 4) Death, the Mahaparinirvana, at Kushinagar in Uttar Pradesh.\n\nSanchi is different. It is a hill near Bhopal in Madhya Pradesh, famous for the Great Stupa, first built by Ashoka in the 3rd century BCE. Its four carved stone gateways (toranas) show stories from the Buddha's life and the Jataka tales. Sanchi is not the place of any event in the Buddha's life; it is a monument site.\n\nMethod for any question: 1) Look for the event: born, enlightened, first sermon, death. 2) Match it to Lumbini, Bodh Gaya, Sarnath or Kushinagar. 3) If the clue is the Great Stupa, gateways or Madhya Pradesh, the answer is Sanchi.\n\nMemory aid: 'Lucky Boy Starts Kindness' – Lumbini (birth), Bodh Gaya (enlightenment), Sarnath (sermon), Kushinagar (death).",
+  "example": [
+   "Where did the Buddha attain enlightenment?",
+   "Event: enlightenment, the second great event.",
+   "It happened under the Bodhi tree in Bihar.",
+   "Bodh Gaya – marked by the Mahabodhi Temple."
+  ]
+ },
+ "hi": {
+  "title": "बौद्ध स्थल: नक्शे पर बुद्ध का जीवन",
+  "idea": "बौद्ध धर्म के संस्थापक गौतम बुद्ध लगभग 2500 साल पहले गंगा के मैदान में रहे। उनके जीवन की चार बड़ी घटनाओं से जुड़े स्थान सबसे पवित्र बौद्ध स्थल बने, और बाद के शासकों ने, ख़ासकर मौर्य सम्राट अशोक ने, उनके सम्मान में स्तूप और स्तंभ बनवाए। स्तूप अवशेषों (relics) के ऊपर बना गुंबद जैसा टीला होता है।\n\nचार बड़ी घटनाएँ और उनके स्थान, जीवन के क्रम में: 1) जन्म लुंबिनी में (आज नेपाल में)। 2) ज्ञान प्राप्ति (enlightenment) बिहार के बोधगया में बोधि वृक्ष के नीचे; वहाँ महाबोधि मंदिर परिसर है। 3) पहला उपदेश, 'धर्मचक्र प्रवर्तन', उत्तर प्रदेश में वाराणसी के पास सारनाथ में। सारनाथ में मिला अशोक का सिंह शीर्ष (Lion Capital) आज भारत का राष्ट्रीय प्रतीक है। 4) मृत्यु, यानी महापरिनिर्वाण, उत्तर प्रदेश के कुशीनगर में।\n\nसाँची अलग है। यह मध्य प्रदेश में भोपाल के पास एक पहाड़ी है, जो महान स्तूप (Great Stupa) के लिए प्रसिद्ध है, जिसे पहले अशोक ने 3rd century BCE (ईसा पूर्व तीसरी शताब्दी) में बनवाया था। इसके चार नक्काशीदार पत्थर के तोरण (gateways) बुद्ध के जीवन और जातक कथाओं की कहानियाँ दिखाते हैं। साँची बुद्ध के जीवन की किसी घटना का स्थान नहीं; यह स्मारक स्थल है।\n\nहर प्रश्न का तरीका: 1) घटना देखें: जन्म, ज्ञान, पहला उपदेश, मृत्यु। 2) उसे लुंबिनी, बोधगया, सारनाथ या कुशीनगर से मिलाएँ। 3) अगर संकेत महान स्तूप, तोरण या मध्य प्रदेश है, तो उत्तर साँची।\n\nयाद रखने का तरीका: 'Lucky Boy Starts Kindness' – लुंबिनी (जन्म), बोधगया (ज्ञान), सारनाथ (उपदेश), कुशीनगर (मृत्यु)।",
+  "example": [
+   "बुद्ध को ज्ञान कहाँ प्राप्त हुआ?",
+   "घटना: ज्ञान प्राप्ति, दूसरी बड़ी घटना।",
+   "यह बिहार में बोधि वृक्ष के नीचे हुई।",
+   "बोधगया – महाबोधि मंदिर इसका स्मारक है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_10_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which hill near Bhopal is known for the Great Stupa?",
+    "options": [
+     "Konark",
+     "Bodh Gaya",
+     "Sanchi",
+     "Jantar Mantar, Jaipur"
+    ],
+    "why": "Sanchi, a hill near Bhopal in Madhya Pradesh, is famous for the Great Stupa first built by Ashoka.",
+    "alternate": "Bodh Gaya is in Bihar, Konark is a sun temple in Odisha and Jantar Mantar is an observatory.",
+    "hint": "Great Stupa + Madhya Pradesh."
+   },
+   "hi": {
+    "stem": "भोपाल के निकट कौन सी पहाड़ी महान स्तूप के लिए प्रसिद्ध है?",
+    "options": [
+     "कोणार्क",
+     "बोधगया",
+     "साँची",
+     "जंतर मंतर, जयपुर"
+    ],
+    "why": "मध्य प्रदेश में भोपाल के पास की पहाड़ी साँची, अशोक द्वारा पहले बनवाए गए महान स्तूप के लिए प्रसिद्ध है।",
+    "alternate": "बोधगया बिहार में है, कोणार्क ओडिशा का सूर्य मंदिर और जंतर मंतर एक वेधशाला है।",
+    "hint": "महान स्तूप + मध्य प्रदेश।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_10_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which site marks the Buddha's enlightenment?",
+    "options": [
+     "Konark",
+     "Sanchi",
+     "Qutb Minar",
+     "Bodh Gaya"
+    ],
+    "why": "The Buddha attained enlightenment under the Bodhi tree at Bodh Gaya in Bihar, where the Mahabodhi Temple stands.",
+    "alternate": "Sanchi is a stupa site with no life event, Konark is a sun temple and the Qutb Minar is in Delhi.",
+    "hint": "Bodhi tree."
+   },
+   "hi": {
+    "stem": "बुद्ध के ज्ञान प्राप्ति का स्थल कौन सा है?",
+    "options": [
+     "कोणार्क",
+     "साँची",
+     "कुतुब मीनार",
+     "बोधगया"
+    ],
+    "why": "बुद्ध ने बिहार के बोधगया में बोधि वृक्ष के नीचे ज्ञान पाया, जहाँ महाबोधि मंदिर है।",
+    "alternate": "साँची बिना किसी जीवन-घटना वाला स्तूप स्थल है, कोणार्क सूर्य मंदिर है और कुतुब मीनार दिल्ली में है।",
+    "hint": "बोधि वृक्ष।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_10_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Where did the Buddha deliver his first sermon?",
+    "options": [
+     "Kushinagar",
+     "Lumbini",
+     "Sanchi",
+     "Sarnath"
+    ],
+    "why": "The first sermon, \"turning the wheel of Dharma\", was given at Sarnath near Varanasi.",
+    "alternate": "Lumbini is birth and Kushinagar is death; Sanchi has no event of his life.",
+    "hint": "Sermon – Sarnath."
+   },
+   "hi": {
+    "stem": "बुद्ध ने अपना पहला उपदेश कहाँ दिया?",
+    "options": [
+     "कुशीनगर",
+     "लुंबिनी",
+     "साँची",
+     "सारनाथ"
+    ],
+    "why": "पहला उपदेश, \"धर्मचक्र प्रवर्तन\", वाराणसी के पास सारनाथ में दिया गया।",
+    "alternate": "लुंबिनी जन्म और कुशीनगर मृत्यु है; साँची में उनके जीवन की कोई घटना नहीं।",
+    "hint": "Sermon – Sarnath।"
+   }
+  },
+  {
+   "id": "GK_10_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Where was Gautama Buddha born?",
+    "options": [
+     "Bodh Gaya",
+     "Lumbini",
+     "Sarnath",
+     "Vaishali"
+    ],
+    "why": "The Buddha was born at Lumbini, which is in present-day Nepal.",
+    "alternate": "Bodh Gaya is enlightenment and Sarnath is the first sermon, so birth must be the remaining holy site.",
+    "hint": "\"Lucky Boy\" – the first word."
+   },
+   "hi": {
+    "stem": "गौतम बुद्ध का जन्म कहाँ हुआ था?",
+    "options": [
+     "बोधगया",
+     "लुंबिनी",
+     "सारनाथ",
+     "वैशाली"
+    ],
+    "why": "बुद्ध का जन्म लुंबिनी में हुआ, जो आज के नेपाल में है।",
+    "alternate": "बोधगया ज्ञान और सारनाथ पहला उपदेश है, तो जन्म बचा हुआ पवित्र स्थल होगा।",
+    "hint": "\"Lucky Boy\" – पहला शब्द।"
+   }
+  },
+  {
+   "id": "GK_10_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The Buddha attained Mahaparinirvana (passed away) at:",
+    "options": [
+     "Sarnath",
+     "Bodh Gaya",
+     "Rajgir",
+     "Kushinagar"
+    ],
+    "why": "Kushinagar in Uttar Pradesh is the place of the Buddha's Mahaparinirvana.",
+    "alternate": "Sarnath and Bodh Gaya belong to the sermon and the enlightenment; the last event of the four is at Kushinagar.",
+    "hint": "The last word of the memory line: \"Kindness\"."
+   },
+   "hi": {
+    "stem": "बुद्ध को महापरिनिर्वाण (देहांत) कहाँ प्राप्त हुआ?",
+    "options": [
+     "सारनाथ",
+     "बोधगया",
+     "राजगीर",
+     "कुशीनगर"
+    ],
+    "why": "उत्तर प्रदेश का कुशीनगर बुद्ध के महापरिनिर्वाण का स्थान है।",
+    "alternate": "सारनाथ और बोधगया उपदेश और ज्ञान के हैं; चारों में आख़िरी घटना कुशीनगर की है।",
+    "hint": "याद वाली पंक्ति का आख़िरी शब्द: \"Kindness\"।"
+   }
+  },
+  {
+   "id": "GK_10_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Which pair of Buddhist site and state is correctly matched?",
+    "options": [
+     "Bodh Gaya – Uttar Pradesh",
+     "Sanchi – Madhya Pradesh",
+     "Sarnath – Bihar",
+     "Kushinagar – Madhya Pradesh"
+    ],
+    "why": "Sanchi is near Bhopal in Madhya Pradesh. Bodh Gaya is in Bihar, and Sarnath and Kushinagar are in Uttar Pradesh.",
+    "alternate": "Fix one sure fact first: Bodh Gaya is in Bihar. That removes the first pair, and Sarnath near Varanasi removes the Bihar pair.",
+    "hint": "Bhopal is the capital of which state?"
+   },
+   "hi": {
+    "stem": "बौद्ध स्थल और राज्य की कौन-सी जोड़ी सही है?",
+    "options": [
+     "बोधगया – उत्तर प्रदेश",
+     "साँची – मध्य प्रदेश",
+     "सारनाथ – बिहार",
+     "कुशीनगर – मध्य प्रदेश"
+    ],
+    "why": "साँची मध्य प्रदेश में भोपाल के पास है। बोधगया बिहार में, और सारनाथ व कुशीनगर उत्तर प्रदेश में हैं।",
+    "alternate": "पहले एक पक्का तथ्य लें: बोधगया बिहार में है। इससे पहली जोड़ी हटती है, और वाराणसी के पास सारनाथ से बिहार वाली जोड़ी।",
+    "hint": "भोपाल किस राज्य की राजधानी है?"
+   }
+  },
+  {
+   "id": "GK_10_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "India's National Emblem is adapted from the Lion Capital of Ashoka found at:",
+    "options": [
+     "Sanchi",
+     "Bodh Gaya",
+     "Kushinagar",
+     "Sarnath"
+    ],
+    "why": "The Lion Capital of Ashoka from Sarnath, where the Buddha gave his first sermon, is the source of the National Emblem.",
+    "alternate": "The emblem shows the Dharma wheel (chakra) under the lions, a sign of the first sermon, which was at Sarnath.",
+    "hint": "Think of the wheel of Dharma."
+   },
+   "hi": {
+    "stem": "भारत का राष्ट्रीय प्रतीक कहाँ मिले अशोक के सिंह शीर्ष से लिया गया है?",
+    "options": [
+     "साँची",
+     "बोधगया",
+     "कुशीनगर",
+     "सारनाथ"
+    ],
+    "why": "सारनाथ, जहाँ बुद्ध ने पहला उपदेश दिया, का अशोक सिंह शीर्ष राष्ट्रीय प्रतीक का स्रोत है।",
+    "alternate": "प्रतीक में सिंहों के नीचे धर्मचक्र है, जो पहले उपदेश का चिह्न है, और वह सारनाथ में हुआ था।",
+    "hint": "धर्मचक्र के बारे में सोचें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "These sites are part of India's living heritage: pilgrims come from across Asia, Bodh Gaya and Sanchi are UNESCO World Heritage Sites, and the Lion Capital from Sarnath is on every currency note and government seal. SSC asks which event happened where, which state a site is in, what Sanchi is famous for and where the National Emblem comes from.",
+   "examples": [
+    {
+     "text": "Bodh Gaya, Bihar → enlightenment",
+     "note": "The Buddha attained enlightenment under the Bodhi tree; the Mahabodhi Temple marks it."
+    },
+    {
+     "text": "Sarnath, near Varanasi → first sermon",
+     "note": "Here he first taught the Dharma to five disciples."
+    },
+    {
+     "text": "Sanchi, near Bhopal → Great Stupa",
+     "note": "Built first by Ashoka; famous for its four carved gateways."
+    },
+    {
+     "text": "Kushinagar, Uttar Pradesh → Mahaparinirvana",
+     "note": "The place where the Buddha passed away."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Sanchi is not a place of the Buddha's life events.",
+     "note": "Students list it with the four holy places, but it is famous only for its stupa and gateways."
+    },
+    {
+     "text": "Lumbini is in Nepal, not India.",
+     "note": "The other three great sites are in Bihar and Uttar Pradesh."
+    }
+   ]
+  },
+  "hi": {
+   "why": "ये स्थल भारत की जीवित विरासत हैं: पूरे एशिया से तीर्थयात्री आते हैं, बोधगया और साँची UNESCO विश्व धरोहर स्थल हैं, और सारनाथ का सिंह शीर्ष हर नोट और सरकारी मुहर पर है। SSC पूछता है कि कौन-सी घटना कहाँ हुई, कोई स्थल किस राज्य में है, साँची किसके लिए प्रसिद्ध है और राष्ट्रीय प्रतीक कहाँ से आया।",
+   "examples": [
+    {
+     "text": "बोधगया, बिहार → ज्ञान प्राप्ति",
+     "note": "बुद्ध ने बोधि वृक्ष के नीचे ज्ञान पाया; महाबोधि मंदिर उसका स्मारक है।"
+    },
+    {
+     "text": "सारनाथ, वाराणसी के पास → पहला उपदेश",
+     "note": "यहाँ उन्होंने पहली बार पाँच शिष्यों को धर्म का उपदेश दिया।"
+    },
+    {
+     "text": "साँची, भोपाल के पास → महान स्तूप",
+     "note": "पहले अशोक ने बनवाया; अपने चार नक्काशीदार तोरणों के लिए प्रसिद्ध।"
+    },
+    {
+     "text": "कुशीनगर, उत्तर प्रदेश → महापरिनिर्वाण",
+     "note": "वह स्थान जहाँ बुद्ध का देहांत हुआ।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "साँची बुद्ध के जीवन की घटनाओं का स्थान नहीं है।",
+     "note": "छात्र इसे चार पवित्र स्थलों में गिन लेते हैं, पर यह सिर्फ़ अपने स्तूप और तोरणों के लिए प्रसिद्ध है।"
+    },
+    {
+     "text": "लुंबिनी नेपाल में है, भारत में नहीं।",
+     "note": "बाकी तीन बड़े स्थल बिहार और उत्तर प्रदेश में हैं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "The Buddha's life, place by place",
+    "steps": [
+     "Birth – Lumbini (Nepal)",
+     "Enlightenment – Bodh Gaya (Bihar)",
+     "First sermon – Sarnath (Uttar Pradesh)",
+     "Mahaparinirvana – Kushinagar (Uttar Pradesh)"
+    ]
+   },
+   "hi": {
+    "caption": "बुद्ध का जीवन, स्थान-दर-स्थान",
+    "steps": [
+     "जन्म – लुंबिनी (नेपाल)",
+     "ज्ञान प्राप्ति – बोधगया (बिहार)",
+     "पहला उपदेश – सारनाथ (उत्तर प्रदेश)",
+     "महापरिनिर्वाण – कुशीनगर (उत्तर प्रदेश)"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Where did the Buddha attain enlightenment?",
+    "steps": [
+     "Event: enlightenment, the second great event.",
+     "It happened under the Bodhi tree in Bihar."
+    ],
+    "answer": "Bodh Gaya – marked by the Mahabodhi Temple."
+   },
+   "hi": {
+    "problem": "बुद्ध को ज्ञान कहाँ प्राप्त हुआ?",
+    "steps": [
+     "घटना: ज्ञान प्राप्ति, दूसरी बड़ी घटना।",
+     "यह बिहार में बोधि वृक्ष के नीचे हुई।"
+    ],
+    "answer": "बोधगया – महाबोधि मंदिर इसका स्मारक है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A carved stone gateway around a huge stupa near Bhopal. Which site is this?",
+    "steps": [
+     "Clue: Great Stupa + gateways + Madhya Pradesh.",
+     "No life event is named, so it is a monument site."
+    ],
+    "answer": "Sanchi."
+   },
+   "hi": {
+    "problem": "भोपाल के पास एक विशाल स्तूप के चारों ओर नक्काशीदार पत्थर का तोरण। यह कौन-सा स्थल है?",
+    "steps": [
+     "संकेत: महान स्तूप + तोरण + मध्य प्रदेश।",
+     "जीवन की कोई घटना नहीं बताई गई, तो यह स्मारक स्थल है।"
+    ],
+    "answer": "साँची।"
+   }
+  },
+  {
+   "en": {
+    "problem": "India's National Emblem is taken from a capital found at which Buddhist site?",
+    "steps": [
+     "The emblem is Ashoka's Lion Capital.",
+     "Ashoka set up that pillar where the first sermon was given."
+    ],
+    "answer": "Sarnath."
+   },
+   "hi": {
+    "problem": "भारत का राष्ट्रीय प्रतीक किस बौद्ध स्थल पर मिले शीर्ष से लिया गया है?",
+    "steps": [
+     "प्रतीक अशोक का सिंह शीर्ष है।",
+     "अशोक ने वह स्तंभ वहाँ लगवाया जहाँ पहला उपदेश हुआ था।"
+    ],
+    "answer": "सारनाथ।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Put in order of the Buddha's life: Kushinagar, Lumbini, Sarnath, Bodh Gaya.",
+    "steps": [
+     "Birth comes first: Lumbini.",
+     "Then enlightenment, then the first sermon.",
+     "Death comes last: Kushinagar."
+    ],
+    "answer": "Lumbini → Bodh Gaya → Sarnath → Kushinagar."
+   },
+   "hi": {
+    "problem": "बुद्ध के जीवन के क्रम में रखें: कुशीनगर, लुंबिनी, सारनाथ, बोधगया।",
+    "steps": [
+     "पहले जन्म: लुंबिनी।",
+     "फिर ज्ञान, फिर पहला उपदेश।",
+     "आख़िर में मृत्यु: कुशीनगर।"
+    ],
+    "answer": "लुंबिनी → बोधगया → सारनाथ → कुशीनगर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which pair is wrongly matched: Bodh Gaya – Bihar, Sanchi – Madhya Pradesh, Sarnath – Bihar?",
+    "steps": [
+     "Bodh Gaya is in Bihar: right.",
+     "Sanchi is near Bhopal, Madhya Pradesh: right.",
+     "Sarnath is near Varanasi, which is in Uttar Pradesh."
+    ],
+    "answer": "Sarnath – Bihar is wrong; Sarnath is in Uttar Pradesh."
+   },
+   "hi": {
+    "problem": "कौन-सी जोड़ी गलत है: बोधगया – बिहार, साँची – मध्य प्रदेश, सारनाथ – बिहार?",
+    "steps": [
+     "बोधगया बिहार में: सही।",
+     "साँची भोपाल, मध्य प्रदेश के पास: सही।",
+     "सारनाथ वाराणसी के पास है, जो उत्तर प्रदेश में है।"
+    ],
+    "answer": "सारनाथ – बिहार गलत है; सारनाथ उत्तर प्रदेश में है।"
+   }
+  }
+ ]
+}

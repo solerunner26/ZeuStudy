@@ -1,0 +1,471 @@
+{
+ "id": "u-ga-the-two-houses",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Lok Sabha and Rajya Sabha",
+  "idea": "India's Parliament consists of the President and two Houses (Article 79). Two Houses let both the people and the states be represented, and let one House take a second look at what the other decides.\n\nLok Sabha (House of the People) is the lower House. Its members are directly elected by voters in territorial constituencies, one member per constituency. The Constitution allows at most 550 elected members (Article 81). Its normal term is 5 years, but it can be dissolved earlier. A member must be at least 25 years old. The Council of Ministers is collectively responsible to the Lok Sabha, and a Money Bill can be introduced only there.\n\nRajya Sabha (Council of States) is the upper House and represents the states. Its members are elected indirectly by the elected members of the state Legislative Assemblies, by single transferable vote. It can have at most 250 members: up to 238 representatives of the states and Union Territories, and 12 nominated by the President for special knowledge of literature, science, art and social service. It is permanent and never dissolved: members serve 6 years, and one-third of them retire every second year. A member must be at least 30.\n\nMethod: 1) Directly elected, can be dissolved, Money Bills, government responsible to it → Lok Sabha. 2) Elected by MLAs, permanent, members retire in turns, nominated members → Rajya Sabha. Illustration: a general election chooses the Lok Sabha; MLAs voting to fill seats of retiring members choose Rajya Sabha members.",
+  "example": [
+   "Which House of Parliament can be dissolved?",
+   "The Rajya Sabha is a permanent House.",
+   "The Lok Sabha has a 5-year term and can be dissolved earlier.",
+   "The Lok Sabha."
+  ]
+ },
+ "hi": {
+  "title": "लोक सभा और राज्य सभा",
+  "idea": "भारत की संसद में राष्ट्रपति और दो सदन होते हैं (अनुच्छेद 79)। दो सदनों से जनता और राज्य दोनों का प्रतिनिधित्व होता है, और एक सदन दूसरे के फ़ैसलों को दोबारा देख सकता है।\n\nलोक सभा (House of the People) निचला सदन है। इसके सदस्य क्षेत्रीय निर्वाचन क्षेत्रों के मतदाताओं द्वारा सीधे चुने जाते हैं, हर क्षेत्र से एक सदस्य। संविधान अधिकतम 550 निर्वाचित सदस्यों की अनुमति देता है (अनुच्छेद 81)। सामान्य कार्यकाल 5 वर्ष है, पर इसे पहले भी भंग किया जा सकता है। सदस्य की उम्र कम से कम 25 वर्ष होनी चाहिए। मंत्रिपरिषद सामूहिक रूप से लोक सभा के प्रति उत्तरदायी है, और धन विधेयक (Money Bill) केवल यहीं पेश हो सकता है।\n\nराज्य सभा (Council of States) ऊपरी सदन है और राज्यों का प्रतिनिधित्व करती है। इसके सदस्य अप्रत्यक्ष रूप से, राज्य विधानसभाओं के निर्वाचित सदस्यों द्वारा, एकल संक्रमणीय मत (single transferable vote) से चुने जाते हैं। इसमें अधिकतम 250 सदस्य हो सकते हैं: राज्यों और केंद्र शासित प्रदेशों के अधिकतम 238 प्रतिनिधि, और साहित्य, विज्ञान, कला और समाज सेवा के विशेष ज्ञान के लिए राष्ट्रपति द्वारा मनोनीत 12। यह स्थायी है और कभी भंग नहीं होती: सदस्य 6 वर्ष के लिए होते हैं, और हर दूसरे वर्ष एक-तिहाई सदस्य सेवानिवृत्त होते हैं। सदस्य की उम्र कम से कम 30 वर्ष होनी चाहिए।\n\nतरीका: 1) सीधे चुनी गई, भंग हो सकती है, धन विधेयक, सरकार इसके प्रति उत्तरदायी → लोक सभा। 2) विधायकों (MLAs) द्वारा चुनी गई, स्थायी, सदस्य बारी-बारी से हटते हैं, मनोनीत सदस्य → राज्य सभा। उदाहरण: आम चुनाव लोक सभा चुनता है; सेवानिवृत्त सदस्यों की सीटें भरने के लिए विधायकों का मतदान राज्य सभा के सदस्य चुनता है।",
+  "example": [
+   "संसद का कौन सा सदन भंग हो सकता है?",
+   "राज्य सभा स्थायी सदन है।",
+   "लोक सभा का कार्यकाल 5 वर्ष है और इसे पहले भी भंग किया जा सकता है।",
+   "लोक सभा।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_07_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which House is directly elected by voters in parliamentary constituencies?",
+    "options": [
+     "State List",
+     "Finance Commission",
+     "Rajya Sabha",
+     "Lok Sabha"
+    ],
+    "why": "The Lok Sabha is directly elected by voters in parliamentary constituencies.",
+    "alternate": "The Rajya Sabha is elected indirectly, by MLAs, so voters never elect it directly.",
+    "hint": "House of the People – chosen by the people."
+   },
+   "hi": {
+    "stem": "संसदीय क्षेत्रों के मतदाता किस सदन को सीधे चुनते हैं?",
+    "options": [
+     "राज्य सूची",
+     "वित्त आयोग",
+     "राज्य सभा",
+     "लोक सभा"
+    ],
+    "why": "लोक सभा को संसदीय निर्वाचन क्षेत्रों के मतदाता सीधे चुनते हैं।",
+    "alternate": "राज्य सभा अप्रत्यक्ष रूप से, विधायकों द्वारा चुनी जाती है, इसलिए मतदाता इसे सीधे नहीं चुनते।",
+    "hint": "जनता का सदन – जनता चुनती है।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_07_2",
+   "answer": 2,
+   "en": {
+    "stem": "Which House continues while members retire by rotation?",
+    "options": [
+     "Election Commission",
+     "Contingency Fund",
+     "Rajya Sabha",
+     "Lok Sabha"
+    ],
+    "why": "The Rajya Sabha is never dissolved; one-third of its members retire every second year, so the House continues.",
+    "alternate": "The Lok Sabha ends as a whole when it is dissolved; it has no rotation.",
+    "hint": "Which House is permanent?"
+   },
+   "hi": {
+    "stem": "सदस्य क्रम से सेवानिवृत्त होते हैं पर कौन सा सदन बना रहता है?",
+    "options": [
+     "निर्वाचन आयोग",
+     "आकस्मिकता निधि",
+     "राज्य सभा",
+     "लोक सभा"
+    ],
+    "why": "राज्य सभा कभी भंग नहीं होती; हर दूसरे वर्ष एक-तिहाई सदस्य सेवानिवृत्त होते हैं, इसलिए सदन चलता रहता है।",
+    "alternate": "लोक सभा भंग होने पर पूरी ख़त्म होती है; उसमें बारी-बारी से हटने का नियम नहीं।",
+    "hint": "कौन सा सदन स्थायी है?"
+   },
+   "level": 2
+  },
+  {
+   "id": "GA_07_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "How many members can the President nominate to the Rajya Sabha?",
+    "options": [
+     "2",
+     "12",
+     "10",
+     "14"
+    ],
+    "why": "Article 80 provides for 12 members nominated by the President.",
+    "alternate": "2 was the number of Anglo-Indian members once nominated to the Lok Sabha – a different House, and that provision has ended.",
+    "hint": "For literature, science, art and social service."
+   },
+   "hi": {
+    "stem": "राष्ट्रपति राज्य सभा में कितने सदस्य मनोनीत कर सकते हैं?",
+    "options": [
+     "2",
+     "12",
+     "10",
+     "14"
+    ],
+    "why": "अनुच्छेद 80 राष्ट्रपति द्वारा मनोनीत 12 सदस्यों का प्रावधान करता है।",
+    "alternate": "2 वह संख्या है जब लोक सभा में एंग्लो-इंडियन सदस्य मनोनीत होते थे – अलग सदन, और वह प्रावधान ख़त्म हो चुका है।",
+    "hint": "साहित्य, विज्ञान, कला और समाज सेवा के लिए।"
+   }
+  },
+  {
+   "id": "GA_07_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Members of the Rajya Sabha representing the states are elected by:",
+    "options": [
+     "The people directly",
+     "The members of the Lok Sabha",
+     "Members of municipal bodies",
+     "The elected members of the state Legislative Assemblies"
+    ],
+    "why": "The elected MLAs of each state elect its Rajya Sabha members by single transferable vote.",
+    "alternate": "Direct election by the people is the Lok Sabha method.",
+    "hint": "The Council of States is chosen by the states' own legislators."
+   },
+   "hi": {
+    "stem": "राज्यों का प्रतिनिधित्व करने वाले राज्य सभा सदस्यों को कौन चुनता है?",
+    "options": [
+     "जनता सीधे",
+     "लोक सभा के सदस्य",
+     "नगर निकायों के सदस्य",
+     "राज्य विधानसभाओं के निर्वाचित सदस्य"
+    ],
+    "why": "हर राज्य के निर्वाचित विधायक एकल संक्रमणीय मत से उसके राज्य सभा सदस्य चुनते हैं।",
+    "alternate": "जनता द्वारा सीधा चुनाव लोक सभा का तरीका है।",
+    "hint": "राज्यों की परिषद को राज्यों के अपने विधायक चुनते हैं।"
+   }
+  },
+  {
+   "id": "GA_07_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The minimum age to become a member of the Rajya Sabha is:",
+    "options": [
+     "25 years",
+     "30 years",
+     "35 years",
+     "21 years"
+    ],
+    "why": "A Rajya Sabha member must be at least 30 years old.",
+    "alternate": "25 is for the Lok Sabha and 35 for the President or Vice-President.",
+    "hint": "The upper House has a higher minimum age than the lower House."
+   },
+   "hi": {
+    "stem": "राज्य सभा का सदस्य बनने की न्यूनतम उम्र है:",
+    "options": [
+     "25 वर्ष",
+     "30 वर्ष",
+     "35 वर्ष",
+     "21 वर्ष"
+    ],
+    "why": "राज्य सभा सदस्य की उम्र कम से कम 30 वर्ष होनी चाहिए।",
+    "alternate": "25 लोक सभा के लिए और 35 राष्ट्रपति या उपराष्ट्रपति के लिए है।",
+    "hint": "ऊपरी सदन की न्यूनतम उम्र निचले सदन से ज़्यादा है।"
+   }
+  },
+  {
+   "id": "GA_07_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Which statement is correct?",
+    "options": [
+     "A Money Bill can be introduced in either House",
+     "The Rajya Sabha is dissolved every 6 years",
+     "Every member of the Rajya Sabha is elected",
+     "The Council of Ministers is collectively responsible to the Lok Sabha"
+    ],
+    "why": "Article 75 makes the Council of Ministers collectively responsible to the Lok Sabha.",
+    "alternate": "Money Bills start only in the Lok Sabha, the Rajya Sabha is never dissolved, and 12 of its members are nominated.",
+    "hint": "Which House can remove the government by a no-confidence vote?"
+   },
+   "hi": {
+    "stem": "कौन सा कथन सही है?",
+    "options": [
+     "धन विधेयक किसी भी सदन में पेश हो सकता है",
+     "राज्य सभा हर 6 वर्ष में भंग होती है",
+     "राज्य सभा का हर सदस्य निर्वाचित होता है",
+     "मंत्रिपरिषद सामूहिक रूप से लोक सभा के प्रति उत्तरदायी है"
+    ],
+    "why": "अनुच्छेद 75 मंत्रिपरिषद को सामूहिक रूप से लोक सभा के प्रति उत्तरदायी बनाता है।",
+    "alternate": "धन विधेयक केवल लोक सभा में शुरू होते हैं, राज्य सभा कभी भंग नहीं होती, और इसके 12 सदस्य मनोनीत होते हैं।",
+    "hint": "कौन सा सदन अविश्वास मत से सरकार हटा सकता है?"
+   }
+  },
+  {
+   "id": "GA_07_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "How often does one-third of the Rajya Sabha's members retire?",
+    "options": [
+     "Every year",
+     "Every second year",
+     "Every third year",
+     "Every sixth year"
+    ],
+    "why": "Article 83: one-third retire on the expiry of every second year, so the 6-year terms rotate in three groups.",
+    "alternate": "Check: three groups × 2 years = 6 years, the length of a member's term.",
+    "hint": "Divide the 6-year term among three groups."
+   },
+   "hi": {
+    "stem": "राज्य सभा के एक-तिहाई सदस्य कितने समय में सेवानिवृत्त होते हैं?",
+    "options": [
+     "हर वर्ष",
+     "हर दूसरे वर्ष",
+     "हर तीसरे वर्ष",
+     "हर छठे वर्ष"
+    ],
+    "why": "अनुच्छेद 83: हर दूसरे वर्ष के अंत में एक-तिहाई हटते हैं, यानी 6 वर्ष के कार्यकाल तीन समूहों में घूमते हैं।",
+    "alternate": "जाँचें: तीन समूह × 2 वर्ष = 6 वर्ष, यही सदस्य का कार्यकाल है।",
+    "hint": "6 वर्ष के कार्यकाल को तीन समूहों में बाँटें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Every law passes through both Houses, and the government survives only with the Lok Sabha's support, so these Houses shape national news. SSC regularly asks how members of each House are chosen, maximum strength, nominated members, minimum ages, terms, which House can be dissolved and where Money Bills start.",
+   "examples": [
+    {
+     "text": "A general election to choose MPs from constituencies",
+     "note": "Direct election – Lok Sabha."
+    },
+    {
+     "text": "MLAs of a state vote to elect MPs",
+     "note": "Indirect election – Rajya Sabha."
+    },
+    {
+     "text": "A famous writer is nominated by the President",
+     "note": "One of the 12 nominated members – Rajya Sabha."
+    },
+    {
+     "text": "A no-confidence motion against the government",
+     "note": "The government is responsible to the Lok Sabha."
+    },
+    {
+     "text": "The House is dissolved before its term ends",
+     "note": "Only the Lok Sabha can be dissolved."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The Rajya Sabha can hold a Money Bill for only 14 days.",
+     "note": "It can suggest changes, but the Lok Sabha may accept or reject them."
+    },
+    {
+     "text": "Not every Rajya Sabha member is elected.",
+     "note": "12 are nominated by the President."
+    },
+    {
+     "text": "The Rajya Sabha is permanent, but its members are not.",
+     "note": "Each serves 6 years; the House continues because only one-third leave at a time."
+    }
+   ]
+  },
+  "hi": {
+   "why": "हर क़ानून दोनों सदनों से होकर गुज़रता है, और सरकार केवल लोक सभा के समर्थन से टिकती है, इसलिए ये सदन राष्ट्रीय ख़बरें तय करते हैं। SSC अक्सर पूछता है कि हर सदन के सदस्य कैसे चुने जाते हैं, अधिकतम संख्या, मनोनीत सदस्य, न्यूनतम उम्र, कार्यकाल, कौन सा सदन भंग होता है और धन विधेयक कहाँ से शुरू होते हैं।",
+   "examples": [
+    {
+     "text": "निर्वाचन क्षेत्रों से सांसद चुनने का आम चुनाव",
+     "note": "सीधा चुनाव – लोक सभा।"
+    },
+    {
+     "text": "किसी राज्य के विधायक सांसद चुनने के लिए मतदान करते हैं",
+     "note": "अप्रत्यक्ष चुनाव – राज्य सभा।"
+    },
+    {
+     "text": "एक प्रसिद्ध लेखक को राष्ट्रपति मनोनीत करते हैं",
+     "note": "12 मनोनीत सदस्यों में से एक – राज्य सभा।"
+    },
+    {
+     "text": "सरकार के विरुद्ध अविश्वास प्रस्ताव",
+     "note": "सरकार लोक सभा के प्रति उत्तरदायी है।"
+    },
+    {
+     "text": "सदन कार्यकाल पूरा होने से पहले भंग होता है",
+     "note": "केवल लोक सभा भंग हो सकती है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "राज्य सभा धन विधेयक को केवल 14 दिन रोक सकती है।",
+     "note": "वह बदलाव सुझा सकती है, पर लोक सभा उन्हें माने या न माने।"
+    },
+    {
+     "text": "राज्य सभा का हर सदस्य चुना हुआ नहीं होता।",
+     "note": "12 को राष्ट्रपति मनोनीत करते हैं।"
+    },
+    {
+     "text": "राज्य सभा स्थायी है, पर उसके सदस्य नहीं।",
+     "note": "हर सदस्य 6 वर्ष रहता है; सदन चलता रहता है क्योंकि एक बार में केवल एक-तिहाई हटते हैं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two Houses of Parliament",
+    "left": {
+     "title": "Lok Sabha",
+     "items": [
+      "Directly elected by voters",
+      "Max 550 elected members",
+      "5-year term; can be dissolved",
+      "Minimum age 25"
+     ]
+    },
+    "right": {
+     "title": "Rajya Sabha",
+     "items": [
+      "Elected by MLAs; 12 nominated",
+      "Max 250 members",
+      "Permanent; one-third retire every 2 years",
+      "Minimum age 30"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "संसद के दो सदन",
+    "left": {
+     "title": "लोक सभा",
+     "items": [
+      "मतदाता सीधे चुनते हैं",
+      "अधिकतम 550 निर्वाचित सदस्य",
+      "5 वर्ष कार्यकाल; भंग हो सकती है",
+      "न्यूनतम उम्र 25"
+     ]
+    },
+    "right": {
+     "title": "राज्य सभा",
+     "items": [
+      "विधायक चुनते हैं; 12 मनोनीत",
+      "अधिकतम 250 सदस्य",
+      "स्थायी; हर 2 वर्ष में एक-तिहाई हटते हैं",
+      "न्यूनतम उम्र 30"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which House of Parliament can be dissolved?",
+    "steps": [
+     "The Rajya Sabha is a permanent House.",
+     "The Lok Sabha has a 5-year term and can be dissolved earlier."
+    ],
+    "answer": "The Lok Sabha."
+   },
+   "hi": {
+    "problem": "संसद का कौन सा सदन भंग हो सकता है?",
+    "steps": [
+     "राज्य सभा स्थायी सदन है।",
+     "लोक सभा का कार्यकाल 5 वर्ष है और इसे पहले भी भंग किया जा सकता है।"
+    ],
+    "answer": "लोक सभा।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Who elects the members of the Rajya Sabha from a state?",
+    "steps": [
+     "The Rajya Sabha represents the states.",
+     "So each state's elected MLAs choose its members, by single transferable vote."
+    ],
+    "answer": "The elected members of that state's Legislative Assembly."
+   },
+   "hi": {
+    "problem": "किसी राज्य से राज्य सभा के सदस्यों को कौन चुनता है?",
+    "steps": [
+     "राज्य सभा राज्यों का प्रतिनिधित्व करती है।",
+     "इसलिए हर राज्य के निर्वाचित विधायक एकल संक्रमणीय मत से इसके सदस्य चुनते हैं।"
+    ],
+    "answer": "उस राज्य की विधानसभा के निर्वाचित सदस्य।"
+   }
+  },
+  {
+   "en": {
+    "problem": "What is the maximum strength of the Rajya Sabha, and how many members are nominated?",
+    "steps": [
+     "Up to 238 represent the states and Union Territories.",
+     "12 are nominated by the President.",
+     "238 + 12 = 250."
+    ],
+    "answer": "250 at most, of whom 12 are nominated."
+   },
+   "hi": {
+    "problem": "राज्य सभा की अधिकतम सदस्य संख्या कितनी है, और कितने मनोनीत होते हैं?",
+    "steps": [
+     "अधिकतम 238 राज्यों और केंद्र शासित प्रदेशों के प्रतिनिधि।",
+     "12 राष्ट्रपति द्वारा मनोनीत।",
+     "238 + 12 = 250।"
+    ],
+    "answer": "अधिकतम 250, जिनमें 12 मनोनीत।"
+   }
+  },
+  {
+   "en": {
+    "problem": "What are the minimum ages for membership of the Lok Sabha and the Rajya Sabha?",
+    "steps": [
+     "Lok Sabha: 25 years.",
+     "Rajya Sabha, the upper House: 30 years."
+    ],
+    "answer": "25 for the Lok Sabha, 30 for the Rajya Sabha."
+   },
+   "hi": {
+    "problem": "लोक सभा और राज्य सभा की सदस्यता के लिए न्यूनतम उम्र क्या है?",
+    "steps": [
+     "लोक सभा: 25 वर्ष।",
+     "राज्य सभा, ऊपरी सदन: 30 वर्ष।"
+    ],
+    "answer": "लोक सभा के लिए 25, राज्य सभा के लिए 30।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A member is elected to the Rajya Sabha for a full term starting in 2024. When does the term end?",
+    "steps": [
+     "A Rajya Sabha member's full term is 6 years.",
+     "2024 + 6 = 2030."
+    ],
+    "answer": "In 2030 – the House itself continues."
+   },
+   "hi": {
+    "problem": "एक सदस्य 2024 से शुरू होने वाले पूरे कार्यकाल के लिए राज्य सभा में चुना जाता है। कार्यकाल कब ख़त्म होगा?",
+    "steps": [
+     "राज्य सभा सदस्य का पूरा कार्यकाल 6 वर्ष है।",
+     "2024 + 6 = 2030।"
+    ],
+    "answer": "2030 में – सदन ख़ुद चलता रहता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The Lok Sabha passes a Money Bill and the Rajya Sabha does not return it within 14 days. What happens?",
+    "steps": [
+     "The Rajya Sabha can only delay a Money Bill for 14 days.",
+     "After that it is deemed passed by both Houses in the form the Lok Sabha passed it."
+    ],
+    "answer": "The bill is deemed passed by both Houses."
+   },
+   "hi": {
+    "problem": "लोक सभा एक धन विधेयक पारित करती है और राज्य सभा 14 दिन में उसे नहीं लौटाती। क्या होगा?",
+    "steps": [
+     "राज्य सभा धन विधेयक को केवल 14 दिन रोक सकती है।",
+     "उसके बाद इसे उसी रूप में दोनों सदनों से पारित माना जाता है जिसमें लोक सभा ने पारित किया।"
+    ],
+    "answer": "विधेयक को दोनों सदनों से पारित माना जाता है।"
+   }
+  }
+ ]
+}

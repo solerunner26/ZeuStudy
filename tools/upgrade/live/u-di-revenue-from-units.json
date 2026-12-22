@@ -1,0 +1,291 @@
+{
+ "id": "u-di-revenue-from-units",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Revenue from units",
+  "idea": "Counts and prices play different roles. Multiply each count by its own price before adding.",
+  "example": [
+   "P · notebooks: 17",
+   "Q · notebooks: 15",
+   "P sells at ₹19 per notebook and Q at ₹22. Find total sales in rupees.",
+   "P brings ₹323 and Q brings ₹330.",
+   "17 × 19 + 15 × 22 = 653"
+  ]
+ },
+ "hi": {
+  "title": "इकाइयों से बिक्री राशि",
+  "idea": "संख्या और कीमत की भूमिकाएँ अलग हैं। हर संख्या को अपनी कीमत से गुणा करें, फिर जोड़ें।",
+  "example": [
+   "P · कॉपियाँ: 17",
+   "Q · कॉपियाँ: 15",
+   "P की प्रति कॉपी कीमत ₹19 और Q की ₹22 है। कुल बिक्री रुपये में निकालें।",
+   "P से ₹323 और Q से ₹330 मिले।",
+   "17 × 19 + 15 × 22 = 653"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-09-1",
+   "answer": 0,
+   "en": {
+    "stem": "P sells at ₹13 per notebook and Q at ₹16. Find total sales in rupees.",
+    "options": [
+     "287",
+     "143",
+     "320",
+     "260"
+    ],
+    "why": "P brings ₹143 and Q brings ₹144.\n11 × 13 + 9 × 16 = 287",
+    "alternate": "Price every notebook at ₹13, then add ₹3 for each Q notebook.",
+    "hint": "Counts and prices play different roles. Multiply each count by its own price before adding."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹13 और Q की ₹16 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "287",
+     "143",
+     "320",
+     "260"
+    ],
+    "why": "P से ₹143 और Q से ₹144 मिले।\n11 × 13 + 9 × 16 = 287",
+    "alternate": "सभी कॉपियाँ ₹13 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "संख्या और कीमत की भूमिकाएँ अलग हैं। हर संख्या को अपनी कीमत से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     11,
+     9
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-09-2",
+   "answer": 1,
+   "en": {
+    "stem": "P sells at ₹14 per notebook and Q at ₹17. Find total sales in rupees.",
+    "options": [
+     "308",
+     "338",
+     "374",
+     "168"
+    ],
+    "why": "P brings ₹168 and Q brings ₹170.\n12 × 14 + 10 × 17 = 338",
+    "alternate": "Price every notebook at ₹14, then add ₹3 for each Q notebook.",
+    "hint": "Counts and prices play different roles. Multiply each count by its own price before adding."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹14 और Q की ₹17 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "308",
+     "338",
+     "374",
+     "168"
+    ],
+    "why": "P से ₹168 और Q से ₹170 मिले।\n12 × 14 + 10 × 17 = 338",
+    "alternate": "सभी कॉपियाँ ₹14 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "संख्या और कीमत की भूमिकाएँ अलग हैं। हर संख्या को अपनी कीमत से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     12,
+     10
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-09-3",
+   "answer": 2,
+   "en": {
+    "stem": "P sells at ₹15 per notebook and Q at ₹18. Find total sales in rupees.",
+    "options": [
+     "195",
+     "432",
+     "393",
+     "360"
+    ],
+    "why": "P brings ₹195 and Q brings ₹198.\n13 × 15 + 11 × 18 = 393",
+    "alternate": "Price every notebook at ₹15, then add ₹3 for each Q notebook.",
+    "hint": "Counts and prices play different roles. Multiply each count by its own price before adding."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹15 और Q की ₹18 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "195",
+     "432",
+     "393",
+     "360"
+    ],
+    "why": "P से ₹195 और Q से ₹198 मिले।\n13 × 15 + 11 × 18 = 393",
+    "alternate": "सभी कॉपियाँ ₹15 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "संख्या और कीमत की भूमिकाएँ अलग हैं। हर संख्या को अपनी कीमत से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     13,
+     11
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-24-1",
+   "answer": 1,
+   "en": {
+    "stem": "P sells at ₹16 per notebook and Q at ₹19. Find total sales in rupees.",
+    "options": [
+     "416",
+     "452",
+     "494",
+     "224"
+    ],
+    "why": "P brings ₹224 and Q brings ₹228.\n14 × 16 + 12 × 19 = 452",
+    "alternate": "Price every notebook at ₹16, then add ₹3 for each Q notebook.",
+    "hint": "Counts and prices play different roles. Multiply each count by its own price before adding."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹16 और Q की ₹19 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "416",
+     "452",
+     "494",
+     "224"
+    ],
+    "why": "P से ₹224 और Q से ₹228 मिले।\n14 × 16 + 12 × 19 = 452",
+    "alternate": "सभी कॉपियाँ ₹16 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "संख्या और कीमत की भूमिकाएँ अलग हैं। हर संख्या को अपनी कीमत से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     14,
+     12
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-24-2",
+   "answer": 2,
+   "en": {
+    "stem": "P sells at ₹17 per notebook and Q at ₹20. Find total sales in rupees.",
+    "options": [
+     "255",
+     "560",
+     "515",
+     "476"
+    ],
+    "why": "P brings ₹255 and Q brings ₹260.\n15 × 17 + 13 × 20 = 515",
+    "alternate": "Price every notebook at ₹17, then add ₹3 for each Q notebook.",
+    "hint": "Counts and prices play different roles. Multiply each count by its own price before adding."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹17 और Q की ₹20 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "255",
+     "560",
+     "515",
+     "476"
+    ],
+    "why": "P से ₹255 और Q से ₹260 मिले।\n15 × 17 + 13 × 20 = 515",
+    "alternate": "सभी कॉपियाँ ₹17 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "संख्या और कीमत की भूमिकाएँ अलग हैं। हर संख्या को अपनी कीमत से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     15,
+     13
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   }
+  },
+  {
+   "id": "DI-24-3",
+   "answer": 3,
+   "en": {
+    "stem": "P sells at ₹18 per notebook and Q at ₹21. Find total sales in rupees.",
+    "options": [
+     "540",
+     "630",
+     "288",
+     "582"
+    ],
+    "why": "P brings ₹288 and Q brings ₹294.\n16 × 18 + 14 × 21 = 582",
+    "alternate": "Price every notebook at ₹18, then add ₹3 for each Q notebook.",
+    "hint": "Counts and prices play different roles. Multiply each count by its own price before adding."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹18 और Q की ₹21 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "540",
+     "630",
+     "288",
+     "582"
+    ],
+    "why": "P से ₹288 और Q से ₹294 मिले।\n16 × 18 + 14 × 21 = 582",
+    "alternate": "सभी कॉपियाँ ₹18 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "संख्या और कीमत की भूमिकाएँ अलग हैं। हर संख्या को अपनी कीमत से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     16,
+     14
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

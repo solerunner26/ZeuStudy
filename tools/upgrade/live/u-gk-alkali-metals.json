@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-alkali-metals",
+ "subject": "gk",
+ "chapter": "chemistry",
+ "en": {
+  "title": "Alkali metals",
+  "idea": "Sodium → chemical symbol Na. Potassium → chemical symbol K.",
+  "example": [
+   "Clue: chemical symbol K. Match: Potassium. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "क्षार धातुएँ",
+  "idea": "सोडियम → रासायनिक प्रतीक Na। पोटैशियम → रासायनिक प्रतीक K।",
+  "example": [
+   "संकेत: रासायनिक प्रतीक K। सही जोड़ी: पोटैशियम। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_17_1",
+   "answer": 0,
+   "en": {
+    "stem": "What does Na denote in NaCl?",
+    "options": [
+     "Sodium",
+     "Potassium",
+     "Copper",
+     "Tin"
+    ],
+    "why": "Sodium fits the clue: chemical symbol Na. Compare Potassium: chemical symbol K.",
+    "alternate": "Swap the clue. If the question were about chemical symbol K, choose Potassium. Here look for chemical symbol Na.",
+    "hint": "Sodium → chemical symbol Na. Potassium → chemical symbol K."
+   },
+   "hi": {
+    "stem": "NaCl में Na क्या दर्शाता है?",
+    "options": [
+     "सोडियम",
+     "पोटैशियम",
+     "ताँबा",
+     "टिन"
+    ],
+    "why": "सोडियम का संकेत है: रासायनिक प्रतीक Na। तुलना करें: पोटैशियम — रासायनिक प्रतीक K।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘रासायनिक प्रतीक K’ की, तो उत्तर होता पोटैशियम। यहाँ देखें: रासायनिक प्रतीक Na।",
+    "hint": "सोडियम → रासायनिक प्रतीक Na। पोटैशियम → रासायनिक प्रतीक K।"
+   }
+  },
+  {
+   "id": "GK_17_2",
+   "answer": 2,
+   "en": {
+    "stem": "In KCl, which metal does K represent?",
+    "options": [
+     "Sodium",
+     "Copper",
+     "Potassium",
+     "Iron"
+    ],
+    "why": "Potassium fits the clue: chemical symbol K. Compare Sodium: chemical symbol Na.",
+    "alternate": "Swap the clue. If the question were about chemical symbol Na, choose Sodium. Here look for chemical symbol K.",
+    "hint": "Sodium → chemical symbol Na. Potassium → chemical symbol K."
+   },
+   "hi": {
+    "stem": "KCl में K किस धातु का प्रतीक है?",
+    "options": [
+     "सोडियम",
+     "ताँबा",
+     "पोटैशियम",
+     "लोहा"
+    ],
+    "why": "पोटैशियम का संकेत है: रासायनिक प्रतीक K। तुलना करें: सोडियम — रासायनिक प्रतीक Na।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘रासायनिक प्रतीक Na’ की, तो उत्तर होता सोडियम। यहाँ देखें: रासायनिक प्रतीक K।",
+    "hint": "सोडियम → रासायनिक प्रतीक Na। पोटैशियम → रासायनिक प्रतीक K।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

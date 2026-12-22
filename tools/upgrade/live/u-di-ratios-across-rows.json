@@ -1,0 +1,311 @@
+{
+ "id": "u-di-ratios-across-rows",
+ "subject": "di",
+ "chapter": "di_bars",
+ "en": {
+  "title": "Ratios across rows",
+  "idea": "To express one quantity as a multiple of another, put the named reference quantity below the line.",
+  "example": [
+   "A · loans: 22",
+   "B · loans: 11",
+   "C · loans: 110",
+   "How many times the loan count of B is the combined loan count of A and C?",
+   "Add the two requested branches before dividing by B.",
+   "(22 + 110) ÷ 11 = 12"
+  ]
+ },
+ "hi": {
+  "title": "पंक्तियों का अनुपात",
+  "idea": "एक राशि दूसरी की कितनी गुनी है, इसके लिए संदर्भ राशि को हर में रखें।",
+  "example": [
+   "A · ऋण: 22",
+   "B · ऋण: 11",
+   "C · ऋण: 110",
+   "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+   "B से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।",
+   "(22 + 110) ÷ 11 = 12"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-06-1",
+   "answer": 3,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "why": "Add the two requested branches before dividing by B.\n(10 + 20) ÷ 5 = 6",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "To express one quantity as a multiple of another, put the named reference quantity below the line."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "4",
+     "5",
+     "7",
+     "6"
+    ],
+    "why": "B से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(10 + 20) ÷ 5 = 6",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "एक राशि दूसरी की कितनी गुनी है, इसके लिए संदर्भ राशि को हर में रखें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     10,
+     5,
+     20
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   }
+  },
+  {
+   "id": "DI-06-2",
+   "answer": 0,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "7",
+     "8",
+     "6",
+     "5"
+    ],
+    "why": "Add the two requested branches before dividing by B.\n(12 + 30) ÷ 6 = 7",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "To express one quantity as a multiple of another, put the named reference quantity below the line."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "7",
+     "8",
+     "6",
+     "5"
+    ],
+    "why": "B से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(12 + 30) ÷ 6 = 7",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "एक राशि दूसरी की कितनी गुनी है, इसके लिए संदर्भ राशि को हर में रखें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     12,
+     6,
+     30
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   }
+  },
+  {
+   "id": "DI-06-3",
+   "answer": 1,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "6",
+     "8",
+     "7",
+     "9"
+    ],
+    "why": "Add the two requested branches before dividing by B.\n(14 + 42) ÷ 7 = 8",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "To express one quantity as a multiple of another, put the named reference quantity below the line."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "6",
+     "8",
+     "7",
+     "9"
+    ],
+    "why": "B से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(14 + 42) ÷ 7 = 8",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "एक राशि दूसरी की कितनी गुनी है, इसके लिए संदर्भ राशि को हर में रखें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     14,
+     7,
+     42
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   }
+  },
+  {
+   "id": "DI-21-1",
+   "answer": 0,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "9",
+     "10",
+     "8",
+     "7"
+    ],
+    "why": "Add the two requested branches before dividing by B.\n(16 + 56) ÷ 8 = 9",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "To express one quantity as a multiple of another, put the named reference quantity below the line."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "9",
+     "10",
+     "8",
+     "7"
+    ],
+    "why": "B से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(16 + 56) ÷ 8 = 9",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "एक राशि दूसरी की कितनी गुनी है, इसके लिए संदर्भ राशि को हर में रखें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     16,
+     8,
+     56
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   }
+  },
+  {
+   "id": "DI-21-2",
+   "answer": 1,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "8",
+     "10",
+     "9",
+     "11"
+    ],
+    "why": "Add the two requested branches before dividing by B.\n(18 + 72) ÷ 9 = 10",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "To express one quantity as a multiple of another, put the named reference quantity below the line."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "8",
+     "10",
+     "9",
+     "11"
+    ],
+    "why": "B से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(18 + 72) ÷ 9 = 10",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "एक राशि दूसरी की कितनी गुनी है, इसके लिए संदर्भ राशि को हर में रखें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     18,
+     9,
+     72
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   }
+  },
+  {
+   "id": "DI-21-3",
+   "answer": 2,
+   "en": {
+    "stem": "How many times the loan count of B is the combined loan count of A and C?",
+    "options": [
+     "12",
+     "10",
+     "11",
+     "9"
+    ],
+    "why": "Add the two requested branches before dividing by B.\n(20 + 90) ÷ 10 = 11",
+    "alternate": "Count each branch in units of B, then add the two multiples.",
+    "hint": "To express one quantity as a multiple of another, put the named reference quantity below the line."
+   },
+   "hi": {
+    "stem": "A और C के कुल ऋणों की संख्या B की संख्या की कितनी गुनी है?",
+    "options": [
+     "12",
+     "10",
+     "11",
+     "9"
+    ],
+    "why": "B से भाग देने से पहले माँगी गई दोनों शाखाएँ जोड़ें।\n(20 + 90) ÷ 10 = 11",
+    "alternate": "हर शाखा की संख्या B के गुणक में लिखें और दोनों गुणक जोड़ें।",
+    "hint": "एक राशि दूसरी की कितनी गुनी है, इसके लिए संदर्भ राशि को हर में रखें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     20,
+     10,
+     90
+    ],
+    "en": [
+     "A (loans)",
+     "B (loans)",
+     "C (loans)"
+    ],
+    "hi": [
+     "A (ऋण)",
+     "B (ऋण)",
+     "C (ऋण)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

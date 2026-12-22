@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-legislative-powers",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Legislative powers",
+  "idea": "Union List → national responsibilities such as defence. State List → subjects such as police and public order.",
+  "example": [
+   "Clue: subjects such as police and public order. Match: State List. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "विधायी शक्तियाँ",
+  "idea": "संघ सूची → रक्षा जैसे राष्ट्रीय विषय। राज्य सूची → पुलिस और लोक व्यवस्था जैसे विषय।",
+  "example": [
+   "संकेत: पुलिस और लोक व्यवस्था जैसे विषय। सही जोड़ी: राज्य सूची। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_09_1",
+   "answer": 1,
+   "en": {
+    "stem": "Which list expressly places defence of India with the Union?",
+    "options": [
+     "Vice-President",
+     "Union List",
+     "Part IXA",
+     "State List"
+    ],
+    "why": "Union List fits the clue: national responsibilities such as defence. Compare State List: subjects such as police and public order.",
+    "alternate": "Swap the clue. If the question were about subjects such as police and public order, choose State List. Here look for national responsibilities such as defence.",
+    "hint": "Union List → national responsibilities such as defence. State List → subjects such as police and public order."
+   },
+   "hi": {
+    "stem": "भारत की रक्षा किस सूची का स्पष्ट विषय है?",
+    "options": [
+     "उपराष्ट्रपति",
+     "संघ सूची",
+     "भाग IXA",
+     "राज्य सूची"
+    ],
+    "why": "संघ सूची का संकेत है: रक्षा जैसे राष्ट्रीय विषय। तुलना करें: राज्य सूची — पुलिस और लोक व्यवस्था जैसे विषय।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘पुलिस और लोक व्यवस्था जैसे विषय’ की, तो उत्तर होता राज्य सूची। यहाँ देखें: रक्षा जैसे राष्ट्रीय विषय।",
+    "hint": "संघ सूची → रक्षा जैसे राष्ट्रीय विषय। राज्य सूची → पुलिस और लोक व्यवस्था जैसे विषय।"
+   }
+  },
+  {
+   "id": "GA_09_2",
+   "answer": 0,
+   "en": {
+    "stem": "Locate public order in the Seventh Schedule.",
+    "options": [
+     "State List",
+     "Election Commission",
+     "Consolidated Fund",
+     "Union List"
+    ],
+    "why": "State List fits the clue: subjects such as police and public order. Compare Union List: national responsibilities such as defence.",
+    "alternate": "Swap the clue. If the question were about national responsibilities such as defence, choose Union List. Here look for subjects such as police and public order.",
+    "hint": "Union List → national responsibilities such as defence. State List → subjects such as police and public order."
+   },
+   "hi": {
+    "stem": "सातवीं अनुसूची में लोक व्यवस्था कहाँ मिलेगी?",
+    "options": [
+     "राज्य सूची",
+     "निर्वाचन आयोग",
+     "संचित निधि",
+     "संघ सूची"
+    ],
+    "why": "राज्य सूची का संकेत है: पुलिस और लोक व्यवस्था जैसे विषय। तुलना करें: संघ सूची — रक्षा जैसे राष्ट्रीय विषय।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘रक्षा जैसे राष्ट्रीय विषय’ की, तो उत्तर होता संघ सूची। यहाँ देखें: पुलिस और लोक व्यवस्था जैसे विषय।",
+    "hint": "संघ सूची → रक्षा जैसे राष्ट्रीय विषय। राज्य सूची → पुलिस और लोक व्यवस्था जैसे विषय।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

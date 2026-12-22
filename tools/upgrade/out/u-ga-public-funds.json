@@ -1,0 +1,445 @@
+{
+ "id": "u-ga-public-funds",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Consolidated Fund, Public Account and Contingency Fund",
+  "idea": "All public money of the Government of India is kept in three accounts set up by the Constitution. Each has a different rule for taking money out, and that rule is the key to the whole topic.\n\nConsolidated Fund of India (Article 266): the main account. All revenue the Union receives (taxes and non-tax revenue), all loans it raises and all money it gets back as repayment of loans go into it. No money can be taken out without a law passed by Parliament (an Appropriation Act). Some items, such as the salaries of the President, the CAG and Supreme Court judges, are 'charged' on this Fund: Parliament may discuss them but does not vote on them.\n\nPublic Account of India (Article 266): holds money the government receives as a banker or trustee rather than as its own income, such as provident fund deposits of government employees and small savings. Payments from it do not need Parliament's vote, because the money belongs to others.\n\nContingency Fund of India (Article 267): a reserve placed at the disposal of the President for urgent, unforeseen spending when there is no time to wait for Parliament. The money is spent first, Parliament approves it later, and the Fund is then refilled from the Consolidated Fund.\n\nMethod: 1) Normal income, loans and regular spending → Consolidated Fund. 2) Money held for others → Public Account. 3) Sudden need before approval → Contingency Fund. Each state has the same three funds; a state's Contingency Fund is at the Governor's disposal.",
+  "example": [
+   "Where are the Union's tax receipts credited?",
+   "Taxes are the government's own revenue.",
+   "All revenue goes to the main account under Article 266.",
+   "The Consolidated Fund of India."
+  ]
+ },
+ "hi": {
+  "title": "संचित निधि, लोक लेखा और आकस्मिकता निधि",
+  "idea": "भारत सरकार का सारा सार्वजनिक धन संविधान द्वारा बनाए तीन खातों में रहता है। हर खाते से पैसा निकालने का नियम अलग है, और यही नियम इस विषय की कुंजी है।\n\nभारत की संचित निधि (Consolidated Fund of India, अनुच्छेद 266): मुख्य खाता। केंद्र को मिलने वाला सारा राजस्व (कर और गैर-कर राजस्व), उसके लिए सभी ऋण और ऋणों की वापसी में मिला सारा पैसा इसमें जाता है। संसद के बनाए क़ानून (विनियोग अधिनियम, Appropriation Act) के बिना इससे पैसा नहीं निकल सकता। कुछ ख़र्च, जैसे राष्ट्रपति, CAG और सर्वोच्च न्यायालय के न्यायाधीशों के वेतन, इस निधि पर 'भारित' (charged) हैं: संसद इन पर चर्चा कर सकती है पर मतदान नहीं करती।\n\nभारत का लोक लेखा (Public Account of India, अनुच्छेद 266): वह पैसा रखता है जो सरकार को अपनी आय के रूप में नहीं, बल्कि बैंकर या न्यासी (trustee) के रूप में मिलता है, जैसे सरकारी कर्मचारियों की भविष्य निधि (provident fund) जमा और छोटी बचतें। इससे भुगतान के लिए संसद का मतदान ज़रूरी नहीं, क्योंकि यह पैसा दूसरों का है।\n\nभारत की आकस्मिकता निधि (Contingency Fund of India, अनुच्छेद 267): राष्ट्रपति के अधिकार में रखा एक कोष, अचानक और अप्रत्याशित ख़र्च के लिए जब संसद की प्रतीक्षा का समय न हो। पहले पैसा ख़र्च होता है, संसद बाद में मंज़ूरी देती है, फिर संचित निधि से इस कोष की भरपाई होती है।\n\nतरीका: 1) सामान्य आय, ऋण और नियमित ख़र्च → संचित निधि। 2) दूसरों के लिए रखा पैसा → लोक लेखा। 3) मंज़ूरी से पहले अचानक ज़रूरत → आकस्मिकता निधि। हर राज्य में भी यही तीन निधियाँ हैं; राज्य की आकस्मिकता निधि राज्यपाल के अधिकार में होती है।",
+  "example": [
+   "केंद्र की कर प्राप्तियाँ कहाँ जमा होती हैं?",
+   "कर सरकार का अपना राजस्व है।",
+   "सारा राजस्व अनुच्छेद 266 के मुख्य खाते में जाता है।",
+   "भारत की संचित निधि।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_13_1",
+   "answer": 1,
+   "en": {
+    "stem": "Where does the Union normally credit its tax receipts?",
+    "options": [
+     "Contingency Fund",
+     "Consolidated Fund",
+     "Union List",
+     "Part IXA"
+    ],
+    "why": "All revenues of the Union, including taxes, are credited to the Consolidated Fund of India (Article 266).",
+    "alternate": "The Contingency Fund is only a small reserve for emergencies; it does not receive taxes.",
+    "hint": "Which is the government's main account?"
+   },
+   "hi": {
+    "stem": "संघ की कर प्राप्तियाँ सामान्यतः किस निधि में जमा होती हैं?",
+    "options": [
+     "आकस्मिकता निधि",
+     "संचित निधि",
+     "संघ सूची",
+     "भाग IXA"
+    ],
+    "why": "केंद्र का सारा राजस्व, कर सहित, भारत की संचित निधि में जमा होता है (अनुच्छेद 266)।",
+    "alternate": "आकस्मिकता निधि आपात स्थिति के लिए एक छोटा कोष है; इसमें कर नहीं जाते।",
+    "hint": "सरकार का मुख्य खाता कौन सा है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_13_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which fund can advance money for an unforeseen emergency pending parliamentary approval?",
+    "options": [
+     "Lok Sabha",
+     "Consolidated Fund",
+     "Election Commission",
+     "Contingency Fund"
+    ],
+    "why": "The Contingency Fund (Article 267) gives advances for unforeseen spending until Parliament approves it.",
+    "alternate": "Money from the Consolidated Fund needs Parliament's law first, so it cannot be used before approval.",
+    "hint": "'Contingency' means an unexpected event."
+   },
+   "hi": {
+    "stem": "संसदीय अनुमोदन मिलने तक अप्रत्याशित खर्च के लिए अग्रिम कहाँ से मिल सकता है?",
+    "options": [
+     "लोक सभा",
+     "संचित निधि",
+     "निर्वाचन आयोग",
+     "आकस्मिकता निधि"
+    ],
+    "why": "आकस्मिकता निधि (अनुच्छेद 267) संसद की मंज़ूरी तक अप्रत्याशित ख़र्च के लिए अग्रिम देती है।",
+    "alternate": "संचित निधि का पैसा पहले संसद के क़ानून से ही निकलता है, इसलिए मंज़ूरी से पहले उपयोग नहीं हो सकता।",
+    "hint": "'Contingency' का अर्थ है अप्रत्याशित घटना।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_13_3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "Which Article of the Constitution provides for the Contingency Fund of India?",
+    "options": [
+     "Article 266",
+     "Article 280",
+     "Article 267",
+     "Article 112"
+    ],
+    "why": "Article 267 provides for the Contingency Fund of India and of each state.",
+    "alternate": "Article 266 is the Consolidated Fund and Public Account, 280 the Finance Commission and 112 the annual Budget.",
+    "hint": "It comes right after the Article on the Consolidated Fund."
+   },
+   "hi": {
+    "stem": "संविधान का कौन सा अनुच्छेद भारत की आकस्मिकता निधि का प्रावधान करता है?",
+    "options": [
+     "अनुच्छेद 266",
+     "अनुच्छेद 280",
+     "अनुच्छेद 267",
+     "अनुच्छेद 112"
+    ],
+    "why": "अनुच्छेद 267 भारत और हर राज्य की आकस्मिकता निधि का प्रावधान करता है।",
+    "alternate": "अनुच्छेद 266 संचित निधि और लोक लेखा, 280 वित्त आयोग और 112 वार्षिक बजट है।",
+    "hint": "यह संचित निधि वाले अनुच्छेद के ठीक बाद है।"
+   }
+  },
+  {
+   "id": "GA_13_4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Money can be withdrawn from the Consolidated Fund of India only:",
+    "options": [
+     "Under a law passed by Parliament",
+     "By an order of the Finance Minister",
+     "With the approval of the CAG",
+     "By an order of the RBI"
+    ],
+    "why": "Withdrawals need a law of Parliament – the Appropriation Act. This is Parliament's control over public money.",
+    "alternate": "The CAG audits spending after it happens; it does not approve withdrawals.",
+    "hint": "Who controls the purse in a parliamentary democracy?"
+   },
+   "hi": {
+    "stem": "भारत की संचित निधि से पैसा केवल कैसे निकाला जा सकता है?",
+    "options": [
+     "संसद के बनाए क़ानून के तहत",
+     "वित्त मंत्री के आदेश से",
+     "CAG की मंज़ूरी से",
+     "RBI के आदेश से"
+    ],
+    "why": "निकासी के लिए संसद का क़ानून – विनियोग अधिनियम – चाहिए। यही सार्वजनिक धन पर संसद का नियंत्रण है।",
+    "alternate": "CAG ख़र्च के बाद लेखा परीक्षा करता है; वह निकासी को मंज़ूरी नहीं देता।",
+    "hint": "संसदीय लोकतंत्र में धन पर नियंत्रण किसका होता है?"
+   }
+  },
+  {
+   "id": "GA_13_5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Provident fund deposits of government employees are kept in the:",
+    "options": [
+     "Consolidated Fund of India",
+     "Contingency Fund of India",
+     "Public Account of India",
+     "RBI's own capital"
+    ],
+    "why": "The government holds this money as a trustee for employees, so it is in the Public Account.",
+    "alternate": "The Consolidated Fund holds the government's own revenue and loans, not money owed back to depositors.",
+    "hint": "Whose money is it really?"
+   },
+   "hi": {
+    "stem": "सरकारी कर्मचारियों की भविष्य निधि जमा कहाँ रखी जाती है?",
+    "options": [
+     "भारत की संचित निधि",
+     "भारत की आकस्मिकता निधि",
+     "भारत का लोक लेखा",
+     "RBI की अपनी पूँजी"
+    ],
+    "why": "सरकार यह पैसा कर्मचारियों के न्यासी के रूप में रखती है, इसलिए यह लोक लेखा में है।",
+    "alternate": "संचित निधि में सरकार का अपना राजस्व और ऋण होता है, जमाकर्ताओं को लौटाया जाने वाला पैसा नहीं।",
+    "hint": "असल में यह पैसा किसका है?"
+   }
+  },
+  {
+   "id": "GA_13_6",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "After money is advanced from the Contingency Fund of India and Parliament approves the spending, the Fund is refilled from the:",
+    "options": [
+     "Consolidated Fund of India",
+     "Public Account of India",
+     "RBI's reserves",
+     "State Contingency Funds"
+    ],
+    "why": "Once Parliament approves, the amount is drawn from the Consolidated Fund and put back into the Contingency Fund.",
+    "alternate": "Public Account money belongs to others, so it cannot be used to refill a government reserve.",
+    "hint": "Which fund does Parliament's approval let money leave?"
+   },
+   "hi": {
+    "stem": "आकस्मिकता निधि से अग्रिम देने और संसद की मंज़ूरी के बाद इस निधि की भरपाई कहाँ से होती है?",
+    "options": [
+     "भारत की संचित निधि",
+     "भारत का लोक लेखा",
+     "RBI के भंडार",
+     "राज्यों की आकस्मिकता निधियाँ"
+    ],
+    "why": "संसद की मंज़ूरी के बाद राशि संचित निधि से निकालकर आकस्मिकता निधि में वापस डाली जाती है।",
+    "alternate": "लोक लेखा का पैसा दूसरों का है, इसलिए उससे सरकारी कोष नहीं भरा जा सकता।",
+    "hint": "संसद की मंज़ूरी से किस निधि से पैसा निकल सकता है?"
+   }
+  },
+  {
+   "id": "GA_13_7",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Which statement is correct?",
+    "options": [
+     "The Contingency Fund of India is at the disposal of the Prime Minister",
+     "Payments from the Public Account need an Appropriation Act",
+     "Expenditure charged on the Consolidated Fund is not put to vote in Parliament",
+     "Loans raised by the Union go to the Contingency Fund"
+    ],
+    "why": "Charged expenditure, like judges' salaries, can be discussed but is not voted.",
+    "alternate": "The Contingency Fund is at the President's disposal, Public Account payments need no vote, and loans go to the Consolidated Fund.",
+    "hint": "Check each statement: who controls, what needs a vote, where loans go."
+   },
+   "hi": {
+    "stem": "कौन सा कथन सही है?",
+    "options": [
+     "भारत की आकस्मिकता निधि प्रधानमंत्री के अधिकार में है",
+     "लोक लेखा से भुगतान के लिए विनियोग अधिनियम चाहिए",
+     "संचित निधि पर भारित ख़र्च पर संसद में मतदान नहीं होता",
+     "केंद्र के लिए ऋण आकस्मिकता निधि में जाते हैं"
+    ],
+    "why": "भारित ख़र्च, जैसे न्यायाधीशों का वेतन, पर चर्चा हो सकती है पर मतदान नहीं होता।",
+    "alternate": "आकस्मिकता निधि राष्ट्रपति के अधिकार में है, लोक लेखा के भुगतान पर मतदान नहीं चाहिए, और ऋण संचित निधि में जाते हैं।",
+    "hint": "हर कथन जाँचें: नियंत्रण किसका, मतदान किस पर, ऋण कहाँ जाते हैं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "These funds are how Parliament controls the government's money: nothing is spent from the main fund without its approval. Budget news, the Appropriation Bill and 'charged expenditure' all rest on this. SSC asks where receipts go, which Article sets up each fund, who controls the Contingency Fund and what needs Parliament's vote.",
+   "examples": [
+    {
+     "text": "Income tax collected by the Union",
+     "note": "Revenue → Consolidated Fund of India."
+    },
+    {
+     "text": "A loan raised by issuing government securities",
+     "note": "Loans raised also go into the Consolidated Fund."
+    },
+    {
+     "text": "Provident fund deposits of government employees",
+     "note": "Held for the employees → Public Account."
+    },
+    {
+     "text": "Urgent relief after a sudden disaster, before Parliament can approve",
+     "note": "Advance from the Contingency Fund, approved later."
+    },
+    {
+     "text": "Salary of a Supreme Court judge",
+     "note": "Charged on the Consolidated Fund – discussed but not voted."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Charged expenditure is not voted.",
+     "note": "It still comes from the Consolidated Fund, but Parliament only discusses it; this protects the independence of offices like judges and the CAG."
+    },
+    {
+     "text": "The Contingency Fund is not a free spending source.",
+     "note": "Every advance must later be approved by Parliament and the amount put back."
+    },
+    {
+     "text": "Public Account money is not the government's own income.",
+     "note": "That is exactly why no vote of Parliament is needed to pay it out."
+    }
+   ]
+  },
+  "hi": {
+   "why": "इन्हीं निधियों से संसद सरकार के पैसे पर नियंत्रण रखती है: मुख्य निधि से उसकी मंज़ूरी के बिना कुछ ख़र्च नहीं होता। बजट की ख़बरें, विनियोग विधेयक और 'भारित ख़र्च' सब इसी पर टिके हैं। SSC पूछता है कि प्राप्तियाँ कहाँ जाती हैं, कौन सी निधि किस अनुच्छेद में है, आकस्मिकता निधि किसके अधिकार में है और किसके लिए संसद का मतदान चाहिए।",
+   "examples": [
+    {
+     "text": "केंद्र द्वारा वसूला गया आयकर",
+     "note": "राजस्व → भारत की संचित निधि।"
+    },
+    {
+     "text": "सरकारी प्रतिभूतियाँ जारी करके लिया गया ऋण",
+     "note": "लिए गए ऋण भी संचित निधि में जाते हैं।"
+    },
+    {
+     "text": "सरकारी कर्मचारियों की भविष्य निधि जमा",
+     "note": "कर्मचारियों के लिए रखा गया → लोक लेखा।"
+    },
+    {
+     "text": "अचानक आपदा के बाद तुरंत राहत, संसद की मंज़ूरी से पहले",
+     "note": "आकस्मिकता निधि से अग्रिम, मंज़ूरी बाद में।"
+    },
+    {
+     "text": "सर्वोच्च न्यायालय के न्यायाधीश का वेतन",
+     "note": "संचित निधि पर भारित – चर्चा होती है, मतदान नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "भारित ख़र्च पर मतदान नहीं होता।",
+     "note": "यह भी संचित निधि से आता है, पर संसद केवल चर्चा करती है; इससे न्यायाधीशों और CAG जैसे पदों की स्वतंत्रता बचती है।"
+    },
+    {
+     "text": "आकस्मिकता निधि मनमर्ज़ी से ख़र्च का साधन नहीं है।",
+     "note": "हर अग्रिम को बाद में संसद की मंज़ूरी चाहिए और राशि वापस डालनी होती है।"
+    },
+    {
+     "text": "लोक लेखा का पैसा सरकार की अपनी आय नहीं है।",
+     "note": "इसीलिए इसे लौटाने के लिए संसद का मतदान नहीं चाहिए।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Three public funds and their withdrawal rule",
+    "parts": [
+     {
+      "text": "Consolidated Fund (Article 266)",
+      "tag": "revenue and loans; out only by law"
+     },
+     {
+      "text": "Public Account (Article 266)",
+      "tag": "money held for others; no vote"
+     },
+     {
+      "text": "Contingency Fund (Article 267)",
+      "tag": "emergency advance; approved later"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "तीन सार्वजनिक निधियाँ और निकासी का नियम",
+    "parts": [
+     {
+      "text": "संचित निधि (अनुच्छेद 266)",
+      "tag": "राजस्व और ऋण; निकासी केवल क़ानून से"
+     },
+     {
+      "text": "लोक लेखा (अनुच्छेद 266)",
+      "tag": "दूसरों का पैसा; मतदान नहीं"
+     },
+     {
+      "text": "आकस्मिकता निधि (अनुच्छेद 267)",
+      "tag": "आपात अग्रिम; मंज़ूरी बाद में"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Where are the Union's tax receipts credited?",
+    "steps": [
+     "Taxes are the government's own revenue.",
+     "All revenue goes to the main account under Article 266."
+    ],
+    "answer": "The Consolidated Fund of India."
+   },
+   "hi": {
+    "problem": "केंद्र की कर प्राप्तियाँ कहाँ जमा होती हैं?",
+    "steps": [
+     "कर सरकार का अपना राजस्व है।",
+     "सारा राजस्व अनुच्छेद 266 के मुख्य खाते में जाता है।"
+    ],
+    "answer": "भारत की संचित निधि।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A cyclone strikes and money is needed before Parliament can meet. What is the route?",
+    "steps": [
+     "Unforeseen and urgent → Contingency Fund.",
+     "The President (through the government) advances the money.",
+     "Parliament approves later and the Fund is refilled from the Consolidated Fund."
+    ],
+    "answer": "Advance from the Contingency Fund, then approval and refill."
+   },
+   "hi": {
+    "problem": "चक्रवात आता है और संसद की बैठक से पहले पैसा चाहिए। रास्ता क्या है?",
+    "steps": [
+     "अप्रत्याशित और तुरंत → आकस्मिकता निधि।",
+     "राष्ट्रपति (सरकार के माध्यम से) पैसा अग्रिम देते हैं।",
+     "संसद बाद में मंज़ूरी देती है और संचित निधि से कोष भरा जाता है।"
+    ],
+    "answer": "आकस्मिकता निधि से अग्रिम, फिर मंज़ूरी और भरपाई।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A government employee's provident fund deposit – which fund, and does its withdrawal need a vote?",
+    "steps": [
+     "The money belongs to the employee; the government only holds it.",
+     "Such money is in the Public Account."
+    ],
+    "answer": "Public Account – no vote of Parliament is needed."
+   },
+   "hi": {
+    "problem": "सरकारी कर्मचारी की भविष्य निधि जमा – कौन सी निधि, और क्या निकासी के लिए मतदान चाहिए?",
+    "steps": [
+     "पैसा कर्मचारी का है; सरकार केवल उसे रखती है।",
+     "ऐसा पैसा लोक लेखा में होता है।"
+    ],
+    "answer": "लोक लेखा – संसद का मतदान ज़रूरी नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Is the CAG's salary voted on by Parliament?",
+    "steps": [
+     "The CAG's salary is charged on the Consolidated Fund.",
+     "Charged items are discussed but not voted."
+    ],
+    "answer": "No – it is charged expenditure."
+   },
+   "hi": {
+    "problem": "क्या CAG के वेतन पर संसद मतदान करती है?",
+    "steps": [
+     "CAG का वेतन संचित निधि पर भारित है।",
+     "भारित मदों पर चर्चा होती है, मतदान नहीं।"
+    ],
+    "answer": "नहीं – यह भारित ख़र्च है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "In a state, at whose disposal is the Contingency Fund of the State?",
+    "steps": [
+     "The Union fund is at the President's disposal.",
+     "The state's equivalent head is the Governor."
+    ],
+    "answer": "The Governor."
+   },
+   "hi": {
+    "problem": "किसी राज्य में राज्य की आकस्मिकता निधि किसके अधिकार में होती है?",
+    "steps": [
+     "केंद्र की निधि राष्ट्रपति के अधिकार में है।",
+     "राज्य में उसके समान प्रमुख राज्यपाल है।"
+    ],
+    "answer": "राज्यपाल।"
+   }
+  }
+ ]
+}

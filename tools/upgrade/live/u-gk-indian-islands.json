@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-indian-islands",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "Indian islands",
+  "idea": "Lakshadweep → coral islands in the Arabian Sea. Andaman and Nicobar → a north-south island chain in the Bay of Bengal.",
+  "example": [
+   "Clue: a north-south island chain in the Bay of Bengal. Match: Andaman and Nicobar. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "भारतीय द्वीप",
+  "idea": "लक्षद्वीप → अरब सागर के प्रवाल द्वीप। अंडमान और निकोबार → बंगाल की खाड़ी में उत्तर-दक्षिण द्वीपशृंखला।",
+  "example": [
+   "संकेत: बंगाल की खाड़ी में उत्तर-दक्षिण द्वीपशृंखला। सही जोड़ी: अंडमान और निकोबार। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_06_1",
+   "answer": 1,
+   "en": {
+    "stem": "Find the Indian coral island group off Kerala.",
+    "options": [
+     "Terai",
+     "Lakshadweep",
+     "Coromandel",
+     "Andaman and Nicobar"
+    ],
+    "why": "Lakshadweep fits the clue: coral islands in the Arabian Sea. Compare Andaman and Nicobar: a north-south island chain in the Bay of Bengal.",
+    "alternate": "Swap the clue. If the question were about a north-south island chain in the Bay of Bengal, choose Andaman and Nicobar. Here look for coral islands in the Arabian Sea.",
+    "hint": "Lakshadweep → coral islands in the Arabian Sea. Andaman and Nicobar → a north-south island chain in the Bay of Bengal."
+   },
+   "hi": {
+    "stem": "केरल के निकट भारतीय प्रवाल द्वीपसमूह पहचानें।",
+    "options": [
+     "तराई",
+     "लक्षद्वीप",
+     "कोरोमंडल",
+     "अंडमान और निकोबार"
+    ],
+    "why": "लक्षद्वीप का संकेत है: अरब सागर के प्रवाल द्वीप। तुलना करें: अंडमान और निकोबार — बंगाल की खाड़ी में उत्तर-दक्षिण द्वीपशृंखला।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘बंगाल की खाड़ी में उत्तर-दक्षिण द्वीपशृंखला’ की, तो उत्तर होता अंडमान और निकोबार। यहाँ देखें: अरब सागर के प्रवाल द्वीप।",
+    "hint": "लक्षद्वीप → अरब सागर के प्रवाल द्वीप। अंडमान और निकोबार → बंगाल की खाड़ी में उत्तर-दक्षिण द्वीपशृंखला।"
+   }
+  },
+  {
+   "id": "GK_06_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which Indian island group includes Barren Island?",
+    "options": [
+     "Lakshadweep",
+     "Andaman and Nicobar",
+     "Coromandel",
+     "Khadar"
+    ],
+    "why": "Andaman and Nicobar fits the clue: a north-south island chain in the Bay of Bengal. Compare Lakshadweep: coral islands in the Arabian Sea.",
+    "alternate": "Swap the clue. If the question were about coral islands in the Arabian Sea, choose Lakshadweep. Here look for a north-south island chain in the Bay of Bengal.",
+    "hint": "Lakshadweep → coral islands in the Arabian Sea. Andaman and Nicobar → a north-south island chain in the Bay of Bengal."
+   },
+   "hi": {
+    "stem": "बैरन द्वीप किस भारतीय द्वीपसमूह में है?",
+    "options": [
+     "लक्षद्वीप",
+     "अंडमान और निकोबार",
+     "कोरोमंडल",
+     "खादर"
+    ],
+    "why": "अंडमान और निकोबार का संकेत है: बंगाल की खाड़ी में उत्तर-दक्षिण द्वीपशृंखला। तुलना करें: लक्षद्वीप — अरब सागर के प्रवाल द्वीप।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘अरब सागर के प्रवाल द्वीप’ की, तो उत्तर होता लक्षद्वीप। यहाँ देखें: बंगाल की खाड़ी में उत्तर-दक्षिण द्वीपशृंखला।",
+    "hint": "लक्षद्वीप → अरब सागर के प्रवाल द्वीप। अंडमान और निकोबार → बंगाल की खाड़ी में उत्तर-दक्षिण द्वीपशृंखला।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-dilution",
+ "subject": "quant",
+ "chapter": "mixtures",
+ "en": {
+  "title": "Dilution",
+  "idea": "Adding only water changes the total volume but keeps the amount of juice fixed.",
+  "example": [
+   "A drink has 90 ml juice and 120 ml water. Add 10 ml water. How many ml of juice are in half the mixed drink?",
+   "Half the uniform mixture contains half of each ingredient.",
+   "90 ÷ 2 = 45"
+  ]
+ },
+ "hi": {
+  "title": "मिश्रण पतला करना",
+  "idea": "केवल पानी मिलाने से कुल मात्रा बदलती है। रस की मात्रा स्थिर रहती है।",
+  "example": [
+   "पेय में 90 मिली रस और 120 मिली पानी है। 10 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+   "समान रूप से मिले पेय के आधे भाग में हर घटक की आधी मात्रा होती है।",
+   "90 ÷ 2 = 45"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-10-1",
+   "answer": 2,
+   "en": {
+    "stem": "A drink has 12 ml juice and 24 ml water. Add 4 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "12",
+     "20",
+     "6",
+     "24"
+    ],
+    "why": "Half the uniform mixture contains half of each ingredient.\n12 ÷ 2 = 6",
+    "alternate": "The new total 40 ml includes water. The question asks only about juice.",
+    "hint": "Adding only water changes the total volume but keeps the amount of juice fixed."
+   },
+   "hi": {
+    "stem": "पेय में 12 मिली रस और 24 मिली पानी है। 4 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "12",
+     "20",
+     "6",
+     "24"
+    ],
+    "why": "समान रूप से मिले पेय के आधे भाग में हर घटक की आधी मात्रा होती है।\n12 ÷ 2 = 6",
+    "alternate": "नई कुल मात्रा 40 मिली में पानी भी है। प्रश्न केवल रस का है।",
+    "hint": "केवल पानी मिलाने से कुल मात्रा बदलती है। रस की मात्रा स्थिर रहती है।"
+   }
+  },
+  {
+   "id": "Maths-10-2",
+   "answer": 3,
+   "en": {
+    "stem": "A drink has 20 ml juice and 35 ml water. Add 5 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "35",
+     "30",
+     "20",
+     "10"
+    ],
+    "why": "Half the uniform mixture contains half of each ingredient.\n20 ÷ 2 = 10",
+    "alternate": "The new total 60 ml includes water. The question asks only about juice.",
+    "hint": "Adding only water changes the total volume but keeps the amount of juice fixed."
+   },
+   "hi": {
+    "stem": "पेय में 20 मिली रस और 35 मिली पानी है। 5 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "35",
+     "30",
+     "20",
+     "10"
+    ],
+    "why": "समान रूप से मिले पेय के आधे भाग में हर घटक की आधी मात्रा होती है।\n20 ÷ 2 = 10",
+    "alternate": "नई कुल मात्रा 60 मिली में पानी भी है। प्रश्न केवल रस का है।",
+    "hint": "केवल पानी मिलाने से कुल मात्रा बदलती है। रस की मात्रा स्थिर रहती है।"
+   }
+  },
+  {
+   "id": "Maths-10-3",
+   "answer": 0,
+   "en": {
+    "stem": "A drink has 30 ml juice and 48 ml water. Add 6 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "15",
+     "30",
+     "42",
+     "48"
+    ],
+    "why": "Half the uniform mixture contains half of each ingredient.\n30 ÷ 2 = 15",
+    "alternate": "The new total 84 ml includes water. The question asks only about juice.",
+    "hint": "Adding only water changes the total volume but keeps the amount of juice fixed."
+   },
+   "hi": {
+    "stem": "पेय में 30 मिली रस और 48 मिली पानी है। 6 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "15",
+     "30",
+     "42",
+     "48"
+    ],
+    "why": "समान रूप से मिले पेय के आधे भाग में हर घटक की आधी मात्रा होती है।\n30 ÷ 2 = 15",
+    "alternate": "नई कुल मात्रा 84 मिली में पानी भी है। प्रश्न केवल रस का है।",
+    "hint": "केवल पानी मिलाने से कुल मात्रा बदलती है। रस की मात्रा स्थिर रहती है।"
+   }
+  },
+  {
+   "id": "Maths-25-1",
+   "answer": 3,
+   "en": {
+    "stem": "A drink has 42 ml juice and 63 ml water. Add 7 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "63",
+     "56",
+     "42",
+     "21"
+    ],
+    "why": "Half the uniform mixture contains half of each ingredient.\n42 ÷ 2 = 21",
+    "alternate": "The new total 112 ml includes water. The question asks only about juice.",
+    "hint": "Adding only water changes the total volume but keeps the amount of juice fixed."
+   },
+   "hi": {
+    "stem": "पेय में 42 मिली रस और 63 मिली पानी है। 7 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "63",
+     "56",
+     "42",
+     "21"
+    ],
+    "why": "समान रूप से मिले पेय के आधे भाग में हर घटक की आधी मात्रा होती है।\n42 ÷ 2 = 21",
+    "alternate": "नई कुल मात्रा 112 मिली में पानी भी है। प्रश्न केवल रस का है।",
+    "hint": "केवल पानी मिलाने से कुल मात्रा बदलती है। रस की मात्रा स्थिर रहती है।"
+   }
+  },
+  {
+   "id": "Maths-25-2",
+   "answer": 0,
+   "en": {
+    "stem": "A drink has 56 ml juice and 80 ml water. Add 8 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "28",
+     "56",
+     "72",
+     "80"
+    ],
+    "why": "Half the uniform mixture contains half of each ingredient.\n56 ÷ 2 = 28",
+    "alternate": "The new total 144 ml includes water. The question asks only about juice.",
+    "hint": "Adding only water changes the total volume but keeps the amount of juice fixed."
+   },
+   "hi": {
+    "stem": "पेय में 56 मिली रस और 80 मिली पानी है। 8 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "28",
+     "56",
+     "72",
+     "80"
+    ],
+    "why": "समान रूप से मिले पेय के आधे भाग में हर घटक की आधी मात्रा होती है।\n56 ÷ 2 = 28",
+    "alternate": "नई कुल मात्रा 144 मिली में पानी भी है। प्रश्न केवल रस का है।",
+    "hint": "केवल पानी मिलाने से कुल मात्रा बदलती है। रस की मात्रा स्थिर रहती है।"
+   }
+  },
+  {
+   "id": "Maths-25-3",
+   "answer": 1,
+   "en": {
+    "stem": "A drink has 72 ml juice and 99 ml water. Add 9 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "99",
+     "36",
+     "90",
+     "72"
+    ],
+    "why": "Half the uniform mixture contains half of each ingredient.\n72 ÷ 2 = 36",
+    "alternate": "The new total 180 ml includes water. The question asks only about juice.",
+    "hint": "Adding only water changes the total volume but keeps the amount of juice fixed."
+   },
+   "hi": {
+    "stem": "पेय में 72 मिली रस और 99 मिली पानी है। 9 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "99",
+     "36",
+     "90",
+     "72"
+    ],
+    "why": "समान रूप से मिले पेय के आधे भाग में हर घटक की आधी मात्रा होती है।\n72 ÷ 2 = 36",
+    "alternate": "नई कुल मात्रा 180 मिली में पानी भी है। प्रश्न केवल रस का है।",
+    "hint": "केवल पानी मिलाने से कुल मात्रा बदलती है। रस की मात्रा स्थिर रहती है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

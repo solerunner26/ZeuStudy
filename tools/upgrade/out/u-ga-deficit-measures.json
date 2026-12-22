@@ -1,0 +1,467 @@
+{
+ "id": "u-ga-deficit-measures",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Deficit measures: revenue, fiscal and primary deficit",
+  "idea": "The government's budget has two accounts. The revenue account holds regular items: revenue receipts (taxes, fees, dividends, interest received) and revenue expenditure (salaries, pensions, interest paid, subsidies). The capital account holds items that change assets or debts: borrowing, recovery of loans, disinvestment, building assets, giving loans. Each deficit measure looks at a different gap.\n\nRevenue deficit = revenue expenditure − revenue receipts. It shows whether the government earns enough to cover its day-to-day running costs. A revenue deficit means it is borrowing even to run the household.\n\nFiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts). Non-debt capital receipts are capital receipts that are not borrowing, such as recovery of loans and disinvestment. The fiscal deficit equals the total fresh borrowing the government needs, so it is the most watched measure. Primary deficit = fiscal deficit − interest payments. It shows how much the government is borrowing for today's needs, leaving out interest on old debt.\n\nMethod: 1) Sort each item into revenue or capital, receipt or expenditure. 2) For revenue deficit use only revenue items. 3) For fiscal deficit add all spending, then subtract all receipts except borrowing. 4) For primary deficit subtract interest from the fiscal deficit. Deficits are usually quoted as a percentage of GDP, and the Fiscal Responsibility and Budget Management (FRBM) Act, 2003 asks the government to keep them in check.\n\nIllustration (₹ crore): revenue receipts 700, revenue expenditure 800, capital expenditure 300, recovery of loans 50, interest paid 150. Revenue deficit = 800 − 700 = 100. Fiscal deficit = 1100 − 750 = 350. Primary deficit = 350 − 150 = 200.",
+  "example": [
+   "Revenue expenditure ₹900 crore, revenue receipts ₹750 crore. Find the revenue deficit.",
+   "Use only the revenue account.",
+   "900 − 750 = 150.",
+   "Revenue deficit = ₹150 crore."
+  ]
+ },
+ "hi": {
+  "title": "घाटे के माप: राजस्व, राजकोषीय और प्राथमिक घाटा",
+  "idea": "सरकारी बजट में दो खाते होते हैं। राजस्व खाते (revenue account) में नियमित मदें हैं: राजस्व प्राप्तियाँ (कर, शुल्क, लाभांश, मिला ब्याज) और राजस्व व्यय (वेतन, पेंशन, चुकाया ब्याज, सब्सिडी)। पूँजी खाते (capital account) में वे मदें हैं जो संपत्ति या कर्ज़ बदलती हैं: उधार, ऋण की वसूली, विनिवेश, संपत्ति बनाना, ऋण देना। हर घाटे का माप एक अलग अंतर देखता है।\n\nराजस्व घाटा (revenue deficit) = राजस्व व्यय − राजस्व प्राप्तियाँ। यह बताता है कि सरकार रोज़ का खर्च चलाने लायक कमाती है या नहीं। राजस्व घाटे का अर्थ है कि वह घर चलाने के लिए भी उधार ले रही है।\n\nराजकोषीय घाटा (fiscal deficit) = कुल व्यय − (राजस्व प्राप्तियाँ + गैर-ऋण पूँजीगत प्राप्तियाँ)। गैर-ऋण पूँजीगत प्राप्तियाँ वे पूँजीगत प्राप्तियाँ हैं जो उधार नहीं हैं, जैसे ऋण की वसूली और विनिवेश। राजकोषीय घाटा सरकार के कुल नए उधार के बराबर होता है, इसलिए यह सबसे ज़्यादा देखा जाने वाला माप है। प्राथमिक घाटा (primary deficit) = राजकोषीय घाटा − ब्याज भुगतान। यह बताता है कि पुराने कर्ज़ का ब्याज छोड़कर आज की ज़रूरतों के लिए कितना उधार लिया जा रहा है।\n\nतरीका: 1) हर मद को राजस्व या पूँजी, प्राप्ति या व्यय में बाँटें। 2) राजस्व घाटे के लिए केवल राजस्व मदें लें। 3) राजकोषीय घाटे के लिए सारा खर्च जोड़ें, फिर उधार छोड़कर सारी प्राप्तियाँ घटाएँ। 4) प्राथमिक घाटे के लिए राजकोषीय घाटे से ब्याज घटाएँ। घाटे आमतौर पर GDP के प्रतिशत में बताए जाते हैं, और राजकोषीय उत्तरदायित्व एवं बजट प्रबंधन (FRBM) अधिनियम, 2003 सरकार से इन्हें काबू में रखने को कहता है।\n\nउदाहरण (₹ करोड़): राजस्व प्राप्तियाँ 700, राजस्व व्यय 800, पूँजीगत व्यय 300, ऋण की वसूली 50, चुकाया ब्याज 150। राजस्व घाटा = 800 − 700 = 100। राजकोषीय घाटा = 1100 − 750 = 350। प्राथमिक घाटा = 350 − 150 = 200।",
+  "example": [
+   "राजस्व व्यय ₹900 करोड़, राजस्व प्राप्तियाँ ₹750 करोड़। राजस्व घाटा निकालें।",
+   "केवल राजस्व खाता लें।",
+   "900 − 750 = 150।",
+   "राजस्व घाटा = ₹150 करोड़।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "Deficits tell us how much the government borrows and why, which affects interest rates, inflation and the debt left for future years. The fiscal deficit target is a headline number in every Union budget. SSC asks the definitions, which deficit equals total borrowing, and small calculations from given figures.",
+   "examples": [
+    {
+     "text": "Revenue deficit = revenue expenditure − revenue receipts",
+     "note": "Uses only the revenue account: is daily running cost covered?"
+    },
+    {
+     "text": "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts)",
+     "note": "Equals total fresh borrowing."
+    },
+    {
+     "text": "Primary deficit = fiscal deficit − interest payments",
+     "note": "Borrowing for current needs, leaving out interest on past debt."
+    },
+    {
+     "text": "Primary deficit of zero",
+     "note": "The government borrows only to pay interest on old debt."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Borrowing is never subtracted when finding the fiscal deficit.",
+     "note": "Borrowing is what the fiscal deficit measures; subtracting it would always give zero."
+    },
+    {
+     "text": "Recovery of loans and disinvestment are capital receipts but not debt.",
+     "note": "They are subtracted for the fiscal deficit; forgetting them overstates it."
+    }
+   ]
+  },
+  "hi": {
+   "why": "घाटे बताते हैं कि सरकार कितना उधार ले रही है और क्यों, और इसका असर ब्याज दरों, महँगाई और आने वाले वर्षों के कर्ज़ पर पड़ता है। राजकोषीय घाटे का लक्ष्य हर संघीय बजट की मुख्य संख्या होती है। SSC परिभाषाएँ, कौन-सा घाटा कुल उधार के बराबर है, और दिए गए आँकड़ों से छोटी गणनाएँ पूछता है।",
+   "examples": [
+    {
+     "text": "राजस्व घाटा = राजस्व व्यय − राजस्व प्राप्तियाँ",
+     "note": "केवल राजस्व खाता: क्या रोज़ का खर्च पूरा हो रहा है?"
+    },
+    {
+     "text": "राजकोषीय घाटा = कुल व्यय − (राजस्व प्राप्तियाँ + गैर-ऋण पूँजीगत प्राप्तियाँ)",
+     "note": "कुल नए उधार के बराबर।"
+    },
+    {
+     "text": "प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान",
+     "note": "पुराने कर्ज़ का ब्याज छोड़कर आज की ज़रूरतों के लिए उधार।"
+    },
+    {
+     "text": "शून्य प्राथमिक घाटा",
+     "note": "सरकार केवल पुराने कर्ज़ का ब्याज चुकाने के लिए उधार ले रही है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "राजकोषीय घाटा निकालते समय उधार कभी नहीं घटाया जाता।",
+     "note": "राजकोषीय घाटा उधार को ही मापता है; उसे घटाएँगे तो हमेशा शून्य आएगा।"
+    },
+    {
+     "text": "ऋण की वसूली और विनिवेश पूँजीगत प्राप्तियाँ हैं पर उधार नहीं।",
+     "note": "राजकोषीय घाटे में इन्हें घटाया जाता है; भूलने से घाटा बड़ा दिखता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Fiscal deficit split into its pieces",
+    "parts": [
+     {
+      "text": "Total expenditure",
+      "tag": "revenue + capital spending"
+     },
+     {
+      "text": "− revenue receipts",
+      "tag": "taxes and non-tax revenue"
+     },
+     {
+      "text": "− non-debt capital receipts",
+      "tag": "loan recovery, disinvestment"
+     },
+     {
+      "text": "= fiscal deficit",
+      "tag": "total fresh borrowing"
+     },
+     {
+      "text": "− interest payments",
+      "tag": "cost of old debt"
+     },
+     {
+      "text": "= primary deficit",
+      "tag": "borrowing for current needs"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "राजकोषीय घाटा अपने हिस्सों में",
+    "parts": [
+     {
+      "text": "कुल व्यय",
+      "tag": "राजस्व + पूँजीगत खर्च"
+     },
+     {
+      "text": "− राजस्व प्राप्तियाँ",
+      "tag": "कर और गैर-कर राजस्व"
+     },
+     {
+      "text": "− गैर-ऋण पूँजीगत प्राप्तियाँ",
+      "tag": "ऋण वसूली, विनिवेश"
+     },
+     {
+      "text": "= राजकोषीय घाटा",
+      "tag": "कुल नया उधार"
+     },
+     {
+      "text": "− ब्याज भुगतान",
+      "tag": "पुराने कर्ज़ की लागत"
+     },
+     {
+      "text": "= प्राथमिक घाटा",
+      "tag": "आज की ज़रूरतों के लिए उधार"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Revenue expenditure ₹900 crore, revenue receipts ₹750 crore. Find the revenue deficit.",
+    "steps": [
+     "Use only the revenue account.",
+     "900 − 750 = 150."
+    ],
+    "answer": "Revenue deficit = ₹150 crore."
+   },
+   "hi": {
+    "problem": "राजस्व व्यय ₹900 करोड़, राजस्व प्राप्तियाँ ₹750 करोड़। राजस्व घाटा निकालें।",
+    "steps": [
+     "केवल राजस्व खाता लें।",
+     "900 − 750 = 150।"
+    ],
+    "answer": "राजस्व घाटा = ₹150 करोड़।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Total expenditure ₹1500 crore, revenue receipts ₹1100 crore, non-debt capital receipts ₹100 crore. Find the fiscal deficit.",
+    "steps": [
+     "Receipts other than borrowing = 1100 + 100 = 1200.",
+     "1500 − 1200 = 300."
+    ],
+    "answer": "Fiscal deficit = ₹300 crore."
+   },
+   "hi": {
+    "problem": "कुल व्यय ₹1500 करोड़, राजस्व प्राप्तियाँ ₹1100 करोड़, गैर-ऋण पूँजीगत प्राप्तियाँ ₹100 करोड़। राजकोषीय घाटा निकालें।",
+    "steps": [
+     "उधार के अलावा प्राप्तियाँ = 1100 + 100 = 1200।",
+     "1500 − 1200 = 300।"
+    ],
+    "answer": "राजकोषीय घाटा = ₹300 करोड़।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Fiscal deficit ₹300 crore, interest payments ₹220 crore. Find the primary deficit.",
+    "steps": [
+     "Primary deficit = fiscal deficit − interest.",
+     "300 − 220 = 80."
+    ],
+    "answer": "Primary deficit = ₹80 crore."
+   },
+   "hi": {
+    "problem": "राजकोषीय घाटा ₹300 करोड़, ब्याज भुगतान ₹220 करोड़। प्राथमिक घाटा निकालें।",
+    "steps": [
+     "प्राथमिक घाटा = राजकोषीय घाटा − ब्याज।",
+     "300 − 220 = 80।"
+    ],
+    "answer": "प्राथमिक घाटा = ₹80 करोड़।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A government borrows ₹400 crore in a year to fill all its gaps. Which deficit equals ₹400 crore?",
+    "steps": [
+     "Total borrowing fills the gap between all spending and all non-borrowed receipts.",
+     "That gap is the fiscal deficit."
+    ],
+    "answer": "The fiscal deficit."
+   },
+   "hi": {
+    "problem": "एक सरकार साल में सारे अंतर भरने के लिए ₹400 करोड़ उधार लेती है। कौन-सा घाटा ₹400 करोड़ के बराबर है?",
+    "steps": [
+     "कुल उधार सारे खर्च और बिना उधार वाली सारी प्राप्तियों के बीच का अंतर भरता है।",
+     "वही अंतर राजकोषीय घाटा है।"
+    ],
+    "answer": "राजकोषीय घाटा।"
+   }
+  },
+  {
+   "en": {
+    "problem": "If the primary deficit is zero, what is the government borrowing for?",
+    "steps": [
+     "Primary deficit = fiscal deficit − interest = 0.",
+     "So fiscal deficit = interest payments."
+    ],
+    "answer": "Only to pay interest on its past debt."
+   },
+   "hi": {
+    "problem": "अगर प्राथमिक घाटा शून्य है, तो सरकार किसलिए उधार ले रही है?",
+    "steps": [
+     "प्राथमिक घाटा = राजकोषीय घाटा − ब्याज = 0।",
+     "तो राजकोषीय घाटा = ब्याज भुगतान।"
+    ],
+    "answer": "केवल पुराने कर्ज़ का ब्याज चुकाने के लिए।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Revenue receipts ₹1000 crore, revenue expenditure ₹1200 crore, capital expenditure ₹400 crore, recovery of loans ₹50 crore, disinvestment ₹30 crore, interest paid ₹300 crore. Find all three deficits.",
+    "steps": [
+     "Revenue deficit = 1200 − 1000 = 200.",
+     "Total expenditure = 1200 + 400 = 1600.",
+     "Non-borrowed receipts = 1000 + 50 + 30 = 1080.",
+     "Fiscal deficit = 1600 − 1080 = 520.",
+     "Primary deficit = 520 − 300 = 220."
+    ],
+    "answer": "Revenue 200, fiscal 520, primary 220 (₹ crore)."
+   },
+   "hi": {
+    "problem": "राजस्व प्राप्तियाँ ₹1000 करोड़, राजस्व व्यय ₹1200 करोड़, पूँजीगत व्यय ₹400 करोड़, ऋण की वसूली ₹50 करोड़, विनिवेश ₹30 करोड़, चुकाया ब्याज ₹300 करोड़। तीनों घाटे निकालें।",
+    "steps": [
+     "राजस्व घाटा = 1200 − 1000 = 200।",
+     "कुल व्यय = 1200 + 400 = 1600।",
+     "बिना उधार वाली प्राप्तियाँ = 1000 + 50 + 30 = 1080।",
+     "राजकोषीय घाटा = 1600 − 1080 = 520।",
+     "प्राथमिक घाटा = 520 − 300 = 220।"
+    ],
+    "answer": "राजस्व 200, राजकोषीय 520, प्राथमिक 220 (₹ करोड़)।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_28_1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Which gap is calculated using just the revenue account of a budget?",
+    "options": [
+     "Revenue deficit",
+     "Fiscal deficit"
+    ],
+    "why": "Revenue deficit fits the clue: revenue expenditure minus revenue receipts. Compare Fiscal deficit: total spending less receipts excluding borrowings.",
+    "alternate": "Swap the clue. If the question were about total spending less receipts excluding borrowings, choose Fiscal deficit. Here look for revenue expenditure minus revenue receipts.",
+    "hint": "Revenue deficit → revenue expenditure minus revenue receipts. Fiscal deficit → total spending less receipts excluding borrowings."
+   },
+   "hi": {
+    "stem": "केवल राजस्व खाते की मदों का अंतर कौन सा घाटा है?",
+    "options": [
+     "राजस्व घाटा",
+     "राजकोषीय घाटा"
+    ],
+    "why": "राजस्व घाटा का संकेत है: राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना। तुलना करें: राजकोषीय घाटा — कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना’ की, तो उत्तर होता राजकोषीय घाटा। यहाँ देखें: राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना।",
+    "hint": "राजस्व घाटा → राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना। राजकोषीय घाटा → कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना।"
+   }
+  },
+  {
+   "id": "GA_28_2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Which deficit captures the government's overall borrowing requirement?",
+    "options": [
+     "Fiscal deficit",
+     "Revenue deficit"
+    ],
+    "why": "Fiscal deficit fits the clue: total spending less receipts excluding borrowings. Compare Revenue deficit: revenue expenditure minus revenue receipts.",
+    "alternate": "Swap the clue. If the question were about revenue expenditure minus revenue receipts, choose Revenue deficit. Here look for total spending less receipts excluding borrowings.",
+    "hint": "Revenue deficit → revenue expenditure minus revenue receipts. Fiscal deficit → total spending less receipts excluding borrowings."
+   },
+   "hi": {
+    "stem": "सरकार की कुल उधार आवश्यकता किस घाटे से पता चलती है?",
+    "options": [
+     "राजकोषीय घाटा",
+     "राजस्व घाटा"
+    ],
+    "why": "राजकोषीय घाटा का संकेत है: कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना। तुलना करें: राजस्व घाटा — राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना’ की, तो उत्तर होता राजस्व घाटा। यहाँ देखें: कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना।",
+    "hint": "राजस्व घाटा → राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना। राजकोषीय घाटा → कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना।"
+   }
+  },
+  {
+   "id": "GA_28_3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "Fiscal deficit minus interest payments is called the:",
+    "options": [
+     "Revenue deficit",
+     "Effective revenue deficit",
+     "Primary deficit",
+     "Budget surplus"
+    ],
+    "why": "Primary deficit = fiscal deficit − interest payments. It removes the cost of old debt.",
+    "alternate": "'Primary' = the basic borrowing before interest is added on top.",
+    "hint": "Which deficit leaves out interest on past debt?"
+   },
+   "hi": {
+    "stem": "राजकोषीय घाटे में से ब्याज भुगतान घटाने पर क्या मिलता है?",
+    "options": [
+     "राजस्व घाटा",
+     "प्रभावी राजस्व घाटा",
+     "प्राथमिक घाटा",
+     "बजट अधिशेष"
+    ],
+    "why": "प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान। यह पुराने कर्ज़ की लागत हटा देता है।",
+    "alternate": "'प्राथमिक' = ब्याज जुड़ने से पहले का मूल उधार।",
+    "hint": "कौन-सा घाटा पुराने कर्ज़ का ब्याज छोड़ देता है?"
+   }
+  },
+  {
+   "id": "GA_28_4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Revenue expenditure is ₹900 crore and revenue receipts are ₹720 crore. What is the revenue deficit?",
+    "options": [
+     "₹180 crore",
+     "₹1620 crore",
+     "₹720 crore",
+     "₹280 crore"
+    ],
+    "why": "Revenue deficit = 900 − 720 = 180. Adding the two (1620) or quoting a single item (720) is wrong, and 280 is a subtraction slip.",
+    "alternate": "Count up from 720 to 900: 80 to reach 800, then 100 more = 180.",
+    "hint": "Expenditure minus receipts, revenue account only."
+   },
+   "hi": {
+    "stem": "राजस्व व्यय ₹900 करोड़ और राजस्व प्राप्तियाँ ₹720 करोड़ हैं। राजस्व घाटा कितना है?",
+    "options": [
+     "₹180 करोड़",
+     "₹1620 करोड़",
+     "₹720 करोड़",
+     "₹280 करोड़"
+    ],
+    "why": "राजस्व घाटा = 900 − 720 = 180। दोनों को जोड़ना (1620) या केवल एक मद (720) बताना गलत है, और 280 घटाने की भूल है।",
+    "alternate": "720 से 900 तक गिनें: 800 तक 80, फिर 100 और = 180।",
+    "hint": "व्यय घटा प्राप्तियाँ, केवल राजस्व खाता।"
+   }
+  },
+  {
+   "id": "GA_28_5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Fiscal deficit is ₹500 crore and interest payments are ₹350 crore. What is the primary deficit?",
+    "options": [
+     "₹850 crore",
+     "₹350 crore",
+     "₹150 crore",
+     "₹500 crore"
+    ],
+    "why": "Primary deficit = 500 − 350 = 150. Adding interest (850) goes the wrong way.",
+    "alternate": "Of the ₹500 crore borrowed, ₹350 crore goes to interest; the rest, ₹150 crore, is for current needs.",
+    "hint": "Subtract interest from the fiscal deficit."
+   },
+   "hi": {
+    "stem": "राजकोषीय घाटा ₹500 करोड़ और ब्याज भुगतान ₹350 करोड़ है। प्राथमिक घाटा कितना है?",
+    "options": [
+     "₹850 करोड़",
+     "₹350 करोड़",
+     "₹150 करोड़",
+     "₹500 करोड़"
+    ],
+    "why": "प्राथमिक घाटा = 500 − 350 = 150। ब्याज जोड़ना (850) उल्टी दिशा है।",
+    "alternate": "उधार लिए ₹500 करोड़ में से ₹350 करोड़ ब्याज में जाता है; बाकी ₹150 करोड़ आज की ज़रूरतों के लिए है।",
+    "hint": "राजकोषीय घाटे से ब्याज घटाएँ।"
+   }
+  },
+  {
+   "id": "GA_28_6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Total expenditure ₹2000 crore; revenue receipts ₹1400 crore; recovery of loans ₹60 crore; disinvestment ₹40 crore. What is the fiscal deficit?",
+    "options": [
+     "₹500 crore",
+     "₹600 crore",
+     "₹560 crore",
+     "₹540 crore"
+    ],
+    "why": "Non-borrowed receipts = 1400 + 60 + 40 = 1500. Fiscal deficit = 2000 − 1500 = 500. 600 forgets both non-debt capital receipts; 560 and 540 forget one of them.",
+    "alternate": "First find the revenue-receipt gap (2000 − 1400 = 600), then reduce it by loan recovery and disinvestment (600 − 60 − 40 = 500).",
+    "hint": "Subtract every receipt except borrowing."
+   },
+   "hi": {
+    "stem": "कुल व्यय ₹2000 करोड़; राजस्व प्राप्तियाँ ₹1400 करोड़; ऋण की वसूली ₹60 करोड़; विनिवेश ₹40 करोड़। राजकोषीय घाटा कितना है?",
+    "options": [
+     "₹500 करोड़",
+     "₹600 करोड़",
+     "₹560 करोड़",
+     "₹540 करोड़"
+    ],
+    "why": "बिना उधार वाली प्राप्तियाँ = 1400 + 60 + 40 = 1500। राजकोषीय घाटा = 2000 − 1500 = 500। 600 में दोनों गैर-ऋण पूँजीगत प्राप्तियाँ छूट गईं; 560 और 540 में एक छूट गई।",
+    "alternate": "पहले राजस्व प्राप्ति से अंतर निकालें (2000 − 1400 = 600), फिर ऋण वसूली और विनिवेश घटाएँ (600 − 60 − 40 = 500)।",
+    "hint": "उधार को छोड़कर हर प्राप्ति घटाएँ।"
+   }
+  },
+  {
+   "id": "GA_28_7",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "When calculating the fiscal deficit, which item is NOT subtracted from total expenditure?",
+    "options": [
+     "Tax revenue",
+     "Recovery of loans",
+     "Fresh borrowings",
+     "Disinvestment receipts"
+    ],
+    "why": "The fiscal deficit is the borrowing requirement, so borrowings are what it measures, not something subtracted. Tax revenue, loan recovery and disinvestment are all subtracted.",
+    "alternate": "If borrowing were subtracted, the fiscal deficit would always come to zero.",
+    "hint": "What does the fiscal deficit equal?"
+   },
+   "hi": {
+    "stem": "राजकोषीय घाटा निकालते समय कुल व्यय में से कौन-सी मद नहीं घटाई जाती?",
+    "options": [
+     "कर राजस्व",
+     "ऋण की वसूली",
+     "नया उधार",
+     "विनिवेश से प्राप्तियाँ"
+    ],
+    "why": "राजकोषीय घाटा उधार की ज़रूरत है, इसलिए उधार वही है जिसे यह मापता है, घटाई जाने वाली मद नहीं। कर राजस्व, ऋण वसूली और विनिवेश सब घटाए जाते हैं।",
+    "alternate": "अगर उधार घटाया जाए तो राजकोषीय घाटा हमेशा शून्य होगा।",
+    "hint": "राजकोषीय घाटा किसके बराबर होता है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

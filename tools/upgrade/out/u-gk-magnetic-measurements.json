@@ -1,0 +1,443 @@
+{
+ "id": "u-gk-magnetic-measurements",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Magnetic units: weber and tesla",
+  "idea": "A magnet fills the space around it with a magnetic field, which we draw as field lines. Two quantities describe it. Magnetic flux density (symbol B) tells how strong the field is at a place – how crowded the field lines are. Magnetic flux (symbol Φ, 'phi') tells how much field passes through a whole area, such as a loop of wire.\n\nTheir SI units: flux density is measured in tesla (T), named after Nikola Tesla. Flux is measured in weber (Wb), named after Wilhelm Weber. They are linked just like 'per square metre': 1 tesla = 1 weber per square metre. When the field is straight through (perpendicular to) the area, Φ = B × A.\n\nMethod: 1) Is the question about strength at a point, or a field value like '3 T'? → tesla. 2) Is it about the total field through a loop or coil? → weber. 3) For numbers: flux = density × area; density = flux ÷ area. 4) Older CGS units: gauss for flux density (1 T = 10000 gauss) and maxwell for flux.\n\nIllustration: a field of 2 T passes straight through a loop of area 0.5 m². Flux = 2 × 0.5 = 1 Wb. Why it matters: when flux through a coil changes, a voltage is produced (Faraday's law); a change of 1 Wb in 1 second gives 1 volt. So 1 Wb = 1 volt-second. Generators and transformers work this way.\n\nMemory aid: Weber = Whole loop; Tesla = The strength at a point.",
+  "example": [
+   "A field of 2 T passes straight through a loop of area 0.5 m². Find the flux.",
+   "Φ = B × A.",
+   "2 × 0.5 = 1.",
+   "1 Wb – flux is in weber."
+  ]
+ },
+ "hi": {
+  "title": "चुंबकीय मात्रक: वेबर और टेस्ला",
+  "idea": "चुंबक अपने चारों ओर चुंबकीय क्षेत्र (magnetic field) बनाता है, जिसे हम क्षेत्र रेखाओं से दिखाते हैं। इसे दो राशियाँ बताती हैं। चुंबकीय फ्लक्स घनत्व (प्रतीक B) बताता है कि किसी जगह क्षेत्र कितना तेज़ है – रेखाएँ कितनी घनी हैं। चुंबकीय फ्लक्स (प्रतीक Φ, 'फ़ाई') बताता है कि पूरे क्षेत्रफल, जैसे तार के एक लूप, से कितना क्षेत्र गुज़रता है।\n\nइनके SI मात्रक: फ्लक्स घनत्व टेस्ला (T) में मापा जाता है, निकोला टेस्ला के नाम पर। फ्लक्स वेबर (Wb) में मापा जाता है, विल्हेम वेबर के नाम पर। दोनों 'प्रति वर्ग मीटर' से जुड़े हैं: 1 टेस्ला = 1 वेबर प्रति वर्ग मीटर। जब क्षेत्र सतह के आर-पार सीधा (लंबवत) हो, तब Φ = B × A।\n\nतरीका: 1) प्रश्न किसी बिंदु पर ताकत या '3 T' जैसे मान का है? → टेस्ला। 2) लूप या कुंडली से गुज़रते कुल क्षेत्र का है? → वेबर। 3) संख्या में: फ्लक्स = घनत्व × क्षेत्रफल; घनत्व = फ्लक्स ÷ क्षेत्रफल। 4) पुराने CGS मात्रक: फ्लक्स घनत्व के लिए गॉस (1 T = 10000 गॉस) और फ्लक्स के लिए मैक्सवेल।\n\nउदाहरण: 2 T का क्षेत्र 0.5 m² के लूप से सीधा गुज़रता है। फ्लक्स = 2 × 0.5 = 1 Wb। यह क्यों ज़रूरी है: कुंडली से गुज़रता फ्लक्स बदले तो वोल्टेज बनता है (फ़ैराडे का नियम); 1 सेकंड में 1 Wb का बदलाव 1 वोल्ट देता है। इसलिए 1 Wb = 1 वोल्ट-सेकंड। जनरेटर और ट्रांसफ़ॉर्मर इसी से चलते हैं।\n\nयाद रखने का तरीका: Weber = Whole loop (पूरा लूप); Tesla = The strength (एक बिंदु पर ताकत)।",
+  "example": [
+   "2 T का क्षेत्र 0.5 m² के लूप से सीधा गुज़रता है। फ्लक्स ज्ञात करें।",
+   "Φ = B × A।",
+   "2 × 0.5 = 1।",
+   "1 Wb – फ्लक्स वेबर में होता है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_29_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which SI unit measures magnetic flux through a loop?",
+    "options": [
+     "weber",
+     "tesla",
+     "ohm",
+     "hertz"
+    ],
+    "why": "The total magnetic field passing through a loop is magnetic flux, measured in weber. Tesla is flux density (per square metre), ohm is resistance and hertz is frequency.",
+    "alternate": "'Through a loop' = the Whole loop = Weber.",
+    "hint": "weber (Wb) → magnetic flux, the total field passing through an area. tesla (T) → magnetic flux density, the field per square metre; 1 T = 1 Wb/m²."
+   },
+   "hi": {
+    "stem": "लूप से गुजरने वाले चुंबकीय फ्लक्स का एसआई मात्रक क्या है?",
+    "options": [
+     "वेबर",
+     "टेस्ला",
+     "ओम",
+     "हर्ट्ज़"
+    ],
+    "why": "लूप से गुज़रता कुल चुंबकीय क्षेत्र चुंबकीय फ्लक्स है, जो वेबर में मापा जाता है। टेस्ला फ्लक्स घनत्व (प्रति वर्ग मीटर) है, ओम प्रतिरोध और हर्ट्ज़ आवृत्ति।",
+    "alternate": "'लूप से' = पूरा लूप (Whole loop) = Weber।",
+    "hint": "वेबर (Wb) → चुंबकीय फ्लक्स, किसी क्षेत्र से गुज़रता कुल क्षेत्र। टेस्ला (T) → चुंबकीय फ्लक्स घनत्व, प्रति वर्ग मीटर क्षेत्र; 1 T = 1 Wb/m²।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_29_2",
+   "answer": 3,
+   "en": {
+    "stem": "A weber per square metre equals which named unit?",
+    "options": [
+     "hertz",
+     "coulomb",
+     "weber",
+     "tesla"
+    ],
+    "why": "Weber per square metre is flux per area, which is flux density; its named unit is the tesla. Weber alone is flux, hertz is frequency and coulomb is charge.",
+    "alternate": "Use B = Φ ÷ A: Wb ÷ m² = T.",
+    "hint": "weber (Wb) → magnetic flux, the total field passing through an area. tesla (T) → magnetic flux density, the field per square metre; 1 T = 1 Wb/m²."
+   },
+   "hi": {
+    "stem": "एक वेबर प्रति वर्ग मीटर किस मात्रक के बराबर है?",
+    "options": [
+     "हर्ट्ज़",
+     "कूलॉम",
+     "वेबर",
+     "टेस्ला"
+    ],
+    "why": "वेबर प्रति वर्ग मीटर यानी प्रति क्षेत्रफल फ्लक्स, जो फ्लक्स घनत्व है; इसका नामित मात्रक टेस्ला है। अकेला वेबर फ्लक्स है, हर्ट्ज़ आवृत्ति और कूलॉम आवेश।",
+    "alternate": "B = Φ ÷ A लगाएँ: Wb ÷ m² = T।",
+    "hint": "वेबर (Wb) → चुंबकीय फ्लक्स, किसी क्षेत्र से गुज़रता कुल क्षेत्र। टेस्ला (T) → चुंबकीय फ्लक्स घनत्व, प्रति वर्ग मीटर क्षेत्र; 1 T = 1 Wb/m²।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_29_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "An MRI scanner's field strength, such as '3 T', is stated in which unit?",
+    "options": [
+     "weber",
+     "watt",
+     "hertz",
+     "tesla"
+    ],
+    "why": "T is the symbol of tesla, the SI unit of magnetic flux density (field strength). Weber is total flux, watt is power and hertz is frequency.",
+    "alternate": "Field strength at a place = The strength = Tesla.",
+    "hint": "Read the symbol: T."
+   },
+   "hi": {
+    "stem": "MRI स्कैनर के क्षेत्र की ताकत, जैसे '3 T', किस मात्रक में बताई जाती है?",
+    "options": [
+     "वेबर",
+     "वाट",
+     "हर्ट्ज़",
+     "टेस्ला"
+    ],
+    "why": "T टेस्ला का प्रतीक है, जो चुंबकीय फ्लक्स घनत्व (क्षेत्र की ताकत) का SI मात्रक है। वेबर कुल फ्लक्स, वाट शक्ति और हर्ट्ज़ आवृत्ति है।",
+    "alternate": "किसी जगह क्षेत्र की ताकत = The strength = Tesla।",
+    "hint": "प्रतीक पढ़ें: T।"
+   }
+  },
+  {
+   "id": "GK_29_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A uniform field of 0.4 T passes perpendicularly through an area of 0.5 m². The magnetic flux is:",
+    "options": [
+     "0.8 Wb",
+     "0.2 Wb",
+     "0.9 Wb",
+     "1.25 Wb"
+    ],
+    "why": "Φ = B × A = 0.4 × 0.5 = 0.2 Wb. 0.8 comes from dividing 0.4 by 0.5, 0.9 from adding and 1.25 from dividing the other way – all wrong methods.",
+    "alternate": "Half of 0.4 is 0.2, because multiplying by 0.5 means taking half.",
+    "hint": "Flux = density × area."
+   },
+   "hi": {
+    "stem": "0.4 T का समान क्षेत्र 0.5 m² क्षेत्रफल से लंबवत गुज़रता है। चुंबकीय फ्लक्स है:",
+    "options": [
+     "0.8 Wb",
+     "0.2 Wb",
+     "0.9 Wb",
+     "1.25 Wb"
+    ],
+    "why": "Φ = B × A = 0.4 × 0.5 = 0.2 Wb। 0.8 तब आता है जब 0.4 को 0.5 से भाग दें, 0.9 जोड़ने से और 1.25 उल्टा भाग देने से – सब गलत तरीके हैं।",
+    "alternate": "0.4 का आधा 0.2 है, क्योंकि 0.5 से गुणा करना यानी आधा लेना।",
+    "hint": "फ्लक्स = घनत्व × क्षेत्रफल।"
+   }
+  },
+  {
+   "id": "GK_29_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "1 tesla is equal to how many gauss?",
+    "options": [
+     "100",
+     "1000",
+     "0.0001",
+     "10000"
+    ],
+    "why": "1 T = 10000 gauss (gauss is the smaller CGS unit). 0.0001 is the reverse: 1 gauss = 0.0001 T.",
+    "alternate": "Tesla is the big unit, so 1 tesla must be many gauss, not a fraction.",
+    "hint": "Ten to the power four."
+   },
+   "hi": {
+    "stem": "1 टेस्ला कितने गॉस के बराबर है?",
+    "options": [
+     "100",
+     "1000",
+     "0.0001",
+     "10000"
+    ],
+    "why": "1 T = 10000 गॉस (गॉस छोटा CGS मात्रक है)। 0.0001 उल्टा संबंध है: 1 गॉस = 0.0001 T।",
+    "alternate": "टेस्ला बड़ा मात्रक है, तो 1 टेस्ला कई गॉस होगा, भिन्न नहीं।",
+    "hint": "दस की घात चार।"
+   }
+  },
+  {
+   "id": "GK_29_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "The weber is equivalent to which of these?",
+    "options": [
+     "volt per second",
+     "volt-second",
+     "ampere-second",
+     "joule per second"
+    ],
+    "why": "By Faraday's law, voltage = change of flux ÷ time, so flux = voltage × time: 1 Wb = 1 volt-second. Ampere-second is the coulomb (charge) and joule per second is the watt (power).",
+    "alternate": "Rearrange V = Φ ÷ t to Φ = V × t.",
+    "hint": "Changing flux makes a voltage."
+   },
+   "hi": {
+    "stem": "वेबर इनमें से किसके बराबर है?",
+    "options": [
+     "वोल्ट प्रति सेकंड",
+     "वोल्ट-सेकंड",
+     "ऐम्पियर-सेकंड",
+     "जूल प्रति सेकंड"
+    ],
+    "why": "फ़ैराडे के नियम से वोल्टेज = फ्लक्स में बदलाव ÷ समय, तो फ्लक्स = वोल्टेज × समय: 1 Wb = 1 वोल्ट-सेकंड। ऐम्पियर-सेकंड कूलॉम (आवेश) है और जूल प्रति सेकंड वाट (शक्ति)।",
+    "alternate": "V = Φ ÷ t को Φ = V × t लिखें।",
+    "hint": "बदलता फ्लक्स वोल्टेज बनाता है।"
+   }
+  },
+  {
+   "id": "GK_29_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "A flux of 6 Wb passes evenly and perpendicularly through 3 m². What is the flux density?",
+    "options": [
+     "18 T",
+     "0.5 T",
+     "9 T",
+     "2 T"
+    ],
+    "why": "B = Φ ÷ A = 6 ÷ 3 = 2 T. 18 comes from multiplying, 0.5 from dividing the wrong way and 9 from adding.",
+    "alternate": "Check: 2 T × 3 m² = 6 Wb.",
+    "hint": "Tesla = weber per square metre."
+   },
+   "hi": {
+    "stem": "6 Wb फ्लक्स 3 m² से बराबर और लंबवत गुज़रता है। फ्लक्स घनत्व कितना है?",
+    "options": [
+     "18 T",
+     "0.5 T",
+     "9 T",
+     "2 T"
+    ],
+    "why": "B = Φ ÷ A = 6 ÷ 3 = 2 T। 18 गुणा करने से, 0.5 उल्टा भाग देने से और 9 जोड़ने से आता है।",
+    "alternate": "जाँच: 2 T × 3 m² = 6 Wb।",
+    "hint": "टेस्ला = वेबर प्रति वर्ग मीटर।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC science asks the SI units of magnetic flux and flux density, and puts weber and tesla side by side to test you. The same ideas run electric generators, transformers, MRI scanners in hospitals (rated in tesla) and even the compass that responds to Earth's weak field.",
+   "examples": [
+    {
+     "text": "An MRI scanner rated '3 T'",
+     "note": "Field strength inside the machine → tesla."
+    },
+    {
+     "text": "Flux through a coil in a generator",
+     "note": "Total field through an area → weber."
+    },
+    {
+     "text": "1 T = 1 Wb/m²",
+     "note": "Tesla is weber spread over one square metre."
+    },
+    {
+     "text": "1 Wb = 1 V·s",
+     "note": "Changing flux by 1 weber in 1 second gives 1 volt."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: gauss is not the SI unit.",
+     "note": "Gauss is the older CGS unit of flux density; 1 T = 10000 gauss."
+    },
+    {
+     "text": "Trap: henry is not a flux unit.",
+     "note": "Henry is the unit of inductance (weber per ampere)."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC विज्ञान में चुंबकीय फ्लक्स और फ्लक्स घनत्व के SI मात्रक पूछे जाते हैं, और वेबर व टेस्ला साथ रखकर परखा जाता है। यही विचार बिजली के जनरेटर, ट्रांसफ़ॉर्मर, अस्पतालों की MRI मशीनें (जिनकी ताकत टेस्ला में बताई जाती है) और पृथ्वी के कमज़ोर क्षेत्र पर घूमने वाले कंपास को भी चलाते हैं।",
+   "examples": [
+    {
+     "text": "'3 T' क्षमता वाला MRI स्कैनर",
+     "note": "मशीन के अंदर क्षेत्र की ताकत → टेस्ला।"
+    },
+    {
+     "text": "जनरेटर की कुंडली से गुज़रता फ्लक्स",
+     "note": "किसी क्षेत्रफल से गुज़रता कुल क्षेत्र → वेबर।"
+    },
+    {
+     "text": "1 T = 1 Wb/m²",
+     "note": "टेस्ला यानी एक वर्ग मीटर पर फैला वेबर।"
+    },
+    {
+     "text": "1 Wb = 1 V·s",
+     "note": "1 सेकंड में 1 वेबर फ्लक्स बदले तो 1 वोल्ट मिलता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: गॉस SI मात्रक नहीं है।",
+     "note": "गॉस फ्लक्स घनत्व का पुराना CGS मात्रक है; 1 T = 10000 गॉस।"
+    },
+    {
+     "text": "जाल: हेनरी फ्लक्स का मात्रक नहीं है।",
+     "note": "हेनरी प्रेरकत्व (inductance) का मात्रक है (वेबर प्रति ऐम्पियर)।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Flux = flux density × area",
+    "parts": [
+     {
+      "text": "Φ",
+      "tag": "magnetic flux – weber (Wb)"
+     },
+     {
+      "text": "=",
+      "tag": "equals"
+     },
+     {
+      "text": "B",
+      "tag": "flux density – tesla (T)"
+     },
+     {
+      "text": "×",
+      "tag": "times"
+     },
+     {
+      "text": "A",
+      "tag": "area – square metre (m²)"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "फ्लक्स = फ्लक्स घनत्व × क्षेत्रफल",
+    "parts": [
+     {
+      "text": "Φ",
+      "tag": "चुंबकीय फ्लक्स – वेबर (Wb)"
+     },
+     {
+      "text": "=",
+      "tag": "बराबर"
+     },
+     {
+      "text": "B",
+      "tag": "फ्लक्स घनत्व – टेस्ला (T)"
+     },
+     {
+      "text": "×",
+      "tag": "गुणा"
+     },
+     {
+      "text": "A",
+      "tag": "क्षेत्रफल – वर्ग मीटर (m²)"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A field of 2 T passes straight through a loop of area 0.5 m². Find the flux.",
+    "steps": [
+     "Φ = B × A.",
+     "2 × 0.5 = 1."
+    ],
+    "answer": "1 Wb – flux is in weber."
+   },
+   "hi": {
+    "problem": "2 T का क्षेत्र 0.5 m² के लूप से सीधा गुज़रता है। फ्लक्स ज्ञात करें।",
+    "steps": [
+     "Φ = B × A।",
+     "2 × 0.5 = 1।"
+    ],
+    "answer": "1 Wb – फ्लक्स वेबर में होता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A hospital MRI is described as '1.5 T'. What quantity is this?",
+    "steps": [
+     "T is the symbol of tesla.",
+     "Tesla measures flux density – field strength."
+    ],
+    "answer": "Magnetic flux density (field strength) inside the scanner."
+   },
+   "hi": {
+    "problem": "अस्पताल की MRI '1.5 T' बताई गई है। यह कौन-सी राशि है?",
+    "steps": [
+     "T टेस्ला का प्रतीक है।",
+     "टेस्ला फ्लक्स घनत्व – क्षेत्र की ताकत – मापता है।"
+    ],
+    "answer": "स्कैनर के अंदर चुंबकीय फ्लक्स घनत्व (क्षेत्र की ताकत)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A flux of 6 Wb passes evenly through 3 m². Find the flux density.",
+    "steps": [
+     "B = Φ ÷ A.",
+     "6 ÷ 3 = 2."
+    ],
+    "answer": "2 T."
+   },
+   "hi": {
+    "problem": "6 Wb फ्लक्स 3 m² से बराबर गुज़रता है। फ्लक्स घनत्व ज्ञात करें।",
+    "steps": [
+     "B = Φ ÷ A।",
+     "6 ÷ 3 = 2।"
+    ],
+    "answer": "2 T।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Convert 0.3 T into gauss.",
+    "steps": [
+     "1 T = 10000 gauss.",
+     "0.3 × 10000 = 3000."
+    ],
+    "answer": "3000 gauss."
+   },
+   "hi": {
+    "problem": "0.3 T को गॉस में बदलें।",
+    "steps": [
+     "1 T = 10000 गॉस।",
+     "0.3 × 10000 = 3000।"
+    ],
+    "answer": "3000 गॉस।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Flux through a coil changes by 4 Wb in 2 seconds. What voltage is produced (one turn)?",
+    "steps": [
+     "Voltage = change in flux ÷ time (Faraday's law).",
+     "4 ÷ 2 = 2."
+    ],
+    "answer": "2 volts – because 1 Wb per second = 1 volt."
+   },
+   "hi": {
+    "problem": "एक कुंडली से गुज़रता फ्लक्स 2 सेकंड में 4 Wb बदलता है। कितना वोल्टेज बनेगा (एक फेरा)?",
+    "steps": [
+     "वोल्टेज = फ्लक्स में बदलाव ÷ समय (फ़ैराडे का नियम)।",
+     "4 ÷ 2 = 2।"
+    ],
+    "answer": "2 वोल्ट – क्योंकि 1 Wb प्रति सेकंड = 1 वोल्ट।"
+   }
+  }
+ ]
+}

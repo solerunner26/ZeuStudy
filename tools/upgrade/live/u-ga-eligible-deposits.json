@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-eligible-deposits",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Eligible deposits",
+  "idea": "Personal savings deposit → ordinary eligible retail bank savings. Interbank deposit → money deposited by another bank, excluded from cover.",
+  "example": [
+   "Clue: money deposited by another bank, excluded from cover. Match: Interbank deposit. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "पात्र जमाएँ",
+  "idea": "व्यक्तिगत बचत जमा → सामान्य पात्र व्यक्तिगत बैंक बचत। अंतरबैंक जमा → दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है।",
+  "example": [
+   "संकेत: दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है। सही जोड़ी: अंतरबैंक जमा। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_20_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which is an example of an ordinary household savings balance covered at an insured bank?",
+    "options": [
+     "Personal savings deposit",
+     "Interbank deposit"
+    ],
+    "why": "Personal savings deposit fits the clue: ordinary eligible retail bank savings. Compare Interbank deposit: money deposited by another bank, excluded from cover.",
+    "alternate": "Swap the clue. If the question were about money deposited by another bank, excluded from cover, choose Interbank deposit. Here look for ordinary eligible retail bank savings.",
+    "hint": "Personal savings deposit → ordinary eligible retail bank savings. Interbank deposit → money deposited by another bank, excluded from cover."
+   },
+   "hi": {
+    "stem": "बीमित बैंक में परिवार की साधारण बीमित बचत का उदाहरण क्या है?",
+    "options": [
+     "व्यक्तिगत बचत जमा",
+     "अंतरबैंक जमा"
+    ],
+    "why": "व्यक्तिगत बचत जमा का संकेत है: सामान्य पात्र व्यक्तिगत बैंक बचत। तुलना करें: अंतरबैंक जमा — दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है’ की, तो उत्तर होता अंतरबैंक जमा। यहाँ देखें: सामान्य पात्र व्यक्तिगत बैंक बचत।",
+    "hint": "व्यक्तिगत बचत जमा → सामान्य पात्र व्यक्तिगत बैंक बचत। अंतरबैंक जमा → दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है।"
+   }
+  },
+  {
+   "id": "GA_20_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which excluded category applies when the depositor itself is another bank?",
+    "options": [
+     "Personal savings deposit",
+     "Interbank deposit"
+    ],
+    "why": "Interbank deposit fits the clue: money deposited by another bank, excluded from cover. Compare Personal savings deposit: ordinary eligible retail bank savings.",
+    "alternate": "Swap the clue. If the question were about ordinary eligible retail bank savings, choose Personal savings deposit. Here look for money deposited by another bank, excluded from cover.",
+    "hint": "Personal savings deposit → ordinary eligible retail bank savings. Interbank deposit → money deposited by another bank, excluded from cover."
+   },
+   "hi": {
+    "stem": "जमाकर्ता स्वयं दूसरा बैंक हो तो वह किस अपवर्जित श्रेणी में आएगा?",
+    "options": [
+     "व्यक्तिगत बचत जमा",
+     "अंतरबैंक जमा"
+    ],
+    "why": "अंतरबैंक जमा का संकेत है: दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है। तुलना करें: व्यक्तिगत बचत जमा — सामान्य पात्र व्यक्तिगत बैंक बचत।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सामान्य पात्र व्यक्तिगत बैंक बचत’ की, तो उत्तर होता व्यक्तिगत बचत जमा। यहाँ देखें: दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है।",
+    "hint": "व्यक्तिगत बचत जमा → सामान्य पात्र व्यक्तिगत बैंक बचत। अंतरबैंक जमा → दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

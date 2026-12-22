@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-reading-structures",
+ "subject": "gk",
+ "chapter": "history_culture",
+ "en": {
+  "title": "Reading structures",
+  "idea": "Jantar Mantar, Jaipur → a collection of astronomical instruments. Qutb Minar → a tall tapering minaret in Delhi.",
+  "example": [
+   "Clue: a tall tapering minaret in Delhi. Match: Qutb Minar. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "स्थापत्य पहचान",
+  "idea": "जंतर मंतर, जयपुर → खगोलीय यंत्रों का समूह। कुतुब मीनार → दिल्ली की ऊपर से संकरी होती ऊँची मीनार।",
+  "example": [
+   "संकेत: दिल्ली की ऊपर से संकरी होती ऊँची मीनार। सही जोड़ी: कुतुब मीनार। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_11_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which listed site uses built instruments for observations of the sky in Rajasthan?",
+    "options": [
+     "Ellora",
+     "Agra Fort",
+     "Qutb Minar",
+     "Jantar Mantar, Jaipur"
+    ],
+    "why": "Jantar Mantar, Jaipur fits the clue: a collection of astronomical instruments. Compare Qutb Minar: a tall tapering minaret in Delhi.",
+    "alternate": "Swap the clue. If the question were about a tall tapering minaret in Delhi, choose Qutb Minar. Here look for a collection of astronomical instruments.",
+    "hint": "Jantar Mantar, Jaipur → a collection of astronomical instruments. Qutb Minar → a tall tapering minaret in Delhi."
+   },
+   "hi": {
+    "stem": "राजस्थान में आकाश के अवलोकन हेतु निर्मित यंत्रों वाला स्थल कौन सा है?",
+    "options": [
+     "एलोरा",
+     "आगरा किला",
+     "कुतुब मीनार",
+     "जंतर मंतर, जयपुर"
+    ],
+    "why": "जंतर मंतर, जयपुर का संकेत है: खगोलीय यंत्रों का समूह। तुलना करें: कुतुब मीनार — दिल्ली की ऊपर से संकरी होती ऊँची मीनार।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘दिल्ली की ऊपर से संकरी होती ऊँची मीनार’ की, तो उत्तर होता कुतुब मीनार। यहाँ देखें: खगोलीय यंत्रों का समूह।",
+    "hint": "जंतर मंतर, जयपुर → खगोलीय यंत्रों का समूह। कुतुब मीनार → दिल्ली की ऊपर से संकरी होती ऊँची मीनार।"
+   }
+  },
+  {
+   "id": "GK_11_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which Delhi tower gives its name to the historic complex at Mehrauli?",
+    "options": [
+     "Jantar Mantar, Jaipur",
+     "Konark",
+     "Sanchi",
+     "Qutb Minar"
+    ],
+    "why": "Qutb Minar fits the clue: a tall tapering minaret in Delhi. Compare Jantar Mantar, Jaipur: a collection of astronomical instruments.",
+    "alternate": "Swap the clue. If the question were about a collection of astronomical instruments, choose Jantar Mantar, Jaipur. Here look for a tall tapering minaret in Delhi.",
+    "hint": "Jantar Mantar, Jaipur → a collection of astronomical instruments. Qutb Minar → a tall tapering minaret in Delhi."
+   },
+   "hi": {
+    "stem": "महरौली के ऐतिहासिक परिसर को नाम देने वाली दिल्ली की मीनार कौन सी है?",
+    "options": [
+     "जंतर मंतर, जयपुर",
+     "कोणार्क",
+     "साँची",
+     "कुतुब मीनार"
+    ],
+    "why": "कुतुब मीनार का संकेत है: दिल्ली की ऊपर से संकरी होती ऊँची मीनार। तुलना करें: जंतर मंतर, जयपुर — खगोलीय यंत्रों का समूह।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘खगोलीय यंत्रों का समूह’ की, तो उत्तर होता जंतर मंतर, जयपुर। यहाँ देखें: दिल्ली की ऊपर से संकरी होती ऊँची मीनार।",
+    "hint": "जंतर मंतर, जयपुर → खगोलीय यंत्रों का समूह। कुतुब मीनार → दिल्ली की ऊपर से संकरी होती ऊँची मीनार।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

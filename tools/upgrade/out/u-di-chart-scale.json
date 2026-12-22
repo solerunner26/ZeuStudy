@@ -1,0 +1,556 @@
+{
+ "id": "u-di-chart-scale",
+ "subject": "di",
+ "chapter": "di_bars",
+ "en": {
+  "title": "Chart scale: values in hundreds, thousands and lakhs",
+  "idea": "A bar chart or table often does not show the real numbers. To keep the bars short, it shows them in a bigger unit such as hundreds, thousands or lakhs, and says so in the title, the axis label or a note: 'Books (in hundreds)' or 'Sales (₹ in lakh)'. This unit is the scale. A bar that reads 14 on a chart 'in hundreds' means 14 × 100 = 1400 real books.\n\nThe answer options are usually in real units, and one wrong option is almost always the raw chart reading (for example 43 instead of 4300). If you skip the scale, you fall into that trap.\n\nMethod: 1) Before reading any bar, find the unit in the title, the axis label or a footnote. 2) Read the values you need exactly as shown. 3) Do the adding or subtracting in chart units, because those numbers are small. 4) Convert once at the end: multiply by 100 for hundreds, 1000 for thousands, 100000 for lakhs.\n\nIllustration: books in hundreds – A 19, B 14, C 29. B and C together = 14 + 29 = 43 hundreds = 43 × 100 = 4300 books.\n\nRatios and percentages do not need the scale, because the unit cancels: 14 : 29 is the same as 1400 : 2900.",
+  "example": [
+   "Books (in hundreds): A 19, B 14, C 29. How many individual books do B and C hold together?",
+   "Scale: hundreds, so 1 unit = 100 books.",
+   "Add the readings: 14 + 29 = 43.",
+   "Convert once: 43 × 100 = 4300.",
+   "4300 books – 43 hundreds written in real units."
+  ]
+ },
+ "hi": {
+  "title": "चार्ट का पैमाना (scale): सैकड़ों, हज़ारों और लाखों में मान",
+  "idea": "बार चार्ट या तालिका अक्सर असली संख्याएँ नहीं दिखाती। बार छोटे रखने के लिए वह मान किसी बड़ी इकाई में दिखाती है, जैसे सैकड़े, हज़ार या लाख, और यह बात शीर्षक, अक्ष (axis) के नाम या नीचे के नोट में लिखी होती है: 'किताबें (सैकड़ों में)' या 'बिक्री (₹ लाख में)'। यही इकाई पैमाना (scale) है। 'सैकड़ों में' वाले चार्ट पर 14 का बार मतलब 14 × 100 = 1400 असली किताबें।\n\nउत्तर के विकल्प आमतौर पर असली इकाई में होते हैं, और एक गलत विकल्प लगभग हमेशा चार्ट की सीधी रीडिंग होता है (जैसे 4300 की जगह 43)। पैमाना छोड़ दिया तो आप उसी जाल में फँसते हैं।\n\nतरीका: 1) कोई भी बार पढ़ने से पहले शीर्षक, अक्ष के नाम या नोट में इकाई खोजें। 2) जो मान चाहिए उन्हें जैसे लिखे हैं वैसे पढ़ें। 3) जोड़ना-घटाना चार्ट की इकाई में ही करें, क्योंकि वे संख्याएँ छोटी हैं। 4) अंत में एक बार बदलें: सैकड़ों के लिए 100 से, हज़ारों के लिए 1000 से, लाखों के लिए 100000 से गुणा करें।\n\nउदाहरण: किताबें सैकड़ों में – A 19, B 14, C 29। B और C मिलाकर = 14 + 29 = 43 सैकड़े = 43 × 100 = 4300 किताबें।\n\nअनुपात (ratio) और प्रतिशत में पैमाने की ज़रूरत नहीं, क्योंकि इकाई कट जाती है: 14 : 29 वही है जो 1400 : 2900।",
+  "example": [
+   "किताबें (सैकड़ों में): A 19, B 14, C 29। B और C में मिलाकर कितनी किताबें हैं?",
+   "पैमाना: सैकड़े, यानी 1 इकाई = 100 किताबें।",
+   "रीडिंग जोड़ें: 14 + 29 = 43।",
+   "एक बार बदलें: 43 × 100 = 4300।",
+   "4300 किताबें – 43 सैकड़े असली इकाई में।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-10-1",
+   "answer": 3,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "25",
+     "3800",
+     "900",
+     "2500"
+    ],
+    "why": "Data: A (hundreds) = 13, B (hundreds) = 8, C (hundreds) = 17.\nAdd the chart readings and multiply by 100 to get individual books.\n(8 + 17) × 100 = 2500",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Look for the unit in the chart title first: here each unit means 100 books. Add the two readings, then multiply once by 100."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "25",
+     "3800",
+     "900",
+     "2500"
+    ],
+    "why": "आँकड़े: A (सैकड़े) = 13, B (सैकड़े) = 8, C (सैकड़े) = 17।\nचार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(8 + 17) × 100 = 2500",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "पहले चार्ट के शीर्षक में इकाई देखें: यहाँ हर इकाई 100 किताबें है। दोनों रीडिंग जोड़ें, फिर एक बार 100 से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     13,
+     8,
+     17
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-10-2",
+   "answer": 0,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "2800",
+     "1000",
+     "4200",
+     "28"
+    ],
+    "why": "Data: A (hundreds) = 14, B (hundreds) = 9, C (hundreds) = 19.\nAdd the chart readings and multiply by 100 to get individual books.\n(9 + 19) × 100 = 2800",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Look for the unit in the chart title first: here each unit means 100 books. Add the two readings, then multiply once by 100."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "2800",
+     "1000",
+     "4200",
+     "28"
+    ],
+    "why": "आँकड़े: A (सैकड़े) = 14, B (सैकड़े) = 9, C (सैकड़े) = 19।\nचार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(9 + 19) × 100 = 2800",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "पहले चार्ट के शीर्षक में इकाई देखें: यहाँ हर इकाई 100 किताबें है। दोनों रीडिंग जोड़ें, फिर एक बार 100 से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     14,
+     9,
+     19
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-10-3",
+   "answer": 1,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "31",
+     "3100",
+     "4600",
+     "1100"
+    ],
+    "why": "Data: A (hundreds) = 15, B (hundreds) = 10, C (hundreds) = 21.\nAdd the chart readings and multiply by 100 to get individual books.\n(10 + 21) × 100 = 3100",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Look for the unit in the chart title first: here each unit means 100 books. Add the two readings, then multiply once by 100."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "31",
+     "3100",
+     "4600",
+     "1100"
+    ],
+    "why": "आँकड़े: A (सैकड़े) = 15, B (सैकड़े) = 10, C (सैकड़े) = 21।\nचार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(10 + 21) × 100 = 3100",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "पहले चार्ट के शीर्षक में इकाई देखें: यहाँ हर इकाई 100 किताबें है। दोनों रीडिंग जोड़ें, फिर एक बार 100 से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     15,
+     10,
+     21
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-25-1",
+   "answer": 0,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "3400",
+     "1200",
+     "5000",
+     "34"
+    ],
+    "why": "Data: A (hundreds) = 16, B (hundreds) = 11, C (hundreds) = 23.\nAdd the chart readings and multiply by 100 to get individual books.\n(11 + 23) × 100 = 3400",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Look for the unit in the chart title first: here each unit means 100 books. Add the two readings, then multiply once by 100."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "3400",
+     "1200",
+     "5000",
+     "34"
+    ],
+    "why": "आँकड़े: A (सैकड़े) = 16, B (सैकड़े) = 11, C (सैकड़े) = 23।\nचार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(11 + 23) × 100 = 3400",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "पहले चार्ट के शीर्षक में इकाई देखें: यहाँ हर इकाई 100 किताबें है। दोनों रीडिंग जोड़ें, फिर एक बार 100 से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     16,
+     11,
+     23
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-25-2",
+   "answer": 1,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "37",
+     "3700",
+     "5400",
+     "1300"
+    ],
+    "why": "Data: A (hundreds) = 17, B (hundreds) = 12, C (hundreds) = 25.\nAdd the chart readings and multiply by 100 to get individual books.\n(12 + 25) × 100 = 3700",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Look for the unit in the chart title first: here each unit means 100 books. Add the two readings, then multiply once by 100."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "37",
+     "3700",
+     "5400",
+     "1300"
+    ],
+    "why": "आँकड़े: A (सैकड़े) = 17, B (सैकड़े) = 12, C (सैकड़े) = 25।\nचार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(12 + 25) × 100 = 3700",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "पहले चार्ट के शीर्षक में इकाई देखें: यहाँ हर इकाई 100 किताबें है। दोनों रीडिंग जोड़ें, फिर एक बार 100 से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     17,
+     12,
+     25
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-25-3",
+   "answer": 2,
+   "en": {
+    "stem": "The chart shows books in hundreds. How many individual books do B and C hold together?",
+    "options": [
+     "1400",
+     "5800",
+     "4000",
+     "40"
+    ],
+    "why": "Data: A (hundreds) = 18, B (hundreds) = 13, C (hundreds) = 27.\nAdd the chart readings and multiply by 100 to get individual books.\n(13 + 27) × 100 = 4000",
+    "alternate": "An answer in hundreds is smaller than the actual count by a factor of 100.",
+    "hint": "Look for the unit in the chart title first: here each unit means 100 books. Add the two readings, then multiply once by 100."
+   },
+   "hi": {
+    "stem": "चार्ट में किताबें सैकड़ों में हैं। B और C में मिलाकर कितनी किताबें हैं?",
+    "options": [
+     "1400",
+     "5800",
+     "4000",
+     "40"
+    ],
+    "why": "आँकड़े: A (सैकड़े) = 18, B (सैकड़े) = 13, C (सैकड़े) = 27।\nचार्ट के मान जोड़कर 100 से गुणा करें ताकि किताबों की वास्तविक संख्या मिले।\n(13 + 27) × 100 = 4000",
+    "alternate": "सैकड़ों वाला मान वास्तविक संख्या का 100वाँ भाग है।",
+    "hint": "पहले चार्ट के शीर्षक में इकाई देखें: यहाँ हर इकाई 100 किताबें है। दोनों रीडिंग जोड़ें, फिर एक बार 100 से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     18,
+     13,
+     27
+    ],
+    "en": [
+     "A (hundreds)",
+     "B (hundreds)",
+     "C (hundreds)"
+    ],
+    "hi": [
+     "A (सैकड़े)",
+     "B (सैकड़े)",
+     "C (सैकड़े)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-25-4",
+   "answer": 3,
+   "level": 2,
+   "en": {
+    "stem": "Visitors to a fair (in thousands): Day 1 – 4.5, Day 2 – 6, Day 3 – 7.5. How many more visitors came on Day 3 than on Day 1?",
+    "options": [
+     "3",
+     "300",
+     "30000",
+     "3000"
+    ],
+    "why": "Difference in chart units: 7.5 − 4.5 = 3. The chart is in thousands, so 3 × 1000 = 3000.",
+    "alternate": "Convert first: 7500 − 4500 = 3000. Same answer.",
+    "hint": "The chart is in thousands, not hundreds."
+   },
+   "hi": {
+    "stem": "मेले में आए लोग (हज़ारों में): दिन 1 – 4.5, दिन 2 – 6, दिन 3 – 7.5। दिन 3 को दिन 1 से कितने लोग ज़्यादा आए?",
+    "options": [
+     "3",
+     "300",
+     "30000",
+     "3000"
+    ],
+    "why": "चार्ट इकाई में अंतर: 7.5 − 4.5 = 3। चार्ट हज़ारों में है, इसलिए 3 × 1000 = 3000।",
+    "alternate": "पहले बदलें: 7500 − 4500 = 3000। उत्तर वही।",
+    "hint": "चार्ट हज़ारों में है, सैकड़ों में नहीं।"
+   }
+  },
+  {
+   "id": "DI-25-5",
+   "answer": 1,
+   "level": 3,
+   "en": {
+    "stem": "Pens sold: Shop A's chart is in thousands and shows 2.4. Shop B's chart is in hundreds and shows 18. How many pens did the two shops sell together?",
+    "options": [
+     "2040",
+     "4200",
+     "20400",
+     "2580"
+    ],
+    "why": "The scales differ, so convert each first. A: 2.4 × 1000 = 2400. B: 18 × 100 = 1800. Total = 2400 + 1800 = 4200.",
+    "alternate": "Work in hundreds: A = 2.4 thousand = 24 hundred; 24 + 18 = 42 hundred = 4200.",
+    "hint": "Do not add 2.4 and 18 directly – they are in different units."
+   },
+   "hi": {
+    "stem": "बिके पेन: दुकान A का चार्ट हज़ारों में है और 2.4 दिखाता है। दुकान B का चार्ट सैकड़ों में है और 18 दिखाता है। दोनों दुकानों ने मिलाकर कितने पेन बेचे?",
+    "options": [
+     "2040",
+     "4200",
+     "20400",
+     "2580"
+    ],
+    "why": "पैमाने अलग हैं, इसलिए पहले हर एक बदलें। A: 2.4 × 1000 = 2400। B: 18 × 100 = 1800। कुल = 2400 + 1800 = 4200।",
+    "alternate": "सैकड़ों में हल करें: A = 2.4 हज़ार = 24 सैकड़े; 24 + 18 = 42 सैकड़े = 4200।",
+    "hint": "2.4 और 18 सीधे न जोड़ें – ये अलग इकाइयों में हैं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC CGL and CHSL Data Interpretation sets almost always give a chart or table with a unit such as 'in thousands' or '₹ in crore', and reading it is the first step of every question in the set. News charts, company reports and government data (for example production in lakh tonnes) use the same idea. Missing the scale is the commonest way to lose an easy DI mark.",
+   "examples": [
+    {
+     "text": "Chart 'in hundreds', bar reads 23.",
+     "note": "Real value = 23 × 100 = 2300."
+    },
+    {
+     "text": "Chart 'in thousands', bar reads 7.5.",
+     "note": "7.5 × 1000 = 7500. Decimal readings are common on such scales."
+    },
+    {
+     "text": "Sales '₹ in lakh', bar reads 4.",
+     "note": "1 lakh = 100000, so sales = ₹400000."
+    },
+    {
+     "text": "Two bars on the same chart read 12 and 18.",
+     "note": "Their ratio is 12 : 18 = 2 : 3 whatever the scale, because the unit cancels."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Two charts with different scales: one 'in hundreds', the other 'in thousands'.",
+     "note": "Here you cannot add the readings directly. Convert each one to real units first, then add or compare."
+    },
+    {
+     "text": "Trap: an option shows the raw reading, such as 43 when the answer is 4300.",
+     "note": "Before choosing, check that your answer is in the unit the question asks for."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC CGL और CHSL के Data Interpretation सेट में लगभग हमेशा चार्ट या तालिका पर 'हज़ारों में' या '₹ करोड़ में' जैसी इकाई लिखी होती है, और उसे पढ़ना सेट के हर प्रश्न का पहला कदम है। अख़बार के चार्ट, कंपनी की रिपोर्ट और सरकारी आँकड़े (जैसे लाख टन में उत्पादन) भी यही तरीका अपनाते हैं। पैमाना छूट जाना आसान DI अंक खोने का सबसे आम कारण है।",
+   "examples": [
+    {
+     "text": "चार्ट 'सैकड़ों में', बार 23 दिखाता है।",
+     "note": "असली मान = 23 × 100 = 2300।"
+    },
+    {
+     "text": "चार्ट 'हज़ारों में', बार 7.5 दिखाता है।",
+     "note": "7.5 × 1000 = 7500। ऐसे पैमानों पर दशमलव वाले मान आम हैं।"
+    },
+    {
+     "text": "बिक्री '₹ लाख में', बार 4 दिखाता है।",
+     "note": "1 लाख = 100000, इसलिए बिक्री = ₹400000।"
+    },
+    {
+     "text": "एक ही चार्ट पर दो बार 12 और 18 दिखाते हैं।",
+     "note": "इनका अनुपात 12 : 18 = 2 : 3 है, पैमाना कुछ भी हो, क्योंकि इकाई कट जाती है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "अलग पैमाने वाले दो चार्ट: एक 'सैकड़ों में', दूसरा 'हज़ारों में'।",
+     "note": "यहाँ रीडिंग सीधे नहीं जोड़ सकते। पहले हर मान को असली इकाई में बदलें, फिर जोड़ें या तुलना करें।"
+    },
+    {
+     "text": "जाल: कोई विकल्प सीधी रीडिंग दिखाता है, जैसे उत्तर 4300 हो तो 43।",
+     "note": "चुनने से पहले देखें कि उत्तर उसी इकाई में है जो प्रश्न माँग रहा है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Read the scale, work small, convert once",
+    "steps": [
+     "Find the unit: 'in hundreds'?",
+     "Read the bars you need",
+     "Add or subtract in chart units",
+     "Multiply once by the scale",
+     "Check the answer's unit"
+    ]
+   },
+   "hi": {
+    "caption": "पैमाना पढ़ें, छोटी संख्या में हल करें, एक बार बदलें",
+    "steps": [
+     "इकाई खोजें: 'सैकड़ों में'?",
+     "ज़रूरी बार पढ़ें",
+     "चार्ट की इकाई में जोड़ें या घटाएँ",
+     "एक बार पैमाने से गुणा करें",
+     "उत्तर की इकाई जाँचें"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Books (in hundreds): A 19, B 14, C 29. How many individual books do B and C hold together?",
+    "steps": [
+     "Scale: hundreds, so 1 unit = 100 books.",
+     "Add the readings: 14 + 29 = 43.",
+     "Convert once: 43 × 100 = 4300."
+    ],
+    "answer": "4300 books – 43 hundreds written in real units."
+   },
+   "hi": {
+    "problem": "किताबें (सैकड़ों में): A 19, B 14, C 29। B और C में मिलाकर कितनी किताबें हैं?",
+    "steps": [
+     "पैमाना: सैकड़े, यानी 1 इकाई = 100 किताबें।",
+     "रीडिंग जोड़ें: 14 + 29 = 43।",
+     "एक बार बदलें: 43 × 100 = 4300।"
+    ],
+    "answer": "4300 किताबें – 43 सैकड़े असली इकाई में।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Cars sold (in thousands): 2023 – 12.5, 2024 – 15. How many more cars were sold in 2024?",
+    "steps": [
+     "Difference in chart units: 15 − 12.5 = 2.5.",
+     "Convert: 2.5 × 1000 = 2500."
+    ],
+    "answer": "2500 cars – the scale turns 2.5 thousand into 2500."
+   },
+   "hi": {
+    "problem": "बिकी कारें (हज़ारों में): 2023 – 12.5, 2024 – 15। 2024 में कितनी कारें ज़्यादा बिकीं?",
+    "steps": [
+     "चार्ट इकाई में अंतर: 15 − 12.5 = 2.5।",
+     "बदलें: 2.5 × 1000 = 2500।"
+    ],
+    "answer": "2500 कारें – पैमाना 2.5 हज़ार को 2500 बनाता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Students (in hundreds): School X 24, School Y 36. Find the ratio of students in X to Y.",
+    "steps": [
+     "A ratio compares two values in the same unit, so the scale cancels.",
+     "24 : 36, divide both by 12."
+    ],
+    "answer": "2 : 3 – no need to multiply by 100."
+   },
+   "hi": {
+    "problem": "विद्यार्थी (सैकड़ों में): स्कूल X 24, स्कूल Y 36। X और Y के विद्यार्थियों का अनुपात निकालें।",
+    "steps": [
+     "अनुपात एक ही इकाई के दो मानों की तुलना है, इसलिए पैमाना कट जाता है।",
+     "24 : 36, दोनों को 12 से भाग दें।"
+    ],
+    "answer": "2 : 3 – 100 से गुणा करने की ज़रूरत नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Wheat: Farm P's chart shows 3.2 (in thousand kg). Farm Q's register shows 850 kg. Total wheat in kg?",
+    "steps": [
+     "The scales differ, so convert first.",
+     "P: 3.2 × 1000 = 3200 kg.",
+     "Total: 3200 + 850 = 4050 kg."
+    ],
+    "answer": "4050 kg – mixed scales are converted before adding."
+   },
+   "hi": {
+    "problem": "गेहूँ: खेत P के चार्ट पर 3.2 (हज़ार kg में)। खेत Q के रजिस्टर में 850 kg। कुल गेहूँ kg में?",
+    "steps": [
+     "पैमाने अलग हैं, इसलिए पहले बदलें।",
+     "P: 3.2 × 1000 = 3200 kg।",
+     "कुल: 3200 + 850 = 4050 kg।"
+    ],
+    "answer": "4050 kg – अलग पैमाने जोड़ने से पहले बदले जाते हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Revenue (₹ in lakh): Jan 6, Feb 9, Mar 12. Find the average monthly revenue in rupees.",
+    "steps": [
+     "Average in chart units: (6 + 9 + 12) ÷ 3 = 9.",
+     "Convert: 9 lakh = 9 × 100000 = ₹900000."
+    ],
+    "answer": "₹900000 – the average is found first, then converted once."
+   },
+   "hi": {
+    "problem": "आय (₹ लाख में): जनवरी 6, फ़रवरी 9, मार्च 12। औसत मासिक आय रुपये में निकालें।",
+    "steps": [
+     "चार्ट इकाई में औसत: (6 + 9 + 12) ÷ 3 = 9।",
+     "बदलें: 9 लाख = 9 × 100000 = ₹900000।"
+    ],
+    "answer": "₹900000 – पहले औसत, फिर एक बार बदलाव।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-less-obvious-symbols",
+ "subject": "gk",
+ "chapter": "chemistry",
+ "en": {
+  "title": "Less obvious symbols",
+  "idea": "Lead → the element denoted by Pb. Tin → the element denoted by Sn.",
+  "example": [
+   "Clue: the element denoted by Sn. Match: Tin. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "भिन्न प्रतीक",
+  "idea": "सीसा → Pb से दर्शाया गया तत्व। टिन → Sn से दर्शाया गया तत्व।",
+  "example": [
+   "संकेत: Sn से दर्शाया गया तत्व। सही जोड़ी: टिन। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_20_1",
+   "answer": 0,
+   "en": {
+    "stem": "An element card shows Pb. Which metal is it?",
+    "options": [
+     "Lead",
+     "Tin",
+     "Silver",
+     "Copper"
+    ],
+    "why": "Lead fits the clue: the element denoted by Pb. Compare Tin: the element denoted by Sn.",
+    "alternate": "Swap the clue. If the question were about the element denoted by Sn, choose Tin. Here look for the element denoted by Pb.",
+    "hint": "Lead → the element denoted by Pb. Tin → the element denoted by Sn."
+   },
+   "hi": {
+    "stem": "एक तत्व कार्ड पर Pb है। यह कौन सी धातु है?",
+    "options": [
+     "सीसा",
+     "टिन",
+     "चाँदी",
+     "ताँबा"
+    ],
+    "why": "सीसा का संकेत है: Pb से दर्शाया गया तत्व। तुलना करें: टिन — Sn से दर्शाया गया तत्व।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘Sn से दर्शाया गया तत्व’ की, तो उत्तर होता टिन। यहाँ देखें: Pb से दर्शाया गया तत्व।",
+    "hint": "सीसा → Pb से दर्शाया गया तत्व। टिन → Sn से दर्शाया गया तत्व।"
+   }
+  },
+  {
+   "id": "GK_20_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which metal does Sn represent on an alloy chart?",
+    "options": [
+     "Tin",
+     "Lead",
+     "Silver",
+     "Copper"
+    ],
+    "why": "Tin fits the clue: the element denoted by Sn. Compare Lead: the element denoted by Pb.",
+    "alternate": "Swap the clue. If the question were about the element denoted by Pb, choose Lead. Here look for the element denoted by Sn.",
+    "hint": "Lead → the element denoted by Pb. Tin → the element denoted by Sn."
+   },
+   "hi": {
+    "stem": "मिश्रधातु तालिका में Sn किस धातु को दर्शाता है?",
+    "options": [
+     "टिन",
+     "सीसा",
+     "चाँदी",
+     "ताँबा"
+    ],
+    "why": "टिन का संकेत है: Sn से दर्शाया गया तत्व। तुलना करें: सीसा — Pb से दर्शाया गया तत्व।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘Pb से दर्शाया गया तत्व’ की, तो उत्तर होता सीसा। यहाँ देखें: Sn से दर्शाया गया तत्व।",
+    "hint": "सीसा → Pb से दर्शाया गया तत्व। टिन → Sn से दर्शाया गया तत्व।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

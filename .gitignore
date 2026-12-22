@@ -38,3 +38,4 @@ content/inbox/
 *.pdf
 !studio/samples/monuments-of-india.pdf
 studio/.state/
+tools/upgrade/all-lessons.json

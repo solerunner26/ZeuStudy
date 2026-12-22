@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-institutional-customers",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Institutional customers",
+  "idea": "Banker to government → handling government banking business. Banker to banks → maintaining accounts for banks.",
+  "example": [
+   "Clue: maintaining accounts for banks. Match: Banker to banks. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "संस्थागत ग्राहक",
+  "idea": "सरकार का बैंकर → सरकारी बैंकिंग कार्य संभालना। बैंकों का बैंकर → बैंकों के खाते रखना।",
+  "example": [
+   "संकेत: बैंकों के खाते रखना। सही जोड़ी: बैंकों का बैंकर। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_16_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which RBI role covers banking services to the Union government?",
+    "options": [
+     "Banker to government",
+     "Banker to banks"
+    ],
+    "why": "Banker to government fits the clue: handling government banking business. Compare Banker to banks: maintaining accounts for banks.",
+    "alternate": "Swap the clue. If the question were about maintaining accounts for banks, choose Banker to banks. Here look for handling government banking business.",
+    "hint": "Banker to government → handling government banking business. Banker to banks → maintaining accounts for banks."
+   },
+   "hi": {
+    "stem": "संघ सरकार के बैंकिंग कार्य किस भूमिका में आते हैं?",
+    "options": [
+     "सरकार का बैंकर",
+     "बैंकों का बैंकर"
+    ],
+    "why": "सरकार का बैंकर का संकेत है: सरकारी बैंकिंग कार्य संभालना। तुलना करें: बैंकों का बैंकर — बैंकों के खाते रखना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘बैंकों के खाते रखना’ की, तो उत्तर होता बैंकों का बैंकर। यहाँ देखें: सरकारी बैंकिंग कार्य संभालना।",
+    "hint": "सरकार का बैंकर → सरकारी बैंकिंग कार्य संभालना। बैंकों का बैंकर → बैंकों के खाते रखना।"
+   }
+  },
+  {
+   "id": "GA_16_2",
+   "answer": 0,
+   "en": {
+    "stem": "A commercial bank holds its settlement account with the RBI. Which role fits?",
+    "options": [
+     "Banker to banks",
+     "Banker to government"
+    ],
+    "why": "Banker to banks fits the clue: maintaining accounts for banks. Compare Banker to government: handling government banking business.",
+    "alternate": "Swap the clue. If the question were about handling government banking business, choose Banker to government. Here look for maintaining accounts for banks.",
+    "hint": "Banker to government → handling government banking business. Banker to banks → maintaining accounts for banks."
+   },
+   "hi": {
+    "stem": "वाणिज्यिक बैंक अपना निपटान खाता रिज़र्व बैंक में रखता है। यह कौन सी भूमिका है?",
+    "options": [
+     "बैंकों का बैंकर",
+     "सरकार का बैंकर"
+    ],
+    "why": "बैंकों का बैंकर का संकेत है: बैंकों के खाते रखना। तुलना करें: सरकार का बैंकर — सरकारी बैंकिंग कार्य संभालना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सरकारी बैंकिंग कार्य संभालना’ की, तो उत्तर होता सरकार का बैंकर। यहाँ देखें: बैंकों के खाते रखना।",
+    "hint": "सरकार का बैंकर → सरकारी बैंकिंग कार्य संभालना। बैंकों का बैंकर → बैंकों के खाते रखना।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

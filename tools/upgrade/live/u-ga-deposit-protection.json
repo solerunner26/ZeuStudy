@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-deposit-protection",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Deposit protection",
+  "idea": "DICGC → providing eligible bank deposit insurance. Insured bank → bearing the cost of the insurance premium.",
+  "example": [
+   "Clue: bearing the cost of the insurance premium. Match: Insured bank. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "जमा सुरक्षा",
+  "idea": "डीआईसीजीसी → पात्र बैंक जमाओं का बीमा करना। बीमित बैंक → बीमा प्रीमियम का खर्च उठाना।",
+  "example": [
+   "संकेत: बीमा प्रीमियम का खर्च उठाना। सही जोड़ी: बीमित बैंक। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_19_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which institution insures eligible deposits of bank customers in India?",
+    "options": [
+     "DICGC",
+     "Insured bank"
+    ],
+    "why": "DICGC fits the clue: providing eligible bank deposit insurance. Compare Insured bank: bearing the cost of the insurance premium.",
+    "alternate": "Swap the clue. If the question were about bearing the cost of the insurance premium, choose Insured bank. Here look for providing eligible bank deposit insurance.",
+    "hint": "DICGC → providing eligible bank deposit insurance. Insured bank → bearing the cost of the insurance premium."
+   },
+   "hi": {
+    "stem": "भारत में बैंक ग्राहकों की पात्र जमाओं का बीमा कौन करता है?",
+    "options": [
+     "डीआईसीजीसी",
+     "बीमित बैंक"
+    ],
+    "why": "डीआईसीजीसी का संकेत है: पात्र बैंक जमाओं का बीमा करना। तुलना करें: बीमित बैंक — बीमा प्रीमियम का खर्च उठाना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘बीमा प्रीमियम का खर्च उठाना’ की, तो उत्तर होता बीमित बैंक। यहाँ देखें: पात्र बैंक जमाओं का बीमा करना।",
+    "hint": "डीआईसीजीसी → पात्र बैंक जमाओं का बीमा करना। बीमित बैंक → बीमा प्रीमियम का खर्च उठाना।"
+   }
+  },
+  {
+   "id": "GA_19_2",
+   "answer": 1,
+   "en": {
+    "stem": "Who bears the deposit insurance premium rather than passing it to depositors?",
+    "options": [
+     "DICGC",
+     "Insured bank"
+    ],
+    "why": "Insured bank fits the clue: bearing the cost of the insurance premium. Compare DICGC: providing eligible bank deposit insurance.",
+    "alternate": "Swap the clue. If the question were about providing eligible bank deposit insurance, choose DICGC. Here look for bearing the cost of the insurance premium.",
+    "hint": "DICGC → providing eligible bank deposit insurance. Insured bank → bearing the cost of the insurance premium."
+   },
+   "hi": {
+    "stem": "जमाकर्ता पर बोझ डाले बिना जमा बीमा का प्रीमियम कौन भरता है?",
+    "options": [
+     "डीआईसीजीसी",
+     "बीमित बैंक"
+    ],
+    "why": "बीमित बैंक का संकेत है: बीमा प्रीमियम का खर्च उठाना। तुलना करें: डीआईसीजीसी — पात्र बैंक जमाओं का बीमा करना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘पात्र बैंक जमाओं का बीमा करना’ की, तो उत्तर होता डीआईसीजीसी। यहाँ देखें: बीमा प्रीमियम का खर्च उठाना।",
+    "hint": "डीआईसीजीसी → पात्र बैंक जमाओं का बीमा करना। बीमित बैंक → बीमा प्रीमियम का खर्च उठाना।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

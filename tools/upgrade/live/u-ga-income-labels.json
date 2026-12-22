@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-income-labels",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Income labels",
+  "idea": "Dividend → distribution to shareholders when declared. Coupon interest → contractual interest on a coupon bond.",
+  "example": [
+   "Clue: contractual interest on a coupon bond. Match: Coupon interest. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "आय के प्रकार",
+  "idea": "लाभांश → घोषणा होने पर शेयरधारकों को वितरण। कूपन ब्याज → कूपन बॉन्ड पर अनुबंधित ब्याज।",
+  "example": [
+   "संकेत: कूपन बॉन्ड पर अनुबंधित ब्याज। सही जोड़ी: कूपन ब्याज। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_23_1",
+   "answer": 0,
+   "en": {
+    "stem": "A firm distributes part of its profit to equity owners. Name the payment.",
+    "options": [
+     "Dividend",
+     "Coupon interest"
+    ],
+    "why": "Dividend fits the clue: distribution to shareholders when declared. Compare Coupon interest: contractual interest on a coupon bond.",
+    "alternate": "Swap the clue. If the question were about contractual interest on a coupon bond, choose Coupon interest. Here look for distribution to shareholders when declared.",
+    "hint": "Dividend → distribution to shareholders when declared. Coupon interest → contractual interest on a coupon bond."
+   },
+   "hi": {
+    "stem": "कंपनी लाभ का कुछ हिस्सा शेयरधारकों को बाँटती है। यह भुगतान क्या है?",
+    "options": [
+     "लाभांश",
+     "कूपन ब्याज"
+    ],
+    "why": "लाभांश का संकेत है: घोषणा होने पर शेयरधारकों को वितरण। तुलना करें: कूपन ब्याज — कूपन बॉन्ड पर अनुबंधित ब्याज।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘कूपन बॉन्ड पर अनुबंधित ब्याज’ की, तो उत्तर होता कूपन ब्याज। यहाँ देखें: घोषणा होने पर शेयरधारकों को वितरण।",
+    "hint": "लाभांश → घोषणा होने पर शेयरधारकों को वितरण। कूपन ब्याज → कूपन बॉन्ड पर अनुबंधित ब्याज।"
+   }
+  },
+  {
+   "id": "GA_23_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which periodic return is specified by the coupon on a conventional fixed-rate bond?",
+    "options": [
+     "Dividend",
+     "Coupon interest"
+    ],
+    "why": "Coupon interest fits the clue: contractual interest on a coupon bond. Compare Dividend: distribution to shareholders when declared.",
+    "alternate": "Swap the clue. If the question were about distribution to shareholders when declared, choose Dividend. Here look for contractual interest on a coupon bond.",
+    "hint": "Dividend → distribution to shareholders when declared. Coupon interest → contractual interest on a coupon bond."
+   },
+   "hi": {
+    "stem": "पारंपरिक निश्चित दर वाले बॉन्ड का कूपन किस आवधिक आय को बताता है?",
+    "options": [
+     "लाभांश",
+     "कूपन ब्याज"
+    ],
+    "why": "कूपन ब्याज का संकेत है: कूपन बॉन्ड पर अनुबंधित ब्याज। तुलना करें: लाभांश — घोषणा होने पर शेयरधारकों को वितरण।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘घोषणा होने पर शेयरधारकों को वितरण’ की, तो उत्तर होता लाभांश। यहाँ देखें: कूपन बॉन्ड पर अनुबंधित ब्याज।",
+    "hint": "लाभांश → घोषणा होने पर शेयरधारकों को वितरण। कूपन ब्याज → कूपन बॉन्ड पर अनुबंधित ब्याज।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

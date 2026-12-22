@@ -1,0 +1,431 @@
+{
+ "id": "u-reasoning-calendar",
+ "subject": "reasoning",
+ "chapter": "calendar",
+ "en": {
+  "title": "Calendar: finding the weekday",
+  "idea": "The seven weekdays repeat in a fixed cycle: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, and then Monday again. So after 7 days, or 14, 21, 28 or any multiple of 7, you land on the same weekday. Full weeks never change the day. Only the days left over after removing full weeks matter; these are called 'odd days'.\n\nMethod: 1) Find how many days you must move. 2) Divide this number by 7. 3) Ignore the full weeks and keep the remainder (the odd days). 4) Move that many days forward if the question says 'later' or 'after', backward if it says 'earlier' or 'before'. 5) Start counting from the next day: Monday + 1 day is Tuesday, not Monday.\n\nIllustration: today is Monday; which day comes 23 days later? 23 = 7 × 3 + 2. Three full weeks bring you back to Monday, then 2 more days: Tuesday, Wednesday. Answer: Wednesday.\n\nThe same idea works for dates and years. Within one month, subtract the dates to get the number of days. An ordinary year has 365 days = 52 weeks + 1 odd day, so a date falls one weekday later in the next year; a span of 366 days (a leap year) gives 2 odd days.",
+  "example": [
+   "Today is Monday. Which day will it be 23 days later?",
+   "23 ÷ 7: 23 = 7 × 3 + 2.",
+   "3 full weeks: back to Monday.",
+   "2 days forward: Tuesday, Wednesday.",
+   "Wednesday – only the 2 odd days change the day."
+  ]
+ },
+ "hi": {
+  "title": "कैलेंडर: वार निकालना",
+  "idea": "सात वार एक तय चक्र में दोहराते हैं: सोमवार, मंगलवार, बुधवार, गुरुवार, शुक्रवार, शनिवार, रविवार, और फिर सोमवार। इसलिए 7 दिन बाद, या 14, 21, 28 या 7 के किसी भी गुणज के बाद, वही वार आता है। पूरे सप्ताह वार नहीं बदलते। पूरे सप्ताह हटाने के बाद बचे दिन ही वार बदलते हैं; इन्हें 'विषम दिन' (odd days) कहते हैं।\n\nतरीका: 1) पता करें कि कितने दिन चलना है। 2) इस संख्या को 7 से भाग दें। 3) पूरे सप्ताह छोड़ दें और शेषफल (odd days) रखें। 4) प्रश्न में 'बाद' हो तो उतने दिन आगे चलें, 'पहले' हो तो पीछे। 5) गिनती अगले दिन से शुरू करें: सोमवार + 1 दिन = मंगलवार, सोमवार नहीं।\n\nउदाहरण: आज सोमवार है; 23 दिन बाद कौन-सा वार होगा? 23 = 7 × 3 + 2। तीन पूरे सप्ताह बाद फिर सोमवार, फिर 2 दिन और: मंगलवार, बुधवार। उत्तर: बुधवार।\n\nयही तरीका तारीखों और वर्षों में भी चलता है। एक ही महीने में तारीखें घटाकर दिनों की संख्या निकालें। साधारण वर्ष में 365 दिन = 52 सप्ताह + 1 विषम दिन होते हैं, इसलिए अगले वर्ष वही तारीख एक वार आगे पड़ती है; 366 दिन (लीप वर्ष) में 2 विषम दिन होते हैं।",
+  "example": [
+   "आज सोमवार है। 23 दिन बाद कौन-सा वार होगा?",
+   "23 ÷ 7: 23 = 7 × 3 + 2।",
+   "3 पूरे सप्ताह: फिर सोमवार।",
+   "2 दिन आगे: मंगलवार, बुधवार।",
+   "बुधवार – केवल 2 विषम दिन वार बदलते हैं।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-05-1",
+   "answer": 1,
+   "en": {
+    "stem": "Today is Friday. Which weekday is 9 days later?",
+    "options": [
+     "Saturday",
+     "Sunday",
+     "Monday",
+     "Tuesday"
+    ],
+    "why": "9 = 7 × 1 + 2. The 1 full week brings you back to Friday; then move 2 days forward: Saturday, Sunday. Answer: Sunday.",
+    "alternate": "Check it the other way: from Sunday, go 2 days backward and you reach Friday again.",
+    "hint": "Divide 9 by 7 and use only the remainder. Later means move forward."
+   },
+   "hi": {
+    "stem": "आज शुक्रवार है। 9 दिन बाद कौन सा वार होगा?",
+    "options": [
+     "शनिवार",
+     "रविवार",
+     "सोमवार",
+     "मंगलवार"
+    ],
+    "why": "9 = 7 × 1 + 2। 1 पूरे सप्ताह बाद फिर शुक्रवार आता है; फिर 2 दिन आगे चलें: शनिवार, रविवार। उत्तर: रविवार।",
+    "alternate": "उलटी जाँच: रविवार से 2 दिन पीछे चलें, फिर से शुक्रवार आता है।",
+    "hint": "9 को 7 से भाग दें और केवल शेषफल (remainder) लें। \"बाद\" का अर्थ है आगे चलना।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-05-2",
+   "answer": 1,
+   "en": {
+    "stem": "Today is Saturday. Which weekday is 10 days later?",
+    "options": [
+     "Wednesday",
+     "Tuesday",
+     "Thursday",
+     "Monday"
+    ],
+    "why": "10 = 7 × 1 + 3. The 1 full week brings you back to Saturday; then move 3 days forward: Sunday, Monday, Tuesday. Answer: Tuesday.",
+    "alternate": "Check it the other way: from Tuesday, go 3 days backward and you reach Saturday again.",
+    "hint": "Divide 10 by 7 and use only the remainder. Later means move forward."
+   },
+   "hi": {
+    "stem": "आज शनिवार है। 10 दिन बाद कौन सा वार होगा?",
+    "options": [
+     "बुधवार",
+     "मंगलवार",
+     "गुरुवार",
+     "सोमवार"
+    ],
+    "why": "10 = 7 × 1 + 3। 1 पूरे सप्ताह बाद फिर शनिवार आता है; फिर 3 दिन आगे चलें: रविवार, सोमवार, मंगलवार। उत्तर: मंगलवार।",
+    "alternate": "उलटी जाँच: मंगलवार से 3 दिन पीछे चलें, फिर से शनिवार आता है।",
+    "hint": "10 को 7 से भाग दें और केवल शेषफल (remainder) लें। \"बाद\" का अर्थ है आगे चलना।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-15-1",
+   "answer": 1,
+   "en": {
+    "stem": "Today is Sunday. Which weekday is 17 days earlier?",
+    "options": [
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday"
+    ],
+    "why": "17 = 7 × 2 + 3. The 2 full weeks bring you back to Sunday; then move 3 days backward: Saturday, Friday, Thursday. Answer: Thursday.",
+    "alternate": "Check it the other way: from Thursday, go 3 days forward and you reach Sunday again.",
+    "hint": "Divide 17 by 7 and use only the remainder. Earlier means move backward."
+   },
+   "hi": {
+    "stem": "आज रविवार है। 17 दिन पहले कौन सा वार होगा?",
+    "options": [
+     "बुधवार",
+     "गुरुवार",
+     "शुक्रवार",
+     "शनिवार"
+    ],
+    "why": "17 = 7 × 2 + 3। 2 पूरे सप्ताह बाद फिर रविवार आता है; फिर 3 दिन पीछे चलें: शनिवार, शुक्रवार, गुरुवार। उत्तर: गुरुवार।",
+    "alternate": "उलटी जाँच: गुरुवार से 3 दिन आगे चलें, फिर से रविवार आता है।",
+    "hint": "17 को 7 से भाग दें और केवल शेषफल (remainder) लें। \"पहले\" का अर्थ है पीछे चलना।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-15-2",
+   "answer": 3,
+   "en": {
+    "stem": "Today is Monday. Which weekday is 18 days earlier?",
+    "options": [
+     "Wednesday",
+     "Saturday",
+     "Friday",
+     "Thursday"
+    ],
+    "why": "18 = 7 × 2 + 4. The 2 full weeks bring you back to Monday; then move 4 days backward: Sunday, Saturday, Friday, Thursday. Answer: Thursday.",
+    "alternate": "Check it the other way: from Thursday, go 4 days forward and you reach Monday again.",
+    "hint": "Divide 18 by 7 and use only the remainder. Earlier means move backward."
+   },
+   "hi": {
+    "stem": "आज सोमवार है। 18 दिन पहले कौन सा वार होगा?",
+    "options": [
+     "बुधवार",
+     "शनिवार",
+     "शुक्रवार",
+     "गुरुवार"
+    ],
+    "why": "18 = 7 × 2 + 4। 2 पूरे सप्ताह बाद फिर सोमवार आता है; फिर 4 दिन पीछे चलें: रविवार, शनिवार, शुक्रवार, गुरुवार। उत्तर: गुरुवार।",
+    "alternate": "उलटी जाँच: गुरुवार से 4 दिन आगे चलें, फिर से सोमवार आता है।",
+    "hint": "18 को 7 से भाग दें और केवल शेषफल (remainder) लें। \"पहले\" का अर्थ है पीछे चलना।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-25-1",
+   "answer": 0,
+   "en": {
+    "stem": "Today is Tuesday. Which weekday is 53 days later?",
+    "options": [
+     "Saturday",
+     "Monday",
+     "Sunday",
+     "Friday"
+    ],
+    "why": "53 = 7 × 7 + 4. The 7 full weeks bring you back to Tuesday; then move 4 days forward: Wednesday, Thursday, Friday, Saturday. Answer: Saturday.",
+    "alternate": "Check it the other way: from Saturday, go 4 days backward and you reach Tuesday again.",
+    "hint": "Divide 53 by 7 and use only the remainder. Later means move forward."
+   },
+   "hi": {
+    "stem": "आज मंगलवार है। 53 दिन बाद कौन सा वार होगा?",
+    "options": [
+     "शनिवार",
+     "सोमवार",
+     "रविवार",
+     "शुक्रवार"
+    ],
+    "why": "53 = 7 × 7 + 4। 7 पूरे सप्ताह बाद फिर मंगलवार आता है; फिर 4 दिन आगे चलें: बुधवार, गुरुवार, शुक्रवार, शनिवार। उत्तर: शनिवार।",
+    "alternate": "उलटी जाँच: शनिवार से 4 दिन पीछे चलें, फिर से मंगलवार आता है।",
+    "hint": "53 को 7 से भाग दें और केवल शेषफल (remainder) लें। \"बाद\" का अर्थ है आगे चलना।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-25-2",
+   "answer": 1,
+   "en": {
+    "stem": "Today is Wednesday. Which weekday is 56 days later?",
+    "options": [
+     "Thursday",
+     "Wednesday",
+     "Tuesday",
+     "Friday"
+    ],
+    "why": "56 = 7 × 8 + 0. 56 days are exactly 8 full weeks, so there are no odd days and the weekday stays Wednesday.",
+    "alternate": "Any multiple of 7 days (7, 14, 21 …) lands on the same weekday. 56 ÷ 7 = 8 with nothing left.",
+    "hint": "Divide 56 by 7 and use only the remainder. Later means move forward."
+   },
+   "hi": {
+    "stem": "आज बुधवार है। 56 दिन बाद कौन सा वार होगा?",
+    "options": [
+     "गुरुवार",
+     "बुधवार",
+     "मंगलवार",
+     "शुक्रवार"
+    ],
+    "why": "56 = 7 × 8 + 0। 56 दिन ठीक 8 पूरे सप्ताह हैं, कोई विषम दिन (odd day) नहीं बचता, इसलिए वार बुधवार ही रहता है।",
+    "alternate": "7 के किसी भी गुणज (7, 14, 21 …) दिन बाद वही वार आता है। 56 ÷ 7 = 8, शेष कुछ नहीं।",
+    "hint": "56 को 7 से भाग दें और केवल शेषफल (remainder) लें। \"बाद\" का अर्थ है आगे चलना।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-25-3",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "If the 8th of a month is a Tuesday, which day of the week is the 30th of the same month?",
+    "options": [
+     "Tuesday",
+     "Thursday",
+     "Monday",
+     "Wednesday"
+    ],
+    "why": "From the 8th to the 30th is 30 − 8 = 22 days. 22 = 7 × 3 + 1, so move 1 day forward from Tuesday: Wednesday.",
+    "alternate": "Tuesdays fall on the 8th, 15th, 22nd and 29th. The 30th is the next day, Wednesday.",
+    "hint": "Subtract the dates to get the number of days, then divide by 7."
+   },
+   "hi": {
+    "stem": "यदि किसी महीने की 8 तारीख को मंगलवार है, तो उसी महीने की 30 तारीख को कौन-सा वार होगा?",
+    "options": [
+     "मंगलवार",
+     "गुरुवार",
+     "सोमवार",
+     "बुधवार"
+    ],
+    "why": "8 से 30 तारीख तक 30 − 8 = 22 दिन हैं। 22 = 7 × 3 + 1, इसलिए मंगलवार से 1 दिन आगे: बुधवार।",
+    "alternate": "मंगलवार 8, 15, 22 और 29 तारीख को पड़ता है। 30 तारीख अगला दिन है, यानी बुधवार।",
+    "hint": "तारीखें घटाकर दिनों की संख्या निकालें, फिर 7 से भाग दें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Calendar questions appear regularly in SSC reasoning: which day comes after so many days, which day a date falls on, or which day the same date falls on next year. The same 'divide by 7, keep the remainder' idea also helps in daily life, for example to know the weekday of an exam date or a bill's due date without opening a calendar.",
+   "examples": [
+    {
+     "text": "Sunday + 7 days = Sunday",
+     "note": "One full week brings you back to the same day."
+    },
+    {
+     "text": "Thursday + 10 days = Sunday",
+     "note": "10 = 7 + 3. Move 3 days forward: Friday, Saturday, Sunday."
+    },
+    {
+     "text": "Saturday − 9 days = Thursday",
+     "note": "9 = 7 + 2. Move 2 days backward: Friday, Thursday."
+    },
+    {
+     "text": "Wednesday + 70 days = Wednesday",
+     "note": "70 = 7 × 10, remainder 0, so the weekday does not change."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Friday + 3 days = Monday, not Sunday",
+     "note": "Do not count today as the first day. Start from tomorrow: Saturday (1), Sunday (2), Monday (3)."
+    },
+    {
+     "text": "Tuesday − 3 days = Saturday",
+     "note": "'Earlier' or 'before' means go backward: Monday, Sunday, Saturday. Going forward would wrongly give Friday."
+    },
+    {
+     "text": "366 days = 52 weeks + 2 odd days",
+     "note": "When the span includes 29 February (a leap year), the weekday moves by 2, not 1."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC reasoning में कैलेंडर के प्रश्न अक्सर आते हैं: कुछ दिन बाद कौन-सा वार होगा, किसी तारीख को कौन-सा वार है, या अगले वर्ष वही तारीख किस वार को पड़ेगी। '7 से भाग दो, शेषफल रखो' वाला यही तरीका रोज़मर्रा में भी काम आता है, जैसे कैलेंडर देखे बिना परीक्षा या बिल की अंतिम तारीख का वार जानना।",
+   "examples": [
+    {
+     "text": "रविवार + 7 दिन = रविवार",
+     "note": "एक पूरा सप्ताह उसी वार पर वापस ले आता है।"
+    },
+    {
+     "text": "गुरुवार + 10 दिन = रविवार",
+     "note": "10 = 7 + 3। 3 दिन आगे: शुक्रवार, शनिवार, रविवार।"
+    },
+    {
+     "text": "शनिवार − 9 दिन = गुरुवार",
+     "note": "9 = 7 + 2। 2 दिन पीछे: शुक्रवार, गुरुवार।"
+    },
+    {
+     "text": "बुधवार + 70 दिन = बुधवार",
+     "note": "70 = 7 × 10, शेषफल 0, इसलिए वार नहीं बदलता।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "शुक्रवार + 3 दिन = सोमवार, रविवार नहीं",
+     "note": "आज को पहला दिन न गिनें। कल से गिनें: शनिवार (1), रविवार (2), सोमवार (3)।"
+    },
+    {
+     "text": "मंगलवार − 3 दिन = शनिवार",
+     "note": "'पहले' का अर्थ है पीछे चलना: सोमवार, रविवार, शनिवार। आगे चलने पर गलत उत्तर शुक्रवार मिलेगा।"
+    },
+    {
+     "text": "366 दिन = 52 सप्ताह + 2 विषम दिन",
+     "note": "जब बीच में 29 फ़रवरी (लीप वर्ष) आती है, तो वार 1 नहीं, 2 आगे खिसकता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Monday + 23 days: remove full weeks, move the odd days",
+    "steps": [
+     "Days to move: 23",
+     "Divide by 7: 23 = 7 × 3 + 2",
+     "3 full weeks: still Monday",
+     "2 odd days forward: Tuesday, Wednesday",
+     "Answer: Wednesday"
+    ]
+   },
+   "hi": {
+    "caption": "सोमवार + 23 दिन: पूरे सप्ताह हटाएँ, विषम दिन चलें",
+    "steps": [
+     "चलने के दिन: 23",
+     "7 से भाग: 23 = 7 × 3 + 2",
+     "3 पूरे सप्ताह: फिर सोमवार",
+     "2 विषम दिन आगे: मंगलवार, बुधवार",
+     "उत्तर: बुधवार"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Today is Monday. Which day will it be 23 days later?",
+    "steps": [
+     "23 ÷ 7: 23 = 7 × 3 + 2.",
+     "3 full weeks: back to Monday.",
+     "2 days forward: Tuesday, Wednesday."
+    ],
+    "answer": "Wednesday – only the 2 odd days change the day."
+   },
+   "hi": {
+    "problem": "आज सोमवार है। 23 दिन बाद कौन-सा वार होगा?",
+    "steps": [
+     "23 ÷ 7: 23 = 7 × 3 + 2।",
+     "3 पूरे सप्ताह: फिर सोमवार।",
+     "2 दिन आगे: मंगलवार, बुधवार।"
+    ],
+    "answer": "बुधवार – केवल 2 विषम दिन वार बदलते हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Today is Saturday. Which day was it 16 days ago?",
+    "steps": [
+     "16 = 7 × 2 + 2.",
+     "'Ago' means move backward.",
+     "2 days back: Friday, Thursday."
+    ],
+    "answer": "Thursday – 2 odd days backward."
+   },
+   "hi": {
+    "problem": "आज शनिवार है। 16 दिन पहले कौन-सा वार था?",
+    "steps": [
+     "16 = 7 × 2 + 2।",
+     "'पहले' का अर्थ है पीछे चलना।",
+     "2 दिन पीछे: शुक्रवार, गुरुवार।"
+    ],
+    "answer": "गुरुवार – 2 विषम दिन पीछे।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Today is Tuesday. Which day will it be after 100 days?",
+    "steps": [
+     "100 = 7 × 14 + 2.",
+     "14 full weeks: still Tuesday.",
+     "2 days forward: Wednesday, Thursday."
+    ],
+    "answer": "Thursday – remainder 2."
+   },
+   "hi": {
+    "problem": "आज मंगलवार है। 100 दिन बाद कौन-सा वार होगा?",
+    "steps": [
+     "100 = 7 × 14 + 2।",
+     "14 पूरे सप्ताह: फिर मंगलवार।",
+     "2 दिन आगे: बुधवार, गुरुवार।"
+    ],
+    "answer": "गुरुवार – शेषफल 2।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The 5th of a month is a Friday. Which day is the 26th of that month?",
+    "steps": [
+     "Days between: 26 − 5 = 21.",
+     "21 = 7 × 3 + 0, no odd days."
+    ],
+    "answer": "Friday – 21 days are exactly 3 weeks."
+   },
+   "hi": {
+    "problem": "किसी महीने की 5 तारीख को शुक्रवार है। उसी महीने की 26 तारीख को कौन-सा वार है?",
+    "steps": [
+     "बीच के दिन: 26 − 5 = 21।",
+     "21 = 7 × 3 + 0, कोई विषम दिन नहीं।"
+    ],
+    "answer": "शुक्रवार – 21 दिन ठीक 3 सप्ताह हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "1 January 2025 was a Wednesday. Which day was 1 January 2026?",
+    "steps": [
+     "2025 is not a leap year, so it has 365 days.",
+     "365 = 7 × 52 + 1: one odd day.",
+     "Move 1 day forward from Wednesday."
+    ],
+    "answer": "Thursday – an ordinary year moves the date by 1 weekday."
+   },
+   "hi": {
+    "problem": "1 जनवरी 2025 को बुधवार था। 1 जनवरी 2026 को कौन-सा वार था?",
+    "steps": [
+     "2025 लीप वर्ष नहीं है, इसलिए उसमें 365 दिन हैं।",
+     "365 = 7 × 52 + 1: एक विषम दिन।",
+     "बुधवार से 1 दिन आगे चलें।"
+    ],
+    "answer": "गुरुवार – साधारण वर्ष तारीख को 1 वार आगे करता है।"
+   }
+  }
+ ]
+}

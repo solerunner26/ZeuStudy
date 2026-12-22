@@ -1,0 +1,422 @@
+{
+ "id": "u-ga-audit-and-law",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "CAG and Attorney General: the money watchdog and the law adviser",
+  "idea": "A government spends public money and makes decisions that must follow the law. So it needs two kinds of help from outside politics: someone independent to check how the money was spent, and an expert lawyer to advise it. The Constitution creates one office for each job.\n\nThe Comptroller and Auditor General of India (CAG, Article 148) is appointed by the President and audits the accounts of the Union and the states. Under Article 151, the CAG's reports on Union accounts go to the President, who has them laid before each House of Parliament; reports on a state's accounts go to the Governor and the state legislature. Parliament's Public Accounts Committee then examines these reports. To keep the CAG fearless, the office can be removed only in the way a Supreme Court judge is removed, and after leaving office the CAG cannot hold any other post under the Union or a state.\n\nThe Attorney General for India (Article 76) is the government's top lawyer. The President appoints a person qualified to be a Supreme Court judge, and the Attorney General holds office during the pleasure of the President. The job is to advise the Government of India on legal matters and to appear for it in court. The Attorney General may speak in either House of Parliament but cannot vote. A state's matching office is the Advocate General (Article 165).\n\nMethod: 1) Is the clue about money, accounts or audit, or about law and legal advice? 2) Audit, accounts, reports to Parliament → CAG. 3) Legal advice, arguing for the government in court → Attorney General. 4) A state's lawyer → Advocate General. Illustration: a report finds a ministry paid twice for the same machine — that is a CAG audit finding.",
+  "example": [
+   "A report on the Railways' accounts, pointing out wasteful spending, is laid before Lok Sabha. Which office prepared it?",
+   "Key words: accounts, spending, report.",
+   "Checking how public money was spent is audit.",
+   "Union audit reports reach Parliament through the President (Article 151).",
+   "The CAG – it audits Union accounts."
+  ]
+ },
+ "hi": {
+  "title": "CAG और महान्यायवादी: पैसे का प्रहरी और कानूनी सलाहकार",
+  "idea": "सरकार जनता का पैसा खर्च करती है और ऐसे फ़ैसले लेती है जो कानून के अनुसार होने चाहिए। इसलिए उसे राजनीति से अलग दो तरह की मदद चाहिए: कोई स्वतंत्र व्यक्ति जो जाँचे कि पैसा कैसे खर्च हुआ, और एक विशेषज्ञ वकील जो सलाह दे। संविधान हर काम के लिए एक पद बनाता है।\n\nभारत के नियंत्रक एवं महालेखापरीक्षक (CAG, अनुच्छेद 148) की नियुक्ति राष्ट्रपति करते हैं और वह संघ तथा राज्यों के खातों की लेखापरीक्षा (audit) करता है। अनुच्छेद 151 के अनुसार संघ के खातों की CAG रिपोर्ट राष्ट्रपति को जाती है, जो उसे संसद के दोनों सदनों के सामने रखवाते हैं; राज्य के खातों की रिपोर्ट राज्यपाल और राज्य विधानमंडल को जाती है। फिर संसद की लोक लेखा समिति (Public Accounts Committee) इन रिपोर्टों की जाँच करती है। CAG निडर रहे, इसलिए उसे केवल उसी तरह हटाया जा सकता है जैसे सर्वोच्च न्यायालय के न्यायाधीश को, और पद छोड़ने के बाद वह संघ या राज्य के अधीन कोई दूसरा पद नहीं ले सकता।\n\nभारत का महान्यायवादी (Attorney General, अनुच्छेद 76) सरकार का सबसे बड़ा वकील है। राष्ट्रपति ऐसे व्यक्ति को नियुक्त करते हैं जो सर्वोच्च न्यायालय का न्यायाधीश बनने की योग्यता रखता हो, और वह राष्ट्रपति के प्रसादपर्यंत (during pleasure) पद पर रहता है। उसका काम भारत सरकार को कानूनी सलाह देना और अदालत में सरकार की ओर से पेश होना है। वह संसद के किसी भी सदन में बोल सकता है, पर वोट नहीं दे सकता। राज्य में इसी तरह का पद महाधिवक्ता (Advocate General, अनुच्छेद 165) है।\n\nतरीका: 1) संकेत पैसे, खातों या audit का है, या कानून और सलाह का? 2) audit, खाते, संसद को रिपोर्ट → CAG। 3) कानूनी सलाह, अदालत में सरकार का पक्ष → महान्यायवादी। 4) राज्य का वकील → महाधिवक्ता। उदाहरण: रिपोर्ट में पता चलता है कि किसी मंत्रालय ने एक ही मशीन के दो बार पैसे दिए — यह CAG की audit का निष्कर्ष है।",
+  "example": [
+   "रेलवे के खातों पर फ़िज़ूलखर्ची बताने वाली एक रिपोर्ट लोक सभा में रखी जाती है। इसे किस पद ने तैयार किया?",
+   "मुख्य शब्द: खाते, खर्च, रिपोर्ट।",
+   "जनता का पैसा कैसे खर्च हुआ, यह जाँचना audit है।",
+   "संघ की audit रिपोर्ट राष्ट्रपति के माध्यम से संसद पहुँचती है (अनुच्छेद 151)।",
+   "CAG – वह संघ के खातों की audit करता है।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "Public money belongs to the people, so someone independent must check how it is spent, and the government needs sound legal advice before it acts. CAG reports on wasteful spending often make news. SSC asks which Article creates each office, who appoints them, to whom reports go, and traps like 'the Attorney General can vote in Parliament'.",
+   "examples": [
+    {
+     "text": "CAG — Article 148",
+     "note": "Appointed by the President; removed only like a Supreme Court judge."
+    },
+    {
+     "text": "CAG audit reports — Article 151",
+     "note": "Union reports go to the President, who has them laid before Parliament."
+    },
+    {
+     "text": "Attorney General — Article 76",
+     "note": "The Union government's highest law officer; must be qualified to be a Supreme Court judge."
+    },
+    {
+     "text": "Advocate General — Article 165",
+     "note": "The state government's counterpart of the Attorney General."
+    },
+    {
+     "text": "Public Accounts Committee",
+     "note": "The parliamentary committee that examines the CAG's audit reports."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The Attorney General can speak in Parliament but cannot vote.",
+     "note": "A common trap: the right to take part in proceedings is not a right to vote."
+    },
+    {
+     "text": "The CAG does not serve at the pleasure of the President.",
+     "note": "The Attorney General does; the CAG has protected tenure, like a Supreme Court judge."
+    }
+   ]
+  },
+  "hi": {
+   "why": "जनता का पैसा जनता का है, इसलिए कोई स्वतंत्र व्यक्ति जाँचे कि वह कैसे खर्च हुआ, और सरकार को कदम उठाने से पहले सही कानूनी सलाह चाहिए। फ़िज़ूलखर्ची पर CAG की रिपोर्टें अक्सर खबर बनती हैं। SSC पूछता है कि कौन-सा पद किस अनुच्छेद में है, नियुक्ति कौन करता है, रिपोर्ट किसे जाती है, और जाल जैसे 'महान्यायवादी संसद में वोट दे सकता है'।",
+   "examples": [
+    {
+     "text": "CAG — अनुच्छेद 148",
+     "note": "राष्ट्रपति नियुक्त करते हैं; हटाने का तरीका सर्वोच्च न्यायालय के न्यायाधीश जैसा।"
+    },
+    {
+     "text": "CAG की audit रिपोर्ट — अनुच्छेद 151",
+     "note": "संघ की रिपोर्ट राष्ट्रपति को जाती है, जो उसे संसद में रखवाते हैं।"
+    },
+    {
+     "text": "महान्यायवादी — अनुच्छेद 76",
+     "note": "संघ सरकार का सर्वोच्च विधि अधिकारी; सर्वोच्च न्यायालय का न्यायाधीश बनने की योग्यता ज़रूरी।"
+    },
+    {
+     "text": "महाधिवक्ता — अनुच्छेद 165",
+     "note": "राज्य सरकार के लिए महान्यायवादी जैसा पद।"
+    },
+    {
+     "text": "लोक लेखा समिति (Public Accounts Committee)",
+     "note": "संसद की वह समिति जो CAG की audit रिपोर्टों की जाँच करती है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "महान्यायवादी संसद में बोल सकता है, पर वोट नहीं दे सकता।",
+     "note": "आम जाल: कार्यवाही में भाग लेने का अधिकार वोट देने का अधिकार नहीं है।"
+    },
+    {
+     "text": "CAG राष्ट्रपति के प्रसादपर्यंत पद पर नहीं रहता।",
+     "note": "महान्यायवादी रहता है; CAG का कार्यकाल सुरक्षित है, सर्वोच्च न्यायालय के न्यायाधीश जैसा।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two offices, two jobs",
+    "left": {
+     "title": "CAG",
+     "items": [
+      "Article 148",
+      "Audits Union and state accounts",
+      "Union reports: President → Parliament (Article 151)",
+      "Removed only like a Supreme Court judge"
+     ]
+    },
+    "right": {
+     "title": "Attorney General",
+     "items": [
+      "Article 76",
+      "Legal adviser to the Union government",
+      "May speak in Parliament, cannot vote",
+      "Holds office during the pleasure of the President"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "दो पद, दो काम",
+    "left": {
+     "title": "CAG (नियंत्रक एवं महालेखापरीक्षक)",
+     "items": [
+      "अनुच्छेद 148",
+      "संघ और राज्यों के खातों की audit",
+      "संघ की रिपोर्ट: राष्ट्रपति → संसद (अनुच्छेद 151)",
+      "हटाना केवल सर्वोच्च न्यायालय के न्यायाधीश की तरह"
+     ]
+    },
+    "right": {
+     "title": "महान्यायवादी",
+     "items": [
+      "अनुच्छेद 76",
+      "संघ सरकार का कानूनी सलाहकार",
+      "संसद में बोल सकता है, वोट नहीं",
+      "राष्ट्रपति के प्रसादपर्यंत पद पर"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A report on the Railways' accounts, pointing out wasteful spending, is laid before Lok Sabha. Which office prepared it?",
+    "steps": [
+     "Key words: accounts, spending, report.",
+     "Checking how public money was spent is audit.",
+     "Union audit reports reach Parliament through the President (Article 151)."
+    ],
+    "answer": "The CAG – it audits Union accounts."
+   },
+   "hi": {
+    "problem": "रेलवे के खातों पर फ़िज़ूलखर्ची बताने वाली एक रिपोर्ट लोक सभा में रखी जाती है। इसे किस पद ने तैयार किया?",
+    "steps": [
+     "मुख्य शब्द: खाते, खर्च, रिपोर्ट।",
+     "जनता का पैसा कैसे खर्च हुआ, यह जाँचना audit है।",
+     "संघ की audit रिपोर्ट राष्ट्रपति के माध्यम से संसद पहुँचती है (अनुच्छेद 151)।"
+    ],
+    "answer": "CAG – वह संघ के खातों की audit करता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The Union government wants an opinion on whether a draft law fits the Constitution. Whom does it ask?",
+    "steps": [
+     "The clue is about law and legal advice, not money.",
+     "The Union government's legal adviser is the Attorney General."
+    ],
+    "answer": "The Attorney General for India (Article 76)."
+   },
+   "hi": {
+    "problem": "संघ सरकार जानना चाहती है कि एक प्रस्तावित कानून संविधान के अनुरूप है या नहीं। वह किससे पूछेगी?",
+    "steps": [
+     "संकेत कानून और सलाह का है, पैसे का नहीं।",
+     "संघ सरकार का कानूनी सलाहकार महान्यायवादी है।"
+    ],
+    "answer": "भारत का महान्यायवादी (अनुच्छेद 76)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Match: Article 76, Article 148, Article 165 with CAG, Attorney General, Advocate General.",
+    "steps": [
+     "Union lawyer → Article 76.",
+     "Auditor → Article 148.",
+     "State lawyer → Article 165."
+    ],
+    "answer": "76 – Attorney General; 148 – CAG; 165 – Advocate General."
+   },
+   "hi": {
+    "problem": "मिलान करें: अनुच्छेद 76, अनुच्छेद 148, अनुच्छेद 165 को CAG, महान्यायवादी, महाधिवक्ता से।",
+    "steps": [
+     "संघ का वकील → अनुच्छेद 76।",
+     "लेखापरीक्षक → अनुच्छेद 148।",
+     "राज्य का वकील → अनुच्छेद 165।"
+    ],
+    "answer": "76 – महान्यायवादी; 148 – CAG; 165 – महाधिवक्ता।"
+   }
+  },
+  {
+   "en": {
+    "problem": "True or false: 'The Attorney General can vote in Lok Sabha because he can take part in its proceedings.'",
+    "steps": [
+     "He may speak in either House and its committees.",
+     "He is not a member, so he has no vote."
+    ],
+    "answer": "False – speaking is allowed, voting is not."
+   },
+   "hi": {
+    "problem": "सही या गलत: 'महान्यायवादी लोक सभा की कार्यवाही में भाग ले सकता है, इसलिए वहाँ वोट भी दे सकता है।'",
+    "steps": [
+     "वह किसी भी सदन और उसकी समितियों में बोल सकता है।",
+     "वह सदस्य नहीं है, इसलिए वोट नहीं दे सकता।"
+    ],
+    "answer": "गलत – बोलने की अनुमति है, वोट की नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Why can the government of the day not simply remove a CAG whose reports embarrass it?",
+    "steps": [
+     "Article 148 says the CAG is removed only like a Supreme Court judge.",
+     "That needs a special process in both Houses of Parliament, on grounds of proved misbehaviour or incapacity.",
+     "He also cannot hope for a government post after retiring."
+    ],
+    "answer": "Because protected tenure keeps the auditor independent of the government it audits."
+   },
+   "hi": {
+    "problem": "जिस CAG की रिपोर्ट से सरकार को शर्मिंदगी हो, उसे सरकार सीधे क्यों नहीं हटा सकती?",
+    "steps": [
+     "अनुच्छेद 148 कहता है कि CAG को केवल सर्वोच्च न्यायालय के न्यायाधीश की तरह हटाया जा सकता है।",
+     "इसके लिए संसद के दोनों सदनों में विशेष प्रक्रिया चाहिए, सिद्ध कदाचार या अक्षमता के आधार पर।",
+     "सेवानिवृत्ति के बाद उसे सरकारी पद की उम्मीद भी नहीं होती।"
+    ],
+    "answer": "क्योंकि सुरक्षित कार्यकाल लेखापरीक्षक को उसी सरकार से स्वतंत्र रखता है जिसकी वह जाँच करता है।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_12_1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Whose Union audit reports go to the President for laying before Parliament?",
+    "options": [
+     "CAG",
+     "Finance Commission",
+     "Union List",
+     "Attorney General"
+    ],
+    "why": "CAG fits the clue: public audit and reports on government accounts. Compare Attorney General: legal advice to the Union government.",
+    "alternate": "Swap the clue. If the question were about legal advice to the Union government, choose Attorney General. Here look for public audit and reports on government accounts.",
+    "hint": "CAG → public audit and reports on government accounts. Attorney General → legal advice to the Union government."
+   },
+   "hi": {
+    "stem": "संघ की किस अधिकारी की लेखापरीक्षा रिपोर्ट राष्ट्रपति के माध्यम से संसद में रखी जाती है?",
+    "options": [
+     "नियंत्रक एवं महालेखापरीक्षक",
+     "वित्त आयोग",
+     "संघ सूची",
+     "महान्यायवादी"
+    ],
+    "why": "नियंत्रक एवं महालेखापरीक्षक का संकेत है: सरकारी खातों की लेखापरीक्षा और रिपोर्ट। तुलना करें: महान्यायवादी — संघ सरकार को विधिक सलाह।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘संघ सरकार को विधिक सलाह’ की, तो उत्तर होता महान्यायवादी। यहाँ देखें: सरकारी खातों की लेखापरीक्षा और रिपोर्ट।",
+    "hint": "नियंत्रक एवं महालेखापरीक्षक → सरकारी खातों की लेखापरीक्षा और रिपोर्ट। महान्यायवादी → संघ सरकार को विधिक सलाह।"
+   }
+  },
+  {
+   "id": "GA_12_2",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "Which constitutional law officer advises the Government of India?",
+    "options": [
+     "CAG",
+     "Part IVA",
+     "Attorney General",
+     "Finance Commission"
+    ],
+    "why": "Attorney General fits the clue: legal advice to the Union government. Compare CAG: public audit and reports on government accounts.",
+    "alternate": "Swap the clue. If the question were about public audit and reports on government accounts, choose CAG. Here look for legal advice to the Union government.",
+    "hint": "CAG → public audit and reports on government accounts. Attorney General → legal advice to the Union government."
+   },
+   "hi": {
+    "stem": "भारत सरकार को कौन सा संवैधानिक विधि अधिकारी सलाह देता है?",
+    "options": [
+     "नियंत्रक एवं महालेखापरीक्षक",
+     "भाग IVA",
+     "महान्यायवादी",
+     "वित्त आयोग"
+    ],
+    "why": "महान्यायवादी का संकेत है: संघ सरकार को विधिक सलाह। तुलना करें: नियंत्रक एवं महालेखापरीक्षक — सरकारी खातों की लेखापरीक्षा और रिपोर्ट।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सरकारी खातों की लेखापरीक्षा और रिपोर्ट’ की, तो उत्तर होता नियंत्रक एवं महालेखापरीक्षक। यहाँ देखें: संघ सरकार को विधिक सलाह।",
+    "hint": "नियंत्रक एवं महालेखापरीक्षक → सरकारी खातों की लेखापरीक्षा और रिपोर्ट। महान्यायवादी → संघ सरकार को विधिक सलाह।"
+   }
+  },
+  {
+   "id": "GA_12_3",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Under which Article of the Constitution is the Attorney General for India appointed?",
+    "options": [
+     "Article 148",
+     "Article 76",
+     "Article 165",
+     "Article 280"
+    ],
+    "why": "Article 76 creates the Attorney General. Article 148 is the CAG, Article 165 the Advocate General of a state, Article 280 the Finance Commission.",
+    "alternate": "Remember the pair of lawyers: 76 for the Union, 165 for a state.",
+    "hint": "Not the auditor and not the state lawyer."
+   },
+   "hi": {
+    "stem": "भारत के महान्यायवादी की नियुक्ति संविधान के किस अनुच्छेद के अंतर्गत होती है?",
+    "options": [
+     "अनुच्छेद 148",
+     "अनुच्छेद 76",
+     "अनुच्छेद 165",
+     "अनुच्छेद 280"
+    ],
+    "why": "अनुच्छेद 76 महान्यायवादी का है। अनुच्छेद 148 CAG का, अनुच्छेद 165 राज्य के महाधिवक्ता का और अनुच्छेद 280 वित्त आयोग का है।",
+    "alternate": "वकीलों की जोड़ी याद रखें: संघ के लिए 76, राज्य के लिए 165।",
+    "hint": "न लेखापरीक्षक, न राज्य का वकील।"
+   }
+  },
+  {
+   "id": "GA_12_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "To whom does the CAG submit audit reports on the accounts of a state?",
+    "options": [
+     "The President",
+     "The Chief Minister",
+     "The Speaker of Lok Sabha",
+     "The Governor of the state"
+    ],
+    "why": "Article 151: Union reports go to the President, state reports go to the Governor, who has them laid before the state legislature.",
+    "alternate": "Think of who heads the government formally: the President for the Union, the Governor for a state.",
+    "hint": "The report goes to the constitutional head of that government."
+   },
+   "hi": {
+    "stem": "किसी राज्य के खातों पर CAG अपनी audit रिपोर्ट किसे सौंपता है?",
+    "options": [
+     "राष्ट्रपति",
+     "मुख्यमंत्री",
+     "लोक सभा अध्यक्ष",
+     "राज्य के राज्यपाल"
+    ],
+    "why": "अनुच्छेद 151: संघ की रिपोर्ट राष्ट्रपति को, राज्य की रिपोर्ट राज्यपाल को, जो उसे राज्य विधानमंडल में रखवाते हैं।",
+    "alternate": "सोचें कि औपचारिक प्रमुख कौन है: संघ के लिए राष्ट्रपति, राज्य के लिए राज्यपाल।",
+    "hint": "रिपोर्ट उस सरकार के संवैधानिक प्रमुख को जाती है।"
+   }
+  },
+  {
+   "id": "GA_12_5",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Which statement about the Attorney General for India is correct?",
+    "options": [
+     "He is appointed by the Prime Minister",
+     "He can take part in proceedings of Parliament but cannot vote",
+     "He must be a sitting judge of the Supreme Court",
+     "He has a fixed term of 6 years"
+    ],
+    "why": "He may speak in Parliament but has no vote. He is appointed by the President, needs only the qualification of a Supreme Court judge, and holds office during the pleasure of the President, with no fixed term in the Constitution.",
+    "alternate": "Test each statement: appointment (President), qualification (qualified, not sitting), term (pleasure). Only the Parliament statement survives.",
+    "hint": "Recall his link with Parliament: voice yes, vote no."
+   },
+   "hi": {
+    "stem": "भारत के महान्यायवादी के बारे में कौन-सा कथन सही है?",
+    "options": [
+     "उसकी नियुक्ति प्रधानमंत्री करते हैं",
+     "वह संसद की कार्यवाही में भाग ले सकता है पर वोट नहीं दे सकता",
+     "उसका सर्वोच्च न्यायालय का कार्यरत न्यायाधीश होना ज़रूरी है",
+     "उसका कार्यकाल निश्चित 6 वर्ष है"
+    ],
+    "why": "वह संसद में बोल सकता है पर वोट नहीं दे सकता। नियुक्ति राष्ट्रपति करते हैं, उसे केवल सर्वोच्च न्यायालय के न्यायाधीश की योग्यता चाहिए, और वह राष्ट्रपति के प्रसादपर्यंत रहता है; संविधान में कोई निश्चित कार्यकाल नहीं है।",
+    "alternate": "हर कथन जाँचें: नियुक्ति (राष्ट्रपति), योग्यता (योग्य, कार्यरत नहीं), कार्यकाल (प्रसादपर्यंत)। केवल संसद वाला कथन बचता है।",
+    "hint": "संसद से उसका संबंध याद करें: आवाज़ हाँ, वोट नहीं।"
+   }
+  },
+  {
+   "id": "GA_12_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Which parliamentary committee examines the CAG's reports on the appropriation and finance accounts of the Union?",
+    "options": [
+     "Estimates Committee",
+     "Business Advisory Committee",
+     "Committee on Petitions",
+     "Public Accounts Committee"
+    ],
+    "why": "The Public Accounts Committee examines the CAG's audit reports. The Estimates Committee looks at budget estimates before spending, the Business Advisory Committee plans the House's time, and the Committee on Petitions handles petitions.",
+    "alternate": "Audit looks back at accounts already spent, so the committee name has \"Accounts\" in it.",
+    "hint": "Accounts audited → Accounts committee."
+   },
+   "hi": {
+    "stem": "संघ के विनियोग और वित्त खातों पर CAG की रिपोर्टों की जाँच संसद की कौन-सी समिति करती है?",
+    "options": [
+     "प्राक्कलन समिति (Estimates Committee)",
+     "कार्य मंत्रणा समिति",
+     "याचिका समिति",
+     "लोक लेखा समिति (Public Accounts Committee)"
+    ],
+    "why": "लोक लेखा समिति CAG की audit रिपोर्टों की जाँच करती है। प्राक्कलन समिति खर्च से पहले अनुमानों को देखती है, कार्य मंत्रणा समिति सदन का समय तय करती है और याचिका समिति याचिकाएँ देखती है।",
+    "alternate": "audit पहले हो चुके खर्च के खातों को देखती है, इसलिए समिति के नाम में \"लेखा\" (Accounts) है।",
+    "hint": "खातों की audit → लेखा समिति।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

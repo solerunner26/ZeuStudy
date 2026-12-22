@@ -1,0 +1,466 @@
+{
+ "id": "u-quant-distance-and-time",
+ "subject": "quant",
+ "chapter": "time_distance",
+ "en": {
+  "title": "Speed, distance and time",
+  "idea": "Speed tells how much distance is covered in one unit of time. A bus at 40 km/h covers 40 km in each hour. So distance = speed × time, time = distance ÷ speed, and speed = distance ÷ time. All three come from the same relation.\n\nThe units must match. If the speed is in km per hour, the time must be in hours before you multiply. 30 minutes is 30 ÷ 60 = 1/2 hour, and 20 minutes is 1/3 hour. Multiplying 40 km/h by 30 (minutes) would give 1200 km, which is clearly wrong. To change km/h into m/s, multiply by 5/18, because 1 km = 1000 m, 1 hour = 3600 s and 1000/3600 = 5/18. To change m/s into km/h, multiply by 18/5.\n\nMethod: 1) Write what is given and what is asked. 2) Convert the units so they match (minutes into hours, or km/h into m/s). 3) Use the right form of distance = speed × time. 4) Check that the answer is sensible: a bus does not cover 1200 km in half an hour.\n\nIllustration: a bus runs at 18 km/h for 30 minutes. Time = 30 ÷ 60 = 1/2 hour. Distance = 18 × 1/2 = 9 km.",
+  "example": [
+   "A bus travels at 18 km/h for 30 minutes without stopping. Find the distance.",
+   "Time = 30 ÷ 60 = 1/2 hour.",
+   "Distance = 18 × 1/2 = 9.",
+   "9 km."
+  ]
+ },
+ "hi": {
+  "title": "चाल, दूरी और समय (Speed, distance and time)",
+  "idea": "चाल (speed) बताती है कि एक इकाई समय में कितनी दूरी तय होती है। 40 km/h की बस हर घंटे 40 km चलती है। इसलिए दूरी = चाल × समय, समय = दूरी ÷ चाल, और चाल = दूरी ÷ समय। तीनों एक ही संबंध से निकलते हैं।\n\nइकाइयाँ मेल खानी चाहिए। अगर चाल km प्रति घंटा में है, तो गुणा करने से पहले समय घंटों में होना चाहिए। 30 मिनट = 30 ÷ 60 = 1/2 घंटा, और 20 मिनट = 1/3 घंटा। 40 km/h को 30 (मिनट) से गुणा करें तो 1200 km आएगा, जो साफ़ गलत है। km/h को m/s में बदलने के लिए 5/18 से गुणा करें, क्योंकि 1 km = 1000 m, 1 घंटा = 3600 s और 1000/3600 = 5/18। m/s को km/h में बदलने के लिए 18/5 से गुणा करें।\n\nतरीका: 1) लिखें क्या दिया है और क्या पूछा है। 2) इकाइयाँ मिलाएँ (मिनट को घंटे में, या km/h को m/s में)। 3) दूरी = चाल × समय का सही रूप लगाएँ। 4) देखें कि उत्तर समझदारी भरा है: बस आधे घंटे में 1200 km नहीं चलती।\n\nउदाहरण: एक बस 18 km/h से 30 मिनट चलती है। समय = 30 ÷ 60 = 1/2 घंटा। दूरी = 18 × 1/2 = 9 km।",
+  "example": [
+   "एक बस बिना रुके 18 km/h से 30 मिनट चलती है। दूरी ज्ञात करें।",
+   "समय = 30 ÷ 60 = 1/2 घंटा।",
+   "दूरी = 18 × 1/2 = 9।",
+   "9 km।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-08-1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A bus travels at 18 km/h for 30 minutes without stopping. Find the distance in km.",
+    "options": [
+     "9",
+     "18",
+     "12",
+     "10"
+    ],
+    "why": "Time = 30 ÷ 60 hour. Distance = 18 × 30 ÷ 60 = 540 ÷ 60 = 9 km.",
+    "alternate": "In 1 minute the bus covers 18 ÷ 60 km; in 30 minutes it covers 30 × 18 ÷ 60 = 9 km.",
+    "hint": "The speed is per hour, so turn the minutes into hours before multiplying."
+   },
+   "hi": {
+    "stem": "बस 18 किमी प्रति घंटा की चाल से बिना रुके 30 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "9",
+     "18",
+     "12",
+     "10"
+    ],
+    "why": "समय = 30 ÷ 60 घंटा। दूरी = 18 × 30 ÷ 60 = 540 ÷ 60 = 9 km।",
+    "alternate": "1 मिनट में बस 18 ÷ 60 km चलती है; 30 मिनट में 30 × 18 ÷ 60 = 9 km।",
+    "hint": "चाल प्रति घंटा है, इसलिए गुणा करने से पहले मिनट को घंटों में बदलें।"
+   }
+  },
+  {
+   "id": "Maths-08-2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "A bus travels at 24 km/h for 40 minutes without stopping. Find the distance in km.",
+    "options": [
+     "32",
+     "16",
+     "19",
+     "24"
+    ],
+    "why": "Time = 40 ÷ 60 hour. Distance = 24 × 40 ÷ 60 = 960 ÷ 60 = 16 km.",
+    "alternate": "In 1 minute the bus covers 24 ÷ 60 km; in 40 minutes it covers 40 × 24 ÷ 60 = 16 km.",
+    "hint": "The speed is per hour, so turn the minutes into hours before multiplying."
+   },
+   "hi": {
+    "stem": "बस 24 किमी प्रति घंटा की चाल से बिना रुके 40 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "32",
+     "16",
+     "19",
+     "24"
+    ],
+    "why": "समय = 40 ÷ 60 घंटा। दूरी = 24 × 40 ÷ 60 = 960 ÷ 60 = 16 km।",
+    "alternate": "1 मिनट में बस 24 ÷ 60 km चलती है; 40 मिनट में 40 × 24 ÷ 60 = 16 km।",
+    "hint": "चाल प्रति घंटा है, इसलिए गुणा करने से पहले मिनट को घंटों में बदलें।"
+   }
+  },
+  {
+   "id": "Maths-08-3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "A bus travels at 30 km/h for 50 minutes without stopping. Find the distance in km.",
+    "options": [
+     "30",
+     "28",
+     "25",
+     "50"
+    ],
+    "why": "Time = 50 ÷ 60 hour. Distance = 30 × 50 ÷ 60 = 1500 ÷ 60 = 25 km.",
+    "alternate": "In 1 minute the bus covers 30 ÷ 60 km; in 50 minutes it covers 50 × 30 ÷ 60 = 25 km.",
+    "hint": "The speed is per hour, so turn the minutes into hours before multiplying."
+   },
+   "hi": {
+    "stem": "बस 30 किमी प्रति घंटा की चाल से बिना रुके 50 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "30",
+     "28",
+     "25",
+     "50"
+    ],
+    "why": "समय = 50 ÷ 60 घंटा। दूरी = 30 × 50 ÷ 60 = 1500 ÷ 60 = 25 km।",
+    "alternate": "1 मिनट में बस 30 ÷ 60 km चलती है; 50 मिनट में 50 × 30 ÷ 60 = 25 km।",
+    "hint": "चाल प्रति घंटा है, इसलिए गुणा करने से पहले मिनट को घंटों में बदलें।"
+   }
+  },
+  {
+   "id": "Maths-23-1",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A bus travels at 36 km/h for 20 minutes without stopping. Find the distance in km.",
+    "options": [
+     "24",
+     "12",
+     "15",
+     "36"
+    ],
+    "why": "Time = 20 ÷ 60 hour. Distance = 36 × 20 ÷ 60 = 720 ÷ 60 = 12 km.",
+    "alternate": "In 1 minute the bus covers 36 ÷ 60 km; in 20 minutes it covers 20 × 36 ÷ 60 = 12 km.",
+    "hint": "The speed is per hour, so turn the minutes into hours before multiplying."
+   },
+   "hi": {
+    "stem": "बस 36 किमी प्रति घंटा की चाल से बिना रुके 20 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "24",
+     "12",
+     "15",
+     "36"
+    ],
+    "why": "समय = 20 ÷ 60 घंटा। दूरी = 36 × 20 ÷ 60 = 720 ÷ 60 = 12 km।",
+    "alternate": "1 मिनट में बस 36 ÷ 60 km चलती है; 20 मिनट में 20 × 36 ÷ 60 = 12 km।",
+    "hint": "चाल प्रति घंटा है, इसलिए गुणा करने से पहले मिनट को घंटों में बदलें।"
+   }
+  },
+  {
+   "id": "Maths-23-2",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "A bus travels at 42 km/h for 30 minutes without stopping. Find the distance in km.",
+    "options": [
+     "42",
+     "24",
+     "21",
+     "22"
+    ],
+    "why": "Time = 30 ÷ 60 hour. Distance = 42 × 30 ÷ 60 = 1260 ÷ 60 = 21 km.",
+    "alternate": "In 1 minute the bus covers 42 ÷ 60 km; in 30 minutes it covers 30 × 42 ÷ 60 = 21 km.",
+    "hint": "The speed is per hour, so turn the minutes into hours before multiplying."
+   },
+   "hi": {
+    "stem": "बस 42 किमी प्रति घंटा की चाल से बिना रुके 30 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "42",
+     "24",
+     "21",
+     "22"
+    ],
+    "why": "समय = 30 ÷ 60 घंटा। दूरी = 42 × 30 ÷ 60 = 1260 ÷ 60 = 21 km।",
+    "alternate": "1 मिनट में बस 42 ÷ 60 km चलती है; 30 मिनट में 30 × 42 ÷ 60 = 21 km।",
+    "hint": "चाल प्रति घंटा है, इसलिए गुणा करने से पहले मिनट को घंटों में बदलें।"
+   }
+  },
+  {
+   "id": "Maths-23-3",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "A bus travels at 48 km/h for 40 minutes without stopping. Find the distance in km.",
+    "options": [
+     "64",
+     "35",
+     "48",
+     "32"
+    ],
+    "why": "Time = 40 ÷ 60 hour. Distance = 48 × 40 ÷ 60 = 1920 ÷ 60 = 32 km.",
+    "alternate": "In 1 minute the bus covers 48 ÷ 60 km; in 40 minutes it covers 40 × 48 ÷ 60 = 32 km.",
+    "hint": "The speed is per hour, so turn the minutes into hours before multiplying."
+   },
+   "hi": {
+    "stem": "बस 48 किमी प्रति घंटा की चाल से बिना रुके 40 मिनट चली। दूरी किमी में निकालें।",
+    "options": [
+     "64",
+     "35",
+     "48",
+     "32"
+    ],
+    "why": "समय = 40 ÷ 60 घंटा। दूरी = 48 × 40 ÷ 60 = 1920 ÷ 60 = 32 km।",
+    "alternate": "1 मिनट में बस 48 ÷ 60 km चलती है; 40 मिनट में 40 × 48 ÷ 60 = 32 km।",
+    "hint": "चाल प्रति घंटा है, इसलिए गुणा करने से पहले मिनट को घंटों में बदलें।"
+   }
+  },
+  {
+   "id": "Maths-23-4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A train 240 m long crosses a pole in 16 seconds. Find its speed in km/h.",
+    "options": [
+     "15",
+     "54",
+     "60",
+     "48"
+    ],
+    "why": "To pass a pole the train covers its own length. Speed = 240 ÷ 16 = 15 m/s = 15 × 18/5 = 54 km/h.",
+    "alternate": "In 1 hour (3600 s) it covers 15 × 3600 = 54000 m = 54 km.",
+    "hint": "First get the speed in m/s, then change it to km/h with 18/5."
+   },
+   "hi": {
+    "stem": "240 m लंबी ट्रेन एक खंभे को 16 सेकंड में पार करती है। उसकी चाल km/h में ज्ञात करें।",
+    "options": [
+     "15",
+     "54",
+     "60",
+     "48"
+    ],
+    "why": "खंभा पार करने में ट्रेन अपनी लंबाई चलती है। चाल = 240 ÷ 16 = 15 m/s = 15 × 18/5 = 54 km/h।",
+    "alternate": "1 घंटे (3600 s) में वह 15 × 3600 = 54000 m = 54 km चलती है।",
+    "hint": "पहले चाल m/s में निकालें, फिर 18/5 से km/h में बदलें।"
+   }
+  },
+  {
+   "id": "Maths-23-5",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "A cyclist goes from A to B at 12 km/h and returns from B to A at 18 km/h. Find his average speed for the whole journey in km/h.",
+    "options": [
+     "15",
+     "14",
+     "16",
+     "14.4"
+    ],
+    "why": "For the same distance both ways, average speed = 2 × 12 × 18 ÷ (12 + 18) = 432 ÷ 30 = 14.4.",
+    "alternate": "Take AB = 36 km: 36 ÷ 12 = 3 h going, 36 ÷ 18 = 2 h back. Average = 72 ÷ 5 = 14.4.",
+    "hint": "Average speed = total distance ÷ total time, not the average of 12 and 18."
+   },
+   "hi": {
+    "stem": "एक साइकिल सवार A से B तक 12 km/h से जाता है और B से A तक 18 km/h से लौटता है। पूरी यात्रा की औसत चाल km/h में ज्ञात करें।",
+    "options": [
+     "15",
+     "14",
+     "16",
+     "14.4"
+    ],
+    "why": "दोनों ओर दूरी बराबर हो तो औसत चाल = 2 × 12 × 18 ÷ (12 + 18) = 432 ÷ 30 = 14.4।",
+    "alternate": "AB = 36 km मानें: जाने में 36 ÷ 12 = 3 h, लौटने में 36 ÷ 18 = 2 h। औसत = 72 ÷ 5 = 14.4।",
+    "hint": "औसत चाल = कुल दूरी ÷ कुल समय, 12 और 18 का औसत नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Every journey — trains, buses, walking to the exam centre — uses speed, distance and time. SSC papers regularly ask from this chapter, including trains crossing poles and platforms, average speed and boats. Most mistakes come from mixing minutes with km/h, so the unit check is a sure mark.",
+   "examples": [
+    {
+     "text": "60 km/h for 2 hours: 120 km.",
+     "note": "Distance = speed × time."
+    },
+    {
+     "text": "150 km at 50 km/h: 3 hours.",
+     "note": "Time = distance ÷ speed."
+    },
+    {
+     "text": "36 km/h = 36 × 5/18 = 10 m/s.",
+     "note": "Multiply by 5/18 to go from km/h to m/s."
+    },
+    {
+     "text": "45 km/h for 40 minutes: 45 × 40/60 = 30 km.",
+     "note": "40 minutes is 40/60 = 2/3 hour."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Average speed is not the average of the two speeds.",
+     "note": "Going 60 km at 30 km/h and returning at 60 km/h: 120 km in 2 + 1 = 3 hours, so the average is 40 km/h, not 45."
+    },
+    {
+     "text": "Do not multiply km/h by minutes.",
+     "note": "Change minutes into hours first by dividing by 60."
+    }
+   ]
+  },
+  "hi": {
+   "why": "हर सफ़र — ट्रेन, बस, परीक्षा केंद्र तक पैदल जाना — चाल, दूरी और समय का उपयोग करता है। SSC पेपर में इस अध्याय से नियमित रूप से प्रश्न आते हैं, जिनमें खंभा और प्लेटफ़ॉर्म पार करती ट्रेनें, औसत चाल और नाव शामिल हैं। ज़्यादातर गलतियाँ मिनट और km/h को मिलाने से होती हैं, इसलिए इकाई की जाँच पक्का अंक दिलाती है।",
+   "examples": [
+    {
+     "text": "60 km/h से 2 घंटे: 120 km।",
+     "note": "दूरी = चाल × समय।"
+    },
+    {
+     "text": "150 km, 50 km/h से: 3 घंटे।",
+     "note": "समय = दूरी ÷ चाल।"
+    },
+    {
+     "text": "36 km/h = 36 × 5/18 = 10 m/s।",
+     "note": "km/h से m/s में जाने के लिए 5/18 से गुणा करें।"
+    },
+    {
+     "text": "45 km/h से 40 मिनट: 45 × 40/60 = 30 km।",
+     "note": "40 मिनट = 40/60 = 2/3 घंटा।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "औसत चाल दोनों चालों का औसत नहीं है।",
+     "note": "60 km, 30 km/h से जाना और 60 km/h से लौटना: 120 km, 2 + 1 = 3 घंटे में, तो औसत 40 km/h है, 45 नहीं।"
+    },
+    {
+     "text": "km/h को मिनट से गुणा न करें।",
+     "note": "पहले मिनट को 60 से भाग देकर घंटों में बदलें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Distance = speed × time",
+    "parts": [
+     {
+      "text": "D",
+      "tag": "distance (km)"
+     },
+     {
+      "text": "= S",
+      "tag": "speed (km/h)"
+     },
+     {
+      "text": "× T",
+      "tag": "time (hours)"
+     },
+     {
+      "text": "minutes ÷ 60",
+      "tag": "turn minutes into hours first"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "दूरी = चाल × समय",
+    "parts": [
+     {
+      "text": "D",
+      "tag": "दूरी (km)"
+     },
+     {
+      "text": "= S",
+      "tag": "चाल (km/h)"
+     },
+     {
+      "text": "× T",
+      "tag": "समय (घंटे)"
+     },
+     {
+      "text": "मिनट ÷ 60",
+      "tag": "पहले मिनट को घंटों में बदलें"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A bus travels at 18 km/h for 30 minutes without stopping. Find the distance.",
+    "steps": [
+     "Time = 30 ÷ 60 = 1/2 hour.",
+     "Distance = 18 × 1/2 = 9."
+    ],
+    "answer": "9 km."
+   },
+   "hi": {
+    "problem": "एक बस बिना रुके 18 km/h से 30 मिनट चलती है। दूरी ज्ञात करें।",
+    "steps": [
+     "समय = 30 ÷ 60 = 1/2 घंटा।",
+     "दूरी = 18 × 1/2 = 9।"
+    ],
+    "answer": "9 km।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A car covers 210 km at 70 km/h. How long does it take?",
+    "steps": [
+     "Time = distance ÷ speed = 210 ÷ 70 = 3."
+    ],
+    "answer": "3 hours."
+   },
+   "hi": {
+    "problem": "एक कार 70 km/h से 210 km चलती है। कितना समय लगेगा?",
+    "steps": [
+     "समय = दूरी ÷ चाल = 210 ÷ 70 = 3।"
+    ],
+    "answer": "3 घंटे।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A runner covers 400 m in 50 seconds. Find his speed in km/h.",
+    "steps": [
+     "Speed = 400 ÷ 50 = 8 m/s.",
+     "8 × 18/5 = 144/5 = 28.8."
+    ],
+    "answer": "28.8 km/h."
+   },
+   "hi": {
+    "problem": "एक धावक 50 सेकंड में 400 m दौड़ता है। उसकी चाल km/h में ज्ञात करें।",
+    "steps": [
+     "चाल = 400 ÷ 50 = 8 m/s।",
+     "8 × 18/5 = 144/5 = 28.8।"
+    ],
+    "answer": "28.8 km/h।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A train 180 m long runs at 54 km/h. How long does it take to cross a pole?",
+    "steps": [
+     "Speed = 54 × 5/18 = 15 m/s.",
+     "To pass a pole the train covers its own length, 180 m.",
+     "Time = 180 ÷ 15 = 12."
+    ],
+    "answer": "12 seconds."
+   },
+   "hi": {
+    "problem": "180 m लंबी ट्रेन 54 km/h से चल रही है। एक खंभा पार करने में कितना समय लेगी?",
+    "steps": [
+     "चाल = 54 × 5/18 = 15 m/s।",
+     "खंभा पार करने में ट्रेन अपनी लंबाई 180 m चलती है।",
+     "समय = 180 ÷ 15 = 12।"
+    ],
+    "answer": "12 सेकंड।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A man goes 60 km at 20 km/h and returns the same way at 30 km/h. Find his average speed.",
+    "steps": [
+     "Time going = 60 ÷ 20 = 3 h.",
+     "Time back = 60 ÷ 30 = 2 h.",
+     "Average speed = total distance ÷ total time = 120 ÷ 5 = 24."
+    ],
+    "answer": "24 km/h — not 25, the simple average of the speeds."
+   },
+   "hi": {
+    "problem": "एक व्यक्ति 60 km, 20 km/h से जाता है और उसी रास्ते 30 km/h से लौटता है। उसकी औसत चाल ज्ञात करें।",
+    "steps": [
+     "जाने का समय = 60 ÷ 20 = 3 h।",
+     "लौटने का समय = 60 ÷ 30 = 2 h।",
+     "औसत चाल = कुल दूरी ÷ कुल समय = 120 ÷ 5 = 24।"
+    ],
+    "answer": "24 km/h — 25 नहीं, जो चालों का साधारण औसत है।"
+   }
+  }
+ ]
+}

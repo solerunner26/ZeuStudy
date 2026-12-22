@@ -1,0 +1,417 @@
+{
+ "id": "u-reasoning-turns",
+ "subject": "reasoning",
+ "chapter": "direction",
+ "en": {
+  "title": "Direction sense: turning left and right",
+  "idea": "Direction questions describe a person facing one way and then turning. On a map North is at the top, East on the right, South at the bottom and West on the left. Going clockwise (the way a clock's hands move), the order is North → East → South → West → North.\n\nA right turn is a quarter turn (90°) clockwise: North → East, East → South, South → West, West → North. A left turn is a quarter turn the other way (anticlockwise): North → West, West → South, South → East, East → North. An about-turn (turn around) is a half turn (180°): you face the opposite way, North ↔ South and East ↔ West.\n\nMethod: 1) Write the starting direction. 2) Apply the turns one at a time and write the new direction after each turn. 3) Remember that left and right are always from the person's own point of view, so they depend on where the person is facing now, not on the page. Shortcut: count each right as + 1, each left as − 1 and an about-turn as + 2; add them, remove full circles of 4, and turn that many times right (a total of − 1 means one left).\n\nIllustration: face North; turn right, right, left. North → East → South → East. Shortcut: + 1 + 1 − 1 = + 1, one right turn from North, which is East.",
+  "example": [
+   "A man faces North and turns right. Which way is he facing now?",
+   "Right = a quarter turn clockwise.",
+   "Clockwise after North comes East.",
+   "East."
+  ]
+ },
+ "hi": {
+  "title": "दिशा ज्ञान: दाएँ और बाएँ मुड़ना",
+  "idea": "दिशा वाले प्रश्नों में कोई व्यक्ति एक ओर मुख करके खड़ा होता है और फिर मुड़ता है। नक्शे पर उत्तर ऊपर, पूर्व दाईं ओर, दक्षिण नीचे और पश्चिम बाईं ओर होता है। घड़ी की दिशा (जिधर घड़ी की सुइयाँ चलती हैं) में क्रम है: उत्तर → पूर्व → दक्षिण → पश्चिम → उत्तर।\n\nदाएँ मुड़ना घड़ी की दिशा में चौथाई चक्कर (90°) है: उत्तर → पूर्व, पूर्व → दक्षिण, दक्षिण → पश्चिम, पश्चिम → उत्तर। बाएँ मुड़ना उलटी दिशा (घड़ी की उलटी दिशा) में चौथाई चक्कर है: उत्तर → पश्चिम, पश्चिम → दक्षिण, दक्षिण → पूर्व, पूर्व → उत्तर। पीछे मुड़ना (about-turn) आधा चक्कर (180°) है: मुख ठीक उलटी ओर हो जाता है, उत्तर ↔ दक्षिण और पूर्व ↔ पश्चिम।\n\nतरीका: 1) शुरुआती दिशा लिखें। 2) एक-एक मोड़ लगाएँ और हर मोड़ के बाद नई दिशा लिखें। 3) याद रखें कि दाएँ और बाएँ हमेशा उस व्यक्ति की अपनी नज़र से होते हैं, इसलिए वे इस पर निर्भर हैं कि वह अभी किधर मुख किए है, कागज़ पर नहीं। छोटा तरीका: हर दाएँ को + 1, हर बाएँ को − 1 और पीछे मुड़ने को + 2 गिनें; जोड़ें, 4 के पूरे चक्कर हटाएँ, और उतनी बार दाएँ मुड़ें (कुल − 1 का अर्थ है एक बार बाएँ)।\n\nउदाहरण: मुख उत्तर की ओर; दाएँ, दाएँ, बाएँ मुड़ें। उत्तर → पूर्व → दक्षिण → पूर्व। छोटा तरीका: + 1 + 1 − 1 = + 1, उत्तर से एक बार दाएँ, यानी पूर्व।",
+  "example": [
+   "एक व्यक्ति उत्तर की ओर मुख किए है और दाएँ मुड़ता है। अब उसका मुख किस ओर है?",
+   "दाएँ = घड़ी की दिशा में चौथाई चक्कर।",
+   "घड़ी की दिशा में उत्तर के बाद पूर्व आता है।",
+   "पूर्व।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-04-1",
+   "answer": 1,
+   "en": {
+    "stem": "Face East. Follow these turns: right, left, left. Which way are you facing?",
+    "options": [
+     "West",
+     "North",
+     "East",
+     "South"
+    ],
+    "why": "Turn one step at a time: East → South (right) → East (left) → North (left). You end facing North.",
+    "alternate": "Shortcut: right = +1, left = −1, turn around = +2. Here +1 −1 −1 = −1: one left turn, so from East you face North.",
+    "hint": "Right moves clockwise (North → East → South → West); left moves the other way; turn around faces the opposite side."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख पूर्व की ओर है। क्रम से मुड़ें: दाएँ, बाएँ, बाएँ। अंत में मुख किस ओर है?",
+    "options": [
+     "पश्चिम",
+     "उत्तर",
+     "पूर्व",
+     "दक्षिण"
+    ],
+    "why": "एक-एक मोड़ लें: पूर्व → दक्षिण (दाएँ) → पूर्व (बाएँ) → उत्तर (बाएँ)। अंत में मुख उत्तर की ओर है।",
+    "alternate": "छोटा तरीका: दाएँ = +1, बाएँ = −1, पीछे मुड़ें = +2। यहाँ +1 −1 −1 = −1: एक बार बाएँ, इसलिए पूर्व से मुख उत्तर की ओर।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में (उत्तर → पूर्व → दक्षिण → पश्चिम); बाएँ उलटी दिशा में; पीछे मुड़ने पर मुख ठीक उलटी ओर।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-04-2",
+   "answer": 0,
+   "en": {
+    "stem": "Face South. Follow these turns: left, right, right. Which way are you facing?",
+    "options": [
+     "West",
+     "North",
+     "South",
+     "East"
+    ],
+    "why": "Turn one step at a time: South → East (left) → South (right) → West (right). You end facing West.",
+    "alternate": "Shortcut: right = +1, left = −1, turn around = +2. Here −1 +1 +1 = 1: one right turn, so from South you face West.",
+    "hint": "Right moves clockwise (North → East → South → West); left moves the other way; turn around faces the opposite side."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख दक्षिण की ओर है। क्रम से मुड़ें: बाएँ, दाएँ, दाएँ। अंत में मुख किस ओर है?",
+    "options": [
+     "पश्चिम",
+     "उत्तर",
+     "दक्षिण",
+     "पूर्व"
+    ],
+    "why": "एक-एक मोड़ लें: दक्षिण → पूर्व (बाएँ) → दक्षिण (दाएँ) → पश्चिम (दाएँ)। अंत में मुख पश्चिम की ओर है।",
+    "alternate": "छोटा तरीका: दाएँ = +1, बाएँ = −1, पीछे मुड़ें = +2। यहाँ −1 +1 +1 = 1: एक बार दाएँ, इसलिए दक्षिण से मुख पश्चिम की ओर।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में (उत्तर → पूर्व → दक्षिण → पश्चिम); बाएँ उलटी दिशा में; पीछे मुड़ने पर मुख ठीक उलटी ओर।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-14-1",
+   "answer": 3,
+   "en": {
+    "stem": "Face South. Follow these turns: left, turn around, right, right. Which way are you facing?",
+    "options": [
+     "West",
+     "South",
+     "North",
+     "East"
+    ],
+    "why": "Turn one step at a time: South → East (left) → West (turn around) → North (right) → East (right). You end facing East.",
+    "alternate": "Shortcut: right = +1, left = −1, turn around = +2. Here −1 +2 +1 +1 = 3: three rights, the same as one left turn, so from South you face East.",
+    "hint": "Right moves clockwise (North → East → South → West); left moves the other way; turn around faces the opposite side."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख दक्षिण की ओर है। क्रम से मुड़ें: बाएँ, पीछे मुड़ें, दाएँ, दाएँ। अंत में मुख किस ओर है?",
+    "options": [
+     "पश्चिम",
+     "दक्षिण",
+     "उत्तर",
+     "पूर्व"
+    ],
+    "why": "एक-एक मोड़ लें: दक्षिण → पूर्व (बाएँ) → पश्चिम (पीछे मुड़ें) → उत्तर (दाएँ) → पूर्व (दाएँ)। अंत में मुख पूर्व की ओर है।",
+    "alternate": "छोटा तरीका: दाएँ = +1, बाएँ = −1, पीछे मुड़ें = +2। यहाँ −1 +2 +1 +1 = 3: तीन बार दाएँ, यानी एक बार बाएँ, इसलिए दक्षिण से मुख पूर्व की ओर।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में (उत्तर → पूर्व → दक्षिण → पश्चिम); बाएँ उलटी दिशा में; पीछे मुड़ने पर मुख ठीक उलटी ओर।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-14-2",
+   "answer": 2,
+   "en": {
+    "stem": "Face West. Follow these turns: right, turn around, left, left. Which way are you facing?",
+    "options": [
+     "East",
+     "West",
+     "North",
+     "South"
+    ],
+    "why": "Turn one step at a time: West → North (right) → South (turn around) → East (left) → North (left). You end facing North.",
+    "alternate": "Shortcut: right = +1, left = −1, turn around = +2. Here +1 +2 −1 −1 = 1: one right turn, so from West you face North.",
+    "hint": "Right moves clockwise (North → East → South → West); left moves the other way; turn around faces the opposite side."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख पश्चिम की ओर है। क्रम से मुड़ें: दाएँ, पीछे मुड़ें, बाएँ, बाएँ। अंत में मुख किस ओर है?",
+    "options": [
+     "पूर्व",
+     "पश्चिम",
+     "उत्तर",
+     "दक्षिण"
+    ],
+    "why": "एक-एक मोड़ लें: पश्चिम → उत्तर (दाएँ) → दक्षिण (पीछे मुड़ें) → पूर्व (बाएँ) → उत्तर (बाएँ)। अंत में मुख उत्तर की ओर है।",
+    "alternate": "छोटा तरीका: दाएँ = +1, बाएँ = −1, पीछे मुड़ें = +2। यहाँ +1 +2 −1 −1 = 1: एक बार दाएँ, इसलिए पश्चिम से मुख उत्तर की ओर।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में (उत्तर → पूर्व → दक्षिण → पश्चिम); बाएँ उलटी दिशा में; पीछे मुड़ने पर मुख ठीक उलटी ओर।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-24-1",
+   "answer": 0,
+   "en": {
+    "stem": "Face West. Follow these turns: turn around, left, right, left, turn around. Which way are you facing?",
+    "options": [
+     "South",
+     "North",
+     "East",
+     "West"
+    ],
+    "why": "Turn one step at a time: West → East (turn around) → North (left) → East (right) → North (left) → South (turn around). You end facing South.",
+    "alternate": "Shortcut: right = +1, left = −1, turn around = +2. Here +2 −1 +1 −1 +2 = 3: three rights, the same as one left turn, so from West you face South.",
+    "hint": "Right moves clockwise (North → East → South → West); left moves the other way; turn around faces the opposite side."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख पश्चिम की ओर है। क्रम से मुड़ें: पीछे मुड़ें, बाएँ, दाएँ, बाएँ, पीछे मुड़ें। अंत में मुख किस ओर है?",
+    "options": [
+     "दक्षिण",
+     "उत्तर",
+     "पूर्व",
+     "पश्चिम"
+    ],
+    "why": "एक-एक मोड़ लें: पश्चिम → पूर्व (पीछे मुड़ें) → उत्तर (बाएँ) → पूर्व (दाएँ) → उत्तर (बाएँ) → दक्षिण (पीछे मुड़ें)। अंत में मुख दक्षिण की ओर है।",
+    "alternate": "छोटा तरीका: दाएँ = +1, बाएँ = −1, पीछे मुड़ें = +2। यहाँ +2 −1 +1 −1 +2 = 3: तीन बार दाएँ, यानी एक बार बाएँ, इसलिए पश्चिम से मुख दक्षिण की ओर।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में (उत्तर → पूर्व → दक्षिण → पश्चिम); बाएँ उलटी दिशा में; पीछे मुड़ने पर मुख ठीक उलटी ओर।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-24-2",
+   "answer": 1,
+   "en": {
+    "stem": "Face North. Follow these turns: turn around, right, left, right, turn around. Which way are you facing?",
+    "options": [
+     "North",
+     "East",
+     "West",
+     "South"
+    ],
+    "why": "Turn one step at a time: North → South (turn around) → West (right) → South (left) → West (right) → East (turn around). You end facing East.",
+    "alternate": "Shortcut: right = +1, left = −1, turn around = +2. Here +2 +1 −1 +1 +2 = 5; removing a full circle of 4 leaves 1: one right turn, so from North you face East.",
+    "hint": "Right moves clockwise (North → East → South → West); left moves the other way; turn around faces the opposite side."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख उत्तर की ओर है। क्रम से मुड़ें: पीछे मुड़ें, दाएँ, बाएँ, दाएँ, पीछे मुड़ें। अंत में मुख किस ओर है?",
+    "options": [
+     "उत्तर",
+     "पूर्व",
+     "पश्चिम",
+     "दक्षिण"
+    ],
+    "why": "एक-एक मोड़ लें: उत्तर → दक्षिण (पीछे मुड़ें) → पश्चिम (दाएँ) → दक्षिण (बाएँ) → पश्चिम (दाएँ) → पूर्व (पीछे मुड़ें)। अंत में मुख पूर्व की ओर है।",
+    "alternate": "छोटा तरीका: दाएँ = +1, बाएँ = −1, पीछे मुड़ें = +2। यहाँ +2 +1 −1 +1 +2 = 5; 4 का एक पूरा चक्कर हटाने पर 1 बचता है: एक बार दाएँ, इसलिए उत्तर से मुख पूर्व की ओर।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में (उत्तर → पूर्व → दक्षिण → पश्चिम); बाएँ उलटी दिशा में; पीछे मुड़ने पर मुख ठीक उलटी ओर।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-24-3",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Face East. Follow these turns: left, turn around, left, left, left. Which way are you facing?",
+    "options": [
+     "West",
+     "North",
+     "South",
+     "East"
+    ],
+    "why": "East → North (left) → South (turn around) → East (left) → North (left) → West (left). You end facing West.",
+    "alternate": "Shortcut: −1 +2 −1 −1 −1 = −2. Two lefts make an about-turn, and the opposite of East is West.",
+    "hint": "Three lefts in a row are the same as one right."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख पूर्व की ओर है। क्रम से मुड़ें: बाएँ, पीछे मुड़ें, बाएँ, बाएँ, बाएँ। अंत में मुख किस ओर है?",
+    "options": [
+     "पश्चिम",
+     "उत्तर",
+     "दक्षिण",
+     "पूर्व"
+    ],
+    "why": "पूर्व → उत्तर (बाएँ) → दक्षिण (पीछे मुड़ें) → पूर्व (बाएँ) → उत्तर (बाएँ) → पश्चिम (बाएँ)। अंत में मुख पश्चिम की ओर है।",
+    "alternate": "छोटा तरीका: −1 +2 −1 −1 −1 = −2। दो बार बाएँ मुड़ना पीछे मुड़ने जैसा है, और पूर्व की उलटी दिशा पश्चिम है।",
+    "hint": "लगातार तीन बार बाएँ मुड़ना एक बार दाएँ मुड़ने जैसा है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Direction sense is a regular SSC reasoning topic: which way a person faces after some turns, or where they end up after walking and turning. Turning correctly is the first step of every such question. The same skill helps in real life when you follow route directions, read a map or tell someone the way.",
+   "examples": [
+    {
+     "text": "North + right = East",
+     "note": "A right turn is a quarter turn clockwise."
+    },
+    {
+     "text": "West + left = South",
+     "note": "A left turn is a quarter turn anticlockwise: West → South."
+    },
+    {
+     "text": "South + about-turn = North",
+     "note": "An about-turn faces the opposite direction."
+    },
+    {
+     "text": "East + right + right = West",
+     "note": "Two rights (or two lefts) make an about-turn."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Facing South, the person's right hand points West",
+     "note": "Left and right are from the person's view, not the page. Facing South, your right is West, even though West is drawn on the left of a map."
+    },
+    {
+     "text": "Four turns the same way bring you back",
+     "note": "Four lefts or four rights make a full circle, so West + left, left, left, left = West."
+    }
+   ]
+  },
+  "hi": {
+   "why": "दिशा ज्ञान SSC reasoning का नियमित विषय है: कुछ मोड़ों के बाद व्यक्ति किस ओर मुख किए है, या चलने और मुड़ने के बाद कहाँ पहुँचता है। सही मुड़ना हर ऐसे प्रश्न का पहला कदम है। यही कौशल असल जीवन में रास्ता समझने, नक्शा पढ़ने या किसी को रास्ता बताने में काम आता है।",
+   "examples": [
+    {
+     "text": "उत्तर + दाएँ = पूर्व",
+     "note": "दाएँ मुड़ना घड़ी की दिशा में चौथाई चक्कर है।"
+    },
+    {
+     "text": "पश्चिम + बाएँ = दक्षिण",
+     "note": "बाएँ मुड़ना घड़ी की उलटी दिशा में चौथाई चक्कर है: पश्चिम → दक्षिण।"
+    },
+    {
+     "text": "दक्षिण + पीछे मुड़ें = उत्तर",
+     "note": "पीछे मुड़ने पर मुख ठीक उलटी दिशा में होता है।"
+    },
+    {
+     "text": "पूर्व + दाएँ + दाएँ = पश्चिम",
+     "note": "दो बार दाएँ (या दो बार बाएँ) मुड़ना पीछे मुड़ने जैसा है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "दक्षिण की ओर मुख हो तो व्यक्ति का दायाँ हाथ पश्चिम की ओर होता है",
+     "note": "दाएँ-बाएँ व्यक्ति की नज़र से होते हैं, कागज़ से नहीं। दक्षिण की ओर मुख हो तो आपका दायाँ पश्चिम है, भले नक्शे में पश्चिम बाईं ओर बना हो।"
+    },
+    {
+     "text": "एक ही ओर चार मोड़ वापस वहीं ले आते हैं",
+     "note": "चार बार बाएँ या चार बार दाएँ मुड़ना पूरा चक्कर है, इसलिए पश्चिम + बाएँ, बाएँ, बाएँ, बाएँ = पश्चिम।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Face North, then turn right, right, left",
+    "steps": [
+     "Start: North",
+     "Right → East",
+     "Right → South",
+     "Left → East",
+     "Shortcut: + 1 + 1 − 1 = + 1 → East"
+    ]
+   },
+   "hi": {
+    "caption": "मुख उत्तर की ओर, फिर दाएँ, दाएँ, बाएँ",
+    "steps": [
+     "शुरुआत: उत्तर",
+     "दाएँ → पूर्व",
+     "दाएँ → दक्षिण",
+     "बाएँ → पूर्व",
+     "छोटा तरीका: + 1 + 1 − 1 = + 1 → पूर्व"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A man faces North and turns right. Which way is he facing now?",
+    "steps": [
+     "Right = a quarter turn clockwise.",
+     "Clockwise after North comes East."
+    ],
+    "answer": "East."
+   },
+   "hi": {
+    "problem": "एक व्यक्ति उत्तर की ओर मुख किए है और दाएँ मुड़ता है। अब उसका मुख किस ओर है?",
+    "steps": [
+     "दाएँ = घड़ी की दिशा में चौथाई चक्कर।",
+     "घड़ी की दिशा में उत्तर के बाद पूर्व आता है।"
+    ],
+    "answer": "पूर्व।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Facing East, a girl turns left twice. Which way is she facing?",
+    "steps": [
+     "First left: East → North.",
+     "Second left: North → West."
+    ],
+    "answer": "West – two lefts make an about-turn."
+   },
+   "hi": {
+    "problem": "पूर्व की ओर मुख किए एक लड़की दो बार बाएँ मुड़ती है। अब उसका मुख किस ओर है?",
+    "steps": [
+     "पहली बार बाएँ: पूर्व → उत्तर।",
+     "दूसरी बार बाएँ: उत्तर → पश्चिम।"
+    ],
+    "answer": "पश्चिम – दो बार बाएँ मुड़ना पीछे मुड़ने जैसा है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Facing South, Ravi turns right and then turns around. Which way is he facing?",
+    "steps": [
+     "Right: South → West.",
+     "Turn around: West → East."
+    ],
+    "answer": "East – the opposite of West."
+   },
+   "hi": {
+    "problem": "दक्षिण की ओर मुख किए रवि दाएँ मुड़ता है और फिर पीछे मुड़ता है। अब उसका मुख किस ओर है?",
+    "steps": [
+     "दाएँ: दक्षिण → पश्चिम।",
+     "पीछे मुड़ें: पश्चिम → पूर्व।"
+    ],
+    "answer": "पूर्व – पश्चिम की उलटी दिशा।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Facing West, Sita turns left three times. Which way is she facing?",
+    "steps": [
+     "Left: West → South.",
+     "Left: South → East.",
+     "Left: East → North."
+    ],
+    "answer": "North – three lefts equal one right (West + right = North)."
+   },
+   "hi": {
+    "problem": "पश्चिम की ओर मुख किए सीता तीन बार बाएँ मुड़ती है। अब उसका मुख किस ओर है?",
+    "steps": [
+     "बाएँ: पश्चिम → दक्षिण।",
+     "बाएँ: दक्षिण → पूर्व।",
+     "बाएँ: पूर्व → उत्तर।"
+    ],
+    "answer": "उत्तर – तीन बार बाएँ = एक बार दाएँ (पश्चिम + दाएँ = उत्तर)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Facing East: right, right, left, turn around, right. Which way at the end?",
+    "steps": [
+     "Score: + 1 + 1 − 1 + 2 + 1 = + 4.",
+     "4 is one full circle, so the direction is unchanged.",
+     "Check step by step: East → South → West → South → North → East."
+    ],
+    "answer": "East – the turns add up to a full circle."
+   },
+   "hi": {
+    "problem": "पूर्व की ओर मुख: दाएँ, दाएँ, बाएँ, पीछे मुड़ें, दाएँ। अंत में मुख किस ओर?",
+    "steps": [
+     "अंक: + 1 + 1 − 1 + 2 + 1 = + 4।",
+     "4 एक पूरा चक्कर है, इसलिए दिशा नहीं बदलती।",
+     "एक-एक करके जाँच: पूर्व → दक्षिण → पश्चिम → दक्षिण → उत्तर → पूर्व।"
+    ],
+    "answer": "पूर्व – सारे मोड़ मिलकर पूरा चक्कर बनाते हैं।"
+   }
+  }
+ ]
+}

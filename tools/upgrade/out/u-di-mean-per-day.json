@@ -1,0 +1,552 @@
+{
+ "id": "u-di-mean-per-day",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Mean (average) per day",
+  "idea": "The mean, or average, is the value each day would have if the total were shared equally among all the days. Formula: mean = total of all values ÷ number of values. It tells you the typical level in one number.\n\nEvery recorded day counts once, including a day with 0. If a shop sold 10, 0 and 20 items on three days, the mean is 30 ÷ 3 = 10, not 30 ÷ 2 = 15. A zero is a real observation.\n\nMethod: 1) List every day in the data. 2) Add all the values to get the total. 3) Count the days. 4) Divide the total by the count. 5) Check that the mean lies between the smallest and the largest value.\n\nIllustration: meals served – Fri 32, Sat 29, Sun 56. Total = 117, days = 3, mean = 117 ÷ 3 = 39. It lies between 29 and 56, so it is sensible.\n\nTwo useful turns: if the mean and the number of days are known, total = mean × days, so a missing value = total − the known values. And for big numbers, take a convenient base, average the differences from it and add back.",
+  "example": [
+   "Meals served: Fri 32, Sat 29, Sun 56. Find the mean number of meals served per day.",
+   "Total = 32 + 29 + 56 = 117.",
+   "Days = 3.",
+   "117 ÷ 3 = 39.",
+   "39 meals per day – it lies between 29 and 56."
+  ]
+ },
+ "hi": {
+  "title": "प्रतिदिन माध्य (औसत, mean)",
+  "idea": "माध्य (mean) या औसत वह मान है जो हर दिन को मिलता, अगर कुल मात्रा सभी दिनों में बराबर बाँट दी जाती। सूत्र: माध्य = सभी मानों का योग ÷ मानों की संख्या। यह एक संख्या में सामान्य स्तर बताता है।\n\nहर दर्ज दिन एक बार गिना जाता है, 0 वाला दिन भी। अगर एक दुकान ने तीन दिनों में 10, 0 और 20 चीज़ें बेचीं, तो माध्य 30 ÷ 3 = 10 है, 30 ÷ 2 = 15 नहीं। शून्य भी असली मान है।\n\nतरीका: 1) आँकड़ों का हर दिन लिखें। 2) सभी मान जोड़कर योग निकालें। 3) दिन गिनें। 4) योग को दिनों की संख्या से भाग दें। 5) जाँचें कि माध्य सबसे छोटे और सबसे बड़े मान के बीच है।\n\nउदाहरण: परोसे गए भोजन – शुक्र 32, शनि 29, रवि 56। योग = 117, दिन = 3, माध्य = 117 ÷ 3 = 39। यह 29 और 56 के बीच है, इसलिए ठीक है।\n\nदो काम की बातें: अगर माध्य और दिन पता हों तो योग = माध्य × दिन, और छूटा मान = योग − ज्ञात मान। बड़ी संख्याओं के लिए एक सुविधाजनक आधार लें, उससे अंतरों का औसत निकालें और वापस जोड़ें।",
+  "example": [
+   "परोसे गए भोजन: शुक्र 32, शनि 29, रवि 56। प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+   "योग = 32 + 29 + 56 = 117।",
+   "दिन = 3।",
+   "117 ÷ 3 = 39।",
+   "प्रतिदिन 39 भोजन – यह 29 और 56 के बीच है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-03-1",
+   "answer": 2,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "38",
+     "17",
+     "27",
+     "26"
+    ],
+    "why": "Data: Fri (meals) = 26, Sat (meals) = 17, Sun (meals) = 38.\nAdd the three meal counts and divide by the number of days.\n(26 + 17 + 38) ÷ 3 = 27",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Add the three daily counts, then divide by 3, the number of days."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "38",
+     "17",
+     "27",
+     "26"
+    ],
+    "why": "आँकड़े: शुक्र (भोजन) = 26, शनि (भोजन) = 17, रवि (भोजन) = 38।\nतीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(26 + 17 + 38) ÷ 3 = 27",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "तीनों दिनों की संख्या जोड़ें, फिर दिनों की संख्या 3 से भाग दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     26,
+     17,
+     38
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-03-2",
+   "answer": 3,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "27",
+     "19",
+     "41",
+     "29"
+    ],
+    "why": "Data: Fri (meals) = 27, Sat (meals) = 19, Sun (meals) = 41.\nAdd the three meal counts and divide by the number of days.\n(27 + 19 + 41) ÷ 3 = 29",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Add the three daily counts, then divide by 3, the number of days."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "27",
+     "19",
+     "41",
+     "29"
+    ],
+    "why": "आँकड़े: शुक्र (भोजन) = 27, शनि (भोजन) = 19, रवि (भोजन) = 41।\nतीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(27 + 19 + 41) ÷ 3 = 29",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "तीनों दिनों की संख्या जोड़ें, फिर दिनों की संख्या 3 से भाग दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     27,
+     19,
+     41
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-03-3",
+   "answer": 0,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "31",
+     "44",
+     "21",
+     "28"
+    ],
+    "why": "Data: Fri (meals) = 28, Sat (meals) = 21, Sun (meals) = 44.\nAdd the three meal counts and divide by the number of days.\n(28 + 21 + 44) ÷ 3 = 31",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Add the three daily counts, then divide by 3, the number of days."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "31",
+     "44",
+     "21",
+     "28"
+    ],
+    "why": "आँकड़े: शुक्र (भोजन) = 28, शनि (भोजन) = 21, रवि (भोजन) = 44।\nतीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(28 + 21 + 44) ÷ 3 = 31",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "तीनों दिनों की संख्या जोड़ें, फिर दिनों की संख्या 3 से भाग दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     28,
+     21,
+     44
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-18-1",
+   "answer": 3,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "29",
+     "23",
+     "47",
+     "33"
+    ],
+    "why": "Data: Fri (meals) = 29, Sat (meals) = 23, Sun (meals) = 47.\nAdd the three meal counts and divide by the number of days.\n(29 + 23 + 47) ÷ 3 = 33",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Add the three daily counts, then divide by 3, the number of days."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "29",
+     "23",
+     "47",
+     "33"
+    ],
+    "why": "आँकड़े: शुक्र (भोजन) = 29, शनि (भोजन) = 23, रवि (भोजन) = 47।\nतीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(29 + 23 + 47) ÷ 3 = 33",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "तीनों दिनों की संख्या जोड़ें, फिर दिनों की संख्या 3 से भाग दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     29,
+     23,
+     47
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-18-2",
+   "answer": 0,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "35",
+     "50",
+     "25",
+     "30"
+    ],
+    "why": "Data: Fri (meals) = 30, Sat (meals) = 25, Sun (meals) = 50.\nAdd the three meal counts and divide by the number of days.\n(30 + 25 + 50) ÷ 3 = 35",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Add the three daily counts, then divide by 3, the number of days."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "35",
+     "50",
+     "25",
+     "30"
+    ],
+    "why": "आँकड़े: शुक्र (भोजन) = 30, शनि (भोजन) = 25, रवि (भोजन) = 50।\nतीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(30 + 25 + 50) ÷ 3 = 35",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "तीनों दिनों की संख्या जोड़ें, फिर दिनों की संख्या 3 से भाग दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     30,
+     25,
+     50
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-18-3",
+   "answer": 1,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "31",
+     "37",
+     "27",
+     "53"
+    ],
+    "why": "Data: Fri (meals) = 31, Sat (meals) = 27, Sun (meals) = 53.\nAdd the three meal counts and divide by the number of days.\n(31 + 27 + 53) ÷ 3 = 37",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Add the three daily counts, then divide by 3, the number of days."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "31",
+     "37",
+     "27",
+     "53"
+    ],
+    "why": "आँकड़े: शुक्र (भोजन) = 31, शनि (भोजन) = 27, रवि (भोजन) = 53।\nतीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(31 + 27 + 53) ÷ 3 = 37",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "तीनों दिनों की संख्या जोड़ें, फिर दिनों की संख्या 3 से भाग दें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     31,
+     27,
+     53
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-18-4",
+   "answer": 2,
+   "level": 2,
+   "en": {
+    "stem": "Tickets sold: Mon 46, Tue 38, Wed 0, Thu 54, Fri 62. The counter was open all five days. Find the mean number of tickets sold per day.",
+    "options": [
+     "50",
+     "46",
+     "40",
+     "45"
+    ],
+    "why": "Total = 46 + 38 + 0 + 54 + 62 = 200. Days = 5. Mean = 200 ÷ 5 = 40.",
+    "alternate": "Base 50: differences −4, −12, −50, +4, +12 add to −50; −50 ÷ 5 = −10; mean = 50 − 10 = 40.",
+    "hint": "Wednesday had 0 sales but the counter was open, so it still counts as a day."
+   },
+   "hi": {
+    "stem": "बिके टिकट: सोम 46, मंगल 38, बुध 0, गुरु 54, शुक्र 62। काउंटर पाँचों दिन खुला था। प्रतिदिन बिके टिकटों का माध्य निकालें।",
+    "options": [
+     "50",
+     "46",
+     "40",
+     "45"
+    ],
+    "why": "योग = 46 + 38 + 0 + 54 + 62 = 200। दिन = 5। माध्य = 200 ÷ 5 = 40।",
+    "alternate": "आधार 50: अंतर −4, −12, −50, +4, +12 का योग −50; −50 ÷ 5 = −10; माध्य = 50 − 10 = 40।",
+    "hint": "बुधवार को बिक्री 0 थी पर काउंटर खुला था, इसलिए वह भी एक दिन गिना जाएगा।"
+   }
+  },
+  {
+   "id": "DI-18-5",
+   "answer": 0,
+   "level": 3,
+   "en": {
+    "stem": "The mean number of meals served over 6 days is 44. On five of the days the counts were 38, 45, 40, 51 and 36. How many meals were served on the sixth day?",
+    "options": [
+     "54",
+     "44",
+     "42",
+     "48"
+    ],
+    "why": "Total for 6 days = 44 × 6 = 264. Five days = 38 + 45 + 40 + 51 + 36 = 210. Sixth day = 264 − 210 = 54.",
+    "alternate": "Differences from 44: −6, +1, −4, +7, −8 add to −10. The sixth day must make up +10, so 44 + 10 = 54.",
+    "hint": "Total = mean × number of days. Then subtract the five known days."
+   },
+   "hi": {
+    "stem": "6 दिनों में परोसे गए भोजन का माध्य 44 है। पाँच दिनों की संख्या 38, 45, 40, 51 और 36 थी। छठे दिन कितने भोजन परोसे गए?",
+    "options": [
+     "54",
+     "44",
+     "42",
+     "48"
+    ],
+    "why": "6 दिनों का योग = 44 × 6 = 264। पाँच दिन = 38 + 45 + 40 + 51 + 36 = 210। छठा दिन = 264 − 210 = 54।",
+    "alternate": "44 से अंतर: −6, +1, −4, +7, −8 का योग −10। छठे दिन को +10 पूरा करना है, इसलिए 44 + 10 = 54।",
+    "hint": "योग = माध्य × दिनों की संख्या। फिर पाँच ज्ञात दिन घटाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC DI sets often ask for the average sales per year, average production per month or average marks of a class, and quantitative aptitude has a full chapter on averages. Real life uses the mean everywhere: average daily attendance, mileage, rainfall per month. Counting the days correctly and finding a missing value from a given mean are the two things the exam tests most.",
+   "examples": [
+    {
+     "text": "Fri 32, Sat 29, Sun 56",
+     "note": "(32 + 29 + 56) ÷ 3 = 117 ÷ 3 = 39."
+    },
+    {
+     "text": "41, 44, 38, 45 with base 40",
+     "note": "Differences +1, +4, −2, +5 add to 8; 8 ÷ 4 = 2; mean = 40 + 2 = 42."
+    },
+    {
+     "text": "Mean of 4 days is 25; three days are 20, 30, 22.",
+     "note": "Total = 25 × 4 = 100. Fourth day = 100 − 72 = 28."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "A day with 0: values 10, 0, 20.",
+     "note": "Mean = 30 ÷ 3 = 10. Leaving out the zero gives 15, which is wrong."
+    },
+    {
+     "text": "Mean of means: 20 over 7 days and 30 over 3 days.",
+     "note": "The overall mean is not 25. It is (20 × 7 + 30 × 3) ÷ 10 = 23. Combine totals, not averages."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC के DI सेट अक्सर प्रति वर्ष औसत बिक्री, प्रति माह औसत उत्पादन या कक्षा के औसत अंक पूछते हैं, और गणित में औसत का पूरा अध्याय है। असल जीवन में भी माध्य हर जगह है: औसत दैनिक उपस्थिति, माइलेज, मासिक वर्षा। दिनों की सही गिनती और दिए गए माध्य से छूटा मान निकालना, परीक्षा इन्हीं दो बातों को सबसे ज़्यादा जाँचती है।",
+   "examples": [
+    {
+     "text": "शुक्र 32, शनि 29, रवि 56",
+     "note": "(32 + 29 + 56) ÷ 3 = 117 ÷ 3 = 39।"
+    },
+    {
+     "text": "41, 44, 38, 45, आधार 40",
+     "note": "अंतर +1, +4, −2, +5 का योग 8; 8 ÷ 4 = 2; माध्य = 40 + 2 = 42।"
+    },
+    {
+     "text": "4 दिनों का माध्य 25; तीन दिन 20, 30, 22।",
+     "note": "योग = 25 × 4 = 100। चौथा दिन = 100 − 72 = 28।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "0 वाला दिन: मान 10, 0, 20।",
+     "note": "माध्य = 30 ÷ 3 = 10। शून्य छोड़ने पर 15 आता है, जो गलत है।"
+    },
+    {
+     "text": "माध्यों का माध्य: 7 दिनों में 20 और 3 दिनों में 30।",
+     "note": "कुल माध्य 25 नहीं है। यह (20 × 7 + 30 × 3) ÷ 10 = 23 है। औसत नहीं, योग मिलाएँ।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Mean = total ÷ number of days",
+    "steps": [
+     "List every recorded day (zeros too)",
+     "Add all values: the total",
+     "Count the days",
+     "Total ÷ count",
+     "Check: between the smallest and largest"
+    ]
+   },
+   "hi": {
+    "caption": "माध्य = योग ÷ दिनों की संख्या",
+    "steps": [
+     "हर दर्ज दिन लिखें (शून्य भी)",
+     "सभी मान जोड़ें: योग",
+     "दिन गिनें",
+     "योग ÷ गिनती",
+     "जाँच: सबसे छोटे और सबसे बड़े के बीच"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Meals served: Fri 32, Sat 29, Sun 56. Find the mean number of meals served per day.",
+    "steps": [
+     "Total = 32 + 29 + 56 = 117.",
+     "Days = 3.",
+     "117 ÷ 3 = 39."
+    ],
+    "answer": "39 meals per day – it lies between 29 and 56."
+   },
+   "hi": {
+    "problem": "परोसे गए भोजन: शुक्र 32, शनि 29, रवि 56। प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "steps": [
+     "योग = 32 + 29 + 56 = 117।",
+     "दिन = 3।",
+     "117 ÷ 3 = 39।"
+    ],
+    "answer": "प्रतिदिन 39 भोजन – यह 29 और 56 के बीच है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Items sold in a week: Mon 45, Tue 52, Wed 0, Thu 61, Fri 42. The shop was open all five days. Find the mean per day.",
+    "steps": [
+     "Total = 45 + 52 + 0 + 61 + 42 = 200.",
+     "Days = 5 (Wednesday counts).",
+     "200 ÷ 5 = 40."
+    ],
+    "answer": "40 – dividing by 4 would wrongly drop the zero day."
+   },
+   "hi": {
+    "problem": "एक सप्ताह में बिकी चीज़ें: सोम 45, मंगल 52, बुध 0, गुरु 61, शुक्र 42। दुकान पाँचों दिन खुली थी। प्रतिदिन माध्य निकालें।",
+    "steps": [
+     "योग = 45 + 52 + 0 + 61 + 42 = 200।",
+     "दिन = 5 (बुधवार गिना जाएगा)।",
+     "200 ÷ 5 = 40।"
+    ],
+    "answer": "40 – 4 से भाग देना शून्य वाले दिन को गलत तरह से छोड़ देगा।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The mean of visitors over 4 days is 35. Mon 30, Tue 42, Wed 28. How many came on Thursday?",
+    "steps": [
+     "Total = mean × days = 35 × 4 = 140.",
+     "Known = 30 + 42 + 28 = 100.",
+     "Thursday = 140 − 100 = 40."
+    ],
+    "answer": "40 visitors."
+   },
+   "hi": {
+    "problem": "4 दिनों में आगंतुकों का माध्य 35 है। सोम 30, मंगल 42, बुध 28। गुरुवार को कितने आए?",
+    "steps": [
+     "योग = माध्य × दिन = 35 × 4 = 140।",
+     "ज्ञात = 30 + 42 + 28 = 100।",
+     "गुरुवार = 140 − 100 = 40।"
+    ],
+    "answer": "40 आगंतुक।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Daily output: 118, 124, 109, 121, 128. Find the mean quickly.",
+    "steps": [
+     "Take base 120.",
+     "Differences: −2, +4, −11, +1, +8.",
+     "Sum of differences = 0, so their mean is 0."
+    ],
+    "answer": "120 – the base plus the mean difference."
+   },
+   "hi": {
+    "problem": "दैनिक उत्पादन: 118, 124, 109, 121, 128। माध्य जल्दी निकालें।",
+    "steps": [
+     "आधार 120 लें।",
+     "अंतर: −2, +4, −11, +1, +8।",
+     "अंतरों का योग = 0, इसलिए उनका माध्य 0।"
+    ],
+    "answer": "120 – आधार + अंतरों का माध्य।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Week 1: mean 50 meals over 6 days. Week 2: mean 60 meals over 4 days. Find the mean per day for all 10 days.",
+    "steps": [
+     "Totals: 50 × 6 = 300 and 60 × 4 = 240.",
+     "(300 + 240) ÷ 10 = 54."
+    ],
+    "answer": "54 – not 55, because the weeks have different numbers of days."
+   },
+   "hi": {
+    "problem": "सप्ताह 1: 6 दिनों में माध्य 50 भोजन। सप्ताह 2: 4 दिनों में माध्य 60 भोजन। सभी 10 दिनों का प्रतिदिन माध्य निकालें।",
+    "steps": [
+     "योग: 50 × 6 = 300 और 60 × 4 = 240।",
+     "(300 + 240) ÷ 10 = 54।"
+    ],
+    "answer": "54 – 55 नहीं, क्योंकि सप्ताहों में दिन अलग-अलग हैं।"
+   }
+  }
+ ]
+}

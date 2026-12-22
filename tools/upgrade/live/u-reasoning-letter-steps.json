@@ -1,0 +1,193 @@
+{
+ "id": "u-reasoning-letter-steps",
+ "subject": "reasoning",
+ "chapter": "series",
+ "en": {
+  "title": "Letter steps",
+  "idea": "Treat A to Z as a circle. Count the landing letter rather than the starting one.",
+  "example": [
+   "A → C → E"
+  ]
+ },
+ "hi": {
+  "title": "अक्षरों का क्रम",
+  "idea": "A से Z को गोला मानें। शुरुआती अक्षर छोड़कर अगला अक्षर गिनना शुरू करें।",
+  "example": [
+   "A → C → E"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-02-1",
+   "answer": 2,
+   "en": {
+    "stem": "Same step forward each time. Continue C → E → G → I → ?",
+    "options": [
+     "L",
+     "J",
+     "K",
+     "M"
+    ],
+    "why": "Move 2 steps forward from I to K.",
+    "alternate": "Write the alphabet twice to see the wrap around Z.",
+    "hint": "Treat A to Z as a circle. Count the landing letter rather than the starting one."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम आगे बढ़ें। अगला अक्षर चुनें। C → E → G → I → ?",
+    "options": [
+     "L",
+     "J",
+     "K",
+     "M"
+    ],
+    "why": "I से 2 कदम आगे जाने पर K आता है।",
+    "alternate": "Z के बाद A देखने के लिए वर्णमाला दो बार लिखें।",
+    "hint": "A से Z को गोला मानें। शुरुआती अक्षर छोड़कर अगला अक्षर गिनना शुरू करें।"
+   }
+  },
+  {
+   "id": "reasoning-02-2",
+   "answer": 0,
+   "en": {
+    "stem": "Same step forward each time. Continue D → G → J → M → ?",
+    "options": [
+     "P",
+     "O",
+     "Q",
+     "R"
+    ],
+    "why": "Move 3 steps forward from M to P.",
+    "alternate": "Write the alphabet twice to see the wrap around Z.",
+    "hint": "Treat A to Z as a circle. Count the landing letter rather than the starting one."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम आगे बढ़ें। अगला अक्षर चुनें। D → G → J → M → ?",
+    "options": [
+     "P",
+     "O",
+     "Q",
+     "R"
+    ],
+    "why": "M से 3 कदम आगे जाने पर P आता है।",
+    "alternate": "Z के बाद A देखने के लिए वर्णमाला दो बार लिखें।",
+    "hint": "A से Z को गोला मानें। शुरुआती अक्षर छोड़कर अगला अक्षर गिनना शुरू करें।"
+   }
+  },
+  {
+   "id": "reasoning-12-1",
+   "answer": 2,
+   "en": {
+    "stem": "Same step backward each time. Continue W → T → Q → N → ?",
+    "options": [
+     "J",
+     "L",
+     "K",
+     "M"
+    ],
+    "why": "Move 3 steps backward from N to K.",
+    "alternate": "Write the alphabet twice to see the wrap around Z.",
+    "hint": "Treat A to Z as a circle. Count the landing letter rather than the starting one."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम पीछे बढ़ें। अगला अक्षर चुनें। W → T → Q → N → ?",
+    "options": [
+     "J",
+     "L",
+     "K",
+     "M"
+    ],
+    "why": "N से 3 कदम पीछे जाने पर K आता है।",
+    "alternate": "Z के बाद A देखने के लिए वर्णमाला दो बार लिखें।",
+    "hint": "A से Z को गोला मानें। शुरुआती अक्षर छोड़कर अगला अक्षर गिनना शुरू करें।"
+   }
+  },
+  {
+   "id": "reasoning-12-2",
+   "answer": 0,
+   "en": {
+    "stem": "Same step backward each time. Continue X → T → P → L → ?",
+    "options": [
+     "H",
+     "G",
+     "J",
+     "I"
+    ],
+    "why": "Move 4 steps backward from L to H.",
+    "alternate": "Write the alphabet twice to see the wrap around Z.",
+    "hint": "Treat A to Z as a circle. Count the landing letter rather than the starting one."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम पीछे बढ़ें। अगला अक्षर चुनें। X → T → P → L → ?",
+    "options": [
+     "H",
+     "G",
+     "J",
+     "I"
+    ],
+    "why": "L से 4 कदम पीछे जाने पर H आता है।",
+    "alternate": "Z के बाद A देखने के लिए वर्णमाला दो बार लिखें।",
+    "hint": "A से Z को गोला मानें। शुरुआती अक्षर छोड़कर अगला अक्षर गिनना शुरू करें।"
+   }
+  },
+  {
+   "id": "reasoning-22-1",
+   "answer": 3,
+   "en": {
+    "stem": "Same step forward each time. Continue Y → C → G → K → ?",
+    "options": [
+     "Q",
+     "N",
+     "P",
+     "O"
+    ],
+    "why": "Move 4 steps forward from K to O.",
+    "alternate": "Write the alphabet twice to see the wrap around Z.",
+    "hint": "Treat A to Z as a circle. Count the landing letter rather than the starting one."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम आगे बढ़ें। अगला अक्षर चुनें। Y → C → G → K → ?",
+    "options": [
+     "Q",
+     "N",
+     "P",
+     "O"
+    ],
+    "why": "K से 4 कदम आगे जाने पर O आता है।",
+    "alternate": "Z के बाद A देखने के लिए वर्णमाला दो बार लिखें।",
+    "hint": "A से Z को गोला मानें। शुरुआती अक्षर छोड़कर अगला अक्षर गिनना शुरू करें।"
+   }
+  },
+  {
+   "id": "reasoning-22-2",
+   "answer": 2,
+   "en": {
+    "stem": "Same step forward each time. Continue Z → E → J → O → ?",
+    "options": [
+     "U",
+     "S",
+     "T",
+     "V"
+    ],
+    "why": "Move 5 steps forward from O to T.",
+    "alternate": "Write the alphabet twice to see the wrap around Z.",
+    "hint": "Treat A to Z as a circle. Count the landing letter rather than the starting one."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम आगे बढ़ें। अगला अक्षर चुनें। Z → E → J → O → ?",
+    "options": [
+     "U",
+     "S",
+     "T",
+     "V"
+    ],
+    "why": "O से 5 कदम आगे जाने पर T आता है।",
+    "alternate": "Z के बाद A देखने के लिए वर्णमाला दो बार लिखें।",
+    "hint": "A से Z को गोला मानें। शुरुआती अक्षर छोड़कर अगला अक्षर गिनना शुरू करें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

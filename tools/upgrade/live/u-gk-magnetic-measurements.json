@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-magnetic-measurements",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Magnetic measurements",
+  "idea": "weber → magnetic flux. tesla → magnetic flux density.",
+  "example": [
+   "Clue: magnetic flux density. Match: tesla. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "चुंबकीय माप",
+  "idea": "वेबर → चुंबकीय फ्लक्स। टेस्ला → चुंबकीय फ्लक्स घनत्व।",
+  "example": [
+   "संकेत: चुंबकीय फ्लक्स घनत्व। सही जोड़ी: टेस्ला। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_29_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which SI unit measures magnetic flux through a loop?",
+    "options": [
+     "weber",
+     "tesla",
+     "ohm",
+     "hertz"
+    ],
+    "why": "weber fits the clue: magnetic flux. Compare tesla: magnetic flux density.",
+    "alternate": "Swap the clue. If the question were about magnetic flux density, choose tesla. Here look for magnetic flux.",
+    "hint": "weber → magnetic flux. tesla → magnetic flux density."
+   },
+   "hi": {
+    "stem": "लूप से गुजरने वाले चुंबकीय फ्लक्स का एसआई मात्रक क्या है?",
+    "options": [
+     "वेबर",
+     "टेस्ला",
+     "ओम",
+     "हर्ट्ज़"
+    ],
+    "why": "वेबर का संकेत है: चुंबकीय फ्लक्स। तुलना करें: टेस्ला — चुंबकीय फ्लक्स घनत्व।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘चुंबकीय फ्लक्स घनत्व’ की, तो उत्तर होता टेस्ला। यहाँ देखें: चुंबकीय फ्लक्स।",
+    "hint": "वेबर → चुंबकीय फ्लक्स। टेस्ला → चुंबकीय फ्लक्स घनत्व।"
+   }
+  },
+  {
+   "id": "GK_29_2",
+   "answer": 3,
+   "en": {
+    "stem": "A weber per square metre equals which named unit?",
+    "options": [
+     "hertz",
+     "coulomb",
+     "weber",
+     "tesla"
+    ],
+    "why": "tesla fits the clue: magnetic flux density. Compare weber: magnetic flux.",
+    "alternate": "Swap the clue. If the question were about magnetic flux, choose weber. Here look for magnetic flux density.",
+    "hint": "weber → magnetic flux. tesla → magnetic flux density."
+   },
+   "hi": {
+    "stem": "एक वेबर प्रति वर्ग मीटर किस मात्रक के बराबर है?",
+    "options": [
+     "हर्ट्ज़",
+     "कूलॉम",
+     "वेबर",
+     "टेस्ला"
+    ],
+    "why": "टेस्ला का संकेत है: चुंबकीय फ्लक्स घनत्व। तुलना करें: वेबर — चुंबकीय फ्लक्स।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘चुंबकीय फ्लक्स’ की, तो उत्तर होता वेबर। यहाँ देखें: चुंबकीय फ्लक्स घनत्व।",
+    "hint": "वेबर → चुंबकीय फ्लक्स। टेस्ला → चुंबकीय फ्लक्स घनत्व।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

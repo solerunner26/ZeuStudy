@@ -1,0 +1,443 @@
+{
+ "id": "u-gk-reading-structures",
+ "subject": "gk",
+ "chapter": "history_culture",
+ "en": {
+  "title": "Reading a structure by its purpose: Jantar Mantar and Qutb Minar",
+  "idea": "A good way to remember a monument is to ask: what was it built to do? A tomb holds a grave, a fort protects, a temple is for worship. Two famous structures are often confused because both are tall stone shapes: Jantar Mantar in Jaipur and Qutb Minar in Delhi. Their purposes are completely different.\n\nJantar Mantar, Jaipur is an observatory: a park of huge stone instruments for measuring time and the positions of the Sun, Moon and stars. 'Jantar' comes from 'yantra' (instrument) and 'mantar' from 'mantra' (calculation). It was built in the early 18th century by Maharaja Sawai Jai Singh II, the founder of Jaipur, who built five such observatories, including those at Delhi and Ujjain. Its Samrat Yantra is a giant sundial. It is a UNESCO World Heritage Site (2010).\n\nQutb Minar is a victory tower and minaret in Mehrauli, Delhi. Qutb-ud-din Aibak began it around 1199, his successor Iltutmish added storeys, and Firoz Shah Tughlaq later repaired and added the top. It has five storeys of red and buff sandstone and marble, about 73 m tall. The Qutb complex also holds the Iron Pillar, which has not rusted for about 1600 years, and the Alai Darwaza gate of Alauddin Khalji. It became a World Heritage Site in 1993.\n\nMethod: 1) Instruments, sundial, astronomy → Jantar Mantar. 2) Tower, minaret, Mehrauli, Delhi Sultanate → Qutb Minar. 3) Check the builder: Jai Singh (Rajput king, 18th century) vs Aibak and Iltutmish (Delhi Sultans, 13th century).\n\nMemory aid: Jantar = yantra = instrument; Qutb = Qutb-ud-din's tower.",
+  "example": [
+   "Clue: 'stone instruments in Rajasthan used to track the Sun and stars'. Which site?",
+   "Instruments + sky → an observatory.",
+   "Rajasthan → Jaipur.",
+   "Jantar Mantar, Jaipur."
+  ]
+ },
+ "hi": {
+  "title": "उद्देश्य से इमारत पहचानें: जंतर मंतर और कुतुब मीनार",
+  "idea": "किसी स्मारक को याद करने का अच्छा तरीका है पूछना: इसे किस काम के लिए बनाया गया? मकबरे में कब्र होती है, किला रक्षा करता है, मंदिर पूजा के लिए है। दो प्रसिद्ध इमारतें अक्सर उलझ जाती हैं क्योंकि दोनों पत्थर की ऊँची आकृतियाँ हैं: जयपुर का जंतर मंतर और दिल्ली की कुतुब मीनार। दोनों के उद्देश्य बिल्कुल अलग हैं।\n\nजंतर मंतर, जयपुर एक वेधशाला (observatory) है: पत्थर के विशाल यंत्रों का बाग़, जिनसे समय और सूर्य, चंद्रमा व तारों की स्थिति मापी जाती थी। 'जंतर' 'यंत्र' से और 'मंतर' 'मंत्र' (गणना) से आया है। इसे 18वीं सदी की शुरुआत में जयपुर के संस्थापक महाराजा सवाई जयसिंह द्वितीय ने बनवाया, जिन्होंने ऐसी पाँच वेधशालाएँ बनवाईं, जिनमें दिल्ली और उज्जैन की भी हैं। इसका सम्राट यंत्र एक विशाल धूपघड़ी (sundial) है। यह UNESCO विश्व धरोहर स्थल (2010) है।\n\nकुतुब मीनार दिल्ली के महरौली में एक विजय स्तंभ और मीनार है। कुतुबुद्दीन ऐबक ने इसे लगभग 1199 में शुरू किया, उसके उत्तराधिकारी इल्तुतमिश ने मंज़िलें जोड़ीं, और बाद में फ़िरोज़ शाह तुगलक ने मरम्मत करके ऊपर का हिस्सा जोड़ा। इसकी पाँच मंज़िलें लाल और हल्के पीले बलुआ पत्थर व संगमरमर की हैं, ऊँचाई लगभग 73 m है। कुतुब परिसर में लौह स्तंभ (Iron Pillar) भी है, जिस पर लगभग 1600 वर्षों से जंग नहीं लगा, और अलाउद्दीन ख़िलजी का अलाई दरवाज़ा भी। यह 1993 में विश्व धरोहर स्थल बना।\n\nतरीका: 1) यंत्र, धूपघड़ी, खगोल → जंतर मंतर। 2) मीनार, महरौली, दिल्ली सल्तनत → कुतुब मीनार। 3) निर्माता देखें: जयसिंह (राजपूत राजा, 18वीं सदी) बनाम ऐबक और इल्तुतमिश (दिल्ली सुल्तान, 13वीं सदी)।\n\nयाद रखने का तरीका: जंतर = यंत्र = उपकरण; कुतुब = कुतुबुद्दीन की मीनार।",
+  "example": [
+   "संकेत: 'राजस्थान में सूर्य और तारों को देखने वाले पत्थर के यंत्र'। कौन-सा स्थल?",
+   "यंत्र + आकाश → वेधशाला।",
+   "राजस्थान → जयपुर।",
+   "जंतर मंतर, जयपुर।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_11_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which listed site uses built instruments for observations of the sky in Rajasthan?",
+    "options": [
+     "Ellora",
+     "Agra Fort",
+     "Qutb Minar",
+     "Jantar Mantar, Jaipur"
+    ],
+    "why": "Jantar Mantar, Jaipur is a set of huge stone instruments built to observe the sky. Qutb Minar is a tower in Delhi, Agra Fort a fort and Ellora a cave site.",
+    "alternate": "Instruments for the sky = yantra = Jantar Mantar; Rajasthan = Jaipur.",
+    "hint": "Jantar Mantar, Jaipur → stone instruments for watching the sky, built by Sawai Jai Singh II. Qutb Minar → tall tapering minaret at Mehrauli, Delhi, begun by Qutb-ud-din Aibak."
+   },
+   "hi": {
+    "stem": "राजस्थान में आकाश के अवलोकन हेतु निर्मित यंत्रों वाला स्थल कौन सा है?",
+    "options": [
+     "एलोरा",
+     "आगरा किला",
+     "कुतुब मीनार",
+     "जंतर मंतर, जयपुर"
+    ],
+    "why": "जंतर मंतर, जयपुर आकाश देखने के लिए बने पत्थर के विशाल यंत्रों का समूह है। कुतुब मीनार दिल्ली की मीनार है, आगरा किला एक किला और एलोरा गुफा स्थल।",
+    "alternate": "आकाश के यंत्र = यंत्र = जंतर मंतर; राजस्थान = जयपुर।",
+    "hint": "जंतर मंतर, जयपुर → आकाश देखने के पत्थर के यंत्र, सवाई जयसिंह द्वितीय ने बनवाए। कुतुब मीनार → दिल्ली के महरौली में ऊपर की ओर पतली होती ऊँची मीनार, कुतुबुद्दीन ऐबक ने शुरू की।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_11_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which Delhi tower gives its name to the historic complex at Mehrauli?",
+    "options": [
+     "Jantar Mantar, Jaipur",
+     "Konark",
+     "Sanchi",
+     "Qutb Minar"
+    ],
+    "why": "The Qutb Minar gives its name to the Qutb complex at Mehrauli in Delhi. Konark and Sanchi are in other states, and Jantar Mantar, Jaipur is an observatory.",
+    "alternate": "'Tower' + 'Mehrauli, Delhi' → Qutb Minar.",
+    "hint": "Jantar Mantar, Jaipur → stone instruments for watching the sky, built by Sawai Jai Singh II. Qutb Minar → tall tapering minaret at Mehrauli, Delhi, begun by Qutb-ud-din Aibak."
+   },
+   "hi": {
+    "stem": "महरौली के ऐतिहासिक परिसर को नाम देने वाली दिल्ली की मीनार कौन सी है?",
+    "options": [
+     "जंतर मंतर, जयपुर",
+     "कोणार्क",
+     "साँची",
+     "कुतुब मीनार"
+    ],
+    "why": "कुतुब मीनार के नाम पर ही दिल्ली के महरौली का कुतुब परिसर है। कोणार्क और साँची दूसरे राज्यों में हैं, और जंतर मंतर, जयपुर एक वेधशाला है।",
+    "alternate": "'मीनार' + 'महरौली, दिल्ली' → कुतुब मीनार।",
+    "hint": "जंतर मंतर, जयपुर → आकाश देखने के पत्थर के यंत्र, सवाई जयसिंह द्वितीय ने बनवाए। कुतुब मीनार → दिल्ली के महरौली में ऊपर की ओर पतली होती ऊँची मीनार, कुतुबुद्दीन ऐबक ने शुरू की।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_11_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Who built the Jantar Mantar at Jaipur?",
+    "options": [
+     "Akbar",
+     "Raja Man Singh I",
+     "Prithviraj Chauhan",
+     "Sawai Jai Singh II"
+    ],
+    "why": "Maharaja Sawai Jai Singh II, founder of Jaipur, built the Jantar Mantar in the early 18th century. Akbar was a Mughal emperor, Man Singh I was an earlier ruler of Amber and Prithviraj Chauhan lived centuries before.",
+    "alternate": "The founder of Jaipur city also built its observatory.",
+    "hint": "Jaipur is named after him."
+   },
+   "hi": {
+    "stem": "जयपुर का जंतर मंतर किसने बनवाया?",
+    "options": [
+     "अकबर",
+     "राजा मानसिंह प्रथम",
+     "पृथ्वीराज चौहान",
+     "सवाई जयसिंह द्वितीय"
+    ],
+    "why": "जयपुर के संस्थापक महाराजा सवाई जयसिंह द्वितीय ने 18वीं सदी की शुरुआत में जंतर मंतर बनवाया। अकबर मुगल बादशाह था, मानसिंह प्रथम आमेर के पहले के शासक थे और पृथ्वीराज चौहान सदियों पहले हुए।",
+    "alternate": "जयपुर शहर के संस्थापक ने ही इसकी वेधशाला बनवाई।",
+    "hint": "जयपुर का नाम उन्हीं पर है।"
+   }
+  },
+  {
+   "id": "GK_11_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The construction of the Qutb Minar was started by:",
+    "options": [
+     "Iltutmish",
+     "Qutb-ud-din Aibak",
+     "Alauddin Khalji",
+     "Firoz Shah Tughlaq"
+    ],
+    "why": "Qutb-ud-din Aibak began the Qutb Minar. Iltutmish added storeys, Firoz Shah Tughlaq repaired it and added the top, and Alauddin Khalji built the Alai Darwaza nearby.",
+    "alternate": "'Started' is the key word – the founder, not the one who finished.",
+    "hint": "Iltutmish continued it; who came first?"
+   },
+   "hi": {
+    "stem": "कुतुब मीनार का निर्माण किसने शुरू करवाया?",
+    "options": [
+     "इल्तुतमिश",
+     "कुतुबुद्दीन ऐबक",
+     "अलाउद्दीन ख़िलजी",
+     "फ़िरोज़ शाह तुगलक"
+    ],
+    "why": "कुतुबुद्दीन ऐबक ने कुतुब मीनार शुरू की। इल्तुतमिश ने मंज़िलें जोड़ीं, फ़िरोज़ शाह तुगलक ने मरम्मत कर ऊपर का हिस्सा जोड़ा, और अलाउद्दीन ख़िलजी ने पास में अलाई दरवाज़ा बनवाया।",
+    "alternate": "'शुरू' मुख्य शब्द है – संस्थापक, पूरा करने वाला नहीं।",
+    "hint": "इल्तुतमिश ने आगे बढ़ाया; पहले कौन था?"
+   }
+  },
+  {
+   "id": "GK_11_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The Iron Pillar, famous for not rusting, stands in:",
+    "options": [
+     "Jantar Mantar, Jaipur",
+     "Agra Fort",
+     "Sanchi",
+     "the Qutb complex, Delhi"
+    ],
+    "why": "The Iron Pillar stands in the Qutb complex at Mehrauli, Delhi. It is far older than the minaret and is known for resisting rust.",
+    "alternate": "Remember the Qutb complex as a 'museum' of several monuments: minaret, Iron Pillar, Alai Darwaza.",
+    "hint": "Same complex as a famous minaret."
+   },
+   "hi": {
+    "stem": "जंग न लगने के लिए प्रसिद्ध लौह स्तंभ कहाँ है?",
+    "options": [
+     "जंतर मंतर, जयपुर",
+     "आगरा किला",
+     "साँची",
+     "कुतुब परिसर, दिल्ली"
+    ],
+    "why": "लौह स्तंभ दिल्ली के महरौली में कुतुब परिसर में है। यह मीनार से बहुत पुराना है और जंग न लगने के लिए जाना जाता है।",
+    "alternate": "कुतुब परिसर को कई स्मारकों का 'संग्रहालय' मानें: मीनार, लौह स्तंभ, अलाई दरवाज़ा।",
+    "hint": "एक प्रसिद्ध मीनार वाला परिसर।"
+   }
+  },
+  {
+   "id": "GK_11_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "The Samrat Yantra is:",
+    "options": [
+     "a storey of the Qutb Minar",
+     "a giant sundial at Jantar Mantar",
+     "a gate of the Qutb complex",
+     "a Mughal cannon at Agra Fort"
+    ],
+    "why": "The Samrat Yantra is the giant sundial of Jantar Mantar, telling time by the Sun's shadow. 'Yantra' means instrument, which belongs to the observatory, not the minaret or a fort.",
+    "alternate": "Yantra → Jantar; then only one choice belongs to Jantar Mantar.",
+    "hint": "What does 'yantra' mean?"
+   },
+   "hi": {
+    "stem": "सम्राट यंत्र क्या है?",
+    "options": [
+     "कुतुब मीनार की एक मंज़िल",
+     "जंतर मंतर की विशाल धूपघड़ी",
+     "कुतुब परिसर का एक दरवाज़ा",
+     "आगरा किले की एक मुगल तोप"
+    ],
+    "why": "सम्राट यंत्र जंतर मंतर की विशाल धूपघड़ी है, जो सूर्य की छाया से समय बताती है। 'यंत्र' यानी उपकरण, जो वेधशाला का है, मीनार या किले का नहीं।",
+    "alternate": "यंत्र → जंतर; फिर केवल एक विकल्प जंतर मंतर का है।",
+    "hint": "'यंत्र' का अर्थ क्या है?"
+   }
+  },
+  {
+   "id": "GK_11_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Which pair is wrongly matched?",
+    "options": [
+     "Qutb Minar – Mehrauli",
+     "Jantar Mantar, Jaipur – UNESCO site",
+     "Iltutmish – storeys of Qutb Minar",
+     "Alai Darwaza – Jaipur"
+    ],
+    "why": "The Alai Darwaza, built by Alauddin Khalji, is a gateway in the Qutb complex in Delhi, not in Jaipur. The other three pairs are correct.",
+    "alternate": "Sort each name into Delhi Sultanate (Qutb) or Rajput observatory (Jaipur); the misplaced one is the answer.",
+    "hint": "Alauddin Khalji was a Delhi Sultan."
+   },
+   "hi": {
+    "stem": "कौन-सी जोड़ी गलत है?",
+    "options": [
+     "कुतुब मीनार – महरौली",
+     "जंतर मंतर, जयपुर – UNESCO स्थल",
+     "इल्तुतमिश – कुतुब मीनार की मंज़िलें",
+     "अलाई दरवाज़ा – जयपुर"
+    ],
+    "why": "अलाउद्दीन ख़िलजी का बनवाया अलाई दरवाज़ा दिल्ली के कुतुब परिसर का प्रवेश द्वार है, जयपुर में नहीं। बाकी तीनों जोड़ियाँ सही हैं।",
+    "alternate": "हर नाम को दिल्ली सल्तनत (कुतुब) या राजपूत वेधशाला (जयपुर) में रखें; गलत जगह वाला ही उत्तर है।",
+    "hint": "अलाउद्दीन ख़िलजी दिल्ली का सुल्तान था।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC static GK regularly asks who built a monument, where it is, and which ones are UNESCO sites. Jantar Mantar and Qutb Minar are both favourites, and questions often add Iltutmish, the Iron Pillar or the Samrat Yantra as traps. Knowing the purpose and the builder of each solves most of them.",
+   "examples": [
+    {
+     "text": "Samrat Yantra – Jantar Mantar, Jaipur",
+     "note": "A giant sundial; instruments = observatory."
+    },
+    {
+     "text": "Sawai Jai Singh II – Jantar Mantar",
+     "note": "Founder of Jaipur; built five observatories."
+    },
+    {
+     "text": "Qutb-ud-din Aibak – began Qutb Minar",
+     "note": "Iltutmish completed the next storeys."
+    },
+    {
+     "text": "Iron Pillar – Qutb complex, Mehrauli",
+     "note": "Famous for not rusting; it is in Delhi, not Jaipur."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: there is a Jantar Mantar in Delhi too.",
+     "note": "Jai Singh II built one in Delhi as well, but the UNESCO World Heritage Site is the one in Jaipur."
+    },
+    {
+     "text": "Trap: Aibak did not finish the Qutb Minar.",
+     "note": "Aibak began it; Iltutmish added storeys; Firoz Shah Tughlaq later repaired and added the top."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC स्थिर GK में नियमित रूप से पूछा जाता है कि स्मारक किसने बनवाया, कहाँ है, और कौन-से UNESCO स्थल हैं। जंतर मंतर और कुतुब मीनार दोनों पसंदीदा हैं, और प्रश्नों में अक्सर इल्तुतमिश, लौह स्तंभ या सम्राट यंत्र जाल की तरह जोड़े जाते हैं। हर एक का उद्देश्य और निर्माता जानने से ज़्यादातर प्रश्न हल हो जाते हैं।",
+   "examples": [
+    {
+     "text": "सम्राट यंत्र – जंतर मंतर, जयपुर",
+     "note": "विशाल धूपघड़ी; यंत्र = वेधशाला।"
+    },
+    {
+     "text": "सवाई जयसिंह द्वितीय – जंतर मंतर",
+     "note": "जयपुर के संस्थापक; पाँच वेधशालाएँ बनवाईं।"
+    },
+    {
+     "text": "कुतुबुद्दीन ऐबक – कुतुब मीनार शुरू की",
+     "note": "इल्तुतमिश ने आगे की मंज़िलें पूरी कीं।"
+    },
+    {
+     "text": "लौह स्तंभ – कुतुब परिसर, महरौली",
+     "note": "जंग न लगने के लिए प्रसिद्ध; यह दिल्ली में है, जयपुर में नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: दिल्ली में भी एक जंतर मंतर है।",
+     "note": "जयसिंह द्वितीय ने दिल्ली में भी एक बनवाया, पर UNESCO विश्व धरोहर स्थल जयपुर वाला है।"
+    },
+    {
+     "text": "जाल: ऐबक ने कुतुब मीनार पूरी नहीं की।",
+     "note": "ऐबक ने शुरू की; इल्तुतमिश ने मंज़िलें जोड़ीं; फ़िरोज़ शाह तुगलक ने बाद में मरम्मत कर ऊपर का हिस्सा जोड़ा।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Same tall stone – different purpose",
+    "left": {
+     "title": "Jantar Mantar, Jaipur",
+     "items": [
+      "Observatory of stone instruments",
+      "Sawai Jai Singh II, 18th century",
+      "Samrat Yantra – giant sundial",
+      "UNESCO site, 2010"
+     ]
+    },
+    "right": {
+     "title": "Qutb Minar, Delhi",
+     "items": [
+      "Victory tower and minaret",
+      "Aibak began, Iltutmish added storeys",
+      "Complex has the Iron Pillar",
+      "UNESCO site, 1993"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "ऊँचा पत्थर एक-सा – उद्देश्य अलग",
+    "left": {
+     "title": "जंतर मंतर, जयपुर",
+     "items": [
+      "पत्थर के यंत्रों की वेधशाला",
+      "सवाई जयसिंह द्वितीय, 18वीं सदी",
+      "सम्राट यंत्र – विशाल धूपघड़ी",
+      "UNESCO स्थल, 2010"
+     ]
+    },
+    "right": {
+     "title": "कुतुब मीनार, दिल्ली",
+     "items": [
+      "विजय स्तंभ और मीनार",
+      "ऐबक ने शुरू की, इल्तुतमिश ने मंज़िलें जोड़ीं",
+      "परिसर में लौह स्तंभ",
+      "UNESCO स्थल, 1993"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Clue: 'stone instruments in Rajasthan used to track the Sun and stars'. Which site?",
+    "steps": [
+     "Instruments + sky → an observatory.",
+     "Rajasthan → Jaipur."
+    ],
+    "answer": "Jantar Mantar, Jaipur."
+   },
+   "hi": {
+    "problem": "संकेत: 'राजस्थान में सूर्य और तारों को देखने वाले पत्थर के यंत्र'। कौन-सा स्थल?",
+    "steps": [
+     "यंत्र + आकाश → वेधशाला।",
+     "राजस्थान → जयपुर।"
+    ],
+    "answer": "जंतर मंतर, जयपुर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Who began building the Qutb Minar, and who added storeys after him?",
+    "steps": [
+     "The tower carries the name of its founder.",
+     "Founder: Qutb-ud-din Aibak.",
+     "His successor and son-in-law: Iltutmish."
+    ],
+    "answer": "Aibak began it; Iltutmish added storeys."
+   },
+   "hi": {
+    "problem": "कुतुब मीनार किसने शुरू की, और उसके बाद मंज़िलें किसने जोड़ीं?",
+    "steps": [
+     "मीनार पर इसके संस्थापक का नाम है।",
+     "संस्थापक: कुतुबुद्दीन ऐबक।",
+     "उसका उत्तराधिकारी और दामाद: इल्तुतमिश।"
+    ],
+    "answer": "ऐबक ने शुरू की; इल्तुतमिश ने मंज़िलें जोड़ीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Where is the famous rust-free Iron Pillar?",
+    "steps": [
+     "It stands inside a Delhi monument complex.",
+     "That complex is named after the tall minaret."
+    ],
+    "answer": "In the Qutb complex, Mehrauli, Delhi."
+   },
+   "hi": {
+    "problem": "जंग न लगने वाला प्रसिद्ध लौह स्तंभ कहाँ है?",
+    "steps": [
+     "यह दिल्ली के एक स्मारक परिसर के अंदर है।",
+     "उस परिसर का नाम ऊँची मीनार पर है।"
+    ],
+    "answer": "कुतुब परिसर, महरौली, दिल्ली में।"
+   }
+  },
+  {
+   "en": {
+    "problem": "What is the Samrat Yantra?",
+    "steps": [
+     "'Yantra' = instrument → Jantar Mantar.",
+     "'Samrat' = supreme: it is the largest instrument there.",
+     "It tells time by the Sun's shadow."
+    ],
+    "answer": "A giant sundial at Jantar Mantar, Jaipur."
+   },
+   "hi": {
+    "problem": "सम्राट यंत्र क्या है?",
+    "steps": [
+     "'यंत्र' = उपकरण → जंतर मंतर।",
+     "'सम्राट' = सबसे बड़ा: यह वहाँ का सबसे बड़ा यंत्र है।",
+     "यह सूर्य की छाया से समय बताता है।"
+    ],
+    "answer": "जंतर मंतर, जयपुर की विशाल धूपघड़ी।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which is wrong: Qutb Minar – Mehrauli; Jantar Mantar, Jaipur – Sawai Jai Singh II; Alai Darwaza – Jaipur; Iltutmish – Qutb Minar storeys?",
+    "steps": [
+     "Qutb Minar is in Mehrauli: right.",
+     "Jai Singh II built Jaipur's Jantar Mantar: right.",
+     "Iltutmish added storeys: right.",
+     "Alai Darwaza is the gate in the Qutb complex, Delhi."
+    ],
+    "answer": "Alai Darwaza – Jaipur is wrong."
+   },
+   "hi": {
+    "problem": "कौन-सा गलत है: कुतुब मीनार – महरौली; जंतर मंतर, जयपुर – सवाई जयसिंह द्वितीय; अलाई दरवाज़ा – जयपुर; इल्तुतमिश – कुतुब मीनार की मंज़िलें?",
+    "steps": [
+     "कुतुब मीनार महरौली में: सही।",
+     "जयसिंह द्वितीय ने जयपुर का जंतर मंतर बनवाया: सही।",
+     "इल्तुतमिश ने मंज़िलें जोड़ीं: सही।",
+     "अलाई दरवाज़ा दिल्ली के कुतुब परिसर का दरवाज़ा है।"
+    ],
+    "answer": "अलाई दरवाज़ा – जयपुर गलत है।"
+   }
+  }
+ ]
+}

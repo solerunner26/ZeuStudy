@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-the-two-houses",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "The two Houses",
+  "idea": "Lok Sabha → direct representation of territorial constituencies. Rajya Sabha → continuity without dissolution of the House.",
+  "example": [
+   "Clue: continuity without dissolution of the House. Match: Rajya Sabha. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "दोनों सदन",
+  "idea": "लोक सभा → क्षेत्रीय निर्वाचन क्षेत्रों का प्रत्यक्ष प्रतिनिधित्व। राज्य सभा → सदन का विघटन हुए बिना निरंतरता।",
+  "example": [
+   "संकेत: सदन का विघटन हुए बिना निरंतरता। सही जोड़ी: राज्य सभा। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_07_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which House is directly elected by voters in parliamentary constituencies?",
+    "options": [
+     "State List",
+     "Finance Commission",
+     "Rajya Sabha",
+     "Lok Sabha"
+    ],
+    "why": "Lok Sabha fits the clue: direct representation of territorial constituencies. Compare Rajya Sabha: continuity without dissolution of the House.",
+    "alternate": "Swap the clue. If the question were about continuity without dissolution of the House, choose Rajya Sabha. Here look for direct representation of territorial constituencies.",
+    "hint": "Lok Sabha → direct representation of territorial constituencies. Rajya Sabha → continuity without dissolution of the House."
+   },
+   "hi": {
+    "stem": "संसदीय क्षेत्रों के मतदाता किस सदन को सीधे चुनते हैं?",
+    "options": [
+     "राज्य सूची",
+     "वित्त आयोग",
+     "राज्य सभा",
+     "लोक सभा"
+    ],
+    "why": "लोक सभा का संकेत है: क्षेत्रीय निर्वाचन क्षेत्रों का प्रत्यक्ष प्रतिनिधित्व। तुलना करें: राज्य सभा — सदन का विघटन हुए बिना निरंतरता।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सदन का विघटन हुए बिना निरंतरता’ की, तो उत्तर होता राज्य सभा। यहाँ देखें: क्षेत्रीय निर्वाचन क्षेत्रों का प्रत्यक्ष प्रतिनिधित्व।",
+    "hint": "लोक सभा → क्षेत्रीय निर्वाचन क्षेत्रों का प्रत्यक्ष प्रतिनिधित्व। राज्य सभा → सदन का विघटन हुए बिना निरंतरता।"
+   }
+  },
+  {
+   "id": "GA_07_2",
+   "answer": 2,
+   "en": {
+    "stem": "Which House continues while members retire by rotation?",
+    "options": [
+     "Election Commission",
+     "Contingency Fund",
+     "Rajya Sabha",
+     "Lok Sabha"
+    ],
+    "why": "Rajya Sabha fits the clue: continuity without dissolution of the House. Compare Lok Sabha: direct representation of territorial constituencies.",
+    "alternate": "Swap the clue. If the question were about direct representation of territorial constituencies, choose Lok Sabha. Here look for continuity without dissolution of the House.",
+    "hint": "Lok Sabha → direct representation of territorial constituencies. Rajya Sabha → continuity without dissolution of the House."
+   },
+   "hi": {
+    "stem": "सदस्य क्रम से सेवानिवृत्त होते हैं पर कौन सा सदन बना रहता है?",
+    "options": [
+     "निर्वाचन आयोग",
+     "आकस्मिकता निधि",
+     "राज्य सभा",
+     "लोक सभा"
+    ],
+    "why": "राज्य सभा का संकेत है: सदन का विघटन हुए बिना निरंतरता। तुलना करें: लोक सभा — क्षेत्रीय निर्वाचन क्षेत्रों का प्रत्यक्ष प्रतिनिधित्व।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘क्षेत्रीय निर्वाचन क्षेत्रों का प्रत्यक्ष प्रतिनिधित्व’ की, तो उत्तर होता लोक सभा। यहाँ देखें: सदन का विघटन हुए बिना निरंतरता।",
+    "hint": "लोक सभा → क्षेत्रीय निर्वाचन क्षेत्रों का प्रत्यक्ष प्रतिनिधित्व। राज्य सभा → सदन का विघटन हुए बिना निरंतरता।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

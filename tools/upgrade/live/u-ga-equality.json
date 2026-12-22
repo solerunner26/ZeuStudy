@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-equality",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Equality",
+  "idea": "Article 14 → equality before law for every person. Article 16 → equal opportunity for citizens in public employment.",
+  "example": [
+   "Clue: equal opportunity for citizens in public employment. Match: Article 16. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "समानता",
+  "idea": "अनुच्छेद 14 → हर व्यक्ति की कानून के समक्ष समानता। अनुच्छेद 16 → सरकारी नौकरी में नागरिकों को समान अवसर।",
+  "example": [
+   "संकेत: सरकारी नौकरी में नागरिकों को समान अवसर। सही जोड़ी: अनुच्छेद 16। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_01_1",
+   "answer": 1,
+   "en": {
+    "stem": "A visitor asks if equal protection extends beyond citizens.",
+    "options": [
+     "Article 19",
+     "Article 14",
+     "Article 16",
+     "Article 114"
+    ],
+    "why": "Article 14 fits the clue: equality before law for every person. Compare Article 16: equal opportunity for citizens in public employment.",
+    "alternate": "Swap the clue. If the question were about equal opportunity for citizens in public employment, choose Article 16. Here look for equality before law for every person.",
+    "hint": "Article 14 → equality before law for every person. Article 16 → equal opportunity for citizens in public employment."
+   },
+   "hi": {
+    "stem": "एक विदेशी यात्री भी कानून का समान संरक्षण चाहता है।",
+    "options": [
+     "अनुच्छेद 19",
+     "अनुच्छेद 14",
+     "अनुच्छेद 16",
+     "अनुच्छेद 114"
+    ],
+    "why": "अनुच्छेद 14 का संकेत है: हर व्यक्ति की कानून के समक्ष समानता। तुलना करें: अनुच्छेद 16 — सरकारी नौकरी में नागरिकों को समान अवसर।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सरकारी नौकरी में नागरिकों को समान अवसर’ की, तो उत्तर होता अनुच्छेद 16। यहाँ देखें: हर व्यक्ति की कानून के समक्ष समानता।",
+    "hint": "अनुच्छेद 14 → हर व्यक्ति की कानून के समक्ष समानता। अनुच्छेद 16 → सरकारी नौकरी में नागरिकों को समान अवसर।"
+   }
+  },
+  {
+   "id": "GA_01_2",
+   "answer": 0,
+   "en": {
+    "stem": "A citizen challenges unequal access to a state job.",
+    "options": [
+     "Article 16",
+     "Article 19",
+     "Article 114",
+     "Article 14"
+    ],
+    "why": "Article 16 fits the clue: equal opportunity for citizens in public employment. Compare Article 14: equality before law for every person.",
+    "alternate": "Swap the clue. If the question were about equality before law for every person, choose Article 14. Here look for equal opportunity for citizens in public employment.",
+    "hint": "Article 14 → equality before law for every person. Article 16 → equal opportunity for citizens in public employment."
+   },
+   "hi": {
+    "stem": "एक नागरिक सरकारी भर्ती में असमान अवसर को चुनौती देता है।",
+    "options": [
+     "अनुच्छेद 16",
+     "अनुच्छेद 19",
+     "अनुच्छेद 114",
+     "अनुच्छेद 14"
+    ],
+    "why": "अनुच्छेद 16 का संकेत है: सरकारी नौकरी में नागरिकों को समान अवसर। तुलना करें: अनुच्छेद 14 — हर व्यक्ति की कानून के समक्ष समानता।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘हर व्यक्ति की कानून के समक्ष समानता’ की, तो उत्तर होता अनुच्छेद 14। यहाँ देखें: सरकारी नौकरी में नागरिकों को समान अवसर।",
+    "hint": "अनुच्छेद 14 → हर व्यक्ति की कानून के समक्ष समानता। अनुच्छेद 16 → सरकारी नौकरी में नागरिकों को समान अवसर।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,415 @@
+{
+ "id": "u-reasoning-letter-code",
+ "subject": "reasoning",
+ "chapter": "coding",
+ "en": {
+  "title": "Letter coding: shifting letters",
+  "idea": "In letter coding, every letter of a word is changed by a fixed rule to make a code word. The most common rule is a shift: move every letter the same number of places forward (A → B → C) or backward (C → B → A) in the alphabet. Some questions add another step, such as 'reverse the word first'.\n\nUse letter positions: A = 1, B = 2 … Z = 26. To find positions quickly, remember EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25, and count from the nearest one. Moving 3 forward from M (13) gives 16 = P. The alphabet is a circle: if you go past Z, start again at A (subtract 26); if you go before A, continue from Z (add 26). So Y + 3 = B and B − 2 = Z.\n\nMethod: 1) Read all the steps and their order. 2) Do any rearranging first (for example reverse the word) and write the new word. 3) Shift letter by letter, writing each code letter under its letter. 4) Check one letter backward.\n\nExample: CAT with + 1: C → D, A → B, T → U, so CAT → DBU. With 'reverse, then + 3': PLAN → NALP → QDOS. When the rule is not told, compare a word with its code letter by letter to find the gap, then use the same gap for the new word.",
+  "example": [
+   "Move each letter 2 forward. Encode GO.",
+   "G (7) + 2 = 9 = I.",
+   "O (15) + 2 = 17 = Q.",
+   "IQ – each letter moves 2 places forward."
+  ]
+ },
+ "hi": {
+  "title": "अक्षर कूट (Coding): अक्षर खिसकाना",
+  "idea": "अक्षर कूट में किसी शब्द के हर अक्षर को एक तय नियम से बदलकर कूट शब्द बनाया जाता है। सबसे आम नियम है खिसकाना: वर्णमाला में हर अक्षर को बराबर स्थान आगे (A → B → C) या पीछे (C → B → A) ले जाना। कुछ प्रश्नों में एक और काम जुड़ता है, जैसे 'पहले शब्द उलटें'।\n\nअक्षरों के स्थान लें: A = 1, B = 2 … Z = 26। स्थान जल्दी निकालने के लिए EJOTY याद रखें: E = 5, J = 10, O = 15, T = 20, Y = 25, और सबसे पास वाले से गिनें। M (13) से 3 आगे 16 = P है। वर्णमाला एक गोला है: Z से आगे जाएँ तो फिर A से शुरू करें (26 घटाएँ); A से पीछे जाएँ तो Z से आगे चलें (26 जोड़ें)। इसलिए Y + 3 = B और B − 2 = Z।\n\nतरीका: 1) सारे काम और उनका क्रम पढ़ें। 2) पहले क्रम बदलने वाला काम करें (जैसे शब्द उलटना) और नया शब्द लिखें। 3) एक-एक अक्षर खिसकाएँ, हर कूट अक्षर उसके अक्षर के नीचे लिखें। 4) एक अक्षर उलटा चलकर जाँचें।\n\nउदाहरण: CAT में + 1: C → D, A → B, T → U, इसलिए CAT → DBU। 'उलटें, फिर + 3' में: PLAN → NALP → QDOS। अगर नियम न बताया हो, तो शब्द और उसके कूट की अक्षर-दर-अक्षर तुलना कर अंतर निकालें, फिर नए शब्द पर वही अंतर लगाएँ।",
+  "example": [
+   "हर अक्षर 2 आगे ले जाएँ। GO का कूट?",
+   "G (7) + 2 = 9 = I।",
+   "O (15) + 2 = 17 = Q।",
+   "IQ – हर अक्षर 2 स्थान आगे।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-06-1",
+   "answer": 3,
+   "en": {
+    "stem": "Move each letter 1 steps forward. Encode MAP.",
+    "options": [
+     "MAP",
+     "LZO",
+     "PDS",
+     "NBQ"
+    ],
+    "why": "Move each letter 1 forward: M→N, A→B, P→Q. Code: NBQ.",
+    "alternate": "Use positions: M = 13, 13 + 1 = 14 = N. Check backward: move each letter of NBQ 1 backward to get MAP again.",
+    "hint": "Shift every letter of MAP by 1 forward, one letter at a time."
+   },
+   "hi": {
+    "stem": "हर अक्षर को 1 कदम आगे ले जाएँ। MAP का कूट चुनें।",
+    "options": [
+     "MAP",
+     "LZO",
+     "PDS",
+     "NBQ"
+    ],
+    "why": "हर अक्षर 1 आगे: M→N, A→B, P→Q। कूट: NBQ।",
+    "alternate": "स्थान से: M = 13, 13 + 1 = 14 = N। उलटी जाँच: NBQ के हर अक्षर को 1 पीछे ले जाएँ, फिर MAP मिलता है।",
+    "hint": "MAP के हर अक्षर को एक-एक करके 1 आगे ले जाएँ।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-06-2",
+   "answer": 2,
+   "en": {
+    "stem": "Move each letter 1 steps forward. Encode RUG.",
+    "options": [
+     "UXJ",
+     "RUG",
+     "SVH",
+     "QTF"
+    ],
+    "why": "Move each letter 1 forward: R→S, U→V, G→H. Code: SVH.",
+    "alternate": "Use positions: R = 18, 18 + 1 = 19 = S. Check backward: move each letter of SVH 1 backward to get RUG again.",
+    "hint": "Shift every letter of RUG by 1 forward, one letter at a time."
+   },
+   "hi": {
+    "stem": "हर अक्षर को 1 कदम आगे ले जाएँ। RUG का कूट चुनें।",
+    "options": [
+     "UXJ",
+     "RUG",
+     "SVH",
+     "QTF"
+    ],
+    "why": "हर अक्षर 1 आगे: R→S, U→V, G→H। कूट: SVH।",
+    "alternate": "स्थान से: R = 18, 18 + 1 = 19 = S। उलटी जाँच: SVH के हर अक्षर को 1 पीछे ले जाएँ, फिर RUG मिलता है।",
+    "hint": "RUG के हर अक्षर को एक-एक करके 1 आगे ले जाएँ।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-16-1",
+   "answer": 3,
+   "en": {
+    "stem": "Move each letter 2 steps backward. Encode BIRD.",
+    "options": [
+     "XENZ",
+     "DKTF",
+     "BIRD",
+     "ZGPB"
+    ],
+    "why": "Move each letter 2 backward: B→Z, I→G, R→P, D→B. Code: ZGPB. Note the wrap: before A comes Z.",
+    "alternate": "Use positions: I = 9, 9 − 2 = 7 = G. Check backward: move each letter of ZGPB 2 forward to get BIRD again.",
+    "hint": "Shift every letter of BIRD by 2 backward, one letter at a time."
+   },
+   "hi": {
+    "stem": "हर अक्षर को 2 कदम पीछे ले जाएँ। BIRD का कूट चुनें।",
+    "options": [
+     "XENZ",
+     "DKTF",
+     "BIRD",
+     "ZGPB"
+    ],
+    "why": "हर अक्षर 2 पीछे: B→Z, I→G, R→P, D→B। कूट: ZGPB। ध्यान दें: A से पीछे Z आता है।",
+    "alternate": "स्थान से: I = 9, 9 − 2 = 7 = G। उलटी जाँच: ZGPB के हर अक्षर को 2 आगे ले जाएँ, फिर BIRD मिलता है।",
+    "hint": "BIRD के हर अक्षर को एक-एक करके 2 पीछे ले जाएँ।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-16-2",
+   "answer": 1,
+   "en": {
+    "stem": "Move each letter 2 steps backward. Encode LAMP.",
+    "options": [
+     "NCOR",
+     "JYKN",
+     "LAMP",
+     "HWIL"
+    ],
+    "why": "Move each letter 2 backward: L→J, A→Y, M→K, P→N. Code: JYKN. Note the wrap: before A comes Z.",
+    "alternate": "Use positions: L = 12, 12 − 2 = 10 = J. Check backward: move each letter of JYKN 2 forward to get LAMP again.",
+    "hint": "Shift every letter of LAMP by 2 backward, one letter at a time."
+   },
+   "hi": {
+    "stem": "हर अक्षर को 2 कदम पीछे ले जाएँ। LAMP का कूट चुनें।",
+    "options": [
+     "NCOR",
+     "JYKN",
+     "LAMP",
+     "HWIL"
+    ],
+    "why": "हर अक्षर 2 पीछे: L→J, A→Y, M→K, P→N। कूट: JYKN। ध्यान दें: A से पीछे Z आता है।",
+    "alternate": "स्थान से: L = 12, 12 − 2 = 10 = J। उलटी जाँच: JYKN के हर अक्षर को 2 आगे ले जाएँ, फिर LAMP मिलता है।",
+    "hint": "LAMP के हर अक्षर को एक-एक करके 2 पीछे ले जाएँ।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-26-1",
+   "answer": 3,
+   "en": {
+    "stem": "Reverse the word first. Move each letter 3 steps forward. Encode PLAN.",
+    "options": [
+     "NALP",
+     "KXIM",
+     "SFQU",
+     "QDOS"
+    ],
+    "why": "First reverse: PLAN → NALP. Then move each letter 3 forward: N→Q, A→D, L→O, P→S. Code: QDOS.",
+    "alternate": "Use positions: N = 14, 14 + 3 = 17 = Q. Check backward: move each letter of QDOS 3 backward to get NALP again.",
+    "hint": "Reverse PLAN first, then shift each letter 3 forward."
+   },
+   "hi": {
+    "stem": "पहले शब्द का क्रम उलटें। हर अक्षर को 3 कदम आगे ले जाएँ। PLAN का कूट चुनें।",
+    "options": [
+     "NALP",
+     "KXIM",
+     "SFQU",
+     "QDOS"
+    ],
+    "why": "पहले उलटें: PLAN → NALP। फिर हर अक्षर 3 आगे: N→Q, A→D, L→O, P→S। कूट: QDOS।",
+    "alternate": "स्थान से: N = 14, 14 + 3 = 17 = Q। उलटी जाँच: QDOS के हर अक्षर को 3 पीछे ले जाएँ, फिर NALP मिलता है।",
+    "hint": "पहले PLAN को उलटें, फिर हर अक्षर 3 आगे ले जाएँ।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-26-2",
+   "answer": 1,
+   "en": {
+    "stem": "Reverse the word first. Move each letter 3 steps forward. Encode SALT.",
+    "options": [
+     "QIXP",
+     "WODV",
+     "TLAS",
+     "YQFX"
+    ],
+    "why": "First reverse: SALT → TLAS. Then move each letter 3 forward: T→W, L→O, A→D, S→V. Code: WODV.",
+    "alternate": "Use positions: T = 20, 20 + 3 = 23 = W. Check backward: move each letter of WODV 3 backward to get TLAS again.",
+    "hint": "Reverse SALT first, then shift each letter 3 forward."
+   },
+   "hi": {
+    "stem": "पहले शब्द का क्रम उलटें। हर अक्षर को 3 कदम आगे ले जाएँ। SALT का कूट चुनें।",
+    "options": [
+     "QIXP",
+     "WODV",
+     "TLAS",
+     "YQFX"
+    ],
+    "why": "पहले उलटें: SALT → TLAS। फिर हर अक्षर 3 आगे: T→W, L→O, A→D, S→V। कूट: WODV।",
+    "alternate": "स्थान से: T = 20, 20 + 3 = 23 = W। उलटी जाँच: WODV के हर अक्षर को 3 पीछे ले जाएँ, फिर TLAS मिलता है।",
+    "hint": "पहले SALT को उलटें, फिर हर अक्षर 3 आगे ले जाएँ।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-26-3",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "In a certain code, MILK is written as OKNM. How is SOFT written in that code?",
+    "options": [
+     "QMDR",
+     "TPGU",
+     "UQHV",
+     "VHQU"
+    ],
+    "why": "Find the rule: M→O, I→K, L→N, K→M, so every letter moves 2 forward. SOFT: S→U, O→Q, F→H, T→V, giving UQHV.",
+    "alternate": "Check with positions: M = 13 and O = 15, a gap of +2. Then S = 19, 19 + 2 = 21 = U, and so on.",
+    "hint": "Compare each letter of MILK with the letter under it in OKNM. Is the gap the same every time?"
+   },
+   "hi": {
+    "stem": "किसी कूट भाषा में MILK को OKNM लिखा जाता है। उसी कूट में SOFT को कैसे लिखा जाएगा?",
+    "options": [
+     "QMDR",
+     "TPGU",
+     "UQHV",
+     "VHQU"
+    ],
+    "why": "नियम खोजें: M→O, I→K, L→N, K→M, यानी हर अक्षर 2 आगे जाता है। SOFT: S→U, O→Q, F→H, T→V, इसलिए UQHV।",
+    "alternate": "स्थान से जाँचें: M = 13 और O = 15, अंतर +2। फिर S = 19, 19 + 2 = 21 = U, इसी तरह आगे।",
+    "hint": "MILK के हर अक्षर की तुलना OKNM में उसके नीचे वाले अक्षर से करें। क्या अंतर हर बार समान है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Coding–decoding is one of the most common SSC reasoning topics, and letter shifting is its base. Questions give a word and its code and ask for another word's code, or tell the rule directly. Knowing letter positions (EJOTY) makes these questions fast and sure. The same idea of a fixed shift is behind simple secret codes and the Caesar cipher.",
+   "examples": [
+    {
+     "text": "DOG + 1 → EPH",
+     "note": "Each letter moves 1 forward: D→E, O→P, G→H."
+    },
+    {
+     "text": "BOX − 1 → ANW",
+     "note": "Each letter moves 1 backward: B→A, O→N, X→W."
+    },
+    {
+     "text": "ZOO + 2 → BQQ",
+     "note": "Z wraps round: Z (26) + 2 = 28, 28 − 26 = 2 = B."
+    },
+    {
+     "text": "ACE − 2 → YAC",
+     "note": "A wraps backward: A (1) − 2 = −1, −1 + 26 = 25 = Y."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Reverse first, then + 3: SALT → WODV, not VDOW",
+     "note": "VDOW is SALT + 3 without reversing. If the rule says reverse, the code must be reversed too."
+    },
+    {
+     "text": "Counting the start letter: M + 2 is O, not N",
+     "note": "Count the places you land on: N is 1, O is 2. The starting letter is not counted."
+    }
+   ]
+  },
+  "hi": {
+   "why": "Coding–decoding SSC reasoning के सबसे आम विषयों में है, और अक्षर खिसकाना इसकी नींव है। प्रश्न एक शब्द और उसका कूट देकर दूसरे शब्द का कूट पूछते हैं, या नियम सीधे बताते हैं। अक्षरों के स्थान (EJOTY) याद हों तो ये प्रश्न तेज़ और पक्के बनते हैं। तय दूरी से खिसकाने का यही विचार सरल गुप्त कूटों और Caesar cipher में भी है।",
+   "examples": [
+    {
+     "text": "DOG + 1 → EPH",
+     "note": "हर अक्षर 1 आगे: D→E, O→P, G→H।"
+    },
+    {
+     "text": "BOX − 1 → ANW",
+     "note": "हर अक्षर 1 पीछे: B→A, O→N, X→W।"
+    },
+    {
+     "text": "ZOO + 2 → BQQ",
+     "note": "Z घूमकर आगे: Z (26) + 2 = 28, 28 − 26 = 2 = B।"
+    },
+    {
+     "text": "ACE − 2 → YAC",
+     "note": "A घूमकर पीछे: A (1) − 2 = −1, −1 + 26 = 25 = Y।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "पहले उलटें, फिर + 3: SALT → WODV, VDOW नहीं",
+     "note": "VDOW बिना उलटे SALT + 3 है। नियम में उलटना हो तो कूट भी उलटा होना चाहिए।"
+    },
+    {
+     "text": "शुरुआती अक्षर गिनना: M + 2 = O, N नहीं",
+     "note": "जिन स्थानों पर पहुँचते हैं वे गिनें: N है 1, O है 2। शुरुआती अक्षर नहीं गिना जाता।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Rule: reverse the word, then move each letter 3 forward",
+    "steps": [
+     "Word: PLAN",
+     "Reverse: NALP",
+     "Shift + 3: N→Q, A→D, L→O, P→S",
+     "Code: QDOS"
+    ]
+   },
+   "hi": {
+    "caption": "नियम: शब्द उलटें, फिर हर अक्षर 3 आगे",
+    "steps": [
+     "शब्द: PLAN",
+     "उलटें: NALP",
+     "+ 3 खिसकाएँ: N→Q, A→D, L→O, P→S",
+     "कूट: QDOS"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Move each letter 2 forward. Encode GO.",
+    "steps": [
+     "G (7) + 2 = 9 = I.",
+     "O (15) + 2 = 17 = Q."
+    ],
+    "answer": "IQ – each letter moves 2 places forward."
+   },
+   "hi": {
+    "problem": "हर अक्षर 2 आगे ले जाएँ। GO का कूट?",
+    "steps": [
+     "G (7) + 2 = 9 = I।",
+     "O (15) + 2 = 17 = Q।"
+    ],
+    "answer": "IQ – हर अक्षर 2 स्थान आगे।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Move each letter 3 backward. Encode FAN.",
+    "steps": [
+     "F → C.",
+     "A wraps: A (1) − 3 = −2, −2 + 26 = 24 = X.",
+     "N → K."
+    ],
+    "answer": "CXK – before A comes Z, Y, X."
+   },
+   "hi": {
+    "problem": "हर अक्षर 3 पीछे ले जाएँ। FAN का कूट?",
+    "steps": [
+     "F → C।",
+     "A घूमता है: A (1) − 3 = −2, −2 + 26 = 24 = X।",
+     "N → K।"
+    ],
+    "answer": "CXK – A से पीछे Z, Y, X आते हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "If ROSE is coded as TQUG, how is LILY coded?",
+    "steps": [
+     "R→T, O→Q, S→U, E→G: each letter + 2.",
+     "LILY: L→N, I→K, L→N.",
+     "Y (25) + 2 = 27, 27 − 26 = 1 = A."
+    ],
+    "answer": "NKNA – same + 2 rule, with Y wrapping to A."
+   },
+   "hi": {
+    "problem": "यदि ROSE का कूट TQUG है, तो LILY का कूट क्या होगा?",
+    "steps": [
+     "R→T, O→Q, S→U, E→G: हर अक्षर + 2।",
+     "LILY: L→N, I→K, L→N।",
+     "Y (25) + 2 = 27, 27 − 26 = 1 = A।"
+    ],
+    "answer": "NKNA – वही + 2 नियम, Y घूमकर A बनता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Reverse the word, then move each letter 1 backward. Encode STAR.",
+    "steps": [
+     "Reverse: STAR → RATS.",
+     "Shift − 1: R→Q, A→Z, T→S, S→R."
+    ],
+    "answer": "QZSR – reverse first, then shift."
+   },
+   "hi": {
+    "problem": "शब्द उलटें, फिर हर अक्षर 1 पीछे ले जाएँ। STAR का कूट?",
+    "steps": [
+     "उलटें: STAR → RATS।",
+     "− 1 खिसकाएँ: R→Q, A→Z, T→S, S→R।"
+    ],
+    "answer": "QZSR – पहले उलटें, फिर खिसकाएँ।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A code moves each letter 2 forward. The code word is JGNR. What is the original word?",
+    "steps": [
+     "To decode, do the opposite: move each letter 2 backward.",
+     "J→H, G→E, N→L, R→P."
+    ],
+    "answer": "HELP – decoding reverses the coding rule."
+   },
+   "hi": {
+    "problem": "एक कूट हर अक्षर को 2 आगे ले जाता है। कूट शब्द JGNR है। असली शब्द क्या है?",
+    "steps": [
+     "कूट खोलने के लिए उलटा करें: हर अक्षर 2 पीछे।",
+     "J→H, G→E, N→L, R→P।"
+    ],
+    "answer": "HELP – कूट खोलना नियम को उलट देता है।"
+   }
+  }
+ ]
+}

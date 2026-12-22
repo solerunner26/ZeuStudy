@@ -1,0 +1,415 @@
+{
+ "id": "u-reasoning-score-order",
+ "subject": "reasoning",
+ "chapter": "ranking",
+ "en": {
+  "title": "Ordering by comparison (score order)",
+  "idea": "Ordering questions give you comparisons such as 'P > Q', which means P scored more than Q, and ask who is highest, lowest or in some place. Each comparison is one link. Links that share a name can be joined: P > Q and Q > R together give P > Q > R. Your aim is to join all the links into one chain from highest to lowest.\n\nMethod: 1) Write each statement as a 'more > less' link. 2) Find the person who never appears on the right side of '>': nobody beats them, so they are the highest. 3) Find the link that starts with that person and follow it to the next name; keep following the links. 4) Write the full chain, then read the place asked: second highest is the second name from the left, lowest is the last name.\n\nWatch the wording. 'A scored less than B' means B > A, so turn it round before you join it. 'Third highest' is counted from the top, 'second lowest' from the bottom. If the links do not join everyone into one chain, some places cannot be decided.\n\nIllustration: P > Q and R > P. R never appears on the right, so R is first. R > P and P > Q join into R > P > Q. Highest: R; lowest: Q.",
+  "example": [
+   "A > B and C > A. Who scored the most?",
+   "C is never on the right of >.",
+   "Chain: C > A > B.",
+   "C – nobody scored more than C."
+  ]
+ },
+ "hi": {
+  "title": "तुलना से क्रम बनाना (अंकों का क्रम)",
+  "idea": "क्रम वाले प्रश्न 'P > Q' जैसी तुलनाएँ देते हैं, जिसका अर्थ है P के अंक Q से अधिक हैं, और पूछते हैं कि सबसे ऊपर, सबसे नीचे या किसी स्थान पर कौन है। हर तुलना एक कड़ी है। जिन कड़ियों में एक नाम साझा हो, वे जुड़ सकती हैं: P > Q और Q > R मिलकर P > Q > R देती हैं। लक्ष्य है सारी कड़ियाँ जोड़कर सबसे अधिक से सबसे कम तक एक श्रृंखला बनाना।\n\nतरीका: 1) हर कथन को 'अधिक > कम' की कड़ी में लिखें। 2) वह व्यक्ति खोजें जो कभी '>' के दाईं ओर नहीं आता: उससे कोई आगे नहीं, इसलिए वह सबसे ऊपर है। 3) उसी व्यक्ति से शुरू होने वाली कड़ी देखकर अगला नाम लें; इसी तरह कड़ियाँ जोड़ते जाएँ। 4) पूरी श्रृंखला लिखें, फिर पूछा गया स्थान पढ़ें: ऊपर से दूसरा यानी बाएँ से दूसरा नाम, सबसे नीचे यानी आखिरी नाम।\n\nशब्दों पर ध्यान दें। 'A के अंक B से कम हैं' का अर्थ है B > A, इसलिए जोड़ने से पहले उलटकर लिखें। 'ऊपर से तीसरा' ऊपर से गिना जाता है, 'नीचे से दूसरा' नीचे से। अगर कड़ियाँ सबको एक श्रृंखला में नहीं जोड़तीं, तो कुछ स्थान तय नहीं हो सकते।\n\nउदाहरण: P > Q और R > P। R कभी दाईं ओर नहीं आता, इसलिए R पहला है। R > P और P > Q जुड़कर R > P > Q बनाते हैं। सबसे ऊपर: R; सबसे नीचे: Q।",
+  "example": [
+   "A > B और C > A। सबसे अधिक अंक किसके हैं?",
+   "C कभी > के दाईं ओर नहीं आता।",
+   "श्रृंखला: C > A > B।",
+   "C – C से अधिक किसी के अंक नहीं।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-08-1",
+   "answer": 2,
+   "en": {
+    "stem": "Scores: Farah > Aman, Dev > Meera, Meera > Farah. Who ranks highest?",
+    "options": [
+     "Aman",
+     "Farah",
+     "Dev",
+     "Meera"
+    ],
+    "why": "Dev never appears on the right of '>', so Dev is highest. Following the links gives Dev > Meera > Farah > Aman. First place: Dev.",
+    "alternate": "Cross off every name that appears on the right of '>' (someone beats them): Aman, Meera, Farah. Only Dev is left.",
+    "hint": "Look for the name that is never on the right of '>'."
+   },
+   "hi": {
+    "stem": "अंक: फ़राह > अमन, देव > मीरा, मीरा > फ़राह। अधिक से कम के क्रम में पहला स्थान किसका है?",
+    "options": [
+     "अमन",
+     "फ़राह",
+     "देव",
+     "मीरा"
+    ],
+    "why": "देव का नाम कभी '>' के दाईं ओर नहीं आता, इसलिए देव सबसे ऊपर है। कड़ियाँ जोड़ने पर: देव > मीरा > फ़राह > अमन। पहला स्थान: देव।",
+    "alternate": "'>' के दाईं ओर आने वाले हर नाम को काट दें (उनसे कोई आगे है): अमन, मीरा, फ़राह। केवल देव बचता है।",
+    "hint": "वह नाम खोजें जो कभी '>' के दाईं ओर नहीं आता।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-08-2",
+   "answer": 3,
+   "en": {
+    "stem": "Scores: Aman > Anu, Meera > Farah, Farah > Aman. Who ranks highest?",
+    "options": [
+     "Farah",
+     "Anu",
+     "Aman",
+     "Meera"
+    ],
+    "why": "Meera never appears on the right of '>', so Meera is highest. Following the links gives Meera > Farah > Aman > Anu. First place: Meera.",
+    "alternate": "Cross off every name that appears on the right of '>' (someone beats them): Anu, Farah, Aman. Only Meera is left.",
+    "hint": "Look for the name that is never on the right of '>'."
+   },
+   "hi": {
+    "stem": "अंक: अमन > अनु, मीरा > फ़राह, फ़राह > अमन। अधिक से कम के क्रम में पहला स्थान किसका है?",
+    "options": [
+     "फ़राह",
+     "अनु",
+     "अमन",
+     "मीरा"
+    ],
+    "why": "मीरा का नाम कभी '>' के दाईं ओर नहीं आता, इसलिए मीरा सबसे ऊपर है। कड़ियाँ जोड़ने पर: मीरा > फ़राह > अमन > अनु। पहला स्थान: मीरा।",
+    "alternate": "'>' के दाईं ओर आने वाले हर नाम को काट दें (उनसे कोई आगे है): अनु, फ़राह, अमन। केवल मीरा बचता है।",
+    "hint": "वह नाम खोजें जो कभी '>' के दाईं ओर नहीं आता।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-18-1",
+   "answer": 3,
+   "en": {
+    "stem": "Scores: Anu > Dev, Farah > Aman, Aman > Anu. Who ranks third highest?",
+    "options": [
+     "Aman",
+     "Farah",
+     "Dev",
+     "Anu"
+    ],
+    "why": "Farah never appears on the right of '>', so Farah is highest. Following the links gives Farah > Aman > Anu > Dev. Third from the left: Anu.",
+    "alternate": "Start from the lowest instead: Dev is never on the left of '>'. Build the chain upward: Dev < Anu < Aman < Farah.",
+    "hint": "Join the links into one chain, then count 3 from the top."
+   },
+   "hi": {
+    "stem": "अंक: अनु > देव, फ़राह > अमन, अमन > अनु। अधिक से कम के क्रम में तीसरा स्थान किसका है?",
+    "options": [
+     "अमन",
+     "फ़राह",
+     "देव",
+     "अनु"
+    ],
+    "why": "फ़राह का नाम कभी '>' के दाईं ओर नहीं आता, इसलिए फ़राह सबसे ऊपर है। कड़ियाँ जोड़ने पर: फ़राह > अमन > अनु > देव। तीसरा स्थान: अनु।",
+    "alternate": "सबसे नीचे से भी शुरू कर सकते हैं: देव का नाम कभी '>' के बाईं ओर नहीं आता। ऊपर की ओर श्रृंखला बनाएँ: देव < अनु < अमन < फ़राह।",
+    "hint": "कड़ियों को एक श्रृंखला में जोड़ें, फिर ऊपर से 3 गिनें।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-18-2",
+   "answer": 1,
+   "en": {
+    "stem": "Scores: Dev > Meera, Aman > Anu, Anu > Dev. Who ranks third highest?",
+    "options": [
+     "Meera",
+     "Dev",
+     "Aman",
+     "Anu"
+    ],
+    "why": "Aman never appears on the right of '>', so Aman is highest. Following the links gives Aman > Anu > Dev > Meera. Third from the left: Dev.",
+    "alternate": "Start from the lowest instead: Meera is never on the left of '>'. Build the chain upward: Meera < Dev < Anu < Aman.",
+    "hint": "Join the links into one chain, then count 3 from the top."
+   },
+   "hi": {
+    "stem": "अंक: देव > मीरा, अमन > अनु, अनु > देव। अधिक से कम के क्रम में तीसरा स्थान किसका है?",
+    "options": [
+     "मीरा",
+     "देव",
+     "अमन",
+     "अनु"
+    ],
+    "why": "अमन का नाम कभी '>' के दाईं ओर नहीं आता, इसलिए अमन सबसे ऊपर है। कड़ियाँ जोड़ने पर: अमन > अनु > देव > मीरा। तीसरा स्थान: देव।",
+    "alternate": "सबसे नीचे से भी शुरू कर सकते हैं: मीरा का नाम कभी '>' के बाईं ओर नहीं आता। ऊपर की ओर श्रृंखला बनाएँ: मीरा < देव < अनु < अमन।",
+    "hint": "कड़ियों को एक श्रृंखला में जोड़ें, फिर ऊपर से 3 गिनें।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-28-1",
+   "answer": 2,
+   "en": {
+    "stem": "Scores: Meera > Farah, Anu > Dev, Dev > Meera. Who ranks second highest?",
+    "options": [
+     "Farah",
+     "Anu",
+     "Dev",
+     "Meera"
+    ],
+    "why": "Anu never appears on the right of '>', so Anu is highest. Following the links gives Anu > Dev > Meera > Farah. Second from the left: Dev.",
+    "alternate": "Start from the lowest instead: Farah is never on the left of '>'. Build the chain upward: Farah < Meera < Dev < Anu.",
+    "hint": "Join the links into one chain, then count 2 from the top."
+   },
+   "hi": {
+    "stem": "अंक: मीरा > फ़राह, अनु > देव, देव > मीरा। अधिक से कम के क्रम में दूसरा स्थान किसका है?",
+    "options": [
+     "फ़राह",
+     "अनु",
+     "देव",
+     "मीरा"
+    ],
+    "why": "अनु का नाम कभी '>' के दाईं ओर नहीं आता, इसलिए अनु सबसे ऊपर है। कड़ियाँ जोड़ने पर: अनु > देव > मीरा > फ़राह। दूसरा स्थान: देव।",
+    "alternate": "सबसे नीचे से भी शुरू कर सकते हैं: फ़राह का नाम कभी '>' के बाईं ओर नहीं आता। ऊपर की ओर श्रृंखला बनाएँ: फ़राह < मीरा < देव < अनु।",
+    "hint": "कड़ियों को एक श्रृंखला में जोड़ें, फिर ऊपर से 2 गिनें।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-28-2",
+   "answer": 1,
+   "en": {
+    "stem": "Scores: Farah > Aman, Dev > Meera, Meera > Farah. Who ranks second highest?",
+    "options": [
+     "Aman",
+     "Meera",
+     "Farah",
+     "Dev"
+    ],
+    "why": "Dev never appears on the right of '>', so Dev is highest. Following the links gives Dev > Meera > Farah > Aman. Second from the left: Meera.",
+    "alternate": "Start from the lowest instead: Aman is never on the left of '>'. Build the chain upward: Aman < Farah < Meera < Dev.",
+    "hint": "Join the links into one chain, then count 2 from the top."
+   },
+   "hi": {
+    "stem": "अंक: फ़राह > अमन, देव > मीरा, मीरा > फ़राह। अधिक से कम के क्रम में दूसरा स्थान किसका है?",
+    "options": [
+     "अमन",
+     "मीरा",
+     "फ़राह",
+     "देव"
+    ],
+    "why": "देव का नाम कभी '>' के दाईं ओर नहीं आता, इसलिए देव सबसे ऊपर है। कड़ियाँ जोड़ने पर: देव > मीरा > फ़राह > अमन। दूसरा स्थान: मीरा।",
+    "alternate": "सबसे नीचे से भी शुरू कर सकते हैं: अमन का नाम कभी '>' के बाईं ओर नहीं आता। ऊपर की ओर श्रृंखला बनाएँ: अमन < फ़राह < मीरा < देव।",
+    "hint": "कड़ियों को एक श्रृंखला में जोड़ें, फिर ऊपर से 2 गिनें।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-28-3",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Scores: Ravi > Gita, Sohan > Ravi, Gita > Mina, Tara > Sohan. Who ranks second lowest?",
+    "options": [
+     "Ravi",
+     "Gita",
+     "Mina",
+     "Sohan"
+    ],
+    "why": "Tara is never on the right of '>', so Tara is highest. Following the links: Tara > Sohan > Ravi > Gita > Mina. Lowest is Mina, so second lowest is Gita.",
+    "alternate": "Work from the bottom: Mina is never on the left of '>', so Mina is lowest. The only link with Mina on the right is Gita > Mina, so Gita is just above her.",
+    "hint": "Build the full chain of five names, then count 2 from the bottom, not from the top."
+   },
+   "hi": {
+    "stem": "अंक: रवि > गीता, सोहन > रवि, गीता > मीना, तारा > सोहन। नीचे से दूसरा स्थान किसका है?",
+    "options": [
+     "रवि",
+     "गीता",
+     "मीना",
+     "सोहन"
+    ],
+    "why": "तारा कभी '>' के दाईं ओर नहीं आती, इसलिए तारा सबसे ऊपर है। कड़ियाँ जोड़ने पर: तारा > सोहन > रवि > गीता > मीना। सबसे नीचे मीना है, इसलिए नीचे से दूसरी गीता है।",
+    "alternate": "नीचे से चलें: मीना कभी '>' के बाईं ओर नहीं आती, इसलिए मीना सबसे नीचे है। मीना के ऊपर वाली कड़ी केवल गीता > मीना है, इसलिए गीता उससे ठीक ऊपर है।",
+    "hint": "पाँचों नामों की पूरी श्रृंखला बनाएँ, फिर ऊपर से नहीं, नीचे से 2 गिनें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC reasoning regularly asks who is tallest, heaviest, oldest or scored the most from a few comparisons, and the same chain-building skill is the base of seating and ranking puzzles. Reading 'more than' and 'less than' carefully and joining them into one line is also how you compare prices, marks or results in real life.",
+   "examples": [
+    {
+     "text": "A > B, B > C → A > B > C",
+     "note": "The shared name B joins the two links."
+    },
+    {
+     "text": "'X scored less than Y' → Y > X",
+     "note": "Turn a less-than statement round so the bigger score is on the left."
+    },
+    {
+     "text": "K > L, M > K → M > K > L",
+     "note": "M is never on the right of >, so M is highest; K comes next, then L."
+    },
+    {
+     "text": "P > Q > R > S: second highest Q, second lowest R",
+     "note": "Count from the left for highest places, from the right for lowest places."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "A > B and A > C: who is lowest?",
+     "note": "B and C are never compared with each other, so the lowest cannot be determined. Do not guess."
+    },
+    {
+     "text": "Writing 'A scored less than B' as A > B",
+     "note": "This turns the link the wrong way and can flip the whole chain. Less than means the other person is bigger: B > A."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC reasoning में अक्सर कुछ तुलनाओं से पूछा जाता है कि सबसे लंबा, सबसे भारी, सबसे बड़ा या सबसे अधिक अंक वाला कौन है, और यही श्रृंखला बनाने का कौशल बैठने और ranking वाली पहेलियों की नींव है। 'से अधिक' और 'से कम' ध्यान से पढ़कर एक पंक्ति में जोड़ना असल जीवन में दाम, अंक या परिणाम की तुलना में भी काम आता है।",
+   "examples": [
+    {
+     "text": "A > B, B > C → A > B > C",
+     "note": "साझा नाम B दोनों कड़ियों को जोड़ता है।"
+    },
+    {
+     "text": "'X के अंक Y से कम हैं' → Y > X",
+     "note": "'कम' वाले कथन को उलटें ताकि अधिक अंक वाला बाईं ओर रहे।"
+    },
+    {
+     "text": "K > L, M > K → M > K > L",
+     "note": "M कभी > के दाईं ओर नहीं आता, इसलिए M सबसे ऊपर; फिर K, फिर L।"
+    },
+    {
+     "text": "P > Q > R > S: ऊपर से दूसरा Q, नीचे से दूसरा R",
+     "note": "ऊपर वाले स्थान बाएँ से, नीचे वाले स्थान दाएँ से गिनें।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "A > B और A > C: सबसे नीचे कौन?",
+     "note": "B और C की आपस में तुलना कभी नहीं हुई, इसलिए सबसे नीचे कौन है यह तय नहीं हो सकता। अनुमान न लगाएँ।"
+    },
+    {
+     "text": "'A के अंक B से कम हैं' को A > B लिखना",
+     "note": "इससे कड़ी उलटी हो जाती है और पूरी श्रृंखला उलट सकती है। कम का अर्थ है दूसरा बड़ा है: B > A।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Joining links into one chain",
+    "steps": [
+     "Links: Q > S, P > R, R > Q",
+     "P is never on the right of > → P is highest",
+     "P > R, then R > Q, then Q > S",
+     "Chain: P > R > Q > S"
+    ]
+   },
+   "hi": {
+    "caption": "कड़ियों को एक श्रृंखला में जोड़ना",
+    "steps": [
+     "कड़ियाँ: Q > S, P > R, R > Q",
+     "P कभी > के दाईं ओर नहीं → P सबसे ऊपर",
+     "P > R, फिर R > Q, फिर Q > S",
+     "श्रृंखला: P > R > Q > S"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A > B and C > A. Who scored the most?",
+    "steps": [
+     "C is never on the right of >.",
+     "Chain: C > A > B."
+    ],
+    "answer": "C – nobody scored more than C."
+   },
+   "hi": {
+    "problem": "A > B और C > A। सबसे अधिक अंक किसके हैं?",
+    "steps": [
+     "C कभी > के दाईं ओर नहीं आता।",
+     "श्रृंखला: C > A > B।"
+    ],
+    "answer": "C – C से अधिक किसी के अंक नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Ram scored less than Shyam. Shyam scored less than Mohan. Who scored the least?",
+    "steps": [
+     "Turn round: Shyam > Ram and Mohan > Shyam.",
+     "Chain: Mohan > Shyam > Ram."
+    ],
+    "answer": "Ram – the last name in the chain."
+   },
+   "hi": {
+    "problem": "राम के अंक श्याम से कम हैं। श्याम के अंक मोहन से कम हैं। सबसे कम अंक किसके हैं?",
+    "steps": [
+     "उलटकर लिखें: श्याम > राम और मोहन > श्याम।",
+     "श्रृंखला: मोहन > श्याम > राम।"
+    ],
+    "answer": "राम – श्रृंखला का आखिरी नाम।"
+   }
+  },
+  {
+   "en": {
+    "problem": "P > Q, R > S, Q > R. Who is third highest?",
+    "steps": [
+     "P is never on the right: P is first.",
+     "P > Q, Q > R, R > S.",
+     "Chain: P > Q > R > S."
+    ],
+    "answer": "R – third name from the left."
+   },
+   "hi": {
+    "problem": "P > Q, R > S, Q > R। ऊपर से तीसरा कौन है?",
+    "steps": [
+     "P कभी दाईं ओर नहीं: P पहला।",
+     "P > Q, Q > R, R > S।",
+     "श्रृंखला: P > Q > R > S।"
+    ],
+    "answer": "R – बाएँ से तीसरा नाम।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A > B, D > E, C > D, B > C. Who is in the middle?",
+    "steps": [
+     "A is never on the right: A is first.",
+     "Follow the links: A > B > C > D > E.",
+     "With 5 people the middle is the 3rd."
+    ],
+    "answer": "C – two above and two below."
+   },
+   "hi": {
+    "problem": "A > B, D > E, C > D, B > C। बीच में कौन है?",
+    "steps": [
+     "A कभी दाईं ओर नहीं: A पहला।",
+     "कड़ियाँ जोड़ें: A > B > C > D > E।",
+     "5 लोगों में बीच वाला 3रा है।"
+    ],
+    "answer": "C – दो ऊपर और दो नीचे।"
+   }
+  },
+  {
+   "en": {
+    "problem": "M > N and M > O. Who scored the least?",
+    "steps": [
+     "M is highest.",
+     "N and O are both below M, but they are never compared."
+    ],
+    "answer": "Cannot be determined – either N or O could be lowest."
+   },
+   "hi": {
+    "problem": "M > N और M > O। सबसे कम अंक किसके हैं?",
+    "steps": [
+     "M सबसे ऊपर है।",
+     "N और O दोनों M से नीचे हैं, पर उनकी आपस में तुलना नहीं हुई।"
+    ],
+    "answer": "तय नहीं हो सकता – N या O कोई भी सबसे नीचे हो सकता है।"
+   }
+  }
+ ]
+}

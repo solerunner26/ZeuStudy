@@ -1,0 +1,193 @@
+{
+ "id": "u-reasoning-letter-code",
+ "subject": "reasoning",
+ "chapter": "coding",
+ "en": {
+  "title": "Letter code",
+  "idea": "Apply operations in the stated order. Wrap from Z to A and from A to Z.",
+  "example": [
+   "CAT → DBU"
+  ]
+ },
+ "hi": {
+  "title": "अक्षर कूट",
+  "idea": "बताए क्रम में नियम लगाएँ। Z के बाद A और A से पीछे Z आता है।",
+  "example": [
+   "CAT → DBU"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-06-1",
+   "answer": 3,
+   "en": {
+    "stem": "Move each letter 1 steps forward. Encode MAP.",
+    "options": [
+     "MAP",
+     "LZO",
+     "PDS",
+     "NBQ"
+    ],
+    "why": "MAP → M→N, A→B, P→Q → NBQ",
+    "alternate": "Write the intermediate word first and map letters one by one.",
+    "hint": "Apply operations in the stated order. Wrap from Z to A and from A to Z."
+   },
+   "hi": {
+    "stem": "हर अक्षर को 1 कदम आगे ले जाएँ। MAP का कूट चुनें।",
+    "options": [
+     "MAP",
+     "LZO",
+     "PDS",
+     "NBQ"
+    ],
+    "why": "MAP → M→N, A→B, P→Q → NBQ",
+    "alternate": "पहले बीच का शब्द लिखें। फिर एक-एक अक्षर बदलें।",
+    "hint": "बताए क्रम में नियम लगाएँ। Z के बाद A और A से पीछे Z आता है।"
+   }
+  },
+  {
+   "id": "reasoning-06-2",
+   "answer": 2,
+   "en": {
+    "stem": "Move each letter 1 steps forward. Encode RUG.",
+    "options": [
+     "UXJ",
+     "RUG",
+     "SVH",
+     "QTF"
+    ],
+    "why": "RUG → R→S, U→V, G→H → SVH",
+    "alternate": "Write the intermediate word first and map letters one by one.",
+    "hint": "Apply operations in the stated order. Wrap from Z to A and from A to Z."
+   },
+   "hi": {
+    "stem": "हर अक्षर को 1 कदम आगे ले जाएँ। RUG का कूट चुनें।",
+    "options": [
+     "UXJ",
+     "RUG",
+     "SVH",
+     "QTF"
+    ],
+    "why": "RUG → R→S, U→V, G→H → SVH",
+    "alternate": "पहले बीच का शब्द लिखें। फिर एक-एक अक्षर बदलें।",
+    "hint": "बताए क्रम में नियम लगाएँ। Z के बाद A और A से पीछे Z आता है।"
+   }
+  },
+  {
+   "id": "reasoning-16-1",
+   "answer": 3,
+   "en": {
+    "stem": "Move each letter 2 steps backward. Encode BIRD.",
+    "options": [
+     "XENZ",
+     "DKTF",
+     "BIRD",
+     "ZGPB"
+    ],
+    "why": "BIRD → B→Z, I→G, R→P, D→B → ZGPB",
+    "alternate": "Write the intermediate word first and map letters one by one.",
+    "hint": "Apply operations in the stated order. Wrap from Z to A and from A to Z."
+   },
+   "hi": {
+    "stem": "हर अक्षर को 2 कदम पीछे ले जाएँ। BIRD का कूट चुनें।",
+    "options": [
+     "XENZ",
+     "DKTF",
+     "BIRD",
+     "ZGPB"
+    ],
+    "why": "BIRD → B→Z, I→G, R→P, D→B → ZGPB",
+    "alternate": "पहले बीच का शब्द लिखें। फिर एक-एक अक्षर बदलें।",
+    "hint": "बताए क्रम में नियम लगाएँ। Z के बाद A और A से पीछे Z आता है।"
+   }
+  },
+  {
+   "id": "reasoning-16-2",
+   "answer": 1,
+   "en": {
+    "stem": "Move each letter 2 steps backward. Encode LAMP.",
+    "options": [
+     "NCOR",
+     "JYKN",
+     "LAMP",
+     "HWIL"
+    ],
+    "why": "LAMP → L→J, A→Y, M→K, P→N → JYKN",
+    "alternate": "Write the intermediate word first and map letters one by one.",
+    "hint": "Apply operations in the stated order. Wrap from Z to A and from A to Z."
+   },
+   "hi": {
+    "stem": "हर अक्षर को 2 कदम पीछे ले जाएँ। LAMP का कूट चुनें।",
+    "options": [
+     "NCOR",
+     "JYKN",
+     "LAMP",
+     "HWIL"
+    ],
+    "why": "LAMP → L→J, A→Y, M→K, P→N → JYKN",
+    "alternate": "पहले बीच का शब्द लिखें। फिर एक-एक अक्षर बदलें।",
+    "hint": "बताए क्रम में नियम लगाएँ। Z के बाद A और A से पीछे Z आता है।"
+   }
+  },
+  {
+   "id": "reasoning-26-1",
+   "answer": 3,
+   "en": {
+    "stem": "Reverse the word first. Move each letter 3 steps forward. Encode PLAN.",
+    "options": [
+     "NALP",
+     "KXIM",
+     "SFQU",
+     "QDOS"
+    ],
+    "why": "NALP → N→Q, A→D, L→O, P→S → QDOS",
+    "alternate": "Write the intermediate word first and map letters one by one.",
+    "hint": "Apply operations in the stated order. Wrap from Z to A and from A to Z."
+   },
+   "hi": {
+    "stem": "पहले शब्द का क्रम उलटें। हर अक्षर को 3 कदम आगे ले जाएँ। PLAN का कूट चुनें।",
+    "options": [
+     "NALP",
+     "KXIM",
+     "SFQU",
+     "QDOS"
+    ],
+    "why": "NALP → N→Q, A→D, L→O, P→S → QDOS",
+    "alternate": "पहले बीच का शब्द लिखें। फिर एक-एक अक्षर बदलें।",
+    "hint": "बताए क्रम में नियम लगाएँ। Z के बाद A और A से पीछे Z आता है।"
+   }
+  },
+  {
+   "id": "reasoning-26-2",
+   "answer": 1,
+   "en": {
+    "stem": "Reverse the word first. Move each letter 3 steps forward. Encode SALT.",
+    "options": [
+     "QIXP",
+     "WODV",
+     "TLAS",
+     "YQFX"
+    ],
+    "why": "TLAS → T→W, L→O, A→D, S→V → WODV",
+    "alternate": "Write the intermediate word first and map letters one by one.",
+    "hint": "Apply operations in the stated order. Wrap from Z to A and from A to Z."
+   },
+   "hi": {
+    "stem": "पहले शब्द का क्रम उलटें। हर अक्षर को 3 कदम आगे ले जाएँ। SALT का कूट चुनें।",
+    "options": [
+     "QIXP",
+     "WODV",
+     "TLAS",
+     "YQFX"
+    ],
+    "why": "TLAS → T→W, L→O, A→D, S→V → WODV",
+    "alternate": "पहले बीच का शब्द लिखें। फिर एक-एक अक्षर बदलें।",
+    "hint": "बताए क्रम में नियम लगाएँ। Z के बाद A और A से पीछे Z आता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

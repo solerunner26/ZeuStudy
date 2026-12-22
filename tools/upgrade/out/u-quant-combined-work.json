@@ -1,0 +1,508 @@
+{
+ "id": "u-quant-combined-work",
+ "subject": "quant",
+ "chapter": "time_work",
+ "en": {
+  "title": "Working together: add the daily work",
+  "idea": "In time-and-work questions, think of the whole job as 1. If a person finishes the job alone in 6 days, then in one day he does 1/6 of it. This one-day share is his work rate. A person who needs fewer days has a bigger rate.\n\nWhen two people work together, the parts they finish each day add up: one-day work together = 1/a + 1/b, where a and b are their days alone. Days needed together = 1 ÷ (one-day work together). Never add the days themselves: if A takes 6 days and B takes 12, together they cannot take 18 days. Help makes the job faster, so the answer must be less than 6.\n\nMethod: 1) Write each person's one-day work as 1 ÷ (their days). 2) Add the fractions using a common denominator. 3) Turn the sum upside down to get the days. Shortcut for exactly two people: days together = (a × b) ÷ (a + b). Another way: take the LCM of the days as the total work in units; each person does LCM ÷ (their days) units a day.\n\nIllustration: A takes 6 days, B takes 12. One-day work = 1/6 + 1/12 = 2/12 + 1/12 = 3/12 = 1/4. Together they finish in 4 days. Check with the shortcut: 6 × 12 ÷ (6 + 12) = 72 ÷ 18 = 4.",
+  "example": [
+   "Two machines finish the same job alone in 6 and 12 days. Working together, how many days do they need?",
+   "One-day work: 1/6 + 1/12.",
+   "Common denominator 12: 2/12 + 1/12 = 3/12 = 1/4.",
+   "Days = 1 ÷ 1/4 = 4.",
+   "4 days — less than 6, as it must be."
+  ]
+ },
+ "hi": {
+  "title": "मिलकर काम: एक दिन का काम जोड़ें (Time and work)",
+  "idea": "समय और काम (Time and work) के प्रश्नों में पूरे काम को 1 मानें। अगर कोई व्यक्ति अकेले काम 6 दिन में पूरा करता है, तो एक दिन में वह उसका 1/6 भाग करता है। यह एक दिन का हिस्सा उसकी काम करने की दर (rate) है। जिसे कम दिन लगते हैं, उसकी दर ज़्यादा है।\n\nजब दो लोग साथ काम करते हैं, तो हर दिन उनके किए हिस्से जुड़ जाते हैं: साथ में एक दिन का काम = 1/a + 1/b, जहाँ a और b उनके अकेले के दिन हैं। साथ में लगने वाले दिन = 1 ÷ (साथ का एक दिन का काम)। दिनों को कभी सीधे न जोड़ें: अगर A को 6 दिन और B को 12 दिन लगते हैं, तो साथ में 18 दिन नहीं लग सकते। मदद से काम जल्दी होता है, इसलिए उत्तर 6 से कम होना चाहिए।\n\nतरीका: 1) हर व्यक्ति का एक दिन का काम 1 ÷ (उसके दिन) लिखें। 2) सम हर (common denominator) लेकर भिन्नें जोड़ें। 3) योग को उल्टा करें, यही दिन हैं। ठीक दो लोगों के लिए शॉर्टकट: साथ के दिन = (a × b) ÷ (a + b)। दूसरा तरीका: दिनों का LCM कुल काम (इकाइयाँ) मानें; हर व्यक्ति रोज़ LCM ÷ (उसके दिन) इकाई काम करता है।\n\nउदाहरण: A को 6 दिन, B को 12 दिन लगते हैं। एक दिन का काम = 1/6 + 1/12 = 2/12 + 1/12 = 3/12 = 1/4। साथ में वे 4 दिन में काम पूरा करते हैं। शॉर्टकट से जाँच: 6 × 12 ÷ (6 + 12) = 72 ÷ 18 = 4।",
+  "example": [
+   "दो मशीनें वही काम अकेले 6 और 12 दिन में पूरा करती हैं। साथ में कितने दिन लगेंगे?",
+   "एक दिन का काम: 1/6 + 1/12।",
+   "सम हर 12: 2/12 + 1/12 = 3/12 = 1/4।",
+   "दिन = 1 ÷ 1/4 = 4।",
+   "4 दिन — 6 से कम, जैसा होना चाहिए।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-09-1",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Two machines finish the same job alone in 6 and 12 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "18",
+     "12",
+     "6",
+     "4"
+    ],
+    "why": "One-day work = 1/6 + 1/12 = 2/12 + 1/12 = 3/12. Days together = 12 ÷ 3 = 4.",
+    "alternate": "Shortcut for two machines: 6 × 12 ÷ (6 + 12) = 72 ÷ 18 = 4.",
+    "hint": "Add the work done in one day (1 ÷ days), not the days. Together must be faster than the faster machine alone."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 6 और 12 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "18",
+     "12",
+     "6",
+     "4"
+    ],
+    "why": "एक दिन का काम = 1/6 + 1/12 = 2/12 + 1/12 = 3/12। साथ में दिन = 12 ÷ 3 = 4।",
+    "alternate": "दो मशीनों का शॉर्टकट: 6 × 12 ÷ (6 + 12) = 72 ÷ 18 = 4।",
+    "hint": "एक दिन का काम (1 ÷ दिन) जोड़ें, दिन नहीं। साथ में काम तेज़ मशीन के अकेले से भी जल्दी होना चाहिए।"
+   }
+  },
+  {
+   "id": "Maths-09-2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Two machines finish the same job alone in 9 and 18 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "6",
+     "9",
+     "18",
+     "27"
+    ],
+    "why": "One-day work = 1/9 + 1/18 = 2/18 + 1/18 = 3/18. Days together = 18 ÷ 3 = 6.",
+    "alternate": "Shortcut for two machines: 9 × 18 ÷ (9 + 18) = 162 ÷ 27 = 6.",
+    "hint": "Add the work done in one day (1 ÷ days), not the days. Together must be faster than the faster machine alone."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 9 और 18 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "6",
+     "9",
+     "18",
+     "27"
+    ],
+    "why": "एक दिन का काम = 1/9 + 1/18 = 2/18 + 1/18 = 3/18। साथ में दिन = 18 ÷ 3 = 6।",
+    "alternate": "दो मशीनों का शॉर्टकट: 9 × 18 ÷ (9 + 18) = 162 ÷ 27 = 6।",
+    "hint": "एक दिन का काम (1 ÷ दिन) जोड़ें, दिन नहीं। साथ में काम तेज़ मशीन के अकेले से भी जल्दी होना चाहिए।"
+   }
+  },
+  {
+   "id": "Maths-09-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Two machines finish the same job alone in 12 and 24 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "36",
+     "8",
+     "24",
+     "12"
+    ],
+    "why": "One-day work = 1/12 + 1/24 = 2/24 + 1/24 = 3/24. Days together = 24 ÷ 3 = 8.",
+    "alternate": "Shortcut for two machines: 12 × 24 ÷ (12 + 24) = 288 ÷ 36 = 8.",
+    "hint": "Add the work done in one day (1 ÷ days), not the days. Together must be faster than the faster machine alone."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 12 और 24 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "36",
+     "8",
+     "24",
+     "12"
+    ],
+    "why": "एक दिन का काम = 1/12 + 1/24 = 2/24 + 1/24 = 3/24। साथ में दिन = 24 ÷ 3 = 8।",
+    "alternate": "दो मशीनों का शॉर्टकट: 12 × 24 ÷ (12 + 24) = 288 ÷ 36 = 8।",
+    "hint": "एक दिन का काम (1 ÷ दिन) जोड़ें, दिन नहीं। साथ में काम तेज़ मशीन के अकेले से भी जल्दी होना चाहिए।"
+   }
+  },
+  {
+   "id": "Maths-24-1",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Two machines finish the same job alone in 15 and 30 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "10",
+     "15",
+     "30",
+     "45"
+    ],
+    "why": "One-day work = 1/15 + 1/30 = 2/30 + 1/30 = 3/30. Days together = 30 ÷ 3 = 10.",
+    "alternate": "Shortcut for two machines: 15 × 30 ÷ (15 + 30) = 450 ÷ 45 = 10.",
+    "hint": "Add the work done in one day (1 ÷ days), not the days. Together must be faster than the faster machine alone."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 15 और 30 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "10",
+     "15",
+     "30",
+     "45"
+    ],
+    "why": "एक दिन का काम = 1/15 + 1/30 = 2/30 + 1/30 = 3/30। साथ में दिन = 30 ÷ 3 = 10।",
+    "alternate": "दो मशीनों का शॉर्टकट: 15 × 30 ÷ (15 + 30) = 450 ÷ 45 = 10।",
+    "hint": "एक दिन का काम (1 ÷ दिन) जोड़ें, दिन नहीं। साथ में काम तेज़ मशीन के अकेले से भी जल्दी होना चाहिए।"
+   }
+  },
+  {
+   "id": "Maths-24-2",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Two machines finish the same job alone in 18 and 36 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "54",
+     "12",
+     "36",
+     "18"
+    ],
+    "why": "One-day work = 1/18 + 1/36 = 2/36 + 1/36 = 3/36. Days together = 36 ÷ 3 = 12.",
+    "alternate": "Shortcut for two machines: 18 × 36 ÷ (18 + 36) = 648 ÷ 54 = 12.",
+    "hint": "Add the work done in one day (1 ÷ days), not the days. Together must be faster than the faster machine alone."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 18 और 36 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "54",
+     "12",
+     "36",
+     "18"
+    ],
+    "why": "एक दिन का काम = 1/18 + 1/36 = 2/36 + 1/36 = 3/36। साथ में दिन = 36 ÷ 3 = 12।",
+    "alternate": "दो मशीनों का शॉर्टकट: 18 × 36 ÷ (18 + 36) = 648 ÷ 54 = 12।",
+    "hint": "एक दिन का काम (1 ÷ दिन) जोड़ें, दिन नहीं। साथ में काम तेज़ मशीन के अकेले से भी जल्दी होना चाहिए।"
+   }
+  },
+  {
+   "id": "Maths-24-3",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Two machines finish the same job alone in 21 and 42 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "21",
+     "42",
+     "14",
+     "63"
+    ],
+    "why": "One-day work = 1/21 + 1/42 = 2/42 + 1/42 = 3/42. Days together = 42 ÷ 3 = 14.",
+    "alternate": "Shortcut for two machines: 21 × 42 ÷ (21 + 42) = 882 ÷ 63 = 14.",
+    "hint": "Add the work done in one day (1 ÷ days), not the days. Together must be faster than the faster machine alone."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 21 और 42 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "21",
+     "42",
+     "14",
+     "63"
+    ],
+    "why": "एक दिन का काम = 1/21 + 1/42 = 2/42 + 1/42 = 3/42। साथ में दिन = 42 ÷ 3 = 14।",
+    "alternate": "दो मशीनों का शॉर्टकट: 21 × 42 ÷ (21 + 42) = 882 ÷ 63 = 14।",
+    "hint": "एक दिन का काम (1 ÷ दिन) जोड़ें, दिन नहीं। साथ में काम तेज़ मशीन के अकेले से भी जल्दी होना चाहिए।"
+   }
+  },
+  {
+   "id": "Maths-24-4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A and B together can complete a work in 10 days. A alone can do it in 15 days. In how many days can B alone do it?",
+    "options": [
+     "30",
+     "25",
+     "5",
+     "6"
+    ],
+    "why": "B’s one-day work = 1/10 − 1/15 = 3/30 − 2/30 = 1/30, so B needs 30 days.",
+    "alternate": "Take 30 units of work: together 3 units a day, A 2 units a day, so B does 1 unit a day and needs 30 days.",
+    "hint": "Subtract A’s one-day work from the one-day work of both together."
+   },
+   "hi": {
+    "stem": "A और B साथ में एक काम 10 दिन में पूरा कर सकते हैं। A अकेले उसे 15 दिन में कर सकता है। B अकेले उसे कितने दिन में करेगा?",
+    "options": [
+     "30",
+     "25",
+     "5",
+     "6"
+    ],
+    "why": "B का एक दिन का काम = 1/10 − 1/15 = 3/30 − 2/30 = 1/30, इसलिए B को 30 दिन लगेंगे।",
+    "alternate": "कुल काम 30 इकाई लें: साथ में रोज़ 3 इकाई, A रोज़ 2 इकाई, तो B रोज़ 1 इकाई करता है और 30 दिन लेता है।",
+    "hint": "दोनों के साथ वाले एक दिन के काम में से A का एक दिन का काम घटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-24-5",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "A can finish a job in 15 days and B in 30 days. They work together for 4 days, and then A leaves. In how many more days will B finish the remaining work?",
+    "options": [
+     "14",
+     "26",
+     "18",
+     "10"
+    ],
+    "why": "Together per day: 1/15 + 1/30 = 3/30 = 1/10. In 4 days they do 4/10. Left: 6/10. B needs 6/10 × 30 = 18 days.",
+    "alternate": "Take 30 units: A does 2 and B 1 unit a day. In 4 days: 4 × 3 = 12 units. Left: 18 units, which B does in 18 days.",
+    "hint": "Find how much of the job is done in the first 4 days, then give the rest to B."
+   },
+   "hi": {
+    "stem": "A एक काम 15 दिन में और B 30 दिन में पूरा कर सकता है। वे 4 दिन साथ काम करते हैं, फिर A चला जाता है। बचा काम B और कितने दिन में पूरा करेगा?",
+    "options": [
+     "14",
+     "26",
+     "18",
+     "10"
+    ],
+    "why": "साथ में रोज़: 1/15 + 1/30 = 3/30 = 1/10। 4 दिन में वे 4/10 करते हैं। बचा: 6/10। B को 6/10 × 30 = 18 दिन लगेंगे।",
+    "alternate": "कुल 30 इकाई लें: A रोज़ 2 और B रोज़ 1 इकाई करता है। 4 दिन में: 4 × 3 = 12 इकाई। बचे 18 इकाई, जो B 18 दिन में करेगा।",
+    "hint": "पहले 4 दिन में कितना काम हुआ, यह निकालें, फिर बाकी B को दें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Time and Work appears in almost every SSC CGL, CHSL and MTS paper: workers on a project, machines, and pipes filling or emptying a tank. All of them use the same idea of adding one-day work. In real life it is how a contractor or manager estimates how long a job will take when more people join.",
+   "examples": [
+    {
+     "text": "A alone takes 10 days, so A’s one-day work = 1/10.",
+     "note": "The whole job is 1; divide it by the number of days."
+    },
+    {
+     "text": "A 10 days, B 15 days: 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6, so 6 days together.",
+     "note": "Add the one-day shares, then turn the result upside down."
+    },
+    {
+     "text": "Shortcut: 20 and 30 days give 20 × 30 ÷ 50 = 12 days together.",
+     "note": "Product ÷ sum works for exactly two workers."
+    },
+    {
+     "text": "LCM method: 12 and 18 days, total work = 36 units; A does 3 and B does 2 units a day, so 36 ÷ 5 = 7.2 days.",
+     "note": "Units avoid fractions and give the same answer as 12 × 18 ÷ 30."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Wrong: 6 days + 12 days = 18 days together.",
+     "note": "Adding days makes the job slower, which cannot happen when someone helps. Add rates, not days."
+    },
+    {
+     "text": "Product ÷ sum is only for two workers.",
+     "note": "For three workers, add all three one-day works: 1/a + 1/b + 1/c, then turn it upside down."
+    },
+    {
+     "text": "A pipe that empties the tank works against the others.",
+     "note": "Subtract its one-hour work instead of adding it."
+    }
+   ]
+  },
+  "hi": {
+   "why": "समय और काम (Time and Work) लगभग हर SSC CGL, CHSL और MTS पेपर में आता है: किसी काम पर मज़दूर, मशीनें, और टंकी भरने या खाली करने वाले नल (pipes)। सबमें एक ही विचार है: एक दिन का काम जोड़ना। असल ज़िंदगी में ठेकेदार या मैनेजर इसी से अंदाज़ा लगाता है कि और लोग जुड़ने पर काम कितने समय में होगा।",
+   "examples": [
+    {
+     "text": "A को अकेले 10 दिन लगते हैं, तो A का एक दिन का काम = 1/10।",
+     "note": "पूरा काम 1 है; उसे दिनों की संख्या से भाग दें।"
+    },
+    {
+     "text": "A 10 दिन, B 15 दिन: 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6, यानी साथ में 6 दिन।",
+     "note": "एक दिन के हिस्से जोड़ें, फिर नतीजे को उल्टा करें।"
+    },
+    {
+     "text": "शॉर्टकट: 20 और 30 दिन से साथ में 20 × 30 ÷ 50 = 12 दिन।",
+     "note": "गुणनफल ÷ योग ठीक दो लोगों के लिए काम करता है।"
+    },
+    {
+     "text": "LCM तरीका: 12 और 18 दिन, कुल काम = 36 इकाई; A रोज़ 3 और B रोज़ 2 इकाई करता है, तो 36 ÷ 5 = 7.2 दिन।",
+     "note": "इकाइयों से भिन्नें नहीं आतीं और उत्तर 12 × 18 ÷ 30 जैसा ही आता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "गलत: 6 दिन + 12 दिन = साथ में 18 दिन।",
+     "note": "दिन जोड़ने से काम धीमा हो जाता है, जो मदद मिलने पर नहीं हो सकता। दर जोड़ें, दिन नहीं।"
+    },
+    {
+     "text": "गुणनफल ÷ योग केवल दो लोगों के लिए है।",
+     "note": "तीन लोगों के लिए तीनों का एक दिन का काम जोड़ें: 1/a + 1/b + 1/c, फिर उल्टा करें।"
+    },
+    {
+     "text": "टंकी खाली करने वाला नल बाकी नलों के उल्टा काम करता है।",
+     "note": "उसका एक घंटे का काम जोड़ने के बजाय घटाएँ।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Add the work done in one day",
+    "parts": [
+     {
+      "text": "1/a",
+      "tag": "A’s work in one day"
+     },
+     {
+      "text": "+ 1/b",
+      "tag": "B’s work in one day"
+     },
+     {
+      "text": "= 1/T",
+      "tag": "their work together in one day"
+     },
+     {
+      "text": "T = (a × b) ÷ (a + b)",
+      "tag": "days together (two workers)"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "एक दिन में हुआ काम जोड़ें",
+    "parts": [
+     {
+      "text": "1/a",
+      "tag": "A का एक दिन का काम"
+     },
+     {
+      "text": "+ 1/b",
+      "tag": "B का एक दिन का काम"
+     },
+     {
+      "text": "= 1/T",
+      "tag": "दोनों का साथ में एक दिन का काम"
+     },
+     {
+      "text": "T = (a × b) ÷ (a + b)",
+      "tag": "साथ में दिन (दो लोग)"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Two machines finish the same job alone in 6 and 12 days. Working together, how many days do they need?",
+    "steps": [
+     "One-day work: 1/6 + 1/12.",
+     "Common denominator 12: 2/12 + 1/12 = 3/12 = 1/4.",
+     "Days = 1 ÷ 1/4 = 4."
+    ],
+    "answer": "4 days — less than 6, as it must be."
+   },
+   "hi": {
+    "problem": "दो मशीनें वही काम अकेले 6 और 12 दिन में पूरा करती हैं। साथ में कितने दिन लगेंगे?",
+    "steps": [
+     "एक दिन का काम: 1/6 + 1/12।",
+     "सम हर 12: 2/12 + 1/12 = 3/12 = 1/4।",
+     "दिन = 1 ÷ 1/4 = 4।"
+    ],
+    "answer": "4 दिन — 6 से कम, जैसा होना चाहिए।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A can do a piece of work in 15 days and B in 10 days. In how many days will they finish it together?",
+    "steps": [
+     "Product = 15 × 10 = 150.",
+     "Sum = 15 + 10 = 25.",
+     "150 ÷ 25 = 6."
+    ],
+    "answer": "6 days."
+   },
+   "hi": {
+    "problem": "A एक काम 15 दिन में और B 10 दिन में कर सकता है। साथ में वे कितने दिन में पूरा करेंगे?",
+    "steps": [
+     "गुणनफल = 15 × 10 = 150।",
+     "योग = 15 + 10 = 25।",
+     "150 ÷ 25 = 6।"
+    ],
+    "answer": "6 दिन।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A, B and C can finish a job alone in 10, 12 and 15 days. How long will they take together?",
+    "steps": [
+     "LCM of 10, 12, 15 = 60 units of work.",
+     "Per day: A 60 ÷ 10 = 6, B 60 ÷ 12 = 5, C 60 ÷ 15 = 4 units.",
+     "Together: 6 + 5 + 4 = 15 units a day.",
+     "60 ÷ 15 = 4."
+    ],
+    "answer": "4 days."
+   },
+   "hi": {
+    "problem": "A, B और C एक काम अकेले 10, 12 और 15 दिन में कर सकते हैं। साथ में कितना समय लगेगा?",
+    "steps": [
+     "10, 12, 15 का LCM = 60 इकाई काम।",
+     "रोज़: A 60 ÷ 10 = 6, B 60 ÷ 12 = 5, C 60 ÷ 15 = 4 इकाई।",
+     "साथ में: 6 + 5 + 4 = 15 इकाई रोज़।",
+     "60 ÷ 15 = 4।"
+    ],
+    "answer": "4 दिन।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A and B together finish a job in 8 days. A alone takes 12 days. How long will B take alone?",
+    "steps": [
+     "B’s one-day work = 1/8 − 1/12.",
+     "= 3/24 − 2/24 = 1/24.",
+     "B alone needs 24 days."
+    ],
+    "answer": "24 days — check: 12 × 24 ÷ 36 = 8."
+   },
+   "hi": {
+    "problem": "A और B साथ में एक काम 8 दिन में पूरा करते हैं। A को अकेले 12 दिन लगते हैं। B को अकेले कितने दिन लगेंगे?",
+    "steps": [
+     "B का एक दिन का काम = 1/8 − 1/12।",
+     "= 3/24 − 2/24 = 1/24।",
+     "B को अकेले 24 दिन लगेंगे।"
+    ],
+    "answer": "24 दिन — जाँच: 12 × 24 ÷ 36 = 8।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Pipe A fills a tank in 6 hours; pipe B empties it in 9 hours. If both are open, how long will the tank take to fill?",
+    "steps": [
+     "Filling per hour = 1/6 − 1/9.",
+     "= 3/18 − 2/18 = 1/18.",
+     "Time = 18 hours."
+    ],
+    "answer": "18 hours — the outlet slows the filling."
+   },
+   "hi": {
+    "problem": "नल A टंकी को 6 घंटे में भरता है; नल B उसे 9 घंटे में खाली करता है। दोनों खुले हों तो टंकी कितने समय में भरेगी?",
+    "steps": [
+     "हर घंटे भराई = 1/6 − 1/9।",
+     "= 3/18 − 2/18 = 1/18।",
+     "समय = 18 घंटे।"
+    ],
+    "answer": "18 घंटे — खाली करने वाला नल भराई धीमी करता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A can finish a job in 20 days and B in 30 days. They work together for 6 days, then A leaves. How many more days does B need?",
+    "steps": [
+     "Together per day: 1/20 + 1/30 = 3/60 + 2/60 = 5/60 = 1/12.",
+     "In 6 days: 6 × 1/12 = 1/2 of the job is done.",
+     "Left: 1 − 1/2 = 1/2.",
+     "B alone: 1/2 ÷ 1/30 = 15 days."
+    ],
+    "answer": "15 more days."
+   },
+   "hi": {
+    "problem": "A एक काम 20 दिन में और B 30 दिन में कर सकता है। वे 6 दिन साथ काम करते हैं, फिर A चला जाता है। B को और कितने दिन लगेंगे?",
+    "steps": [
+     "साथ में रोज़: 1/20 + 1/30 = 3/60 + 2/60 = 5/60 = 1/12।",
+     "6 दिन में: 6 × 1/12 = 1/2 काम हो गया।",
+     "बचा: 1 − 1/2 = 1/2।",
+     "B अकेले: 1/2 ÷ 1/30 = 15 दिन।"
+    ],
+    "answer": "15 दिन और।"
+   }
+  }
+ ]
+}

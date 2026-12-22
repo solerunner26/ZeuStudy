@@ -1,0 +1,492 @@
+{
+ "id": "u-quant-simple-interest",
+ "subject": "quant",
+ "chapter": "interest",
+ "en": {
+  "title": "Simple interest",
+  "idea": "When you borrow or deposit money, the amount at the start is the principal (P). Interest is the extra paid for using the money, given as a rate of R% per year. In simple interest, the interest is always worked out on the original principal only, so it is the same every year.\n\nEach year the interest is R% of P = P × R ÷ 100. For T years it is T times that: SI = P × R × T ÷ 100. The total to be paid back, the amount, is A = P + SI. Because every year adds the same sum, simple interest grows in a straight line: 3 years give exactly 3 times one year's interest.\n\nMethod: 1) Write P, R (per year) and T (in years; 6 months = 1/2 year). 2) One year's interest = P × R ÷ 100. 3) Multiply by T. 4) Add P only if the question asks for the amount. To find a missing value, turn the formula around: P = SI × 100 ÷ (R × T), R = SI × 100 ÷ (P × T), T = SI × 100 ÷ (P × R).\n\nIllustration: ₹1200 at 5% for 3 years. One year: 1200 × 5 ÷ 100 = ₹60. For 3 years: 60 × 3 = ₹180. Amount = 1200 + 180 = ₹1380.",
+  "example": [
+   "₹1200 earns 5% simple interest per year for 3 years. Find the interest.",
+   "One year: 1200 × 5 ÷ 100 = 60.",
+   "For 3 years: 60 × 3 = 180.",
+   "₹180."
+  ]
+ },
+ "hi": {
+  "title": "साधारण ब्याज (Simple interest)",
+  "idea": "जब आप पैसा उधार लेते हैं या जमा करते हैं, तो शुरू की रकम मूलधन (principal, P) कहलाती है। ब्याज वह अतिरिक्त रकम है जो पैसे के उपयोग के लिए दी जाती है, और यह R% प्रति वर्ष की दर से दी जाती है। साधारण ब्याज में ब्याज हमेशा केवल मूल मूलधन पर निकलता है, इसलिए हर साल एक जैसा होता है।\n\nहर साल का ब्याज P का R% = P × R ÷ 100 है। T साल के लिए इसका T गुना: SI = P × R × T ÷ 100। लौटाई जाने वाली कुल रकम, मिश्रधन (amount), A = P + SI है। क्योंकि हर साल बराबर रकम जुड़ती है, साधारण ब्याज सीधी रेखा में बढ़ता है: 3 साल का ब्याज ठीक एक साल के ब्याज का 3 गुना है।\n\nतरीका: 1) P, R (प्रति वर्ष) और T (वर्षों में; 6 महीने = 1/2 वर्ष) लिखें। 2) एक साल का ब्याज = P × R ÷ 100। 3) T से गुणा करें। 4) P तभी जोड़ें जब मिश्रधन पूछा गया हो। कोई छूटा मान निकालना हो तो सूत्र पलटें: P = SI × 100 ÷ (R × T), R = SI × 100 ÷ (P × T), T = SI × 100 ÷ (P × R)।\n\nउदाहरण: ₹1200, 5% पर 3 साल। एक साल: 1200 × 5 ÷ 100 = ₹60। 3 साल के लिए: 60 × 3 = ₹180। मिश्रधन = 1200 + 180 = ₹1380।",
+  "example": [
+   "₹1200 पर 5% वार्षिक साधारण ब्याज 3 साल के लिए। ब्याज ज्ञात करें।",
+   "एक साल: 1200 × 5 ÷ 100 = 60।",
+   "3 साल के लिए: 60 × 3 = 180।",
+   "₹180।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-06-1",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "₹1200 earns 5% simple interest annually for 3 years. Find only the interest in rupees.",
+    "options": [
+     "60",
+     "1380",
+     "180",
+     "360"
+    ],
+    "why": "One year: 1200 × 5 ÷ 100 = 60. For 3 years: 60 × 3 = 180.",
+    "alternate": "Use SI = P × R × T ÷ 100 = 1200 × 5 × 3 ÷ 100 = 180. (The amount would be 1380, but only the interest is asked.)",
+    "hint": "The interest is on the original ₹1200 every year, so each year adds the same sum. Give the interest only, not the amount."
+   },
+   "hi": {
+    "stem": "₹1200 पर 5% सालाना साधारण ब्याज 3 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "60",
+     "1380",
+     "180",
+     "360"
+    ],
+    "why": "एक साल: 1200 × 5 ÷ 100 = 60। 3 साल के लिए: 60 × 3 = 180।",
+    "alternate": "SI = P × R × T ÷ 100 = 1200 × 5 × 3 ÷ 100 = 180। (मिश्रधन 1380 होता, पर केवल ब्याज पूछा गया है।)",
+    "hint": "ब्याज हर साल मूल ₹1200 पर लगता है, इसलिए हर साल बराबर रकम जुड़ती है। केवल ब्याज बताएँ, मिश्रधन नहीं।"
+   }
+  },
+  {
+   "id": "Maths-06-2",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "₹1400 earns 6% simple interest annually for 4 years. Find only the interest in rupees.",
+    "options": [
+     "672",
+     "1736",
+     "84",
+     "336"
+    ],
+    "why": "One year: 1400 × 6 ÷ 100 = 84. For 4 years: 84 × 4 = 336.",
+    "alternate": "Use SI = P × R × T ÷ 100 = 1400 × 6 × 4 ÷ 100 = 336. (The amount would be 1736, but only the interest is asked.)",
+    "hint": "The interest is on the original ₹1400 every year, so each year adds the same sum. Give the interest only, not the amount."
+   },
+   "hi": {
+    "stem": "₹1400 पर 6% सालाना साधारण ब्याज 4 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "672",
+     "1736",
+     "84",
+     "336"
+    ],
+    "why": "एक साल: 1400 × 6 ÷ 100 = 84। 4 साल के लिए: 84 × 4 = 336।",
+    "alternate": "SI = P × R × T ÷ 100 = 1400 × 6 × 4 ÷ 100 = 336। (मिश्रधन 1736 होता, पर केवल ब्याज पूछा गया है।)",
+    "hint": "ब्याज हर साल मूल ₹1400 पर लगता है, इसलिए हर साल बराबर रकम जुड़ती है। केवल ब्याज बताएँ, मिश्रधन नहीं।"
+   }
+  },
+  {
+   "id": "Maths-06-3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "₹1600 earns 7% simple interest annually for 2 years. Find only the interest in rupees.",
+    "options": [
+     "224",
+     "112",
+     "1824",
+     "448"
+    ],
+    "why": "One year: 1600 × 7 ÷ 100 = 112. For 2 years: 112 × 2 = 224.",
+    "alternate": "Use SI = P × R × T ÷ 100 = 1600 × 7 × 2 ÷ 100 = 224. (The amount would be 1824, but only the interest is asked.)",
+    "hint": "The interest is on the original ₹1600 every year, so each year adds the same sum. Give the interest only, not the amount."
+   },
+   "hi": {
+    "stem": "₹1600 पर 7% सालाना साधारण ब्याज 2 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "224",
+     "112",
+     "1824",
+     "448"
+    ],
+    "why": "एक साल: 1600 × 7 ÷ 100 = 112। 2 साल के लिए: 112 × 2 = 224।",
+    "alternate": "SI = P × R × T ÷ 100 = 1600 × 7 × 2 ÷ 100 = 224। (मिश्रधन 1824 होता, पर केवल ब्याज पूछा गया है।)",
+    "hint": "ब्याज हर साल मूल ₹1600 पर लगता है, इसलिए हर साल बराबर रकम जुड़ती है। केवल ब्याज बताएँ, मिश्रधन नहीं।"
+   }
+  },
+  {
+   "id": "Maths-21-1",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "₹1800 earns 8% simple interest annually for 3 years. Find only the interest in rupees.",
+    "options": [
+     "864",
+     "2232",
+     "144",
+     "432"
+    ],
+    "why": "One year: 1800 × 8 ÷ 100 = 144. For 3 years: 144 × 3 = 432.",
+    "alternate": "Use SI = P × R × T ÷ 100 = 1800 × 8 × 3 ÷ 100 = 432. (The amount would be 2232, but only the interest is asked.)",
+    "hint": "The interest is on the original ₹1800 every year, so each year adds the same sum. Give the interest only, not the amount."
+   },
+   "hi": {
+    "stem": "₹1800 पर 8% सालाना साधारण ब्याज 3 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "864",
+     "2232",
+     "144",
+     "432"
+    ],
+    "why": "एक साल: 1800 × 8 ÷ 100 = 144। 3 साल के लिए: 144 × 3 = 432।",
+    "alternate": "SI = P × R × T ÷ 100 = 1800 × 8 × 3 ÷ 100 = 432। (मिश्रधन 2232 होता, पर केवल ब्याज पूछा गया है।)",
+    "hint": "ब्याज हर साल मूल ₹1800 पर लगता है, इसलिए हर साल बराबर रकम जुड़ती है। केवल ब्याज बताएँ, मिश्रधन नहीं।"
+   }
+  },
+  {
+   "id": "Maths-21-2",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "₹2000 earns 9% simple interest annually for 4 years. Find only the interest in rupees.",
+    "options": [
+     "720",
+     "180",
+     "2720",
+     "1440"
+    ],
+    "why": "One year: 2000 × 9 ÷ 100 = 180. For 4 years: 180 × 4 = 720.",
+    "alternate": "Use SI = P × R × T ÷ 100 = 2000 × 9 × 4 ÷ 100 = 720. (The amount would be 2720, but only the interest is asked.)",
+    "hint": "The interest is on the original ₹2000 every year, so each year adds the same sum. Give the interest only, not the amount."
+   },
+   "hi": {
+    "stem": "₹2000 पर 9% सालाना साधारण ब्याज 4 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "720",
+     "180",
+     "2720",
+     "1440"
+    ],
+    "why": "एक साल: 2000 × 9 ÷ 100 = 180। 4 साल के लिए: 180 × 4 = 720।",
+    "alternate": "SI = P × R × T ÷ 100 = 2000 × 9 × 4 ÷ 100 = 720। (मिश्रधन 2720 होता, पर केवल ब्याज पूछा गया है।)",
+    "hint": "ब्याज हर साल मूल ₹2000 पर लगता है, इसलिए हर साल बराबर रकम जुड़ती है। केवल ब्याज बताएँ, मिश्रधन नहीं।"
+   }
+  },
+  {
+   "id": "Maths-21-3",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "₹2200 earns 10% simple interest annually for 2 years. Find only the interest in rupees.",
+    "options": [
+     "880",
+     "440",
+     "2640",
+     "220"
+    ],
+    "why": "One year: 2200 × 10 ÷ 100 = 220. For 2 years: 220 × 2 = 440.",
+    "alternate": "Use SI = P × R × T ÷ 100 = 2200 × 10 × 2 ÷ 100 = 440. (The amount would be 2640, but only the interest is asked.)",
+    "hint": "The interest is on the original ₹2200 every year, so each year adds the same sum. Give the interest only, not the amount."
+   },
+   "hi": {
+    "stem": "₹2200 पर 10% सालाना साधारण ब्याज 2 वर्ष तक मिला। केवल ब्याज रुपये में निकालें।",
+    "options": [
+     "880",
+     "440",
+     "2640",
+     "220"
+    ],
+    "why": "एक साल: 2200 × 10 ÷ 100 = 220। 2 साल के लिए: 220 × 2 = 440।",
+    "alternate": "SI = P × R × T ÷ 100 = 2200 × 10 × 2 ÷ 100 = 440। (मिश्रधन 2640 होता, पर केवल ब्याज पूछा गया है।)",
+    "hint": "ब्याज हर साल मूल ₹2200 पर लगता है, इसलिए हर साल बराबर रकम जुड़ती है। केवल ब्याज बताएँ, मिश्रधन नहीं।"
+   }
+  },
+  {
+   "id": "Maths-21-4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "At what rate per cent per annum will ₹6000 earn ₹1440 as simple interest in 3 years?",
+    "options": [
+     "6%",
+     "8%",
+     "24%",
+     "12%"
+    ],
+    "why": "R = SI × 100 ÷ (P × T) = 1440 × 100 ÷ (6000 × 3) = 144000 ÷ 18000 = 8.",
+    "alternate": "Interest per year = 1440 ÷ 3 = 480, and 480 ÷ 6000 × 100 = 8%.",
+    "hint": "The rate is per year, so share the interest over the 3 years."
+   },
+   "hi": {
+    "stem": "₹6000 पर 3 साल में ₹1440 साधारण ब्याज किस वार्षिक दर से मिलेगा?",
+    "options": [
+     "6%",
+     "8%",
+     "24%",
+     "12%"
+    ],
+    "why": "R = SI × 100 ÷ (P × T) = 1440 × 100 ÷ (6000 × 3) = 144000 ÷ 18000 = 8।",
+    "alternate": "हर साल का ब्याज = 1440 ÷ 3 = 480, और 480 ÷ 6000 × 100 = 8%।",
+    "hint": "दर प्रति वर्ष है, इसलिए ब्याज को 3 सालों में बाँटें।"
+   }
+  },
+  {
+   "id": "Maths-21-5",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "A sum of money amounts to ₹6600 in 2 years and to ₹7200 in 4 years at simple interest. Find the rate per cent per annum.",
+    "options": [
+     "10%",
+     "4.5%",
+     "6%",
+     "5%"
+    ],
+    "why": "The extra 2 years add 7200 − 6600 = 600, so one year’s interest = 300. The first 2 years added 600, so P = 6600 − 600 = 6000. R = 300 ÷ 6000 × 100 = 5.",
+    "alternate": "Check: ₹6000 at 5% gives ₹300 a year; after 2 years 6600 and after 4 years 7200.",
+    "hint": "Simple interest adds the same sum every year; use the two amounts to find one year’s interest."
+   },
+   "hi": {
+    "stem": "कोई रकम साधारण ब्याज पर 2 साल में ₹6600 और 4 साल में ₹7200 हो जाती है। वार्षिक दर प्रतिशत ज्ञात करें।",
+    "options": [
+     "10%",
+     "4.5%",
+     "6%",
+     "5%"
+    ],
+    "why": "अतिरिक्त 2 सालों में 7200 − 6600 = 600 जुड़े, तो एक साल का ब्याज = 300। पहले 2 सालों में 600 जुड़े, तो P = 6600 − 600 = 6000। R = 300 ÷ 6000 × 100 = 5।",
+    "alternate": "जाँच: ₹6000 पर 5% से हर साल ₹300; 2 साल बाद 6600 और 4 साल बाद 7200।",
+    "hint": "साधारण ब्याज में हर साल बराबर रकम जुड़ती है; दोनों मिश्रधनों से एक साल का ब्याज निकालें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Bank deposits, loans from friends or moneylenders, and many savings schemes use interest. SSC asks simple interest in almost every Quant paper: find the interest, the amount, the rate or the time, or when a sum doubles. It is also the starting point for compound interest, so the formula must become automatic.",
+   "examples": [
+    {
+     "text": "₹1000 at 10% for 1 year: SI = ₹100.",
+     "note": "One year’s interest = P × R ÷ 100."
+    },
+    {
+     "text": "₹1000 at 10% for 4 years: SI = ₹400, amount ₹1400.",
+     "note": "The same ₹100 is added every year, so 4 × 100."
+    },
+    {
+     "text": "₹2000 at 6% for 6 months: SI = 2000 × 6 × 1/2 ÷ 100 = ₹60.",
+     "note": "Time must be in years: 6 months = 1/2 year."
+    },
+    {
+     "text": "SI ₹540 on ₹3000 in 3 years: R = 540 × 100 ÷ (3000 × 3) = 6%.",
+     "note": "Turn the formula around to find R."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Amount and interest are different answers.",
+     "note": "“Find the interest” means SI only; “find the amount” means P + SI."
+    },
+    {
+     "text": "When a sum doubles, the SI equals the principal.",
+     "note": "At R% simple interest a sum doubles in 100 ÷ R years; at 10% that is 10 years."
+    }
+   ]
+  },
+  "hi": {
+   "why": "बैंक जमा, दोस्तों या साहूकार से लिए कर्ज़, और कई बचत योजनाएँ ब्याज पर चलती हैं। SSC लगभग हर Quant पेपर में साधारण ब्याज पूछता है: ब्याज, मिश्रधन, दर या समय निकालना, या रकम कब दोगुनी होगी। यह चक्रवृद्धि ब्याज की शुरुआत भी है, इसलिए सूत्र ज़ुबानी याद होना चाहिए।",
+   "examples": [
+    {
+     "text": "₹1000, 10% पर 1 साल: SI = ₹100।",
+     "note": "एक साल का ब्याज = P × R ÷ 100।"
+    },
+    {
+     "text": "₹1000, 10% पर 4 साल: SI = ₹400, मिश्रधन ₹1400।",
+     "note": "हर साल वही ₹100 जुड़ते हैं, तो 4 × 100।"
+    },
+    {
+     "text": "₹2000, 6% पर 6 महीने: SI = 2000 × 6 × 1/2 ÷ 100 = ₹60।",
+     "note": "समय वर्षों में होना चाहिए: 6 महीने = 1/2 वर्ष।"
+    },
+    {
+     "text": "₹3000 पर 3 साल में SI ₹540: R = 540 × 100 ÷ (3000 × 3) = 6%।",
+     "note": "R निकालने के लिए सूत्र पलटें।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "मिश्रधन और ब्याज अलग उत्तर हैं।",
+     "note": "“ब्याज ज्ञात करें” यानी केवल SI; “मिश्रधन ज्ञात करें” यानी P + SI।"
+    },
+    {
+     "text": "जब रकम दोगुनी होती है, तो SI मूलधन के बराबर होता है।",
+     "note": "R% साधारण ब्याज पर रकम 100 ÷ R साल में दोगुनी होती है; 10% पर 10 साल।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "The simple interest formula",
+    "parts": [
+     {
+      "text": "SI",
+      "tag": "simple interest"
+     },
+     {
+      "text": "= P",
+      "tag": "principal (the start amount)"
+     },
+     {
+      "text": "× R",
+      "tag": "rate in % per year"
+     },
+     {
+      "text": "× T",
+      "tag": "time in years"
+     },
+     {
+      "text": "÷ 100",
+      "tag": "because R is a percentage"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "साधारण ब्याज का सूत्र",
+    "parts": [
+     {
+      "text": "SI",
+      "tag": "साधारण ब्याज"
+     },
+     {
+      "text": "= P",
+      "tag": "मूलधन (शुरू की रकम)"
+     },
+     {
+      "text": "× R",
+      "tag": "दर, % प्रति वर्ष"
+     },
+     {
+      "text": "× T",
+      "tag": "समय, वर्षों में"
+     },
+     {
+      "text": "÷ 100",
+      "tag": "क्योंकि R प्रतिशत है"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "₹1200 earns 5% simple interest per year for 3 years. Find the interest.",
+    "steps": [
+     "One year: 1200 × 5 ÷ 100 = 60.",
+     "For 3 years: 60 × 3 = 180."
+    ],
+    "answer": "₹180."
+   },
+   "hi": {
+    "problem": "₹1200 पर 5% वार्षिक साधारण ब्याज 3 साल के लिए। ब्याज ज्ञात करें।",
+    "steps": [
+     "एक साल: 1200 × 5 ÷ 100 = 60।",
+     "3 साल के लिए: 60 × 3 = 180।"
+    ],
+    "answer": "₹180।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the amount on ₹5000 at 8% per annum simple interest for 2 years.",
+    "steps": [
+     "SI = 5000 × 8 × 2 ÷ 100 = 800.",
+     "Amount = 5000 + 800 = 5800."
+    ],
+    "answer": "₹5800."
+   },
+   "hi": {
+    "problem": "₹5000 पर 8% वार्षिक साधारण ब्याज से 2 साल का मिश्रधन ज्ञात करें।",
+    "steps": [
+     "SI = 5000 × 8 × 2 ÷ 100 = 800।",
+     "मिश्रधन = 5000 + 800 = 5800।"
+    ],
+    "answer": "₹5800।"
+   }
+  },
+  {
+   "en": {
+    "problem": "₹4000 gives ₹960 simple interest in 4 years. Find the rate.",
+    "steps": [
+     "R = 960 × 100 ÷ (4000 × 4).",
+     "= 96000 ÷ 16000 = 6."
+    ],
+    "answer": "6% per annum."
+   },
+   "hi": {
+    "problem": "₹4000 पर 4 साल में ₹960 साधारण ब्याज मिलता है। दर ज्ञात करें।",
+    "steps": [
+     "R = 960 × 100 ÷ (4000 × 4)।",
+     "= 96000 ÷ 16000 = 6।"
+    ],
+    "answer": "6% वार्षिक।"
+   }
+  },
+  {
+   "en": {
+    "problem": "In how many years will ₹2500 earn ₹750 at 10% simple interest?",
+    "steps": [
+     "T = 750 × 100 ÷ (2500 × 10).",
+     "= 75000 ÷ 25000 = 3."
+    ],
+    "answer": "3 years."
+   },
+   "hi": {
+    "problem": "₹2500 पर 10% साधारण ब्याज से ₹750 ब्याज कितने साल में मिलेगा?",
+    "steps": [
+     "T = 750 × 100 ÷ (2500 × 10)।",
+     "= 75000 ÷ 25000 = 3।"
+    ],
+    "answer": "3 साल।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A sum becomes ₹7200 in 4 years at 5% simple interest. Find the sum.",
+    "steps": [
+     "4 years at 5% = 20% of P as interest.",
+     "Amount = 100% + 20% = 120% of P.",
+     "P = 7200 × 100 ÷ 120 = 6000."
+    ],
+    "answer": "₹6000."
+   },
+   "hi": {
+    "problem": "कोई रकम 5% साधारण ब्याज पर 4 साल में ₹7200 हो जाती है। रकम ज्ञात करें।",
+    "steps": [
+     "5% पर 4 साल = ब्याज P का 20%।",
+     "मिश्रधन = 100% + 20% = P का 120%।",
+     "P = 7200 × 100 ÷ 120 = 6000।"
+    ],
+    "answer": "₹6000।"
+   }
+  },
+  {
+   "en": {
+    "problem": "At what rate of simple interest will a sum double itself in 8 years?",
+    "steps": [
+     "Doubling means SI = P.",
+     "P × R × 8 ÷ 100 = P, so R = 100 ÷ 8 = 12.5."
+    ],
+    "answer": "12.5% per annum."
+   },
+   "hi": {
+    "problem": "किस साधारण ब्याज दर पर कोई रकम 8 साल में दोगुनी हो जाएगी?",
+    "steps": [
+     "दोगुनी होने का अर्थ SI = P।",
+     "P × R × 8 ÷ 100 = P, तो R = 100 ÷ 8 = 12.5।"
+    ],
+    "answer": "12.5% वार्षिक।"
+   }
+  }
+ ]
+}

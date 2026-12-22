@@ -1,0 +1,552 @@
+{
+ "id": "u-di-pie-sector-angle",
+ "subject": "di",
+ "chapter": "di_pie",
+ "en": {
+  "title": "Pie charts: sector angles",
+  "idea": "A pie chart is a circle cut into slices (sectors), one for each category. The whole circle is the whole total, and a full circle measures 360 degrees. Each slice gets the same fraction of 360° as its category's fraction of the total.\n\nFormula: sector angle = category value ÷ total × 360°. If the chart gives percentages instead, angle = percent × 3.6, because 360 ÷ 100 = 3.6. Going back, percent = angle ÷ 3.6 and value = angle ÷ 360 × total.\n\nMethod: 1) Add all categories to get the total. 2) Find degrees per unit = 360 ÷ total. 3) Multiply by the category's value. 4) Check that all the angles add up to 360°.\n\nIllustration: trips by rail 11, air 9, road 16. Total = 36. Degrees per trip = 360 ÷ 36 = 10. Rail = 11 × 10 = 110°, air = 90°, road = 160°, and 110 + 90 + 160 = 360.\n\nTo compare two slices, you do not need each value: the difference in angles ÷ 360 × total gives the difference in values directly.",
+  "example": [
+   "Trips: Rail 11, Air 9, Road 16. If these form a pie chart, how many degrees represent rail travel?",
+   "Total = 11 + 9 + 16 = 36.",
+   "Degrees per trip = 360 ÷ 36 = 10.",
+   "Rail = 11 × 10 = 110.",
+   "110° – rail is 11 of the 36 parts of the circle."
+  ]
+ },
+ "hi": {
+  "title": "वृत्त आरेख (pie chart): त्रिज्यखंड का कोण",
+  "idea": "वृत्त आरेख (pie chart) एक वृत्त है जो हर श्रेणी के लिए एक टुकड़े (त्रिज्यखंड, sector) में कटा होता है। पूरा वृत्त पूरा योग है, और पूरा वृत्त 360 डिग्री का होता है। हर टुकड़े को 360° का उतना ही हिस्सा मिलता है जितना उसकी श्रेणी का कुल में हिस्सा है।\n\nसूत्र: त्रिज्यखंड का कोण = श्रेणी का मान ÷ कुल × 360°। अगर चार्ट प्रतिशत में हो तो कोण = प्रतिशत × 3.6, क्योंकि 360 ÷ 100 = 3.6। उल्टा: प्रतिशत = कोण ÷ 3.6 और मान = कोण ÷ 360 × कुल।\n\nतरीका: 1) सभी श्रेणियाँ जोड़कर कुल निकालें। 2) प्रति इकाई डिग्री = 360 ÷ कुल। 3) श्रेणी के मान से गुणा करें। 4) जाँचें कि सभी कोणों का योग 360° है।\n\nउदाहरण: यात्राएँ रेल 11, हवाई 9, सड़क 16। कुल = 36। प्रति यात्रा डिग्री = 360 ÷ 36 = 10। रेल = 11 × 10 = 110°, हवाई = 90°, सड़क = 160°, और 110 + 90 + 160 = 360।\n\nदो टुकड़ों की तुलना के लिए हर मान ज़रूरी नहीं: कोणों का अंतर ÷ 360 × कुल सीधे मानों का अंतर देता है।",
+  "example": [
+   "यात्राएँ: रेल 11, हवाई 9, सड़क 16। इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+   "कुल = 11 + 9 + 16 = 36।",
+   "प्रति यात्रा डिग्री = 360 ÷ 36 = 10।",
+   "रेल = 11 × 10 = 110।",
+   "110° – रेल वृत्त के 36 हिस्सों में से 11 है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-12-1",
+   "answer": 1,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "90",
+     "50",
+     "220",
+     "25"
+    ],
+    "why": "Data: Rail (trips) = 5, Air (trips) = 9, Road (trips) = 22.\nMultiply the share of rail trips by 360 degrees.\n5 × 360 ÷ (5 + 9 + 22) = 50",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "Add the three bars for the total, find 360 ÷ total degrees per trip, then multiply by the rail trips."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "90",
+     "50",
+     "220",
+     "25"
+    ],
+    "why": "आँकड़े: रेल (यात्राएँ) = 5, हवाई (यात्राएँ) = 9, सड़क (यात्राएँ) = 22।\nरेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n5 × 360 ÷ (5 + 9 + 22) = 50",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "तीनों बार जोड़कर कुल निकालें, 360 ÷ कुल से प्रति यात्रा डिग्री निकालें, फिर रेल यात्राओं से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     5,
+     9,
+     22
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-12-2",
+   "answer": 2,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "30",
+     "210",
+     "60",
+     "90"
+    ],
+    "why": "Data: Rail (trips) = 6, Air (trips) = 9, Road (trips) = 21.\nMultiply the share of rail trips by 360 degrees.\n6 × 360 ÷ (6 + 9 + 21) = 60",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "Add the three bars for the total, find 360 ÷ total degrees per trip, then multiply by the rail trips."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "30",
+     "210",
+     "60",
+     "90"
+    ],
+    "why": "आँकड़े: रेल (यात्राएँ) = 6, हवाई (यात्राएँ) = 9, सड़क (यात्राएँ) = 21।\nरेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n6 × 360 ÷ (6 + 9 + 21) = 60",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "तीनों बार जोड़कर कुल निकालें, 360 ÷ कुल से प्रति यात्रा डिग्री निकालें, फिर रेल यात्राओं से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     6,
+     9,
+     21
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-12-3",
+   "answer": 3,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "90",
+     "200",
+     "35",
+     "70"
+    ],
+    "why": "Data: Rail (trips) = 7, Air (trips) = 9, Road (trips) = 20.\nMultiply the share of rail trips by 360 degrees.\n7 × 360 ÷ (7 + 9 + 20) = 70",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "Add the three bars for the total, find 360 ÷ total degrees per trip, then multiply by the rail trips."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "90",
+     "200",
+     "35",
+     "70"
+    ],
+    "why": "आँकड़े: रेल (यात्राएँ) = 7, हवाई (यात्राएँ) = 9, सड़क (यात्राएँ) = 20।\nरेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n7 × 360 ÷ (7 + 9 + 20) = 70",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "तीनों बार जोड़कर कुल निकालें, 360 ÷ कुल से प्रति यात्रा डिग्री निकालें, फिर रेल यात्राओं से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     7,
+     9,
+     20
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-27-1",
+   "answer": 2,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "40",
+     "190",
+     "80",
+     "90"
+    ],
+    "why": "Data: Rail (trips) = 8, Air (trips) = 9, Road (trips) = 19.\nMultiply the share of rail trips by 360 degrees.\n8 × 360 ÷ (8 + 9 + 19) = 80",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "Add the three bars for the total, find 360 ÷ total degrees per trip, then multiply by the rail trips."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "40",
+     "190",
+     "80",
+     "90"
+    ],
+    "why": "आँकड़े: रेल (यात्राएँ) = 8, हवाई (यात्राएँ) = 9, सड़क (यात्राएँ) = 19।\nरेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n8 × 360 ÷ (8 + 9 + 19) = 80",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "तीनों बार जोड़कर कुल निकालें, 360 ÷ कुल से प्रति यात्रा डिग्री निकालें, फिर रेल यात्राओं से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     8,
+     9,
+     19
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-27-2",
+   "answer": 3,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "180",
+     "45",
+     "110",
+     "90"
+    ],
+    "why": "Data: Rail (trips) = 9, Air (trips) = 9, Road (trips) = 18.\nMultiply the share of rail trips by 360 degrees.\n9 × 360 ÷ (9 + 9 + 18) = 90",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "Add the three bars for the total, find 360 ÷ total degrees per trip, then multiply by the rail trips."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "180",
+     "45",
+     "110",
+     "90"
+    ],
+    "why": "आँकड़े: रेल (यात्राएँ) = 9, हवाई (यात्राएँ) = 9, सड़क (यात्राएँ) = 18।\nरेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n9 × 360 ÷ (9 + 9 + 18) = 90",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "तीनों बार जोड़कर कुल निकालें, 360 ÷ कुल से प्रति यात्रा डिग्री निकालें, फिर रेल यात्राओं से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     9,
+     9,
+     18
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-27-3",
+   "answer": 0,
+   "en": {
+    "stem": "If these observations form a pie chart, how many degrees represent rail travel?",
+    "options": [
+     "100",
+     "50",
+     "170",
+     "90"
+    ],
+    "why": "Data: Rail (trips) = 10, Air (trips) = 9, Road (trips) = 17.\nMultiply the share of rail trips by 360 degrees.\n10 × 360 ÷ (10 + 9 + 17) = 100",
+    "alternate": "Find the angle per trip first. Then count the trips by rail.",
+    "hint": "Add the three bars for the total, find 360 ÷ total degrees per trip, then multiply by the rail trips."
+   },
+   "hi": {
+    "stem": "इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "options": [
+     "100",
+     "50",
+     "170",
+     "90"
+    ],
+    "why": "आँकड़े: रेल (यात्राएँ) = 10, हवाई (यात्राएँ) = 9, सड़क (यात्राएँ) = 17।\nरेल यात्राओं के हिस्से को 360 डिग्री से गुणा करें।\n10 × 360 ÷ (10 + 9 + 17) = 100",
+    "alternate": "पहले एक यात्रा का कोण निकालें। फिर रेल यात्राओं की संख्या से गुणा करें।",
+    "hint": "तीनों बार जोड़कर कुल निकालें, 360 ÷ कुल से प्रति यात्रा डिग्री निकालें, फिर रेल यात्राओं से गुणा करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     10,
+     9,
+     17
+    ],
+    "en": [
+     "Rail (trips)",
+     "Air (trips)",
+     "Road (trips)"
+    ],
+    "hi": [
+     "रेल (यात्राएँ)",
+     "हवाई (यात्राएँ)",
+     "सड़क (यात्राएँ)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-27-4",
+   "answer": 1,
+   "level": 2,
+   "en": {
+    "stem": "A pie chart shows 1440 students by stream. The Science sector is 105°. How many students study Science?",
+    "options": [
+     "378",
+     "420",
+     "105",
+     "525"
+    ],
+    "why": "Students = 105 ÷ 360 × 1440. 1440 ÷ 360 = 4, so 105 × 4 = 420.",
+    "alternate": "Each degree stands for 1440 ÷ 360 = 4 students.",
+    "hint": "The angle is not the count. Convert with angle ÷ 360 × total."
+   },
+   "hi": {
+    "stem": "एक वृत्त आरेख 1440 विद्यार्थियों को संकाय के अनुसार दिखाता है। विज्ञान का त्रिज्यखंड 105° है। कितने विद्यार्थी विज्ञान पढ़ते हैं?",
+    "options": [
+     "378",
+     "420",
+     "105",
+     "525"
+    ],
+    "why": "विद्यार्थी = 105 ÷ 360 × 1440। 1440 ÷ 360 = 4, इसलिए 105 × 4 = 420।",
+    "alternate": "हर डिग्री 1440 ÷ 360 = 4 विद्यार्थियों के बराबर है।",
+    "hint": "कोण गिनती नहीं है। कोण ÷ 360 × कुल से बदलें।"
+   }
+  },
+  {
+   "id": "DI-27-5",
+   "answer": 3,
+   "level": 3,
+   "en": {
+    "stem": "Sales (units): North 150, South 270, East 90, West 210. In a pie chart of these sales, by how many degrees is the South sector larger than the East sector?",
+    "options": [
+     "180°",
+     "25°",
+     "135°",
+     "90°"
+    ],
+    "why": "Total = 720. Degrees per unit = 360 ÷ 720 = 0.5. Difference = (270 − 90) × 0.5 = 180 × 0.5 = 90.",
+    "alternate": "South = 270 × 0.5 = 135°, East = 90 × 0.5 = 45°, and 135 − 45 = 90.",
+    "hint": "180 is the difference in units, not degrees. First find how many degrees one unit gets."
+   },
+   "hi": {
+    "stem": "बिक्री (इकाइयाँ): उत्तर 150, दक्षिण 270, पूर्व 90, पश्चिम 210। इस बिक्री के वृत्त आरेख में दक्षिण का त्रिज्यखंड पूर्व से कितने डिग्री बड़ा है?",
+    "options": [
+     "180°",
+     "25°",
+     "135°",
+     "90°"
+    ],
+    "why": "कुल = 720। प्रति इकाई डिग्री = 360 ÷ 720 = 0.5। अंतर = (270 − 90) × 0.5 = 180 × 0.5 = 90।",
+    "alternate": "दक्षिण = 270 × 0.5 = 135°, पूर्व = 90 × 0.5 = 45°, और 135 − 45 = 90।",
+    "hint": "180 इकाइयों का अंतर है, डिग्री का नहीं। पहले निकालें कि एक इकाई को कितनी डिग्री मिलती है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Pie charts are a standard SSC DI set: budgets, expenses of a family, students by stream or sales by region, given either in degrees or in percent. Questions ask for an angle, a value from an angle, or the difference between two slices. Moving between degrees, percent and values quickly saves a lot of time in the exam.",
+   "examples": [
+    {
+     "text": "Rail 11, Air 9, Road 16",
+     "note": "Rail = 11 × 360 ÷ 36 = 110°."
+    },
+    {
+     "text": "A category is 25% of the total.",
+     "note": "Angle = 25 × 3.6 = 90°, a quarter of the circle."
+    },
+    {
+     "text": "A sector is 72°.",
+     "note": "Percent = 72 ÷ 3.6 = 20%."
+    },
+    {
+     "text": "1800 students; the Arts sector is 60°.",
+     "note": "Arts = 60 ÷ 360 × 1800 = 300 students."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: using 100 instead of 360 for degrees.",
+     "note": "100 gives a percentage, not an angle. Angles always come from 360."
+    },
+    {
+     "text": "Trap: reading a sector angle as a count.",
+     "note": "A 60° sector is not 60 people. Convert: angle ÷ 360 × total."
+    }
+   ]
+  },
+  "hi": {
+   "why": "वृत्त आरेख SSC DI का आम सेट है: बजट, परिवार का ख़र्च, संकाय के अनुसार विद्यार्थी या क्षेत्र के अनुसार बिक्री, डिग्री या प्रतिशत में दिए जाते हैं। प्रश्न कोण, कोण से मान, या दो टुकड़ों का अंतर पूछते हैं। डिग्री, प्रतिशत और मान के बीच जल्दी बदलना परीक्षा में बहुत समय बचाता है।",
+   "examples": [
+    {
+     "text": "रेल 11, हवाई 9, सड़क 16",
+     "note": "रेल = 11 × 360 ÷ 36 = 110°।"
+    },
+    {
+     "text": "एक श्रेणी कुल का 25% है।",
+     "note": "कोण = 25 × 3.6 = 90°, वृत्त का चौथाई।"
+    },
+    {
+     "text": "एक त्रिज्यखंड 72° का है।",
+     "note": "प्रतिशत = 72 ÷ 3.6 = 20%।"
+    },
+    {
+     "text": "1800 विद्यार्थी; कला का त्रिज्यखंड 60°।",
+     "note": "कला = 60 ÷ 360 × 1800 = 300 विद्यार्थी।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: डिग्री के लिए 360 की जगह 100 लेना।",
+     "note": "100 से प्रतिशत मिलता है, कोण नहीं। कोण हमेशा 360 से आता है।"
+    },
+    {
+     "text": "जाल: कोण को ही गिनती मान लेना।",
+     "note": "60° का टुकड़ा 60 लोग नहीं है। बदलें: कोण ÷ 360 × कुल।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "From counts to degrees",
+    "steps": [
+     "Add all categories: total = 36",
+     "Degrees per unit = 360 ÷ 36 = 10",
+     "Rail = 11 × 10 = 110°",
+     "Check: 110 + 90 + 160 = 360"
+    ]
+   },
+   "hi": {
+    "caption": "गिनती से डिग्री तक",
+    "steps": [
+     "सभी श्रेणियाँ जोड़ें: कुल = 36",
+     "प्रति इकाई डिग्री = 360 ÷ 36 = 10",
+     "रेल = 11 × 10 = 110°",
+     "जाँच: 110 + 90 + 160 = 360"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Trips: Rail 11, Air 9, Road 16. If these form a pie chart, how many degrees represent rail travel?",
+    "steps": [
+     "Total = 11 + 9 + 16 = 36.",
+     "Degrees per trip = 360 ÷ 36 = 10.",
+     "Rail = 11 × 10 = 110."
+    ],
+    "answer": "110° – rail is 11 of the 36 parts of the circle."
+   },
+   "hi": {
+    "problem": "यात्राएँ: रेल 11, हवाई 9, सड़क 16। इन आँकड़ों का वृत्त आरेख बनाएँ तो रेल यात्रा का कोण कितने डिग्री होगा?",
+    "steps": [
+     "कुल = 11 + 9 + 16 = 36।",
+     "प्रति यात्रा डिग्री = 360 ÷ 36 = 10।",
+     "रेल = 11 × 10 = 110।"
+    ],
+    "answer": "110° – रेल वृत्त के 36 हिस्सों में से 11 है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A family's budget: Food 35%. What is the central angle of the Food sector?",
+    "steps": [
+     "1% of the circle = 360 ÷ 100 = 3.6°.",
+     "35 × 3.6 = 126."
+    ],
+    "answer": "126°."
+   },
+   "hi": {
+    "problem": "एक परिवार का बजट: भोजन 35%। भोजन के त्रिज्यखंड का केंद्रीय कोण कितना है?",
+    "steps": [
+     "वृत्त का 1% = 360 ÷ 100 = 3.6°।",
+     "35 × 3.6 = 126।"
+    ],
+    "answer": "126°।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A pie chart shows 7200 people. The sector for \"Service\" is 75°. How many people are in service?",
+    "steps": [
+     "Value = angle ÷ 360 × total.",
+     "75 ÷ 360 × 7200 = 75 × 20 = 1500."
+    ],
+    "answer": "1500 people."
+   },
+   "hi": {
+    "problem": "एक वृत्त आरेख 7200 लोगों को दिखाता है। \"नौकरी\" का त्रिज्यखंड 75° है। नौकरी में कितने लोग हैं?",
+    "steps": [
+     "मान = कोण ÷ 360 × कुल।",
+     "75 ÷ 360 × 7200 = 75 × 20 = 1500।"
+    ],
+    "answer": "1500 लोग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Total sales 2500 units. Sector A is 108°, sector B is 72°. How many more units did A sell than B?",
+    "steps": [
+     "Difference in angle = 108 − 72 = 36°.",
+     "36 ÷ 360 × 2500 = 250."
+    ],
+    "answer": "250 units – no need to find A and B separately."
+   },
+   "hi": {
+    "problem": "कुल बिक्री 2500 इकाइयाँ। त्रिज्यखंड A 108° और B 72° है। A ने B से कितनी इकाइयाँ अधिक बेचीं?",
+    "steps": [
+     "कोण का अंतर = 108 − 72 = 36°।",
+     "36 ÷ 360 × 2500 = 250।"
+    ],
+    "answer": "250 इकाइयाँ – A और B अलग-अलग निकालने की ज़रूरत नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Three sectors of a pie chart are 90°, 120° and 54°. What is the fourth sector?",
+    "steps": [
+     "All sectors add to 360°.",
+     "360 − (90 + 120 + 54) = 360 − 264 = 96."
+    ],
+    "answer": "96°."
+   },
+   "hi": {
+    "problem": "एक वृत्त आरेख के तीन त्रिज्यखंड 90°, 120° और 54° हैं। चौथा त्रिज्यखंड कितना है?",
+    "steps": [
+     "सभी त्रिज्यखंड मिलकर 360° होते हैं।",
+     "360 − (90 + 120 + 54) = 360 − 264 = 96।"
+    ],
+    "answer": "96°।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "id": "u-gk-edges-of-the-plateau",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "Western Ghats and Eastern Ghats",
+  "idea": "The Deccan plateau, the large triangular tableland of southern India, is raised along its two sides into hill ranges called the Ghats. The Western Ghats run along the western edge, parallel to the Arabian Sea coast. The Eastern Ghats run along the eastern edge, parallel to the Bay of Bengal coast. The two meet in the Nilgiri hills.\n\nThe Western Ghats are higher and continuous, like an almost unbroken wall. Their average height is about 900 to 1600 m, and their highest peak, Anai Mudi (2695 m) in Kerala, is the highest point of peninsular India. Because the wall is unbroken, roads and railways cross it only through passes such as the Thal Ghat, Bhor Ghat and Pal Ghat. Moist monsoon winds from the Arabian Sea rise over them, so their western slopes get very heavy rain.\n\nThe Eastern Ghats are lower (about 600 m on average) and discontinuous: they are a broken chain of hills. The reason is the slope of the plateau. The Deccan is higher in the west and slopes gently east, so the big rivers, the Mahanadi, Godavari, Krishna and Kaveri, rise in or near the west and flow east to the Bay of Bengal, cutting the Eastern Ghats into pieces on the way.\n\nMethod: 1) Continuous, higher, crossed by passes, heavy rain → Western Ghats. 2) Broken, lower, cut by rivers going to the Bay of Bengal → Eastern Ghats. 3) The meeting point → Nilgiris.\n\nMemory aid: 'West is a Wall; East is Eaten by rivers'.",
+  "example": [
+   "A railway from Mumbai climbs the plateau through a narrow pass. Which range is it crossing?",
+   "Mumbai is on the west coast.",
+   "The range along the west coast is continuous, so passes are needed.",
+   "The Western Ghats."
+  ]
+ },
+ "hi": {
+  "title": "पश्चिमी घाट और पूर्वी घाट",
+  "idea": "दक्कन का पठार, दक्षिण भारत का बड़ा त्रिभुजाकार पठार, अपने दो किनारों पर पहाड़ी श्रेणियों के रूप में उठा हुआ है जिन्हें घाट कहते हैं। पश्चिमी घाट पश्चिमी किनारे पर, अरब सागर तट के समानांतर चलते हैं। पूर्वी घाट पूर्वी किनारे पर, बंगाल की खाड़ी के तट के समानांतर चलते हैं। दोनों नीलगिरि पहाड़ियों में मिलते हैं।\n\nपश्चिमी घाट ज़्यादा ऊँचे और सतत (continuous) हैं, लगभग बिना टूटी दीवार की तरह। इनकी औसत ऊँचाई लगभग 900 से 1600 m है, और सबसे ऊँची चोटी अनाईमुडी (2695 m, केरल) प्रायद्वीपीय भारत का सबसे ऊँचा बिंदु है। दीवार बिना टूटी होने के कारण सड़कें और रेल इसे सिर्फ़ दर्रों (passes) से पार करती हैं, जैसे थाल घाट, भोर घाट और पाल घाट। अरब सागर से आने वाली नम मानसूनी हवाएँ इन पर चढ़ती हैं, इसलिए इनकी पश्चिमी ढलानों पर बहुत भारी वर्षा होती है।\n\nपूर्वी घाट नीचे (औसत लगभग 600 m) और असतत (discontinuous) हैं: ये पहाड़ियों की टूटी हुई शृंखला हैं। कारण पठार का ढलान है। दक्कन पश्चिम में ऊँचा है और धीरे-धीरे पूर्व की ओर ढलता है, इसलिए बड़ी नदियाँ, महानदी, गोदावरी, कृष्णा और कावेरी, पश्चिम में या उसके पास से निकलकर पूर्व में बंगाल की खाड़ी तक बहती हैं, और रास्ते में पूर्वी घाट को टुकड़ों में काट देती हैं।\n\nतरीका: 1) सतत, ऊँचे, दर्रों से पार, भारी वर्षा → पश्चिमी घाट। 2) टूटे, नीचे, बंगाल की खाड़ी जाने वाली नदियों से कटे → पूर्वी घाट। 3) मिलने का स्थान → नीलगिरि।\n\nयाद रखने का तरीका: 'पश्चिम एक दीवार है; पूर्व को नदियाँ खा गईं'।",
+  "example": [
+   "मुंबई से एक रेल लाइन संकरे दर्रे से पठार पर चढ़ती है। वह कौन-सी श्रेणी पार कर रही है?",
+   "मुंबई पश्चिमी तट पर है।",
+   "पश्चिमी तट के साथ वाली श्रेणी सतत है, इसलिए दर्रे चाहिए।",
+   "पश्चिमी घाट।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_04_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which chain is crossed mainly through passes on the western margin of the Deccan?",
+    "options": [
+     "Eastern Ghats",
+     "Andaman and Nicobar",
+     "Terai",
+     "Western Ghats"
+    ],
+    "why": "The Western Ghats are continuous along the western edge of the Deccan, so they can be crossed only through passes such as the Thal, Bhor and Pal Ghats.",
+    "alternate": "The Eastern Ghats are on the eastern margin, the Terai is near the Himalayas and the Andaman and Nicobar are islands.",
+    "hint": "Western margin + continuous wall."
+   },
+   "hi": {
+    "stem": "दक्कन की पश्चिमी सीमा पर मुख्यतः दर्रों से कौन सी श्रेणी पार होती है?",
+    "options": [
+     "पूर्वी घाट",
+     "अंडमान और निकोबार",
+     "तराई",
+     "पश्चिमी घाट"
+    ],
+    "why": "पश्चिमी घाट दक्कन के पश्चिमी किनारे पर सतत हैं, इसलिए इन्हें सिर्फ़ थाल, भोर और पाल घाट जैसे दर्रों से पार किया जाता है।",
+    "alternate": "पूर्वी घाट पूर्वी किनारे पर हैं, तराई हिमालय के पास है और अंडमान-निकोबार द्वीप हैं।",
+    "hint": "पश्चिमी किनारा + सतत दीवार।"
+   },
+   "level": 2
+  },
+  {
+   "id": "GK_04_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which range is interrupted by rivers approaching the Bay of Bengal?",
+    "options": [
+     "Western Ghats",
+     "Eastern Ghats",
+     "Konkan",
+     "Lakshadweep"
+    ],
+    "why": "Rivers flowing to the Bay of Bengal cut through the Eastern Ghats, so they are broken and discontinuous.",
+    "alternate": "The Western Ghats face the Arabian Sea, Konkan is a coastal plain and Lakshadweep is a group of islands.",
+    "hint": "Bay of Bengal is on the east."
+   },
+   "hi": {
+    "stem": "बंगाल की खाड़ी की ओर नदियाँ किस घाट को बीच-बीच में काटती हैं?",
+    "options": [
+     "पश्चिमी घाट",
+     "पूर्वी घाट",
+     "कोंकण",
+     "लक्षद्वीप"
+    ],
+    "why": "बंगाल की खाड़ी जाने वाली नदियाँ पूर्वी घाट को काटती हैं, इसलिए वे टूटे और असतत हैं।",
+    "alternate": "पश्चिमी घाट अरब सागर की ओर हैं, कोंकण तटीय मैदान है और लक्षद्वीप द्वीपों का समूह है।",
+    "hint": "बंगाल की खाड़ी पूर्व में है।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_04_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Which is the highest peak of the Western Ghats and of peninsular India?",
+    "options": [
+     "Doddabetta",
+     "Mahabaleshwar",
+     "Kanchenjunga",
+     "Anai Mudi"
+    ],
+    "why": "Anai Mudi (2695 m) in the Anaimalai hills of Kerala is the highest peak of peninsular India. Doddabetta is the highest peak of the Nilgiris, not of the whole peninsula.",
+    "alternate": "Kanchenjunga is in the Himalayas, not the peninsula, so it is out at once.",
+    "hint": "It is in Kerala."
+   },
+   "hi": {
+    "stem": "पश्चिमी घाट और प्रायद्वीपीय भारत की सबसे ऊँची चोटी कौन-सी है?",
+    "options": [
+     "डोडाबेट्टा",
+     "महाबलेश्वर",
+     "कंचनजंगा",
+     "अनाईमुडी"
+    ],
+    "why": "केरल की आनैमलाई पहाड़ियों में अनाईमुडी (2695 m) प्रायद्वीपीय भारत की सबसे ऊँची चोटी है। डोडाबेट्टा नीलगिरि की सबसे ऊँची चोटी है, पूरे प्रायद्वीप की नहीं।",
+    "alternate": "कंचनजंगा हिमालय में है, प्रायद्वीप में नहीं, इसलिए वह तुरंत बाहर।",
+    "hint": "यह केरल में है।"
+   }
+  },
+  {
+   "id": "GK_04_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The Western and Eastern Ghats meet in which hills?",
+    "options": [
+     "Aravalli hills",
+     "Nilgiri hills",
+     "Satpura range",
+     "Garo hills"
+    ],
+    "why": "The two Ghats run south along the coasts and join in the Nilgiri hills.",
+    "alternate": "The Aravallis are in Rajasthan, the Satpura in central India and the Garo hills in Meghalaya; only the Nilgiris are in the far south.",
+    "hint": "Look at the southern tip of the plateau."
+   },
+   "hi": {
+    "stem": "पश्चिमी और पूर्वी घाट किन पहाड़ियों में मिलते हैं?",
+    "options": [
+     "अरावली पहाड़ियाँ",
+     "नीलगिरि पहाड़ियाँ",
+     "सतपुड़ा श्रेणी",
+     "गारो पहाड़ियाँ"
+    ],
+    "why": "दोनों घाट तटों के साथ दक्षिण की ओर चलते हैं और नीलगिरि पहाड़ियों में जुड़ते हैं।",
+    "alternate": "अरावली राजस्थान में, सतपुड़ा मध्य भारत में और गारो पहाड़ियाँ मेघालय में हैं; सुदूर दक्षिण में सिर्फ़ नीलगिरि हैं।",
+    "hint": "पठार के दक्षिणी सिरे को देखें।"
+   }
+  },
+  {
+   "id": "GK_04_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Which slopes of the Western Ghats receive the heaviest rain from the south-west monsoon?",
+    "options": [
+     "The eastern slopes",
+     "Both get equal rain",
+     "Neither; the Ghats get no rain",
+     "The western slopes"
+    ],
+    "why": "Moist winds from the Arabian Sea strike the western (windward) slopes, rise, cool and give heavy rain. The eastern side is a rain shadow.",
+    "alternate": "Ask which side the wind meets first: coming from the Arabian Sea, it meets the west side.",
+    "hint": "The wind comes from the sea on the west."
+   },
+   "hi": {
+    "stem": "दक्षिण-पश्चिम मानसून से पश्चिमी घाट की कौन-सी ढलानें सबसे भारी वर्षा पाती हैं?",
+    "options": [
+     "पूर्वी ढलानें",
+     "दोनों को बराबर वर्षा",
+     "कोई नहीं; घाटों पर वर्षा नहीं होती",
+     "पश्चिमी ढलानें"
+    ],
+    "why": "अरब सागर की नम हवाएँ पश्चिमी (पवनमुखी) ढलानों से टकराकर ऊपर उठती, ठंडी होती और भारी वर्षा करती हैं। पूर्वी ओर वृष्टि-छाया है।",
+    "alternate": "पूछें कि हवा पहले किस ओर पहुँचती है: अरब सागर से आती है, तो पश्चिमी ओर।",
+    "hint": "हवा पश्चिम के समुद्र से आती है।"
+   }
+  },
+  {
+   "id": "GK_04_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "The Godavari, Krishna and Kaveri rise in the Western Ghats yet flow into the Bay of Bengal. What does this show?",
+    "options": [
+     "The Deccan plateau slopes towards the west",
+     "The Deccan plateau slopes gently towards the east",
+     "The Eastern Ghats are higher than the Western Ghats",
+     "The rivers flow uphill"
+    ],
+    "why": "Rivers flow downhill. Since they start in the west and end in the east, the plateau must be higher in the west and slope gently east.",
+    "alternate": "If the Eastern Ghats were higher, they would block these rivers; instead the rivers cut through them.",
+    "hint": "Water always flows downhill."
+   },
+   "hi": {
+    "stem": "गोदावरी, कृष्णा और कावेरी पश्चिमी घाट से निकलती हैं पर बंगाल की खाड़ी में गिरती हैं। इससे क्या पता चलता है?",
+    "options": [
+     "दक्कन पठार पश्चिम की ओर ढला है",
+     "दक्कन पठार धीरे-धीरे पूर्व की ओर ढला है",
+     "पूर्वी घाट पश्चिमी घाट से ऊँचे हैं",
+     "नदियाँ ऊपर की ओर बहती हैं"
+    ],
+    "why": "नदियाँ ढलान पर नीचे बहती हैं। ये पश्चिम में शुरू होकर पूर्व में खत्म होती हैं, तो पठार पश्चिम में ऊँचा और पूर्व की ओर ढला होगा।",
+    "alternate": "अगर पूर्वी घाट ऊँचे होते तो वे इन नदियों को रोक देते; उलटा नदियाँ उन्हें काटती हैं।",
+    "hint": "पानी हमेशा ढलान पर नीचे बहता है।"
+   }
+  },
+  {
+   "id": "GK_04_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Which statement about the Ghats is correct?",
+    "options": [
+     "The Eastern Ghats are crossed only through passes",
+     "The Eastern Ghats run parallel to the Arabian Sea coast",
+     "The Western Ghats are cut into pieces by the Godavari and Krishna",
+     "The Western Ghats are higher and more continuous than the Eastern Ghats"
+    ],
+    "why": "The Western Ghats (about 900–1600 m) are higher and continuous; the Eastern Ghats (about 600 m) are lower and broken by rivers.",
+    "alternate": "Each wrong statement swaps a fact between the two Ghats; check each against \"West is a Wall, East is Eaten by rivers\".",
+    "hint": "Wall in the west, broken hills in the east."
+   },
+   "hi": {
+    "stem": "घाटों के बारे में कौन-सा कथन सही है?",
+    "options": [
+     "पूर्वी घाट सिर्फ़ दर्रों से पार होते हैं",
+     "पूर्वी घाट अरब सागर तट के समानांतर हैं",
+     "पश्चिमी घाट गोदावरी और कृष्णा से टुकड़ों में कटे हैं",
+     "पश्चिमी घाट पूर्वी घाट से ऊँचे और ज़्यादा सतत हैं"
+    ],
+    "why": "पश्चिमी घाट (लगभग 900–1600 m) ऊँचे और सतत हैं; पूर्वी घाट (लगभग 600 m) नीचे और नदियों से टूटे हैं।",
+    "alternate": "हर गलत कथन दोनों घाटों के तथ्य अदल-बदल देता है; हर एक को \"पश्चिम दीवार, पूर्व नदियों से कटा\" से जाँचें।",
+    "hint": "पश्चिम में दीवार, पूर्व में टूटी पहाड़ियाँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "The Ghats decide where India gets rain, where rivers start and where roads and railways must climb. The Western Ghats feed the Godavari, Krishna and Kaveri and make the west coast one of the wettest parts of the country. SSC asks which Ghats are continuous, which are cut by rivers, where they meet, the highest peak of the south, and why the rivers flow east.",
+   "examples": [
+    {
+     "text": "Bhor Ghat, a pass between Mumbai and Pune",
+     "note": "The Western Ghats are a continuous wall, so traffic crosses them through passes."
+    },
+    {
+     "text": "Anai Mudi, 2695 m",
+     "note": "Highest peak of the Western Ghats and of peninsular India, in Kerala."
+    },
+    {
+     "text": "The Godavari cuts through the Eastern Ghats.",
+     "note": "East-flowing rivers break the Eastern Ghats into separate hills."
+    },
+    {
+     "text": "The Nilgiri hills",
+     "note": "Here the Western and Eastern Ghats meet."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The rivers start in the west but end in the east.",
+     "note": "Students expect rivers from the Western Ghats to reach the nearby Arabian Sea; the big ones flow east because the plateau slopes east."
+    },
+    {
+     "text": "The rainy side is the west, not the east.",
+     "note": "The eastern (leeward) side of the Western Ghats is a rain-shadow area and gets much less rain."
+    }
+   ]
+  },
+  "hi": {
+   "why": "घाट तय करते हैं कि भारत में कहाँ वर्षा होगी, नदियाँ कहाँ से निकलेंगी और सड़कें व रेल कहाँ चढ़ेंगी। पश्चिमी घाट गोदावरी, कृष्णा और कावेरी को जन्म देते हैं और पश्चिमी तट को देश के सबसे गीले हिस्सों में बनाते हैं। SSC पूछता है कि कौन-से घाट सतत हैं, कौन-से नदियों से कटे हैं, ये कहाँ मिलते हैं, दक्षिण की सबसे ऊँची चोटी, और नदियाँ पूर्व की ओर क्यों बहती हैं।",
+   "examples": [
+    {
+     "text": "भोर घाट, मुंबई और पुणे के बीच एक दर्रा",
+     "note": "पश्चिमी घाट सतत दीवार हैं, इसलिए आवाजाही दर्रों से होती है।"
+    },
+    {
+     "text": "अनाईमुडी, 2695 m",
+     "note": "पश्चिमी घाट और प्रायद्वीपीय भारत की सबसे ऊँची चोटी, केरल में।"
+    },
+    {
+     "text": "गोदावरी पूर्वी घाट को काटती है।",
+     "note": "पूर्व की ओर बहने वाली नदियाँ पूर्वी घाट को अलग-अलग पहाड़ियों में तोड़ देती हैं।"
+    },
+    {
+     "text": "नीलगिरि पहाड़ियाँ",
+     "note": "यहाँ पश्चिमी और पूर्वी घाट मिलते हैं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "नदियाँ पश्चिम में निकलती हैं पर पूर्व में समाप्त होती हैं।",
+     "note": "छात्र सोचते हैं कि पश्चिमी घाट की नदियाँ पास के अरब सागर में जाएँगी; बड़ी नदियाँ पूर्व की ओर बहती हैं क्योंकि पठार पूर्व की ओर ढला है।"
+    },
+    {
+     "text": "वर्षा वाली ढलान पश्चिमी है, पूर्वी नहीं।",
+     "note": "पश्चिमी घाट की पूर्वी (पवनविमुख) ढलान वृष्टि-छाया क्षेत्र है और वहाँ बहुत कम वर्षा होती है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "The two edges of the Deccan plateau",
+    "left": {
+     "title": "Western Ghats",
+     "items": [
+      "Continuous wall",
+      "Higher: about 900–1600 m",
+      "Crossed through passes",
+      "Heavy rain on western slopes"
+     ]
+    },
+    "right": {
+     "title": "Eastern Ghats",
+     "items": [
+      "Broken chain of hills",
+      "Lower: about 600 m",
+      "Cut by rivers to the Bay of Bengal",
+      "Meet the Western Ghats at the Nilgiris"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "दक्कन पठार के दो किनारे",
+    "left": {
+     "title": "पश्चिमी घाट",
+     "items": [
+      "सतत दीवार",
+      "ऊँचे: लगभग 900–1600 m",
+      "दर्रों से पार",
+      "पश्चिमी ढलानों पर भारी वर्षा"
+     ]
+    },
+    "right": {
+     "title": "पूर्वी घाट",
+     "items": [
+      "पहाड़ियों की टूटी शृंखला",
+      "नीचे: लगभग 600 m",
+      "बंगाल की खाड़ी जाने वाली नदियों से कटे",
+      "नीलगिरि में पश्चिमी घाट से मिलते"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A railway from Mumbai climbs the plateau through a narrow pass. Which range is it crossing?",
+    "steps": [
+     "Mumbai is on the west coast.",
+     "The range along the west coast is continuous, so passes are needed."
+    ],
+    "answer": "The Western Ghats."
+   },
+   "hi": {
+    "problem": "मुंबई से एक रेल लाइन संकरे दर्रे से पठार पर चढ़ती है। वह कौन-सी श्रेणी पार कर रही है?",
+    "steps": [
+     "मुंबई पश्चिमी तट पर है।",
+     "पश्चिमी तट के साथ वाली श्रेणी सतत है, इसलिए दर्रे चाहिए।"
+    ],
+    "answer": "पश्चिमी घाट।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Why are the Eastern Ghats broken into separate hills?",
+    "steps": [
+     "The Deccan plateau slopes gently towards the east.",
+     "So big rivers flow east to the Bay of Bengal.",
+     "On the way they cut through the eastern hills."
+    ],
+    "answer": "Rivers such as the Mahanadi, Godavari, Krishna and Kaveri have cut them."
+   },
+   "hi": {
+    "problem": "पूर्वी घाट अलग-अलग पहाड़ियों में क्यों टूटे हैं?",
+    "steps": [
+     "दक्कन पठार धीरे-धीरे पूर्व की ओर ढला है।",
+     "इसलिए बड़ी नदियाँ पूर्व में बंगाल की खाड़ी की ओर बहती हैं।",
+     "रास्ते में वे पूर्वी पहाड़ियों को काटती हैं।"
+    ],
+    "answer": "महानदी, गोदावरी, कृष्णा और कावेरी जैसी नदियों ने उन्हें काटा है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Name the highest peak of peninsular India.",
+    "steps": [
+     "The higher range of the south is the Western Ghats.",
+     "Its highest peak is in the Anaimalai hills of Kerala."
+    ],
+    "answer": "Anai Mudi (2695 m)."
+   },
+   "hi": {
+    "problem": "प्रायद्वीपीय भारत की सबसे ऊँची चोटी का नाम बताइए।",
+    "steps": [
+     "दक्षिण की ऊँची श्रेणी पश्चिमी घाट है।",
+     "इसकी सबसे ऊँची चोटी केरल की आनैमलाई पहाड़ियों में है।"
+    ],
+    "answer": "अनाईमुडी (2695 m)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Where do the Western and Eastern Ghats meet?",
+    "steps": [
+     "Follow both ranges south along the two coasts.",
+     "They join in a high hill block in Tamil Nadu."
+    ],
+    "answer": "In the Nilgiri hills."
+   },
+   "hi": {
+    "problem": "पश्चिमी और पूर्वी घाट कहाँ मिलते हैं?",
+    "steps": [
+     "दोनों श्रेणियों को दोनों तटों के साथ दक्षिण की ओर देखें।",
+     "वे तमिलनाडु में एक ऊँचे पहाड़ी खंड में जुड़ती हैं।"
+    ],
+    "answer": "नीलगिरि पहाड़ियों में।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Mumbai gets heavy monsoon rain but Pune, just east of the Western Ghats, gets much less. Why?",
+    "steps": [
+     "Moist winds from the Arabian Sea hit the western slopes.",
+     "Rising air cools and drops its rain on the west side.",
+     "Drier air goes down the eastern side."
+    ],
+    "answer": "Pune lies in the rain shadow of the Western Ghats."
+   },
+   "hi": {
+    "problem": "मुंबई में भारी मानसूनी वर्षा होती है, पर पश्चिमी घाट के ठीक पूर्व में पुणे में बहुत कम। क्यों?",
+    "steps": [
+     "अरब सागर की नम हवाएँ पश्चिमी ढलानों से टकराती हैं।",
+     "ऊपर उठती हवा ठंडी होकर पश्चिमी ओर वर्षा कर देती है।",
+     "सूखी हवा पूर्वी ओर नीचे उतरती है।"
+    ],
+    "answer": "पुणे पश्चिमी घाट की वृष्टि-छाया में है।"
+   }
+  }
+ ]
+}

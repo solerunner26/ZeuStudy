@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-independent-institutions",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Independent institutions",
+  "idea": "Finance Commission → recommendations on distribution of tax proceeds. Election Commission → supervising elections to Parliament and state legislatures.",
+  "example": [
+   "Clue: supervising elections to Parliament and state legislatures. Match: Election Commission. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "स्वतंत्र संस्थाएँ",
+  "idea": "वित्त आयोग → कर आय के बँटवारे की सिफारिश। निर्वाचन आयोग → संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण।",
+  "example": [
+   "संकेत: संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण। सही जोड़ी: निर्वाचन आयोग। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_11_1",
+   "answer": 1,
+   "en": {
+    "stem": "Who recommends sharing divisible tax proceeds between Union and states?",
+    "options": [
+     "Election Commission",
+     "Finance Commission",
+     "Speaker",
+     "State List"
+    ],
+    "why": "Finance Commission fits the clue: recommendations on distribution of tax proceeds. Compare Election Commission: supervising elections to Parliament and state legislatures.",
+    "alternate": "Swap the clue. If the question were about supervising elections to Parliament and state legislatures, choose Election Commission. Here look for recommendations on distribution of tax proceeds.",
+    "hint": "Finance Commission → recommendations on distribution of tax proceeds. Election Commission → supervising elections to Parliament and state legislatures."
+   },
+   "hi": {
+    "stem": "संघ और राज्यों में विभाज्य कर आय बाँटने की सिफारिश कौन करता है?",
+    "options": [
+     "निर्वाचन आयोग",
+     "वित्त आयोग",
+     "लोक सभा अध्यक्ष",
+     "राज्य सूची"
+    ],
+    "why": "वित्त आयोग का संकेत है: कर आय के बँटवारे की सिफारिश। तुलना करें: निर्वाचन आयोग — संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण’ की, तो उत्तर होता निर्वाचन आयोग। यहाँ देखें: कर आय के बँटवारे की सिफारिश।",
+    "hint": "वित्त आयोग → कर आय के बँटवारे की सिफारिश। निर्वाचन आयोग → संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण।"
+   }
+  },
+  {
+   "id": "GA_11_2",
+   "answer": 0,
+   "en": {
+    "stem": "Who supervises a general election to the Lok Sabha?",
+    "options": [
+     "Election Commission",
+     "Finance Commission",
+     "Speaker",
+     "Contingency Fund"
+    ],
+    "why": "Election Commission fits the clue: supervising elections to Parliament and state legislatures. Compare Finance Commission: recommendations on distribution of tax proceeds.",
+    "alternate": "Swap the clue. If the question were about recommendations on distribution of tax proceeds, choose Finance Commission. Here look for supervising elections to Parliament and state legislatures.",
+    "hint": "Finance Commission → recommendations on distribution of tax proceeds. Election Commission → supervising elections to Parliament and state legislatures."
+   },
+   "hi": {
+    "stem": "लोक सभा के आम चुनाव का अधीक्षण कौन करता है?",
+    "options": [
+     "निर्वाचन आयोग",
+     "वित्त आयोग",
+     "लोक सभा अध्यक्ष",
+     "आकस्मिकता निधि"
+    ],
+    "why": "निर्वाचन आयोग का संकेत है: संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण। तुलना करें: वित्त आयोग — कर आय के बँटवारे की सिफारिश।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘कर आय के बँटवारे की सिफारिश’ की, तो उत्तर होता वित्त आयोग। यहाँ देखें: संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण।",
+    "hint": "वित्त आयोग → कर आय के बँटवारे की सिफारिश। निर्वाचन आयोग → संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

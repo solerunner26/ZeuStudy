@@ -1,0 +1,468 @@
+{
+ "id": "u-quant-fixed-and-variable-cost",
+ "subject": "quant",
+ "chapter": "profit_loss",
+ "en": {
+  "title": "Fixed charge plus per-unit cost",
+  "idea": "Many bills have two parts. A fixed cost is paid once, whatever the quantity: a courier's booking fee, a taxi's starting fare, a phone plan's monthly rental. A variable cost depends on how much you use: a fee for each box, each km or each unit of electricity. Total cost = fixed cost + (cost per unit × number of units).\n\nTo find the cost per unit, first remove the fixed part, because it is not shared out over the units: cost per unit = (total − fixed) ÷ number of units. Dividing the whole bill by the number of units mixes the one-time charge into every unit and gives a wrong, larger answer.\n\nMethod: 1) Spot the one-time charge. 2) Subtract it from the total. 3) Divide what is left by the number of units. If the fixed charge is not given but two bills are, subtract one bill from the other: the fixed part cancels, and (change in cost) ÷ (change in units) = cost per unit. Then put the rate back into either bill to find the fixed part.\n\nIllustration: a courier charges ₹25 once plus a fee per box, and 4 boxes cost ₹49. Remove the fixed part: 49 − 25 = 24. Fee per box = 24 ÷ 4 = ₹6. Check: 25 + 4 × 6 = 49.",
+  "example": [
+   "A courier charges ₹25 once plus an equal fee per box. Sending 4 boxes costs ₹49. Find the fee per box.",
+   "Remove the fixed charge: 49 − 25 = 24.",
+   "Divide by the boxes: 24 ÷ 4 = 6.",
+   "₹6 per box — check: 25 + 4 × 6 = 49."
+  ]
+ },
+ "hi": {
+  "title": "स्थिर शुल्क और प्रति इकाई लागत (Fixed and variable cost)",
+  "idea": "कई बिलों के दो हिस्से होते हैं। स्थिर लागत (fixed cost) एक बार दी जाती है, मात्रा कितनी भी हो: कूरियर का बुकिंग शुल्क, टैक्सी का शुरुआती किराया, फ़ोन प्लान का मासिक किराया। बदलती लागत (variable cost) इस्तेमाल पर निर्भर है: हर डिब्बे, हर km या बिजली की हर यूनिट का शुल्क। कुल लागत = स्थिर लागत + (प्रति इकाई लागत × इकाइयों की संख्या)।\n\nप्रति इकाई लागत निकालने के लिए पहले स्थिर हिस्सा हटाएँ, क्योंकि वह इकाइयों में नहीं बँटता: प्रति इकाई लागत = (कुल − स्थिर) ÷ इकाइयों की संख्या। पूरे बिल को इकाइयों से भाग देने पर एक बार का शुल्क हर इकाई में मिल जाता है और उत्तर गलत, बड़ा आता है।\n\nतरीका: 1) एक बार वाला शुल्क पहचानें। 2) उसे कुल में से घटाएँ। 3) बचे हुए को इकाइयों की संख्या से भाग दें। अगर स्थिर शुल्क नहीं दिया पर दो बिल दिए हैं, तो एक बिल को दूसरे से घटाएँ: स्थिर हिस्सा कट जाता है, और (लागत में बदलाव) ÷ (इकाइयों में बदलाव) = प्रति इकाई लागत। फिर यह दर किसी भी बिल में रखकर स्थिर हिस्सा निकालें।\n\nउदाहरण: कूरियर एक बार ₹25 और हर डिब्बे का शुल्क लेता है, और 4 डिब्बों का ₹49 लगता है। स्थिर हिस्सा हटाएँ: 49 − 25 = 24। हर डिब्बे का शुल्क = 24 ÷ 4 = ₹6। जाँच: 25 + 4 × 6 = 49।",
+  "example": [
+   "एक कूरियर एक बार ₹25 और हर डिब्बे का बराबर शुल्क लेता है। 4 डिब्बे भेजने का ₹49 लगता है। हर डिब्बे का शुल्क ज्ञात करें।",
+   "स्थिर शुल्क हटाएँ: 49 − 25 = 24।",
+   "डिब्बों से भाग दें: 24 ÷ 4 = 6।",
+   "₹6 प्रति डिब्बा — जाँच: 25 + 4 × 6 = 49।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-13-1",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "A courier charges ₹25 once plus an equal fee per box. Sending 4 boxes costs ₹49. Find the fee per box in rupees.",
+    "options": [
+     "5",
+     "8",
+     "24",
+     "6"
+    ],
+    "why": "Remove the fixed charge: 49 − 25 = 24. Divide by the 4 boxes: 24 ÷ 4 = 6. Check: 25 + 4 × 6 = 49.",
+    "alternate": "Test the choices in the bill: 25 + 4 × fee must equal 49; only a fee of 6 gives that.",
+    "hint": "The ₹25 is paid once, not for each box. Take it out first."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹25 और हर डिब्बे पर बराबर शुल्क लेता है। 4 डिब्बे भेजने में ₹49 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "5",
+     "8",
+     "24",
+     "6"
+    ],
+    "why": "स्थिर शुल्क हटाएँ: 49 − 25 = 24। 4 डिब्बों से भाग दें: 24 ÷ 4 = 6। जाँच: 25 + 4 × 6 = 49।",
+    "alternate": "विकल्पों को बिल में रखकर देखें: 25 + 4 × शुल्क = 49 होना चाहिए; केवल 6 का शुल्क यह देता है।",
+    "hint": "₹25 एक बार दिया जाता है, हर डिब्बे के लिए नहीं। पहले उसे हटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-13-2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A courier charges ₹30 once plus an equal fee per box. Sending 5 boxes costs ₹65. Find the fee per box in rupees.",
+    "options": [
+     "7",
+     "35",
+     "9",
+     "6"
+    ],
+    "why": "Remove the fixed charge: 65 − 30 = 35. Divide by the 5 boxes: 35 ÷ 5 = 7. Check: 30 + 5 × 7 = 65.",
+    "alternate": "Test the choices in the bill: 30 + 5 × fee must equal 65; only a fee of 7 gives that.",
+    "hint": "The ₹30 is paid once, not for each box. Take it out first."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹30 और हर डिब्बे पर बराबर शुल्क लेता है। 5 डिब्बे भेजने में ₹65 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "7",
+     "35",
+     "9",
+     "6"
+    ],
+    "why": "स्थिर शुल्क हटाएँ: 65 − 30 = 35। 5 डिब्बों से भाग दें: 35 ÷ 5 = 7। जाँच: 30 + 5 × 7 = 65।",
+    "alternate": "विकल्पों को बिल में रखकर देखें: 30 + 5 × शुल्क = 65 होना चाहिए; केवल 7 का शुल्क यह देता है।",
+    "hint": "₹30 एक बार दिया जाता है, हर डिब्बे के लिए नहीं। पहले उसे हटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-13-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "A courier charges ₹35 once plus an equal fee per box. Sending 6 boxes costs ₹83. Find the fee per box in rupees.",
+    "options": [
+     "7",
+     "8",
+     "10",
+     "48"
+    ],
+    "why": "Remove the fixed charge: 83 − 35 = 48. Divide by the 6 boxes: 48 ÷ 6 = 8. Check: 35 + 6 × 8 = 83.",
+    "alternate": "Test the choices in the bill: 35 + 6 × fee must equal 83; only a fee of 8 gives that.",
+    "hint": "The ₹35 is paid once, not for each box. Take it out first."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹35 और हर डिब्बे पर बराबर शुल्क लेता है। 6 डिब्बे भेजने में ₹83 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "7",
+     "8",
+     "10",
+     "48"
+    ],
+    "why": "स्थिर शुल्क हटाएँ: 83 − 35 = 48। 6 डिब्बों से भाग दें: 48 ÷ 6 = 8। जाँच: 35 + 6 × 8 = 83।",
+    "alternate": "विकल्पों को बिल में रखकर देखें: 35 + 6 × शुल्क = 83 होना चाहिए; केवल 8 का शुल्क यह देता है।",
+    "hint": "₹35 एक बार दिया जाता है, हर डिब्बे के लिए नहीं। पहले उसे हटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-28-1",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A courier charges ₹40 once plus an equal fee per box. Sending 3 boxes costs ₹67. Find the fee per box in rupees.",
+    "options": [
+     "9",
+     "27",
+     "11",
+     "8"
+    ],
+    "why": "Remove the fixed charge: 67 − 40 = 27. Divide by the 3 boxes: 27 ÷ 3 = 9. Check: 40 + 3 × 9 = 67.",
+    "alternate": "Test the choices in the bill: 40 + 3 × fee must equal 67; only a fee of 9 gives that.",
+    "hint": "The ₹40 is paid once, not for each box. Take it out first."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹40 और हर डिब्बे पर बराबर शुल्क लेता है। 3 डिब्बे भेजने में ₹67 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "9",
+     "27",
+     "11",
+     "8"
+    ],
+    "why": "स्थिर शुल्क हटाएँ: 67 − 40 = 27। 3 डिब्बों से भाग दें: 27 ÷ 3 = 9। जाँच: 40 + 3 × 9 = 67।",
+    "alternate": "विकल्पों को बिल में रखकर देखें: 40 + 3 × शुल्क = 67 होना चाहिए; केवल 9 का शुल्क यह देता है।",
+    "hint": "₹40 एक बार दिया जाता है, हर डिब्बे के लिए नहीं। पहले उसे हटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-28-2",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A courier charges ₹45 once plus an equal fee per box. Sending 4 boxes costs ₹85. Find the fee per box in rupees.",
+    "options": [
+     "9",
+     "10",
+     "12",
+     "40"
+    ],
+    "why": "Remove the fixed charge: 85 − 45 = 40. Divide by the 4 boxes: 40 ÷ 4 = 10. Check: 45 + 4 × 10 = 85.",
+    "alternate": "Test the choices in the bill: 45 + 4 × fee must equal 85; only a fee of 10 gives that.",
+    "hint": "The ₹45 is paid once, not for each box. Take it out first."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹45 और हर डिब्बे पर बराबर शुल्क लेता है। 4 डिब्बे भेजने में ₹85 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "9",
+     "10",
+     "12",
+     "40"
+    ],
+    "why": "स्थिर शुल्क हटाएँ: 85 − 45 = 40। 4 डिब्बों से भाग दें: 40 ÷ 4 = 10। जाँच: 45 + 4 × 10 = 85।",
+    "alternate": "विकल्पों को बिल में रखकर देखें: 45 + 4 × शुल्क = 85 होना चाहिए; केवल 10 का शुल्क यह देता है।",
+    "hint": "₹45 एक बार दिया जाता है, हर डिब्बे के लिए नहीं। पहले उसे हटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-28-3",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "A courier charges ₹50 once plus an equal fee per box. Sending 5 boxes costs ₹105. Find the fee per box in rupees.",
+    "options": [
+     "55",
+     "13",
+     "11",
+     "10"
+    ],
+    "why": "Remove the fixed charge: 105 − 50 = 55. Divide by the 5 boxes: 55 ÷ 5 = 11. Check: 50 + 5 × 11 = 105.",
+    "alternate": "Test the choices in the bill: 50 + 5 × fee must equal 105; only a fee of 11 gives that.",
+    "hint": "The ₹50 is paid once, not for each box. Take it out first."
+   },
+   "hi": {
+    "stem": "कूरियर एक बार ₹50 और हर डिब्बे पर बराबर शुल्क लेता है। 5 डिब्बे भेजने में ₹105 लगे। प्रति डिब्बा शुल्क रुपये में निकालें।",
+    "options": [
+     "55",
+     "13",
+     "11",
+     "10"
+    ],
+    "why": "स्थिर शुल्क हटाएँ: 105 − 50 = 55। 5 डिब्बों से भाग दें: 55 ÷ 5 = 11। जाँच: 50 + 5 × 11 = 105।",
+    "alternate": "विकल्पों को बिल में रखकर देखें: 50 + 5 × शुल्क = 105 होना चाहिए; केवल 11 का शुल्क यह देता है।",
+    "hint": "₹50 एक बार दिया जाता है, हर डिब्बे के लिए नहीं। पहले उसे हटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-28-4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A taxi charges ₹45 fixed plus ₹14 per km. A trip costs ₹311. How many km long was the trip?",
+    "options": [
+     "19",
+     "22",
+     "17",
+     "21"
+    ],
+    "why": "Remove the fixed charge: 311 − 45 = 266. Distance = 266 ÷ 14 = 19 km.",
+    "alternate": "Check: 45 + 19 × 14 = 45 + 266 = 311.",
+    "hint": "Take out the ₹45 before dividing by the rate per km."
+   },
+   "hi": {
+    "stem": "एक टैक्सी ₹45 स्थिर और ₹14 प्रति km लेती है। एक सफ़र का ₹311 लगा। सफ़र कितने km का था?",
+    "options": [
+     "19",
+     "22",
+     "17",
+     "21"
+    ],
+    "why": "स्थिर शुल्क हटाएँ: 311 − 45 = 266। दूरी = 266 ÷ 14 = 19 km।",
+    "alternate": "जाँच: 45 + 19 × 14 = 45 + 266 = 311।",
+    "hint": "प्रति km दर से भाग देने से पहले ₹45 हटाएँ।"
+   }
+  },
+  {
+   "id": "Maths-28-5",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "A gas agency charges a fixed monthly fee plus a rate per unit. 30 units cost ₹1020 and 45 units cost ₹1470. What is the fixed monthly fee?",
+    "options": [
+     "30",
+     "34",
+     "120",
+     "150"
+    ],
+    "why": "The extra 15 units cost 1470 − 1020 = 450, so the rate is 450 ÷ 15 = 30 per unit. Fixed fee = 1020 − 30 × 30 = 120.",
+    "alternate": "Check with the other bill: 120 + 45 × 30 = 120 + 1350 = 1470.",
+    "hint": "Subtract the two bills to remove the fixed fee and find the rate first."
+   },
+   "hi": {
+    "stem": "एक गैस एजेंसी स्थिर मासिक शुल्क और प्रति यूनिट दर लेती है। 30 यूनिट का ₹1020 और 45 यूनिट का ₹1470 लगता है। स्थिर मासिक शुल्क कितना है?",
+    "options": [
+     "30",
+     "34",
+     "120",
+     "150"
+    ],
+    "why": "अतिरिक्त 15 यूनिट का 1470 − 1020 = 450, तो दर 450 ÷ 15 = 30 प्रति यूनिट। स्थिर शुल्क = 1020 − 30 × 30 = 120।",
+    "alternate": "दूसरे बिल से जाँच: 120 + 45 × 30 = 120 + 1350 = 1470।",
+    "hint": "पहले दोनों बिल घटाकर स्थिर शुल्क हटाएँ और दर निकालें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Taxi fares, electricity and water bills, mobile plans, factory costs and courier charges all work like this. SSC uses it in arithmetic word problems and in data interpretation: finding the rate per unit, the fixed charge, or the bill for a new quantity. It is also the simplest example of a straight-line equation in algebra, total = a + b × units.",
+   "examples": [
+    {
+     "text": "Taxi: ₹50 + ₹12 per km; 10 km costs 50 + 120 = ₹170.",
+     "note": "The fixed part is paid once; the per-km part is multiplied by 10."
+    },
+    {
+     "text": "Bill ₹620 = ₹200 rental + 140 units, so per unit = 420 ÷ 140 = ₹3.",
+     "note": "Remove the rental before dividing."
+    },
+    {
+     "text": "5 km for ₹90 and 8 km for ₹126: per km = 36 ÷ 3 = ₹12, fixed = 90 − 60 = ₹30.",
+     "note": "The difference of two bills removes the fixed part."
+    },
+    {
+     "text": "Gym: ₹500 joining + ₹800 a month; 6 months = 500 + 4800 = ₹5300.",
+     "note": "The joining fee is paid only once, not every month."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Wrong: cost per unit = total ÷ units.",
+     "note": "₹49 ÷ 4 boxes = ₹12.25 still contains the ₹25 fee; the real fee is ₹6 a box."
+    },
+    {
+     "text": "The average cost per unit falls as you buy more.",
+     "note": "The fixed cost is spread over more units: 1 box costs ₹31 in all, but 10 boxes cost ₹85, only ₹8.5 each."
+    }
+   ]
+  },
+  "hi": {
+   "why": "टैक्सी किराया, बिजली और पानी के बिल, मोबाइल प्लान, कारखाने की लागत और कूरियर शुल्क सब ऐसे ही चलते हैं। SSC इसे अंकगणित के शाब्दिक प्रश्नों और आँकड़ों की व्याख्या (DI) में पूछता है: प्रति इकाई दर, स्थिर शुल्क, या नई मात्रा का बिल निकालना। यह बीजगणित के सीधी रेखा वाले समीकरण का सबसे आसान उदाहरण भी है, कुल = a + b × इकाइयाँ।",
+   "examples": [
+    {
+     "text": "टैक्सी: ₹50 + ₹12 प्रति km; 10 km का 50 + 120 = ₹170।",
+     "note": "स्थिर हिस्सा एक बार; प्रति km वाला हिस्सा 10 से गुणा।"
+    },
+    {
+     "text": "बिल ₹620 = ₹200 किराया + 140 यूनिट, तो प्रति यूनिट = 420 ÷ 140 = ₹3।",
+     "note": "भाग देने से पहले किराया हटाएँ।"
+    },
+    {
+     "text": "5 km का ₹90 और 8 km का ₹126: प्रति km = 36 ÷ 3 = ₹12, स्थिर = 90 − 60 = ₹30।",
+     "note": "दो बिलों का अंतर स्थिर हिस्सा हटा देता है।"
+    },
+    {
+     "text": "जिम: ₹500 प्रवेश शुल्क + ₹800 मासिक; 6 महीने = 500 + 4800 = ₹5300।",
+     "note": "प्रवेश शुल्क केवल एक बार लगता है, हर महीने नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "गलत: प्रति इकाई लागत = कुल ÷ इकाइयाँ।",
+     "note": "₹49 ÷ 4 डिब्बे = ₹12.25 में ₹25 का शुल्क मिला है; असली शुल्क ₹6 प्रति डिब्बा है।"
+    },
+    {
+     "text": "ज़्यादा खरीदने पर प्रति इकाई औसत लागत घटती है।",
+     "note": "स्थिर लागत ज़्यादा इकाइयों में बँटती है: 1 डिब्बे का कुल ₹31, पर 10 डिब्बों का ₹85, यानी हर एक ₹8.5।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Courier bill for 4 boxes",
+    "parts": [
+     {
+      "text": "Total ₹49",
+      "tag": "the whole bill"
+     },
+     {
+      "text": "= ₹25",
+      "tag": "fixed: paid once"
+     },
+     {
+      "text": "+ 4 × ₹6",
+      "tag": "variable: units × rate"
+     },
+     {
+      "text": "rate = (49 − 25) ÷ 4",
+      "tag": "remove the fixed part, then divide"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "4 डिब्बों का कूरियर बिल",
+    "parts": [
+     {
+      "text": "कुल ₹49",
+      "tag": "पूरा बिल"
+     },
+     {
+      "text": "= ₹25",
+      "tag": "स्थिर: एक बार"
+     },
+     {
+      "text": "+ 4 × ₹6",
+      "tag": "बदलती: इकाइयाँ × दर"
+     },
+     {
+      "text": "दर = (49 − 25) ÷ 4",
+      "tag": "स्थिर हिस्सा हटाएँ, फिर भाग दें"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A courier charges ₹25 once plus an equal fee per box. Sending 4 boxes costs ₹49. Find the fee per box.",
+    "steps": [
+     "Remove the fixed charge: 49 − 25 = 24.",
+     "Divide by the boxes: 24 ÷ 4 = 6."
+    ],
+    "answer": "₹6 per box — check: 25 + 4 × 6 = 49."
+   },
+   "hi": {
+    "problem": "एक कूरियर एक बार ₹25 और हर डिब्बे का बराबर शुल्क लेता है। 4 डिब्बे भेजने का ₹49 लगता है। हर डिब्बे का शुल्क ज्ञात करें।",
+    "steps": [
+     "स्थिर शुल्क हटाएँ: 49 − 25 = 24।",
+     "डिब्बों से भाग दें: 24 ÷ 4 = 6।"
+    ],
+    "answer": "₹6 प्रति डिब्बा — जाँच: 25 + 4 × 6 = 49।"
+   }
+  },
+  {
+   "en": {
+    "problem": "An electrician charges a visit fee of ₹150 and ₹200 per hour. What is the bill for 3 hours?",
+    "steps": [
+     "Variable part: 3 × 200 = 600.",
+     "Total: 150 + 600 = 750."
+    ],
+    "answer": "₹750."
+   },
+   "hi": {
+    "problem": "एक इलेक्ट्रीशियन ₹150 आने का शुल्क और ₹200 प्रति घंटा लेता है। 3 घंटे का बिल कितना होगा?",
+    "steps": [
+     "बदलता हिस्सा: 3 × 200 = 600।",
+     "कुल: 150 + 600 = 750।"
+    ],
+    "answer": "₹750।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A taxi charges ₹40 plus ₹15 per km. A ride cost ₹220. How many km was it?",
+    "steps": [
+     "220 − 40 = 180.",
+     "180 ÷ 15 = 12."
+    ],
+    "answer": "12 km."
+   },
+   "hi": {
+    "problem": "एक टैक्सी ₹40 और ₹15 प्रति km लेती है। एक सफ़र का ₹220 लगा। सफ़र कितने km का था?",
+    "steps": [
+     "220 − 40 = 180।",
+     "180 ÷ 15 = 12।"
+    ],
+    "answer": "12 km।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A plumber charges a fixed fee plus a rate per hour. 3 hours cost ₹550 and 5 hours cost ₹850. Find the fixed fee.",
+    "steps": [
+     "The extra 2 hours cost 850 − 550 = 300.",
+     "Rate = 300 ÷ 2 = 150 per hour.",
+     "Fixed fee = 550 − 3 × 150 = 100."
+    ],
+    "answer": "₹100 — check: 100 + 5 × 150 = 850."
+   },
+   "hi": {
+    "problem": "एक प्लंबर स्थिर शुल्क और प्रति घंटा दर लेता है। 3 घंटे का ₹550 और 5 घंटे का ₹850 लगता है। स्थिर शुल्क ज्ञात करें।",
+    "steps": [
+     "अतिरिक्त 2 घंटों का 850 − 550 = 300।",
+     "दर = 300 ÷ 2 = 150 प्रति घंटा।",
+     "स्थिर शुल्क = 550 − 3 × 150 = 100।"
+    ],
+    "answer": "₹100 — जाँच: 100 + 5 × 150 = 850।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Plan A costs ₹200 a month + ₹2 per call. Plan B costs ₹500 a month + ₹0.50 per call. For how many calls do both cost the same?",
+    "steps": [
+     "Plan B’s fixed cost is 500 − 200 = 300 more.",
+     "Plan B saves 2 − 0.50 = 1.50 on each call.",
+     "Calls = 300 ÷ 1.50 = 200."
+    ],
+    "answer": "200 calls — both plans then cost ₹600."
+   },
+   "hi": {
+    "problem": "प्लान A: ₹200 मासिक + ₹2 प्रति कॉल। प्लान B: ₹500 मासिक + ₹0.50 प्रति कॉल। कितनी कॉलों पर दोनों का खर्च बराबर होगा?",
+    "steps": [
+     "प्लान B की स्थिर लागत 500 − 200 = 300 ज़्यादा है।",
+     "प्लान B हर कॉल पर 2 − 0.50 = 1.50 बचाता है।",
+     "कॉलें = 300 ÷ 1.50 = 200।"
+    ],
+    "answer": "200 कॉल — तब दोनों प्लान ₹600 के होते हैं।"
+   }
+  }
+ ]
+}

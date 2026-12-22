@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-constitutional-remedies",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Constitutional remedies",
+  "idea": "Article 32 → moving the Supreme Court to enforce fundamental rights. Article 226 → High Court writs for fundamental rights and other purposes.",
+  "example": [
+   "Clue: High Court writs for fundamental rights and other purposes. Match: Article 226. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "संवैधानिक उपचार",
+  "idea": "अनुच्छेद 32 → मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना। अनुच्छेद 226 → मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट।",
+  "example": [
+   "संकेत: मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट। सही जोड़ी: अनुच्छेद 226। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_05_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which right takes a fundamental rights petition directly to the Supreme Court?",
+    "options": [
+     "Article 32",
+     "Article 226",
+     "Article 21",
+     "Article 25"
+    ],
+    "why": "Article 32 fits the clue: moving the Supreme Court to enforce fundamental rights. Compare Article 226: High Court writs for fundamental rights and other purposes.",
+    "alternate": "Swap the clue. If the question were about High Court writs for fundamental rights and other purposes, choose Article 226. Here look for moving the Supreme Court to enforce fundamental rights.",
+    "hint": "Article 32 → moving the Supreme Court to enforce fundamental rights. Article 226 → High Court writs for fundamental rights and other purposes."
+   },
+   "hi": {
+    "stem": "मूल अधिकार की याचिका सीधे सर्वोच्च न्यायालय ले जाने का अधिकार कहाँ है?",
+    "options": [
+     "अनुच्छेद 32",
+     "अनुच्छेद 226",
+     "अनुच्छेद 21",
+     "अनुच्छेद 25"
+    ],
+    "why": "अनुच्छेद 32 का संकेत है: मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना। तुलना करें: अनुच्छेद 226 — मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट’ की, तो उत्तर होता अनुच्छेद 226। यहाँ देखें: मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना।",
+    "hint": "अनुच्छेद 32 → मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना। अनुच्छेद 226 → मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट।"
+   }
+  },
+  {
+   "id": "GA_05_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which provision allows a High Court writ beyond fundamental rights?",
+    "options": [
+     "Article 21",
+     "Article 226",
+     "Article 32",
+     "Article 23"
+    ],
+    "why": "Article 226 fits the clue: High Court writs for fundamental rights and other purposes. Compare Article 32: moving the Supreme Court to enforce fundamental rights.",
+    "alternate": "Swap the clue. If the question were about moving the Supreme Court to enforce fundamental rights, choose Article 32. Here look for High Court writs for fundamental rights and other purposes.",
+    "hint": "Article 32 → moving the Supreme Court to enforce fundamental rights. Article 226 → High Court writs for fundamental rights and other purposes."
+   },
+   "hi": {
+    "stem": "मूल अधिकारों से आगे भी उच्च न्यायालय की रिट किसमें संभव है?",
+    "options": [
+     "अनुच्छेद 21",
+     "अनुच्छेद 226",
+     "अनुच्छेद 32",
+     "अनुच्छेद 23"
+    ],
+    "why": "अनुच्छेद 226 का संकेत है: मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट। तुलना करें: अनुच्छेद 32 — मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना’ की, तो उत्तर होता अनुच्छेद 32। यहाँ देखें: मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट।",
+    "hint": "अनुच्छेद 32 → मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना। अनुच्छेद 226 → मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

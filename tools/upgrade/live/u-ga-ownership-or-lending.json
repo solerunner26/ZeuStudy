@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-ownership-or-lending",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Ownership or lending",
+  "idea": "Equity share → a stake in a company's ownership. Corporate bond → a company borrows from the holder.",
+  "example": [
+   "Clue: a company borrows from the holder. Match: Corporate bond. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "स्वामित्व या उधार",
+  "idea": "इक्विटी शेयर → कंपनी के स्वामित्व में हिस्सा। कॉरपोरेट बॉन्ड → कंपनी धारक से ऋण लेती है।",
+  "example": [
+   "संकेत: कंपनी धारक से ऋण लेती है। सही जोड़ी: कॉरपोरेट बॉन्ड। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_22_1",
+   "answer": 0,
+   "en": {
+    "stem": "An investor owns a fraction of a company through which instrument?",
+    "options": [
+     "Equity share",
+     "Corporate bond"
+    ],
+    "why": "Equity share fits the clue: a stake in a company's ownership. Compare Corporate bond: a company borrows from the holder.",
+    "alternate": "Swap the clue. If the question were about a company borrows from the holder, choose Corporate bond. Here look for a stake in a company's ownership.",
+    "hint": "Equity share → a stake in a company's ownership. Corporate bond → a company borrows from the holder."
+   },
+   "hi": {
+    "stem": "किस साधन से निवेशक कंपनी का आंशिक मालिक बनता है?",
+    "options": [
+     "इक्विटी शेयर",
+     "कॉरपोरेट बॉन्ड"
+    ],
+    "why": "इक्विटी शेयर का संकेत है: कंपनी के स्वामित्व में हिस्सा। तुलना करें: कॉरपोरेट बॉन्ड — कंपनी धारक से ऋण लेती है।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘कंपनी धारक से ऋण लेती है’ की, तो उत्तर होता कॉरपोरेट बॉन्ड। यहाँ देखें: कंपनी के स्वामित्व में हिस्सा।",
+    "hint": "इक्विटी शेयर → कंपनी के स्वामित्व में हिस्सा। कॉरपोरेट बॉन्ड → कंपनी धारक से ऋण लेती है।"
+   }
+  },
+  {
+   "id": "GA_22_2",
+   "answer": 1,
+   "en": {
+    "stem": "A company promises repayment of borrowed principal at maturity. Which debt security fits?",
+    "options": [
+     "Equity share",
+     "Corporate bond"
+    ],
+    "why": "Corporate bond fits the clue: a company borrows from the holder. Compare Equity share: a stake in a company's ownership.",
+    "alternate": "Swap the clue. If the question were about a stake in a company's ownership, choose Equity share. Here look for a company borrows from the holder.",
+    "hint": "Equity share → a stake in a company's ownership. Corporate bond → a company borrows from the holder."
+   },
+   "hi": {
+    "stem": "कंपनी परिपक्वता पर उधार की मूल राशि चुकाने का वादा करती है। कौन सा ऋण साधन है?",
+    "options": [
+     "इक्विटी शेयर",
+     "कॉरपोरेट बॉन्ड"
+    ],
+    "why": "कॉरपोरेट बॉन्ड का संकेत है: कंपनी धारक से ऋण लेती है। तुलना करें: इक्विटी शेयर — कंपनी के स्वामित्व में हिस्सा।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘कंपनी के स्वामित्व में हिस्सा’ की, तो उत्तर होता इक्विटी शेयर। यहाँ देखें: कंपनी धारक से ऋण लेती है।",
+    "hint": "इक्विटी शेयर → कंपनी के स्वामित्व में हिस्सा। कॉरपोरेट बॉन्ड → कंपनी धारक से ऋण लेती है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

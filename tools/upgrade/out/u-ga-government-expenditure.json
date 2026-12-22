@@ -1,0 +1,380 @@
+{
+ "id": "u-ga-government-expenditure",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Revenue expenditure and capital expenditure",
+  "idea": "Every rupee the government spends falls into one of two groups, and the test is simple: what does the government have after spending it?\n\nCapital expenditure creates an asset or reduces a liability. Building roads, bridges, dams, hospitals and office buildings, buying machinery, giving loans to states or public sector companies (the government gets a claim to be repaid), and repaying the principal of its own loans (debt falls) are all capital expenditure. It builds the country's capacity for the future.\n\nRevenue expenditure is spending that creates no asset and reduces no liability. It keeps the government running: salaries, pensions, interest payments on debt, subsidies (food, fertiliser), running and maintenance costs, and grants given to states and other bodies. Once spent, it is used up.\n\nMethod: 1) After the spending, does the government own something lasting? → capital. 2) Does the government owe less? → capital. 3) Has the government gained a claim to be repaid (a loan given)? → capital. 4) None of these → revenue. Two traps: interest paid is revenue, but repaying principal is capital. And in the Union budget, grants to states are counted as revenue expenditure even when the states use them to build assets, because the asset does not belong to the Union.\n\nIllustration: paying the electricity bill of a ministry is revenue expenditure; building a new ministry building is capital expenditure. Economists welcome a higher share of capital expenditure because it adds to future growth.",
+  "example": [
+   "A department pays salaries of its staff. Classify the spending.",
+   "Is an asset created? No.",
+   "Is a liability reduced? No.",
+   "Revenue expenditure."
+  ]
+ },
+ "hi": {
+  "title": "राजस्व व्यय और पूँजीगत व्यय",
+  "idea": "सरकार का खर्च किया हर रुपया दो में से एक समूह में आता है, और जाँच आसान है: खर्च के बाद सरकार के पास क्या है?\n\nपूँजीगत व्यय (capital expenditure) कोई संपत्ति बनाता है या कोई दायित्व (liability) घटाता है। सड़क, पुल, बाँध, अस्पताल और कार्यालय भवन बनाना, मशीनें खरीदना, राज्यों या सरकारी कंपनियों को ऋण देना (सरकार को वापसी का दावा मिलता है), और अपने ऋण का मूलधन चुकाना (कर्ज़ घटता है) — ये सब पूँजीगत व्यय हैं। यह भविष्य के लिए देश की क्षमता बनाता है।\n\nराजस्व व्यय (revenue expenditure) वह खर्च है जो न कोई संपत्ति बनाता है, न कोई दायित्व घटाता है। यह सरकार को चलाए रखता है: वेतन, पेंशन, कर्ज़ पर ब्याज, सब्सिडी (अनाज, खाद), संचालन और रखरखाव का खर्च, और राज्यों व अन्य संस्थाओं को दिए गए अनुदान। खर्च होते ही यह खत्म हो जाता है।\n\nतरीका: 1) खर्च के बाद क्या सरकार के पास कुछ टिकाऊ है? → पूँजीगत। 2) क्या सरकार का कर्ज़ घटा? → पूँजीगत। 3) क्या सरकार को वापसी का दावा मिला (दिया गया ऋण)? → पूँजीगत। 4) कुछ नहीं → राजस्व। दो जाल: चुकाया गया ब्याज राजस्व व्यय है, पर मूलधन चुकाना पूँजीगत। और संघीय बजट में राज्यों को दिए अनुदान राजस्व व्यय गिने जाते हैं, चाहे राज्य उनसे संपत्ति बनाएँ, क्योंकि वह संपत्ति संघ की नहीं होती।\n\nउदाहरण: किसी मंत्रालय का बिजली बिल चुकाना राजस्व व्यय है; नया मंत्रालय भवन बनाना पूँजीगत व्यय है। अर्थशास्त्री पूँजीगत व्यय का ज़्यादा हिस्सा अच्छा मानते हैं क्योंकि यह भविष्य की वृद्धि बढ़ाता है।",
+  "example": [
+   "एक विभाग अपने कर्मचारियों का वेतन देता है। खर्च वर्गीकृत करें।",
+   "क्या संपत्ति बनी? नहीं।",
+   "क्या दायित्व घटा? नहीं।",
+   "राजस्व व्यय।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "How the government splits its spending tells us whether it is investing in the future or only running day-to-day affairs. Budget news often talks about a rise in 'capex' (capital expenditure). SSC asks you to classify items such as salaries, interest, loan repayment, loans to states and construction.",
+   "examples": [
+    {
+     "text": "Salaries of government employees",
+     "note": "No asset, no fall in debt: revenue expenditure."
+    },
+    {
+     "text": "Building a national highway",
+     "note": "Creates a lasting asset: capital expenditure."
+    },
+    {
+     "text": "Repaying the principal of a loan",
+     "note": "Reduces a liability: capital expenditure."
+    },
+    {
+     "text": "Interest paid on government debt",
+     "note": "Debt is not reduced: revenue expenditure."
+    },
+    {
+     "text": "Loan given to a state government",
+     "note": "The Union gains a claim to be repaid: capital expenditure."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Grants to states for building schools",
+     "note": "Revenue expenditure for the Union, because the asset belongs to the state, not the Union."
+    },
+    {
+     "text": "Interest vs principal",
+     "note": "Paying interest is revenue expenditure; paying back principal is capital expenditure."
+    }
+   ]
+  },
+  "hi": {
+   "why": "सरकार अपना खर्च कैसे बाँटती है, इससे पता चलता है कि वह भविष्य में निवेश कर रही है या केवल रोज़ का काम चला रही है। बजट की खबरों में अक्सर 'कैपेक्स' (पूँजीगत व्यय) बढ़ने की बात होती है। SSC वेतन, ब्याज, ऋण चुकाना, राज्यों को ऋण और निर्माण जैसी मदों को वर्गीकृत करने को कहता है।",
+   "examples": [
+    {
+     "text": "सरकारी कर्मचारियों के वेतन",
+     "note": "न संपत्ति, न कर्ज़ में कमी: राजस्व व्यय।"
+    },
+    {
+     "text": "राष्ट्रीय राजमार्ग बनाना",
+     "note": "टिकाऊ संपत्ति बनती है: पूँजीगत व्यय।"
+    },
+    {
+     "text": "ऋण का मूलधन चुकाना",
+     "note": "दायित्व घटता है: पूँजीगत व्यय।"
+    },
+    {
+     "text": "सरकारी कर्ज़ पर चुकाया ब्याज",
+     "note": "कर्ज़ नहीं घटता: राजस्व व्यय।"
+    },
+    {
+     "text": "राज्य सरकार को दिया ऋण",
+     "note": "संघ को वापसी का दावा मिलता है: पूँजीगत व्यय।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "स्कूल बनाने के लिए राज्यों को अनुदान",
+     "note": "संघ के लिए राजस्व व्यय, क्योंकि संपत्ति राज्य की है, संघ की नहीं।"
+    },
+    {
+     "text": "ब्याज बनाम मूलधन",
+     "note": "ब्याज चुकाना राजस्व व्यय है; मूलधन लौटाना पूँजीगत व्यय।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Classify any spending in three questions",
+    "steps": [
+     "Does it create an asset the government owns? Yes → capital",
+     "Does it reduce what the government owes? Yes → capital",
+     "Is it a loan given that must be repaid? Yes → capital",
+     "None of these → revenue expenditure"
+    ]
+   },
+   "hi": {
+    "caption": "तीन प्रश्नों से कोई भी खर्च वर्गीकृत करें",
+    "steps": [
+     "क्या इससे सरकार की अपनी संपत्ति बनती है? हाँ → पूँजीगत",
+     "क्या इससे सरकार का कर्ज़ घटता है? हाँ → पूँजीगत",
+     "क्या यह दिया गया ऋण है जो लौटेगा? हाँ → पूँजीगत",
+     "कोई नहीं → राजस्व व्यय"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A department pays salaries of its staff. Classify the spending.",
+    "steps": [
+     "Is an asset created? No.",
+     "Is a liability reduced? No."
+    ],
+    "answer": "Revenue expenditure."
+   },
+   "hi": {
+    "problem": "एक विभाग अपने कर्मचारियों का वेतन देता है। खर्च वर्गीकृत करें।",
+    "steps": [
+     "क्या संपत्ति बनी? नहीं।",
+     "क्या दायित्व घटा? नहीं।"
+    ],
+    "answer": "राजस्व व्यय।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The government builds a new highway. Classify.",
+    "steps": [
+     "A lasting asset owned by the government is created."
+    ],
+    "answer": "Capital expenditure."
+   },
+   "hi": {
+    "problem": "सरकार एक नया राजमार्ग बनाती है। वर्गीकृत करें।",
+    "steps": [
+     "सरकार की एक टिकाऊ संपत्ति बनती है।"
+    ],
+    "answer": "पूँजीगत व्यय।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The government repays ₹500 crore of principal and pays ₹50 crore of interest on a loan. Classify each.",
+    "steps": [
+     "Principal repaid → debt falls by ₹500 crore → capital.",
+     "Interest paid → debt unchanged → revenue."
+    ],
+    "answer": "₹500 crore capital expenditure; ₹50 crore revenue expenditure."
+   },
+   "hi": {
+    "problem": "सरकार एक ऋण का ₹500 करोड़ मूलधन लौटाती है और ₹50 करोड़ ब्याज देती है। दोनों को वर्गीकृत करें।",
+    "steps": [
+     "मूलधन लौटाया → कर्ज़ ₹500 करोड़ घटा → पूँजीगत।",
+     "ब्याज दिया → कर्ज़ वैसा ही → राजस्व।"
+    ],
+    "answer": "₹500 करोड़ पूँजीगत व्यय; ₹50 करोड़ राजस्व व्यय।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The Union gives a loan to a state government. Classify.",
+    "steps": [
+     "The Union gets a claim: the state must repay.",
+     "A financial asset is created."
+    ],
+    "answer": "Capital expenditure."
+   },
+   "hi": {
+    "problem": "संघ एक राज्य सरकार को ऋण देता है। वर्गीकृत करें।",
+    "steps": [
+     "संघ को दावा मिलता है: राज्य को लौटाना होगा।",
+     "एक वित्तीय संपत्ति बनती है।"
+    ],
+    "answer": "पूँजीगत व्यय।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The Union gives a grant to a state to build schools. How is it shown in the Union budget?",
+    "steps": [
+     "A grant is not repaid, so the Union gets no claim.",
+     "The schools belong to the state, not the Union."
+    ],
+    "answer": "Revenue expenditure for the Union."
+   },
+   "hi": {
+    "problem": "संघ एक राज्य को स्कूल बनाने के लिए अनुदान देता है। संघीय बजट में यह कैसे दिखेगा?",
+    "steps": [
+     "अनुदान लौटाया नहीं जाता, इसलिए संघ को कोई दावा नहीं मिलता।",
+     "स्कूल राज्य के होंगे, संघ के नहीं।"
+    ],
+    "answer": "संघ के लिए राजस्व व्यय।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_25_1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A department pays routine office electricity bills. Classify this spending.",
+    "options": [
+     "Revenue expenditure",
+     "Capital expenditure"
+    ],
+    "why": "Revenue expenditure fits the clue: routine spending without creating assets or reducing liabilities. Compare Capital expenditure: asset creation or reduction in liabilities.",
+    "alternate": "Swap the clue. If the question were about asset creation or reduction in liabilities, choose Capital expenditure. Here look for routine spending without creating assets or reducing liabilities.",
+    "hint": "Revenue expenditure → routine spending without creating assets or reducing liabilities. Capital expenditure → asset creation or reduction in liabilities."
+   },
+   "hi": {
+    "stem": "विभाग कार्यालय का नियमित बिजली बिल चुकाता है। खर्च पहचानें।",
+    "options": [
+     "राजस्व व्यय",
+     "पूँजीगत व्यय"
+    ],
+    "why": "राजस्व व्यय का संकेत है: परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च। तुलना करें: पूँजीगत व्यय — संपत्ति निर्माण या दायित्व में कमी।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘संपत्ति निर्माण या दायित्व में कमी’ की, तो उत्तर होता पूँजीगत व्यय। यहाँ देखें: परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च।",
+    "hint": "राजस्व व्यय → परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च। पूँजीगत व्यय → संपत्ति निर्माण या दायित्व में कमी।"
+   }
+  },
+  {
+   "id": "GA_25_2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A ministry constructs its own permanent office building. Classify this outlay.",
+    "options": [
+     "Capital expenditure",
+     "Revenue expenditure"
+    ],
+    "why": "Capital expenditure fits the clue: asset creation or reduction in liabilities. Compare Revenue expenditure: routine spending without creating assets or reducing liabilities.",
+    "alternate": "Swap the clue. If the question were about routine spending without creating assets or reducing liabilities, choose Revenue expenditure. Here look for asset creation or reduction in liabilities.",
+    "hint": "Revenue expenditure → routine spending without creating assets or reducing liabilities. Capital expenditure → asset creation or reduction in liabilities."
+   },
+   "hi": {
+    "stem": "मंत्रालय अपना स्थायी कार्यालय भवन बनाता है। यह कौन सा व्यय है?",
+    "options": [
+     "पूँजीगत व्यय",
+     "राजस्व व्यय"
+    ],
+    "why": "पूँजीगत व्यय का संकेत है: संपत्ति निर्माण या दायित्व में कमी। तुलना करें: राजस्व व्यय — परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च’ की, तो उत्तर होता राजस्व व्यय। यहाँ देखें: संपत्ति निर्माण या दायित्व में कमी।",
+    "hint": "राजस्व व्यय → परिसंपत्ति बनाए या दायित्व घटाए बिना सामान्य खर्च। पूँजीगत व्यय → संपत्ति निर्माण या दायित्व में कमी।"
+   }
+  },
+  {
+   "id": "GA_25_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Interest paid by the government on its loans is:",
+    "options": [
+     "Revenue expenditure",
+     "Capital expenditure",
+     "Capital receipt",
+     "Revenue receipt"
+    ],
+    "why": "Interest is a cost of borrowing: it creates no asset and does not reduce the debt, so it is revenue expenditure. It is money going out, so neither kind of receipt fits.",
+    "alternate": "After paying interest, the loan is still exactly as big as before.",
+    "hint": "Does paying interest reduce the loan?"
+   },
+   "hi": {
+    "stem": "सरकार द्वारा अपने ऋणों पर चुकाया गया ब्याज है:",
+    "options": [
+     "राजस्व व्यय",
+     "पूँजीगत व्यय",
+     "पूँजीगत प्राप्ति",
+     "राजस्व प्राप्ति"
+    ],
+    "why": "ब्याज उधार की लागत है: इससे न संपत्ति बनती है, न कर्ज़ घटता है, इसलिए यह राजस्व व्यय है। यह बाहर जाने वाला पैसा है, इसलिए कोई प्राप्ति नहीं।",
+    "alternate": "ब्याज चुकाने के बाद भी ऋण पहले जितना ही बड़ा रहता है।",
+    "hint": "क्या ब्याज देने से ऋण घटता है?"
+   }
+  },
+  {
+   "id": "GA_25_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Repayment of the principal of a loan by the government is:",
+    "options": [
+     "Revenue expenditure",
+     "Revenue receipt",
+     "Capital expenditure",
+     "Non-tax revenue"
+    ],
+    "why": "Repaying principal reduces the government's liability, so it is capital expenditure. Interest on the same loan would be revenue expenditure.",
+    "alternate": "After repayment, the government owes less: that is the mark of capital expenditure.",
+    "hint": "Does the debt go down?"
+   },
+   "hi": {
+    "stem": "सरकार द्वारा ऋण का मूलधन चुकाना है:",
+    "options": [
+     "राजस्व व्यय",
+     "राजस्व प्राप्ति",
+     "पूँजीगत व्यय",
+     "गैर-कर राजस्व"
+    ],
+    "why": "मूलधन चुकाने से सरकार का दायित्व घटता है, इसलिए यह पूँजीगत व्यय है। उसी ऋण का ब्याज राजस्व व्यय होगा।",
+    "alternate": "चुकाने के बाद सरकार का कर्ज़ कम होता है: यही पूँजीगत व्यय की पहचान है।",
+    "hint": "क्या कर्ज़ घटता है?"
+   }
+  },
+  {
+   "id": "GA_25_5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Which of these is capital expenditure?",
+    "options": [
+     "Purchase of machinery for a government factory",
+     "Payment of pensions",
+     "Food subsidy",
+     "Salaries of teachers"
+    ],
+    "why": "Machinery is a lasting asset owned by the government, so buying it is capital expenditure. Pensions, subsidies and salaries are used up and create no asset.",
+    "alternate": "Ask what remains next year: the machine does; the pension paid does not.",
+    "hint": "Which item leaves the government owning something?"
+   },
+   "hi": {
+    "stem": "इनमें से कौन-सा पूँजीगत व्यय है?",
+    "options": [
+     "सरकारी कारखाने के लिए मशीनें खरीदना",
+     "पेंशन का भुगतान",
+     "खाद्य सब्सिडी",
+     "शिक्षकों के वेतन"
+    ],
+    "why": "मशीनें सरकार की टिकाऊ संपत्ति हैं, इसलिए उन्हें खरीदना पूँजीगत व्यय है। पेंशन, सब्सिडी और वेतन खर्च होकर खत्म होते हैं और संपत्ति नहीं बनाते।",
+    "alternate": "पूछें कि अगले साल क्या बचेगा: मशीन बचेगी; दी गई पेंशन नहीं।",
+    "hint": "किस मद से सरकार के पास कुछ रह जाता है?"
+   }
+  },
+  {
+   "id": "GA_25_6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "In the Union budget, grants given to states (even when the states use them to build assets) are classified as:",
+    "options": [
+     "Capital expenditure",
+     "Capital receipts",
+     "Revenue expenditure",
+     "Disinvestment"
+    ],
+    "why": "A grant creates no asset for the Union and no claim to repayment, so the Union records it as revenue expenditure. The asset, if any, belongs to the state.",
+    "alternate": "Compare with a loan to a state: a loan is repaid (capital), a grant is not (revenue).",
+    "hint": "Whose asset is created – the Union's or the state's?"
+   },
+   "hi": {
+    "stem": "संघीय बजट में राज्यों को दिए अनुदान (चाहे राज्य उनसे संपत्ति बनाएँ) किस रूप में वर्गीकृत होते हैं?",
+    "options": [
+     "पूँजीगत व्यय",
+     "पूँजीगत प्राप्तियाँ",
+     "राजस्व व्यय",
+     "विनिवेश"
+    ],
+    "why": "अनुदान से संघ की कोई संपत्ति या वापसी का दावा नहीं बनता, इसलिए संघ इसे राजस्व व्यय दिखाता है। संपत्ति, अगर बने, तो राज्य की होती है।",
+    "alternate": "राज्य को ऋण से तुलना करें: ऋण लौटता है (पूँजीगत), अनुदान नहीं (राजस्व)।",
+    "hint": "संपत्ति किसकी बनती है – संघ की या राज्य की?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-cost-and-profit",
+ "subject": "quant",
+ "chapter": "profit_loss",
+ "en": {
+  "title": "Cost and profit",
+  "idea": "Profit is the amount left after recovering cost. To undo a markup, recover the value of one equal share.",
+  "example": [
+   "A lamp sells for ₹500 at a 25% profit on cost. What was its cost in rupees?",
+   "The sale price is 125% of cost. Scale it back to 100%.",
+   "500 × 100 ÷ 125 = 400"
+  ]
+ },
+ "hi": {
+  "title": "लागत और लाभ",
+  "idea": "लागत निकालने पर जो बचे वह लाभ है। बढ़े दाम से लागत पाने के लिए बराबर हिस्से बनाएँ।",
+  "example": [
+   "लागत पर 25% लाभ लेकर लैंप ₹500 में बेचा। लागत कितने रुपये थी?",
+   "बिक्री मूल्य लागत का 125% है। इसे वापस 100% पर लाएँ।",
+   "500 × 100 ÷ 125 = 400"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-03-1",
+   "answer": 1,
+   "en": {
+    "stem": "A lamp sells for ₹200 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "150",
+     "160",
+     "40",
+     "200"
+    ],
+    "why": "The sale price is 125% of cost. Scale it back to 100%.\n200 × 100 ÷ 125 = 160",
+    "alternate": "A quarter added to four equal parts makes five parts. Cost covers the first four.",
+    "hint": "Profit is the amount left after recovering cost. To undo a markup, recover the value of one equal share."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹200 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "150",
+     "160",
+     "40",
+     "200"
+    ],
+    "why": "बिक्री मूल्य लागत का 125% है। इसे वापस 100% पर लाएँ।\n200 × 100 ÷ 125 = 160",
+    "alternate": "चार बराबर हिस्सों में एक चौथाई लाभ जोड़ने पर पाँच हिस्से बनते हैं। लागत पहले चार हिस्सों की है।",
+    "hint": "लागत निकालने पर जो बचे वह लाभ है। बढ़े दाम से लागत पाने के लिए बराबर हिस्से बनाएँ।"
+   }
+  },
+  {
+   "id": "Maths-03-2",
+   "answer": 2,
+   "en": {
+    "stem": "A lamp sells for ₹250 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "250",
+     "50",
+     "200",
+     "187"
+    ],
+    "why": "The sale price is 125% of cost. Scale it back to 100%.\n250 × 100 ÷ 125 = 200",
+    "alternate": "A quarter added to four equal parts makes five parts. Cost covers the first four.",
+    "hint": "Profit is the amount left after recovering cost. To undo a markup, recover the value of one equal share."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹250 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "250",
+     "50",
+     "200",
+     "187"
+    ],
+    "why": "बिक्री मूल्य लागत का 125% है। इसे वापस 100% पर लाएँ।\n250 × 100 ÷ 125 = 200",
+    "alternate": "चार बराबर हिस्सों में एक चौथाई लाभ जोड़ने पर पाँच हिस्से बनते हैं। लागत पहले चार हिस्सों की है।",
+    "hint": "लागत निकालने पर जो बचे वह लाभ है। बढ़े दाम से लागत पाने के लिए बराबर हिस्से बनाएँ।"
+   }
+  },
+  {
+   "id": "Maths-03-3",
+   "answer": 3,
+   "en": {
+    "stem": "A lamp sells for ₹300 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "225",
+     "60",
+     "300",
+     "240"
+    ],
+    "why": "The sale price is 125% of cost. Scale it back to 100%.\n300 × 100 ÷ 125 = 240",
+    "alternate": "A quarter added to four equal parts makes five parts. Cost covers the first four.",
+    "hint": "Profit is the amount left after recovering cost. To undo a markup, recover the value of one equal share."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹300 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "225",
+     "60",
+     "300",
+     "240"
+    ],
+    "why": "बिक्री मूल्य लागत का 125% है। इसे वापस 100% पर लाएँ।\n300 × 100 ÷ 125 = 240",
+    "alternate": "चार बराबर हिस्सों में एक चौथाई लाभ जोड़ने पर पाँच हिस्से बनते हैं। लागत पहले चार हिस्सों की है।",
+    "hint": "लागत निकालने पर जो बचे वह लाभ है। बढ़े दाम से लागत पाने के लिए बराबर हिस्से बनाएँ।"
+   }
+  },
+  {
+   "id": "Maths-18-1",
+   "answer": 2,
+   "en": {
+    "stem": "A lamp sells for ₹350 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "350",
+     "70",
+     "280",
+     "262"
+    ],
+    "why": "The sale price is 125% of cost. Scale it back to 100%.\n350 × 100 ÷ 125 = 280",
+    "alternate": "A quarter added to four equal parts makes five parts. Cost covers the first four.",
+    "hint": "Profit is the amount left after recovering cost. To undo a markup, recover the value of one equal share."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹350 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "350",
+     "70",
+     "280",
+     "262"
+    ],
+    "why": "बिक्री मूल्य लागत का 125% है। इसे वापस 100% पर लाएँ।\n350 × 100 ÷ 125 = 280",
+    "alternate": "चार बराबर हिस्सों में एक चौथाई लाभ जोड़ने पर पाँच हिस्से बनते हैं। लागत पहले चार हिस्सों की है।",
+    "hint": "लागत निकालने पर जो बचे वह लाभ है। बढ़े दाम से लागत पाने के लिए बराबर हिस्से बनाएँ।"
+   }
+  },
+  {
+   "id": "Maths-18-2",
+   "answer": 3,
+   "en": {
+    "stem": "A lamp sells for ₹400 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "300",
+     "80",
+     "400",
+     "320"
+    ],
+    "why": "The sale price is 125% of cost. Scale it back to 100%.\n400 × 100 ÷ 125 = 320",
+    "alternate": "A quarter added to four equal parts makes five parts. Cost covers the first four.",
+    "hint": "Profit is the amount left after recovering cost. To undo a markup, recover the value of one equal share."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹400 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "300",
+     "80",
+     "400",
+     "320"
+    ],
+    "why": "बिक्री मूल्य लागत का 125% है। इसे वापस 100% पर लाएँ।\n400 × 100 ÷ 125 = 320",
+    "alternate": "चार बराबर हिस्सों में एक चौथाई लाभ जोड़ने पर पाँच हिस्से बनते हैं। लागत पहले चार हिस्सों की है।",
+    "hint": "लागत निकालने पर जो बचे वह लाभ है। बढ़े दाम से लागत पाने के लिए बराबर हिस्से बनाएँ।"
+   }
+  },
+  {
+   "id": "Maths-18-3",
+   "answer": 0,
+   "en": {
+    "stem": "A lamp sells for ₹450 at a 25% profit on cost. What was its cost in rupees?",
+    "options": [
+     "360",
+     "450",
+     "90",
+     "337"
+    ],
+    "why": "The sale price is 125% of cost. Scale it back to 100%.\n450 × 100 ÷ 125 = 360",
+    "alternate": "A quarter added to four equal parts makes five parts. Cost covers the first four.",
+    "hint": "Profit is the amount left after recovering cost. To undo a markup, recover the value of one equal share."
+   },
+   "hi": {
+    "stem": "लागत पर 25% लाभ लेकर लैंप ₹450 में बेचा। लागत कितने रुपये थी?",
+    "options": [
+     "360",
+     "450",
+     "90",
+     "337"
+    ],
+    "why": "बिक्री मूल्य लागत का 125% है। इसे वापस 100% पर लाएँ।\n450 × 100 ÷ 125 = 360",
+    "alternate": "चार बराबर हिस्सों में एक चौथाई लाभ जोड़ने पर पाँच हिस्से बनते हैं। लागत पहले चार हिस्सों की है।",
+    "hint": "लागत निकालने पर जो बचे वह लाभ है। बढ़े दाम से लागत पाने के लिए बराबर हिस्से बनाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

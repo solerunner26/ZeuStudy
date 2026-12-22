@@ -1,0 +1,570 @@
+{
+ "id": "u-di-growth-from-a-base",
+ "subject": "di",
+ "chapter": "di_bars",
+ "en": {
+  "title": "Percentage growth from a base value",
+  "idea": "Percentage growth tells how big a change is compared with where you started. The starting (earlier) value is the base. Formula: growth % = (later − earlier) ÷ earlier × 100. If the later value is smaller, the same formula gives a negative answer, which is a percentage fall.\n\nWhy divide by the earlier value? An increase of 50 is huge on a base of 100 (50%) but small on a base of 1000 (5%). The base tells you what the change is measured against. Using the later value as the base answers a different question and gives a wrong number.\n\nMethod: 1) Identify the earlier value (base) and the later value. 2) Change = later − earlier. 3) Divide the change by the base. 4) Multiply by 100. Shortcut: later ÷ earlier × 100, then subtract 100.\n\nIllustration: orders 240 in April, 348 in May. Change = 348 − 240 = 108. Growth = 108 ÷ 240 × 100 = 45%. Shortcut: 348 ÷ 240 = 1.45, that is 145%, and 145 − 100 = 45.",
+  "example": [
+   "Orders: April 240, May 348. What was the percentage growth in orders from April to May?",
+   "Base = April = 240.",
+   "Change = 348 − 240 = 108.",
+   "108 × 100 ÷ 240 = 45.",
+   "45% – the change is measured against April."
+  ]
+ },
+ "hi": {
+  "title": "आधार मान से प्रतिशत वृद्धि (percentage growth)",
+  "idea": "प्रतिशत वृद्धि बताती है कि बदलाव, शुरुआती मान की तुलना में कितना बड़ा है। शुरुआती (पहले का) मान आधार (base) है। सूत्र: वृद्धि % = (बाद का − पहले का) ÷ पहले का × 100। अगर बाद का मान छोटा है तो यही सूत्र ऋणात्मक उत्तर देता है, जो प्रतिशत कमी है।\n\nपहले वाले मान से भाग क्यों? 100 के आधार पर 50 की बढ़त बहुत बड़ी है (50%), पर 1000 के आधार पर छोटी (5%)। आधार बताता है कि बदलाव किससे नापा जा रहा है। बाद वाले मान को आधार लेने से अलग प्रश्न का उत्तर मिलता है, जो गलत होता है।\n\nतरीका: 1) पहले वाला मान (आधार) और बाद वाला मान पहचानें। 2) बदलाव = बाद का − पहले का। 3) बदलाव को आधार से भाग दें। 4) 100 से गुणा करें। छोटा तरीका: बाद का ÷ पहले का × 100, फिर 100 घटाएँ।\n\nउदाहरण: अप्रैल में 240 ऑर्डर, मई में 348। बदलाव = 348 − 240 = 108। वृद्धि = 108 ÷ 240 × 100 = 45%। छोटा तरीका: 348 ÷ 240 = 1.45, यानी 145%, और 145 − 100 = 45।",
+  "example": [
+   "ऑर्डर: अप्रैल 240, मई 348। अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+   "आधार = अप्रैल = 240।",
+   "बदलाव = 348 − 240 = 108।",
+   "108 × 100 ÷ 240 = 45।",
+   "45% – बदलाव अप्रैल से नापा गया।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-05-1",
+   "answer": 0,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "15",
+     "18",
+     "115",
+     "20"
+    ],
+    "why": "Data: April (orders) = 120, May (orders) = 138.\nOrders rose by 18. April is the starting point.\n(138 − 120) × 100 ÷ 120 = 15",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Base = April (the earlier month). Growth % = (May − April) × 100 ÷ April."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "15",
+     "18",
+     "115",
+     "20"
+    ],
+    "why": "आँकड़े: अप्रैल (ऑर्डर) = 120, मई (ऑर्डर) = 138।\nऑर्डर 18 बढ़े। शुरुआती मान अप्रैल का है।\n(138 − 120) × 100 ÷ 120 = 15",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "आधार = अप्रैल (पहले का महीना)। वृद्धि % = (मई − अप्रैल) × 100 ÷ अप्रैल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     120,
+     138
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-05-2",
+   "answer": 1,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "25",
+     "20",
+     "120",
+     "28"
+    ],
+    "why": "Data: April (orders) = 140, May (orders) = 168.\nOrders rose by 28. April is the starting point.\n(168 − 140) × 100 ÷ 140 = 20",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Base = April (the earlier month). Growth % = (May − April) × 100 ÷ April."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "25",
+     "20",
+     "120",
+     "28"
+    ],
+    "why": "आँकड़े: अप्रैल (ऑर्डर) = 140, मई (ऑर्डर) = 168।\nऑर्डर 28 बढ़े। शुरुआती मान अप्रैल का है।\n(168 − 140) × 100 ÷ 140 = 20",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "आधार = अप्रैल (पहले का महीना)। वृद्धि % = (मई − अप्रैल) × 100 ÷ अप्रैल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     140,
+     168
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-05-3",
+   "answer": 2,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "40",
+     "125",
+     "25",
+     "30"
+    ],
+    "why": "Data: April (orders) = 160, May (orders) = 200.\nOrders rose by 40. April is the starting point.\n(200 − 160) × 100 ÷ 160 = 25",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Base = April (the earlier month). Growth % = (May − April) × 100 ÷ April."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "40",
+     "125",
+     "25",
+     "30"
+    ],
+    "why": "आँकड़े: अप्रैल (ऑर्डर) = 160, मई (ऑर्डर) = 200।\nऑर्डर 40 बढ़े। शुरुआती मान अप्रैल का है।\n(200 − 160) × 100 ÷ 160 = 25",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "आधार = अप्रैल (पहले का महीना)। वृद्धि % = (मई − अप्रैल) × 100 ÷ अप्रैल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     160,
+     200
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-20-1",
+   "answer": 1,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "35",
+     "30",
+     "130",
+     "54"
+    ],
+    "why": "Data: April (orders) = 180, May (orders) = 234.\nOrders rose by 54. April is the starting point.\n(234 − 180) × 100 ÷ 180 = 30",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Base = April (the earlier month). Growth % = (May − April) × 100 ÷ April."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "35",
+     "30",
+     "130",
+     "54"
+    ],
+    "why": "आँकड़े: अप्रैल (ऑर्डर) = 180, मई (ऑर्डर) = 234।\nऑर्डर 54 बढ़े। शुरुआती मान अप्रैल का है।\n(234 − 180) × 100 ÷ 180 = 30",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "आधार = अप्रैल (पहले का महीना)। वृद्धि % = (मई − अप्रैल) × 100 ÷ अप्रैल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     180,
+     234
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-20-2",
+   "answer": 2,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "70",
+     "135",
+     "35",
+     "40"
+    ],
+    "why": "Data: April (orders) = 200, May (orders) = 270.\nOrders rose by 70. April is the starting point.\n(270 − 200) × 100 ÷ 200 = 35",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Base = April (the earlier month). Growth % = (May − April) × 100 ÷ April."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "70",
+     "135",
+     "35",
+     "40"
+    ],
+    "why": "आँकड़े: अप्रैल (ऑर्डर) = 200, मई (ऑर्डर) = 270।\nऑर्डर 70 बढ़े। शुरुआती मान अप्रैल का है।\n(270 − 200) × 100 ÷ 200 = 35",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "आधार = अप्रैल (पहले का महीना)। वृद्धि % = (मई − अप्रैल) × 100 ÷ अप्रैल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     200,
+     270
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-20-3",
+   "answer": 3,
+   "en": {
+    "stem": "What was the percentage growth in orders from April to May?",
+    "options": [
+     "45",
+     "140",
+     "88",
+     "40"
+    ],
+    "why": "Data: April (orders) = 220, May (orders) = 308.\nOrders rose by 88. April is the starting point.\n(308 − 220) × 100 ÷ 220 = 40",
+    "alternate": "Calculate the later value as a percentage of the earlier one, then subtract 100 percentage points.",
+    "hint": "Base = April (the earlier month). Growth % = (May − April) × 100 ÷ April."
+   },
+   "hi": {
+    "stem": "अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "options": [
+     "45",
+     "140",
+     "88",
+     "40"
+    ],
+    "why": "आँकड़े: अप्रैल (ऑर्डर) = 220, मई (ऑर्डर) = 308।\nऑर्डर 88 बढ़े। शुरुआती मान अप्रैल का है।\n(308 − 220) × 100 ÷ 220 = 40",
+    "alternate": "बाद के मान को पहले के प्रतिशत में लिखें और फिर 100 प्रतिशत अंक घटाएँ।",
+    "hint": "आधार = अप्रैल (पहले का महीना)। वृद्धि % = (मई − अप्रैल) × 100 ÷ अप्रैल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     220,
+     308
+    ],
+    "en": [
+     "April (orders)",
+     "May (orders)"
+    ],
+    "hi": [
+     "अप्रैल (ऑर्डर)",
+     "मई (ऑर्डर)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-20-4",
+   "answer": 1,
+   "level": 2,
+   "en": {
+    "stem": "Production (tonnes): 2022 – 480, 2023 – 408. By what percent did production fall?",
+    "options": [
+     "72%",
+     "15%",
+     "17.6%",
+     "85%"
+    ],
+    "why": "Base = 2022 = 480. Fall = 480 − 408 = 72. 72 × 100 ÷ 480 = 15.",
+    "alternate": "408 ÷ 480 = 0.85, that is 85% of the old value, so the fall is 100 − 85 = 15%.",
+    "hint": "Divide the fall by the earlier year, not the later one."
+   },
+   "hi": {
+    "stem": "उत्पादन (टन): 2022 – 480, 2023 – 408। उत्पादन कितने प्रतिशत घटा?",
+    "options": [
+     "72%",
+     "15%",
+     "17.6%",
+     "85%"
+    ],
+    "why": "आधार = 2022 = 480। कमी = 480 − 408 = 72। 72 × 100 ÷ 480 = 15।",
+    "alternate": "408 ÷ 480 = 0.85, यानी पुराने मान का 85%, इसलिए कमी 100 − 85 = 15%।",
+    "hint": "कमी को पहले वाले वर्ष से भाग दें, बाद वाले से नहीं।"
+   }
+  },
+  {
+   "id": "DI-20-5",
+   "answer": 3,
+   "level": 3,
+   "en": {
+    "stem": "Members of a club: January 250, February 300, March 330, April 390. In which month was the percentage growth over the previous month the highest?",
+    "options": [
+     "April",
+     "March",
+     "February and April equally",
+     "February"
+    ],
+    "why": "February: 50 × 100 ÷ 250 = 20%. March: 30 × 100 ÷ 300 = 10%. April: 60 × 100 ÷ 330 ≈ 18.18%. February is highest.",
+    "alternate": "April has the biggest increase (60), but its base (330) is also bigger. Compare the ratio later ÷ earlier: 300 ÷ 250 = 1.2 beats 390 ÷ 330, which is below 1.2.",
+    "hint": "The biggest increase is not always the biggest percentage growth. Check the base."
+   },
+   "hi": {
+    "stem": "एक क्लब के सदस्य: जनवरी 250, फ़रवरी 300, मार्च 330, अप्रैल 390। किस महीने में पिछले महीने की तुलना में प्रतिशत वृद्धि सबसे अधिक थी?",
+    "options": [
+     "अप्रैल",
+     "मार्च",
+     "फ़रवरी और अप्रैल बराबर",
+     "फ़रवरी"
+    ],
+    "why": "फ़रवरी: 50 × 100 ÷ 250 = 20%। मार्च: 30 × 100 ÷ 300 = 10%। अप्रैल: 60 × 100 ÷ 330 ≈ 18.18%। फ़रवरी सबसे अधिक।",
+    "alternate": "अप्रैल की बढ़त (60) सबसे बड़ी है, पर उसका आधार (330) भी बड़ा है। बाद का ÷ पहले का देखें: 300 ÷ 250 = 1.2, जो 390 ÷ 330 से बड़ा है, क्योंकि वह 1.2 से कम है।",
+    "hint": "सबसे बड़ी बढ़त हमेशा सबसे बड़ी प्रतिशत वृद्धि नहीं होती। आधार देखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Almost every SSC DI set asks 'by what percent did sales increase from 2021 to 2022' or 'which year had the highest growth'. The same idea is behind price rise, salary hikes, GDP growth and population change in the news. Choosing the right base is the whole skill: the wrong base gives a believable but wrong option.",
+   "examples": [
+    {
+     "text": "240 → 348",
+     "note": "Change 108; growth = 108 × 100 ÷ 240 = 45%."
+    },
+    {
+     "text": "500 → 400",
+     "note": "Change −100; −100 × 100 ÷ 500 = −20%, a fall of 20%."
+    },
+    {
+     "text": "150 → 300",
+     "note": "The value doubled: growth is 100%, not 200%."
+    },
+    {
+     "text": "Shortcut: 120 → 150",
+     "note": "150 ÷ 120 = 1.25, that is 125%, so growth = 25%."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "80 → 100 is a 25% rise, but 100 → 80 is a 20% fall.",
+     "note": "The change is 20 both times, but the base is different, so the percentage is different."
+    },
+    {
+     "text": "Trap: dividing by the later value, 108 ÷ 348 × 100 ≈ 31%.",
+     "note": "Growth is always measured against the starting value unless the question names another base."
+    },
+    {
+     "text": "Two steps: 400 → 500 → 600 is 50% in all, not 25% + 20% = 45%.",
+     "note": "Each step has its own base. For the total change, use the first value as the base."
+    }
+   ]
+  },
+  "hi": {
+   "why": "लगभग हर SSC DI सेट पूछता है '2021 से 2022 तक बिक्री कितने प्रतिशत बढ़ी' या 'किस वर्ष वृद्धि सबसे अधिक थी'। महँगाई, वेतन बढ़ोतरी, GDP वृद्धि और जनसंख्या बदलाव की ख़बरों के पीछे भी यही विचार है। सही आधार चुनना ही असली कौशल है: गलत आधार एक विश्वसनीय पर गलत विकल्प देता है।",
+   "examples": [
+    {
+     "text": "240 → 348",
+     "note": "बदलाव 108; वृद्धि = 108 × 100 ÷ 240 = 45%।"
+    },
+    {
+     "text": "500 → 400",
+     "note": "बदलाव −100; −100 × 100 ÷ 500 = −20%, यानी 20% कमी।"
+    },
+    {
+     "text": "150 → 300",
+     "note": "मान दोगुना हुआ: वृद्धि 100% है, 200% नहीं।"
+    },
+    {
+     "text": "छोटा तरीका: 120 → 150",
+     "note": "150 ÷ 120 = 1.25, यानी 125%, इसलिए वृद्धि = 25%।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "80 → 100 में 25% बढ़त, पर 100 → 80 में 20% कमी।",
+     "note": "बदलाव दोनों बार 20 है, पर आधार अलग है, इसलिए प्रतिशत अलग है।"
+    },
+    {
+     "text": "जाल: बाद वाले मान से भाग, 108 ÷ 348 × 100 ≈ 31%।",
+     "note": "जब तक प्रश्न कोई और आधार न बताए, वृद्धि हमेशा शुरुआती मान से नापी जाती है।"
+    },
+    {
+     "text": "दो चरण: 400 → 500 → 600 कुल 50% है, 25% + 20% = 45% नहीं।",
+     "note": "हर चरण का अपना आधार है। कुल बदलाव के लिए पहला मान आधार लें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Growth % = change ÷ base × 100",
+    "parts": [
+     {
+      "text": "(348 − 240)",
+      "tag": "change = later − earlier"
+     },
+     {
+      "text": "÷ 240",
+      "tag": "base = starting value"
+     },
+     {
+      "text": "× 100",
+      "tag": "turn into percent"
+     },
+     {
+      "text": "= 45%",
+      "tag": "growth"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "वृद्धि % = बदलाव ÷ आधार × 100",
+    "parts": [
+     {
+      "text": "(348 − 240)",
+      "tag": "बदलाव = बाद का − पहले का"
+     },
+     {
+      "text": "÷ 240",
+      "tag": "आधार = शुरुआती मान"
+     },
+     {
+      "text": "× 100",
+      "tag": "प्रतिशत में बदलें"
+     },
+     {
+      "text": "= 45%",
+      "tag": "वृद्धि"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Orders: April 240, May 348. What was the percentage growth in orders from April to May?",
+    "steps": [
+     "Base = April = 240.",
+     "Change = 348 − 240 = 108.",
+     "108 × 100 ÷ 240 = 45."
+    ],
+    "answer": "45% – the change is measured against April."
+   },
+   "hi": {
+    "problem": "ऑर्डर: अप्रैल 240, मई 348। अप्रैल से मई तक ऑर्डर में कितने प्रतिशत वृद्धि हुई?",
+    "steps": [
+     "आधार = अप्रैल = 240।",
+     "बदलाव = 348 − 240 = 108।",
+     "108 × 100 ÷ 240 = 45।"
+    ],
+    "answer": "45% – बदलाव अप्रैल से नापा गया।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Units made: 2022 – 640, 2023 – 560. Find the percentage change.",
+    "steps": [
+     "Base = 2022 = 640.",
+     "Change = 560 − 640 = −80.",
+     "80 × 100 ÷ 640 = 12.5."
+    ],
+    "answer": "A fall of 12.5% – the later value is smaller."
+   },
+   "hi": {
+    "problem": "बनी इकाइयाँ: 2022 – 640, 2023 – 560। प्रतिशत बदलाव निकालें।",
+    "steps": [
+     "आधार = 2022 = 640।",
+     "बदलाव = 560 − 640 = −80।",
+     "80 × 100 ÷ 640 = 12.5।"
+    ],
+    "answer": "12.5% की कमी – बाद का मान छोटा है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Sales: 2020 – 200, 2021 – 250, 2022 – 300, 2023 – 345. Which year had the highest percentage growth over the previous year?",
+    "steps": [
+     "2021: 50 × 100 ÷ 200 = 25%.",
+     "2022: 50 × 100 ÷ 250 = 20%.",
+     "2023: 45 × 100 ÷ 300 = 15%."
+    ],
+    "answer": "2021 – same increase of 50 as 2022, but on a smaller base."
+   },
+   "hi": {
+    "problem": "बिक्री: 2020 – 200, 2021 – 250, 2022 – 300, 2023 – 345। किस वर्ष पिछले वर्ष की तुलना में प्रतिशत वृद्धि सबसे अधिक थी?",
+    "steps": [
+     "2021: 50 × 100 ÷ 200 = 25%।",
+     "2022: 50 × 100 ÷ 250 = 20%।",
+     "2023: 45 × 100 ÷ 300 = 15%।"
+    ],
+    "answer": "2021 – 2022 जितनी ही 50 की बढ़त, पर छोटे आधार पर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Sales grew by 20% from 2023 to 2024 and were 600 in 2024. What were sales in 2023?",
+    "steps": [
+     "A 20% rise means sales in 2024 = sales in 2023 × 1.2 (that is 100% + 20% = 120%).",
+     "Sales in 2023 = 600 ÷ 1.2 = 500."
+    ],
+    "answer": "500 – not 600 − 20% of 600 = 480, because the 20% was of the 2023 value."
+   },
+   "hi": {
+    "problem": "बिक्री 2023 से 2024 तक 20% बढ़ी और 2024 में 600 थी। 2023 में बिक्री कितनी थी?",
+    "steps": [
+     "20% बढ़त का अर्थ: 2024 की बिक्री = 2023 की बिक्री × 1.2 (यानी 100% + 20% = 120%)।",
+     "2023 की बिक्री = 600 ÷ 1.2 = 500।"
+    ],
+    "answer": "500 – 600 − 600 का 20% = 480 नहीं, क्योंकि 20% 2023 के मान का था।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A shop had 400 customers, then 500, then 600. What is the total percentage growth from the first to the last?",
+    "steps": [
+     "Base = the first value, 400.",
+     "(600 − 400) × 100 ÷ 400 = 50."
+    ],
+    "answer": "50% – not 25% + 20%, because each step had a different base."
+   },
+   "hi": {
+    "problem": "एक दुकान में पहले 400 ग्राहक थे, फिर 500, फिर 600। पहले से आख़िरी तक कुल प्रतिशत वृद्धि कितनी है?",
+    "steps": [
+     "आधार = पहला मान, 400।",
+     "(600 − 400) × 100 ÷ 400 = 50।"
+    ],
+    "answer": "50% – 25% + 20% नहीं, क्योंकि हर चरण का आधार अलग था।"
+   }
+  }
+ ]
+}

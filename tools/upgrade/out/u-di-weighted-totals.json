@@ -1,0 +1,554 @@
+{
+ "id": "u-di-weighted-totals",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Totals from a frequency table (weighted totals)",
+  "idea": "Some tables do not list each person's value. Instead they say how many people have each value: '1 point – 12 people, 2 points – 15 people, 3 points – 17 people'. The numbers 12, 15 and 17 are frequencies: they count people, not points.\n\nTo get the total points, each row contributes value × number of people, because each of those people scored that value. Total = sum of (value × frequency). This is called a weighted total: each value is weighted by how often it occurs.\n\nMethod: 1) For each row, identify the value (points, wage, marks) and the frequency (people, days). 2) Multiply value × frequency. 3) Add the products for the total. 4) For the mean per person, divide that total by the sum of the frequencies.\n\nIllustration: 1 × 12 + 2 × 15 + 3 × 17 = 12 + 30 + 51 = 93 points. The group has 12 + 15 + 17 = 44 people, so the mean is 93 ÷ 44 ≈ 2.11 points per person.\n\nA quick check: the total must lie between (smallest value × all people) and (largest value × all people), here between 44 and 132.",
+  "example": [
+   "Points: 1 pt – 12 people, 2 pt – 15 people, 3 pt – 17 people. Find the total points scored by the group.",
+   "1 × 12 = 12.",
+   "2 × 15 = 30.",
+   "3 × 17 = 51; 12 + 30 + 51 = 93.",
+   "93 points – each row is value × people."
+  ]
+ },
+ "hi": {
+  "title": "आवृत्ति तालिका से कुल योग (भारित योग, weighted totals)",
+  "idea": "कुछ तालिकाएँ हर व्यक्ति का मान नहीं लिखतीं। वे बताती हैं कि हर मान कितने लोगों का है: '1 अंक – 12 लोग, 2 अंक – 15 लोग, 3 अंक – 17 लोग'। 12, 15 और 17 आवृत्तियाँ (frequencies) हैं: ये लोगों को गिनती हैं, अंकों को नहीं।\n\nकुल अंक के लिए हर पंक्ति मान × लोगों की संख्या देती है, क्योंकि उनमें से हर व्यक्ति ने वह मान पाया। कुल = (मान × आवृत्ति) का योग। इसे भारित योग (weighted total) कहते हैं: हर मान को इस बात से तौला जाता है कि वह कितनी बार आया।\n\nतरीका: 1) हर पंक्ति में मान (अंक, मज़दूरी, नंबर) और आवृत्ति (लोग, दिन) पहचानें। 2) मान × आवृत्ति करें। 3) गुणनफल जोड़कर कुल निकालें। 4) प्रति व्यक्ति माध्य के लिए उस कुल को आवृत्तियों के योग से भाग दें।\n\nउदाहरण: 1 × 12 + 2 × 15 + 3 × 17 = 12 + 30 + 51 = 93 अंक। समूह में 12 + 15 + 17 = 44 लोग हैं, इसलिए माध्य 93 ÷ 44 ≈ 2.11 अंक प्रति व्यक्ति है।\n\nजल्दी जाँच: कुल योग (सबसे छोटा मान × सभी लोग) और (सबसे बड़ा मान × सभी लोग) के बीच होना चाहिए, यहाँ 44 और 132 के बीच।",
+  "example": [
+   "अंक: 1 अंक – 12 लोग, 2 अंक – 15 लोग, 3 अंक – 17 लोग। पूरे समूह के कुल अंक निकालें।",
+   "1 × 12 = 12।",
+   "2 × 15 = 30।",
+   "3 × 17 = 51; 12 + 30 + 51 = 93।",
+   "93 अंक – हर पंक्ति मान × लोग।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-15-1",
+   "answer": 2,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "24",
+     "40",
+     "39",
+     "20"
+    ],
+    "why": "Data: 1 pt (people) = 6, 2 pt (people) = 9, 3 pt (people) = 5.\nMultiply the headcount in each row by its points, then add.\n6 + 2 × 9 + 3 × 5 = 39",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Each bar counts people. Multiply each bar by its points (1, 2 or 3), then add."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "24",
+     "40",
+     "39",
+     "20"
+    ],
+    "why": "आँकड़े: 1 अंक (लोग) = 6, 2 अंक (लोग) = 9, 3 अंक (लोग) = 5।\nहर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n6 + 2 × 9 + 3 × 5 = 39",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "हर बार लोगों की गिनती है। हर बार को उसके अंकों (1, 2 या 3) से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     6,
+     9,
+     5
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-15-2",
+   "answer": 3,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "24",
+     "27",
+     "28",
+     "48"
+    ],
+    "why": "Data: 1 pt (people) = 7, 2 pt (people) = 10, 3 pt (people) = 7.\nMultiply the headcount in each row by its points, then add.\n7 + 2 × 10 + 3 × 7 = 48",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Each bar counts people. Multiply each bar by its points (1, 2 or 3), then add."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "24",
+     "27",
+     "28",
+     "48"
+    ],
+    "why": "आँकड़े: 1 अंक (लोग) = 7, 2 अंक (लोग) = 10, 3 अंक (लोग) = 7।\nहर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n7 + 2 × 10 + 3 × 7 = 48",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "हर बार लोगों की गिनती है। हर बार को उसके अंकों (1, 2 या 3) से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     7,
+     10,
+     7
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-15-3",
+   "answer": 0,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "57",
+     "30",
+     "56",
+     "28"
+    ],
+    "why": "Data: 1 pt (people) = 8, 2 pt (people) = 11, 3 pt (people) = 9.\nMultiply the headcount in each row by its points, then add.\n8 + 2 × 11 + 3 × 9 = 57",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Each bar counts people. Multiply each bar by its points (1, 2 or 3), then add."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "57",
+     "30",
+     "56",
+     "28"
+    ],
+    "why": "आँकड़े: 1 अंक (लोग) = 8, 2 अंक (लोग) = 11, 3 अंक (लोग) = 9।\nहर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n8 + 2 × 11 + 3 × 9 = 57",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "हर बार लोगों की गिनती है। हर बार को उसके अंकों (1, 2 या 3) से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     8,
+     11,
+     9
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-30-1",
+   "answer": 3,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "32",
+     "64",
+     "33",
+     "66"
+    ],
+    "why": "Data: 1 pt (people) = 9, 2 pt (people) = 12, 3 pt (people) = 11.\nMultiply the headcount in each row by its points, then add.\n9 + 2 × 12 + 3 × 11 = 66",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Each bar counts people. Multiply each bar by its points (1, 2 or 3), then add."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "32",
+     "64",
+     "33",
+     "66"
+    ],
+    "why": "आँकड़े: 1 अंक (लोग) = 9, 2 अंक (लोग) = 12, 3 अंक (लोग) = 11।\nहर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n9 + 2 × 12 + 3 × 11 = 66",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "हर बार लोगों की गिनती है। हर बार को उसके अंकों (1, 2 या 3) से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     9,
+     12,
+     11
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-30-2",
+   "answer": 0,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "75",
+     "49",
+     "72",
+     "36"
+    ],
+    "why": "Data: 1 pt (people) = 10, 2 pt (people) = 13, 3 pt (people) = 13.\nMultiply the headcount in each row by its points, then add.\n10 + 2 × 13 + 3 × 13 = 75",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Each bar counts people. Multiply each bar by its points (1, 2 or 3), then add."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "75",
+     "49",
+     "72",
+     "36"
+    ],
+    "why": "आँकड़े: 1 अंक (लोग) = 10, 2 अंक (लोग) = 13, 3 अंक (लोग) = 13।\nहर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n10 + 2 × 13 + 3 × 13 = 75",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "हर बार लोगों की गिनती है। हर बार को उसके अंकों (1, 2 या 3) से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     10,
+     13,
+     13
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-30-3",
+   "answer": 1,
+   "en": {
+    "stem": "Find the total points scored by the group.",
+    "options": [
+     "40",
+     "84",
+     "80",
+     "39"
+    ],
+    "why": "Data: 1 pt (people) = 11, 2 pt (people) = 14, 3 pt (people) = 15.\nMultiply the headcount in each row by its points, then add.\n11 + 2 × 14 + 3 × 15 = 84",
+    "alternate": "Give everyone one point first, then give extra points to the higher categories.",
+    "hint": "Each bar counts people. Multiply each bar by its points (1, 2 or 3), then add."
+   },
+   "hi": {
+    "stem": "पूरे समूह के कुल अंक निकालें।",
+    "options": [
+     "40",
+     "84",
+     "80",
+     "39"
+    ],
+    "why": "आँकड़े: 1 अंक (लोग) = 11, 2 अंक (लोग) = 14, 3 अंक (लोग) = 15।\nहर पंक्ति की संख्या को उसके अंक से गुणा करें और फिर जोड़ें।\n11 + 2 × 14 + 3 × 15 = 84",
+    "alternate": "पहले सभी को एक अंक दें। फिर ऊँची श्रेणियों को उनके अतिरिक्त अंक दें।",
+    "hint": "हर बार लोगों की गिनती है। हर बार को उसके अंकों (1, 2 या 3) से गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     11,
+     14,
+     15
+    ],
+    "en": [
+     "1 pt (people)",
+     "2 pt (people)",
+     "3 pt (people)"
+    ],
+    "hi": [
+     "1 अंक (लोग)",
+     "2 अंक (लोग)",
+     "3 अंक (लोग)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-30-4",
+   "answer": 1,
+   "level": 2,
+   "en": {
+    "stem": "Goals scored per match in a season: 0 goals – 3 matches, 1 goal – 5 matches, 2 goals – 4 matches, 3 goals – 2 matches. How many goals were scored in all?",
+    "options": [
+     "14",
+     "19",
+     "6",
+     "24"
+    ],
+    "why": "0 × 3 + 1 × 5 + 2 × 4 + 3 × 2 = 0 + 5 + 8 + 6 = 19.",
+    "alternate": "14 is the number of matches. The total goals must be between 0 × 14 and 3 × 14 = 42.",
+    "hint": "The match counts are frequencies. Multiply each by its goals."
+   },
+   "hi": {
+    "stem": "एक सीज़न में प्रति मैच गोल: 0 गोल – 3 मैच, 1 गोल – 5 मैच, 2 गोल – 4 मैच, 3 गोल – 2 मैच। कुल कितने गोल हुए?",
+    "options": [
+     "14",
+     "19",
+     "6",
+     "24"
+    ],
+    "why": "0 × 3 + 1 × 5 + 2 × 4 + 3 × 2 = 0 + 5 + 8 + 6 = 19।",
+    "alternate": "14 मैचों की संख्या है। कुल गोल 0 × 14 और 3 × 14 = 42 के बीच होने चाहिए।",
+    "hint": "मैचों की संख्या आवृत्ति है। हर एक को उसके गोलों से गुणा करें।"
+   }
+  },
+  {
+   "id": "DI-30-5",
+   "answer": 3,
+   "level": 3,
+   "en": {
+    "stem": "Children per family in a colony: 0 – 6 families, 1 – 10 families, 2 – 14 families, 3 – 6 families, 4 – 4 families. What is the mean number of children per family?",
+    "options": [
+     "2",
+     "2.12",
+     "14.4",
+     "1.8"
+    ],
+    "why": "Total children = 0 + 10 + 28 + 18 + 16 = 72. Families = 6 + 10 + 14 + 6 + 4 = 40. Mean = 72 ÷ 40 = 1.8.",
+    "alternate": "Check the size: most families have 1 or 2 children, so the mean should be a little under 2. 1.8 fits.",
+    "hint": "The 6 families with no children still count in the number of families."
+   },
+   "hi": {
+    "stem": "एक कॉलोनी में प्रति परिवार बच्चे: 0 – 6 परिवार, 1 – 10 परिवार, 2 – 14 परिवार, 3 – 6 परिवार, 4 – 4 परिवार। प्रति परिवार बच्चों का माध्य क्या है?",
+    "options": [
+     "2",
+     "2.12",
+     "14.4",
+     "1.8"
+    ],
+    "why": "कुल बच्चे = 0 + 10 + 28 + 18 + 16 = 72। परिवार = 6 + 10 + 14 + 6 + 4 = 40। माध्य = 72 ÷ 40 = 1.8।",
+    "alternate": "आकार जाँचें: ज़्यादातर परिवारों में 1 या 2 बच्चे हैं, इसलिए माध्य 2 से थोड़ा कम होना चाहिए। 1.8 ठीक बैठता है।",
+    "hint": "बिना बच्चों वाले 6 परिवार भी परिवारों की संख्या में गिने जाएँगे।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC asks for total marks, total runs, total wages or the mean from frequency tables in both DI and statistics questions. Wage sheets, exam result summaries and census tables (families by number of children) are built this way. The two ready-made wrong options are the sum of the frequencies and the sum of the values.",
+   "examples": [
+    {
+     "text": "1 pt – 12, 2 pt – 15, 3 pt – 17 people",
+     "note": "12 + 30 + 51 = 93 points."
+    },
+    {
+     "text": "0 children – 5 families, 1 – 8, 2 – 6",
+     "note": "0 × 5 + 1 × 8 + 2 × 6 = 20 children."
+    },
+    {
+     "text": "Mean points for the first table",
+     "note": "93 ÷ 44 ≈ 2.11 points per person."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: adding the frequencies (12 + 15 + 17 = 44) or the values (1 + 2 + 3 = 6).",
+     "note": "44 is the number of people and 6 means nothing here. The total needs value × frequency in every row."
+    },
+    {
+     "text": "Rows with value 0: 5 families with 0 children.",
+     "note": "They add nothing to the total but still count as families when you find the mean."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC, DI और सांख्यिकी दोनों में आवृत्ति तालिका से कुल अंक, कुल रन, कुल मज़दूरी या माध्य पूछता है। मज़दूरी पत्रक, परीक्षा परिणाम सारांश और जनगणना तालिकाएँ (बच्चों की संख्या के अनुसार परिवार) ऐसे ही बनती हैं। दो तैयार गलत विकल्प हैं: आवृत्तियों का योग और मानों का योग।",
+   "examples": [
+    {
+     "text": "1 अंक – 12, 2 अंक – 15, 3 अंक – 17 लोग",
+     "note": "12 + 30 + 51 = 93 अंक।"
+    },
+    {
+     "text": "0 बच्चे – 5 परिवार, 1 – 8, 2 – 6",
+     "note": "0 × 5 + 1 × 8 + 2 × 6 = 20 बच्चे।"
+    },
+    {
+     "text": "पहली तालिका के माध्य अंक",
+     "note": "93 ÷ 44 ≈ 2.11 अंक प्रति व्यक्ति।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: आवृत्तियाँ जोड़ना (12 + 15 + 17 = 44) या मान जोड़ना (1 + 2 + 3 = 6)।",
+     "note": "44 लोगों की संख्या है और 6 का यहाँ कोई अर्थ नहीं। कुल के लिए हर पंक्ति में मान × आवृत्ति चाहिए।"
+    },
+    {
+     "text": "मान 0 वाली पंक्तियाँ: 0 बच्चों वाले 5 परिवार।",
+     "note": "ये कुल में कुछ नहीं जोड़तीं, पर माध्य निकालते समय परिवारों में गिनी जाती हैं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Total = value × frequency, row by row",
+    "parts": [
+     {
+      "text": "1 × 12",
+      "tag": "value × people"
+     },
+     {
+      "text": "+ 2 × 15",
+      "tag": "second row"
+     },
+     {
+      "text": "+ 3 × 17",
+      "tag": "third row"
+     },
+     {
+      "text": "= 93",
+      "tag": "total points"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "कुल = मान × आवृत्ति, पंक्ति दर पंक्ति",
+    "parts": [
+     {
+      "text": "1 × 12",
+      "tag": "मान × लोग"
+     },
+     {
+      "text": "+ 2 × 15",
+      "tag": "दूसरी पंक्ति"
+     },
+     {
+      "text": "+ 3 × 17",
+      "tag": "तीसरी पंक्ति"
+     },
+     {
+      "text": "= 93",
+      "tag": "कुल अंक"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Points: 1 pt – 12 people, 2 pt – 15 people, 3 pt – 17 people. Find the total points scored by the group.",
+    "steps": [
+     "1 × 12 = 12.",
+     "2 × 15 = 30.",
+     "3 × 17 = 51; 12 + 30 + 51 = 93."
+    ],
+    "answer": "93 points – each row is value × people."
+   },
+   "hi": {
+    "problem": "अंक: 1 अंक – 12 लोग, 2 अंक – 15 लोग, 3 अंक – 17 लोग। पूरे समूह के कुल अंक निकालें।",
+    "steps": [
+     "1 × 12 = 12।",
+     "2 × 15 = 30।",
+     "3 × 17 = 51; 12 + 30 + 51 = 93।"
+    ],
+    "answer": "93 अंक – हर पंक्ति मान × लोग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Daily wage: ₹300 – 10 workers, ₹400 – 6 workers, ₹500 – 4 workers. Find the total wage bill for one day.",
+    "steps": [
+     "300 × 10 = 3000.",
+     "400 × 6 = 2400.",
+     "500 × 4 = 2000."
+    ],
+    "answer": "₹7400 – the sum of the three products."
+   },
+   "hi": {
+    "problem": "दैनिक मज़दूरी: ₹300 – 10 मज़दूर, ₹400 – 6 मज़दूर, ₹500 – 4 मज़दूर। एक दिन की कुल मज़दूरी निकालें।",
+    "steps": [
+     "300 × 10 = 3000।",
+     "400 × 6 = 2400।",
+     "500 × 4 = 2000।"
+    ],
+    "answer": "₹7400 – तीनों गुणनफल का योग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Marks: 5 – 4 students, 10 – 6, 15 – 8, 20 – 2. Find the mean mark.",
+    "steps": [
+     "Total = 20 + 60 + 120 + 40 = 240.",
+     "Students = 4 + 6 + 8 + 2 = 20.",
+     "240 ÷ 20 = 12."
+    ],
+    "answer": "12 marks – divide by the number of students, not by 4 rows."
+   },
+   "hi": {
+    "problem": "अंक: 5 – 4 विद्यार्थी, 10 – 6, 15 – 8, 20 – 2। औसत अंक निकालें।",
+    "steps": [
+     "कुल = 20 + 60 + 120 + 40 = 240।",
+     "विद्यार्थी = 4 + 6 + 8 + 2 = 20।",
+     "240 ÷ 20 = 12।"
+    ],
+    "answer": "12 अंक – विद्यार्थियों की संख्या से भाग दें, 4 पंक्तियों से नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Points: 1 pt – 10 people, 2 pt – x people, 3 pt – 5 people. The total is 45 points. Find x.",
+    "steps": [
+     "1 × 10 + 2 × x + 3 × 5 = 45.",
+     "10 + 2x + 15 = 45, so 2x = 20."
+    ],
+    "answer": "x = 10 people."
+   },
+   "hi": {
+    "problem": "अंक: 1 अंक – 10 लोग, 2 अंक – x लोग, 3 अंक – 5 लोग। कुल 45 अंक हैं। x निकालें।",
+    "steps": [
+     "1 × 10 + 2 × x + 3 × 5 = 45।",
+     "10 + 2x + 15 = 45, इसलिए 2x = 20।"
+    ],
+    "answer": "x = 10 लोग।"
+   }
+  }
+ ]
+}

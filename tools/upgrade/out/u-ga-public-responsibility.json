@@ -1,0 +1,451 @@
+{
+ "id": "u-ga-public-responsibility",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Directive Principles (Part IV) and Fundamental Duties (Part IVA)",
+  "idea": "Fundamental Rights tell the State what it must not do to you. The Constitution also sets out responsibilities: goals the State should work towards, and duties every citizen should follow.\n\nPart IV, the Directive Principles of State Policy (Articles 36 to 51), are directions to the State for making laws and policies, so that India becomes a welfare state. Examples: equal pay for equal work for men and women, free legal aid, organising village panchayats, a uniform civil code for citizens, protecting the environment, and separating the judiciary from the executive. Article 37 says these principles cannot be enforced by any court, yet they are fundamental in the governance of the country. The idea was taken from the Irish Constitution.\n\nPart IVA, the Fundamental Duties (Article 51A), are duties of citizens. They were added by the 42nd Amendment in 1976 on the advice of the Swaran Singh Committee: 10 at first, and the 86th Amendment (2002) added an 11th. Examples: respect the Constitution, the National Flag and the National Anthem; protect the natural environment; develop scientific temper; safeguard public property; and, for a parent or guardian, give a child aged 6 to 14 opportunities for education. They too are not directly enforceable in court.\n\nMethod: 1) Who must act? The State → Part IV; the citizen → Part IVA. 2) A policy goal for welfare, the economy or justice → Part IV; a personal duty to respect, protect or develop → Part IVA. Illustration: a law giving free legal aid to the poor carries out Part IV; a citizen who does not damage a public bus follows Part IVA.",
+  "example": [
+   "In which Part of the Constitution are the Directive Principles?",
+   "Directive Principles guide the State.",
+   "They are in Articles 36 to 51.",
+   "Part IV."
+  ]
+ },
+ "hi": {
+  "title": "नीति निदेशक तत्व (भाग IV) और मौलिक कर्तव्य (भाग IVA)",
+  "idea": "मौलिक अधिकार बताते हैं कि राज्य आपके साथ क्या नहीं कर सकता। संविधान ज़िम्मेदारियाँ भी तय करता है: वे लक्ष्य जिनकी ओर राज्य को काम करना चाहिए, और वे कर्तव्य जो हर नागरिक को निभाने चाहिए।\n\nभाग IV, राज्य के नीति निदेशक तत्व (Directive Principles of State Policy, अनुच्छेद 36 से 51), राज्य को क़ानून और नीतियाँ बनाने के लिए निर्देश हैं, ताकि भारत कल्याणकारी राज्य बने। उदाहरण: पुरुषों और महिलाओं को समान काम का समान वेतन, निःशुल्क क़ानूनी सहायता, ग्राम पंचायतों का गठन, नागरिकों के लिए समान नागरिक संहिता (uniform civil code), पर्यावरण की रक्षा, और न्यायपालिका को कार्यपालिका से अलग करना। अनुच्छेद 37 कहता है कि इन्हें किसी अदालत से लागू नहीं कराया जा सकता, फिर भी ये देश के शासन में मूलभूत हैं। यह विचार आयरलैंड के संविधान से लिया गया।\n\nभाग IVA, मौलिक कर्तव्य (Fundamental Duties, अनुच्छेद 51A), नागरिकों के कर्तव्य हैं। इन्हें 1976 में 42वें संशोधन ने स्वर्ण सिंह समिति की सलाह पर जोड़ा: पहले 10 थे, और 86वें संशोधन (2002) ने 11वाँ जोड़ा। उदाहरण: संविधान, राष्ट्रीय ध्वज और राष्ट्रगान का सम्मान; प्राकृतिक पर्यावरण की रक्षा; वैज्ञानिक दृष्टिकोण (scientific temper) का विकास; सार्वजनिक संपत्ति की सुरक्षा; और माता-पिता या अभिभावक द्वारा 6 से 14 वर्ष के बच्चे को शिक्षा के अवसर देना। इन्हें भी सीधे अदालत से लागू नहीं कराया जा सकता।\n\nतरीका: 1) काम किसे करना है? राज्य → भाग IV; नागरिक → भाग IVA। 2) कल्याण, अर्थव्यवस्था या न्याय का नीति-लक्ष्य → भाग IV; सम्मान, रक्षा या विकास का निजी कर्तव्य → भाग IVA। उदाहरण: ग़रीबों को निःशुल्क क़ानूनी सहायता देने वाला क़ानून भाग IV को लागू करता है; सरकारी बस को नुक़सान न पहुँचाने वाला नागरिक भाग IVA का पालन करता है।",
+  "example": [
+   "नीति निदेशक तत्व संविधान के किस भाग में हैं?",
+   "नीति निदेशक तत्व राज्य का मार्गदर्शन करते हैं।",
+   "ये अनुच्छेद 36 से 51 में हैं।",
+   "भाग IV।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_06_1",
+   "answer": 2,
+   "en": {
+    "stem": "Find the Directive Principles in the Constitution.",
+    "options": [
+     "CAG",
+     "Lok Sabha",
+     "Part IV",
+     "Part IVA"
+    ],
+    "why": "The Directive Principles of State Policy are in Part IV (Articles 36 to 51).",
+    "alternate": "Part IVA, right after it, holds the citizens' Fundamental Duties.",
+    "hint": "Directions to the State – the Part without the 'A'."
+   },
+   "hi": {
+    "stem": "संविधान में राज्य के नीति निदेशक तत्व खोजिए।",
+    "options": [
+     "नियंत्रक एवं महालेखापरीक्षक",
+     "लोक सभा",
+     "भाग IV",
+     "भाग IVA"
+    ],
+    "why": "राज्य के नीति निदेशक तत्व भाग IV (अनुच्छेद 36 से 51) में हैं।",
+    "alternate": "इसके ठीक बाद का भाग IVA नागरिकों के मौलिक कर्तव्य रखता है।",
+    "hint": "राज्य के लिए निर्देश – बिना 'A' वाला भाग।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_06_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which part lists the citizen's duty to develop scientific temper?",
+    "options": [
+     "Part IVA",
+     "CAG",
+     "Rajya Sabha",
+     "Part IV"
+    ],
+    "why": "Developing scientific temper is a Fundamental Duty of citizens, listed in Article 51A in Part IVA.",
+    "alternate": "The word 'citizen's duty' points to Part IVA; Part IV speaks to the State.",
+    "hint": "Duties of citizens – the Part with the 'A'."
+   },
+   "hi": {
+    "stem": "वैज्ञानिक दृष्टिकोण विकसित करने का नागरिक कर्तव्य किस भाग में है?",
+    "options": [
+     "भाग IVA",
+     "नियंत्रक एवं महालेखापरीक्षक",
+     "राज्य सभा",
+     "भाग IV"
+    ],
+    "why": "वैज्ञानिक दृष्टिकोण का विकास नागरिकों का मौलिक कर्तव्य है, जो भाग IVA के अनुच्छेद 51A में है।",
+    "alternate": "'नागरिक कर्तव्य' शब्द भाग IVA की ओर इशारा करता है; भाग IV राज्य से बात करता है।",
+    "hint": "नागरिकों के कर्तव्य – 'A' वाला भाग।"
+   },
+   "level": 2
+  },
+  {
+   "id": "GA_06_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Fundamental Duties were added to the Constitution by the:",
+    "options": [
+     "42nd Amendment",
+     "44th Amendment",
+     "73rd Amendment",
+     "52nd Amendment"
+    ],
+    "why": "The 42nd Amendment (1976) added Part IVA and Article 51A.",
+    "alternate": "The 44th removed the right to property, the 73rd is about Panchayats and the 52nd about anti-defection.",
+    "hint": "The amendment of 1976."
+   },
+   "hi": {
+    "stem": "मौलिक कर्तव्य संविधान में किसके द्वारा जोड़े गए?",
+    "options": [
+     "42वाँ संशोधन",
+     "44वाँ संशोधन",
+     "73वाँ संशोधन",
+     "52वाँ संशोधन"
+    ],
+    "why": "42वें संशोधन (1976) ने भाग IVA और अनुच्छेद 51A जोड़ा।",
+    "alternate": "44वें ने संपत्ति का अधिकार हटाया, 73वाँ पंचायतों और 52वाँ दल-बदल विरोध के बारे में है।",
+    "hint": "1976 का संशोधन।"
+   }
+  },
+  {
+   "id": "GA_06_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The idea of the Directive Principles of State Policy was borrowed from the Constitution of:",
+    "options": [
+     "USA",
+     "Canada",
+     "Ireland",
+     "Australia"
+    ],
+    "why": "The Directive Principles were inspired by the Irish Constitution.",
+    "alternate": "The USA is the source of Fundamental Rights and judicial review, not the Directive Principles.",
+    "hint": "DPSP – think 'Ireland'."
+   },
+   "hi": {
+    "stem": "राज्य के नीति निदेशक तत्वों का विचार किस देश के संविधान से लिया गया?",
+    "options": [
+     "अमेरिका",
+     "कनाडा",
+     "आयरलैंड",
+     "ऑस्ट्रेलिया"
+    ],
+    "why": "नीति निदेशक तत्व आयरलैंड के संविधान से प्रेरित हैं।",
+    "alternate": "अमेरिका मौलिक अधिकारों और न्यायिक पुनरावलोकन का स्रोत है, नीति निदेशक तत्वों का नहीं।",
+    "hint": "DPSP – 'आयरलैंड' याद करें।"
+   }
+  },
+  {
+   "id": "GA_06_5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "How many Fundamental Duties are there now in Article 51A?",
+    "options": [
+     "11",
+     "10",
+     "12",
+     "9"
+    ],
+    "why": "10 were added in 1976, and the 86th Amendment (2002) added 1 more, making 11.",
+    "alternate": "10 was the original number – the common trap.",
+    "hint": "Original number plus one."
+   },
+   "hi": {
+    "stem": "अनुच्छेद 51A में अब कितने मौलिक कर्तव्य हैं?",
+    "options": [
+     "11",
+     "10",
+     "12",
+     "9"
+    ],
+    "why": "1976 में 10 जोड़े गए, और 86वें संशोधन (2002) ने 1 और जोड़ा, कुल 11।",
+    "alternate": "10 मूल संख्या थी – यही आम जाल है।",
+    "hint": "मूल संख्या और एक।"
+   }
+  },
+  {
+   "id": "GA_06_6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Which of these is a Directive Principle and NOT a Fundamental Duty?",
+    "options": [
+     "To develop scientific temper",
+     "To safeguard public property",
+     "To secure a uniform civil code for citizens",
+     "To respect the National Anthem"
+    ],
+    "why": "Securing a uniform civil code is a task for the State (Article 44), so it is a Directive Principle.",
+    "alternate": "The other three are things an individual citizen does – Fundamental Duties.",
+    "hint": "Which one can only the State do?"
+   },
+   "hi": {
+    "stem": "इनमें से कौन नीति निदेशक तत्व है, मौलिक कर्तव्य नहीं?",
+    "options": [
+     "वैज्ञानिक दृष्टिकोण विकसित करना",
+     "सार्वजनिक संपत्ति की रक्षा करना",
+     "नागरिकों के लिए समान नागरिक संहिता सुनिश्चित करना",
+     "राष्ट्रगान का सम्मान करना"
+    ],
+    "why": "समान नागरिक संहिता सुनिश्चित करना राज्य का काम है (अनुच्छेद 44), इसलिए यह नीति निदेशक तत्व है।",
+    "alternate": "बाकी तीनों एक नागरिक ख़ुद करता है – मौलिक कर्तव्य।",
+    "hint": "कौन सा काम केवल राज्य कर सकता है?"
+   }
+  },
+  {
+   "id": "GA_06_7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Which statement is correct?",
+    "options": [
+     "Article 37 says Directive Principles are fundamental in governance but not enforceable by courts",
+     "Directive Principles can be enforced in any court",
+     "Fundamental Duties are in Part IV",
+     "The 11th Fundamental Duty is about safeguarding public property"
+    ],
+    "why": "Article 37 says exactly this: not enforceable by courts, yet fundamental in governance.",
+    "alternate": "Duties are in Part IVA, and the 11th duty (2002) is about a child's education from 6 to 14.",
+    "hint": "Recall what Article 37 says."
+   },
+   "hi": {
+    "stem": "कौन सा कथन सही है?",
+    "options": [
+     "अनुच्छेद 37 कहता है कि नीति निदेशक तत्व शासन में मूलभूत हैं पर अदालत से लागू नहीं होते",
+     "नीति निदेशक तत्व किसी भी अदालत से लागू कराए जा सकते हैं",
+     "मौलिक कर्तव्य भाग IV में हैं",
+     "11वाँ मौलिक कर्तव्य सार्वजनिक संपत्ति की रक्षा के बारे में है"
+    ],
+    "why": "अनुच्छेद 37 ठीक यही कहता है: अदालत से लागू नहीं, फिर भी शासन में मूलभूत।",
+    "alternate": "कर्तव्य भाग IVA में हैं, और 11वाँ कर्तव्य (2002) 6 से 14 वर्ष के बच्चे की शिक्षा के बारे में है।",
+    "hint": "याद करें अनुच्छेद 37 क्या कहता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Rights alone do not build a fair society; the State needs goals and citizens need duties. Many welfare laws, such as free legal aid and panchayats, carry out the Directive Principles, and courts use both parts to interpret laws. SSC asks which Part or Article holds them, which amendment added the duties, how many there are, and the source countries.",
+   "examples": [
+    {
+     "text": "Equal pay for equal work for men and women",
+     "note": "A goal for the State – Directive Principle (Part IV)."
+    },
+    {
+     "text": "Organising village panchayats",
+     "note": "A Directive Principle (Article 40), later given force by the 73rd Amendment."
+    },
+    {
+     "text": "Developing scientific temper",
+     "note": "A duty of every citizen – Part IVA."
+    },
+    {
+     "text": "Respecting the National Flag and National Anthem",
+     "note": "The first Fundamental Duty – Article 51A."
+    },
+    {
+     "text": "A uniform civil code for citizens",
+     "note": "A Directive Principle (Article 44)."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Protecting the environment appears in both Parts.",
+     "note": "Article 48A tells the State to protect it; Article 51A asks citizens to protect it. Look at who must act."
+    },
+    {
+     "text": "'Not enforceable in court' does not mean unimportant.",
+     "note": "Courts use both Parts to interpret laws, and many laws were made to carry them out."
+    },
+    {
+     "text": "Fundamental Duties were not in the original Constitution.",
+     "note": "They came in 1976; the Directive Principles were there from 1950."
+    }
+   ]
+  },
+  "hi": {
+   "why": "केवल अधिकारों से न्यायपूर्ण समाज नहीं बनता; राज्य को लक्ष्य और नागरिकों को कर्तव्य चाहिए। निःशुल्क क़ानूनी सहायता और पंचायतों जैसे कई कल्याणकारी क़ानून नीति निदेशक तत्वों को लागू करते हैं, और अदालतें क़ानूनों की व्याख्या में दोनों भागों का उपयोग करती हैं। SSC पूछता है कि ये किस भाग या अनुच्छेद में हैं, कर्तव्य किस संशोधन से जुड़े, कितने हैं, और किस देश से लिए गए।",
+   "examples": [
+    {
+     "text": "पुरुषों और महिलाओं को समान काम का समान वेतन",
+     "note": "राज्य का लक्ष्य – नीति निदेशक तत्व (भाग IV)।"
+    },
+    {
+     "text": "ग्राम पंचायतों का गठन",
+     "note": "नीति निदेशक तत्व (अनुच्छेद 40), जिसे बाद में 73वें संशोधन ने ताक़त दी।"
+    },
+    {
+     "text": "वैज्ञानिक दृष्टिकोण का विकास",
+     "note": "हर नागरिक का कर्तव्य – भाग IVA।"
+    },
+    {
+     "text": "राष्ट्रीय ध्वज और राष्ट्रगान का सम्मान",
+     "note": "पहला मौलिक कर्तव्य – अनुच्छेद 51A।"
+    },
+    {
+     "text": "नागरिकों के लिए समान नागरिक संहिता",
+     "note": "नीति निदेशक तत्व (अनुच्छेद 44)।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "पर्यावरण की रक्षा दोनों भागों में है।",
+     "note": "अनुच्छेद 48A राज्य से रक्षा करने को कहता है; अनुच्छेद 51A नागरिकों से। देखें कि काम किसे करना है।"
+    },
+    {
+     "text": "'अदालत से लागू नहीं' का अर्थ महत्वहीन नहीं है।",
+     "note": "अदालतें दोनों भागों से क़ानूनों की व्याख्या करती हैं, और कई क़ानून इन्हें लागू करने के लिए बने।"
+    },
+    {
+     "text": "मौलिक कर्तव्य मूल संविधान में नहीं थे।",
+     "note": "ये 1976 में आए; नीति निदेशक तत्व 1950 से थे।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "State's goals and citizen's duties",
+    "left": {
+     "title": "Part IV – Directive Principles",
+     "items": [
+      "Directions to the State",
+      "Articles 36 to 51",
+      "From the Irish Constitution",
+      "Not enforceable in court (Article 37)"
+     ]
+    },
+    "right": {
+     "title": "Part IVA – Fundamental Duties",
+     "items": [
+      "Duties of citizens",
+      "Article 51A – now 11 duties",
+      "Added by the 42nd Amendment, 1976",
+      "Not directly enforceable in court"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "राज्य के लक्ष्य और नागरिक के कर्तव्य",
+    "left": {
+     "title": "भाग IV – नीति निदेशक तत्व",
+     "items": [
+      "राज्य के लिए निर्देश",
+      "अनुच्छेद 36 से 51",
+      "आयरलैंड के संविधान से",
+      "अदालत से लागू नहीं (अनुच्छेद 37)"
+     ]
+    },
+    "right": {
+     "title": "भाग IVA – मौलिक कर्तव्य",
+     "items": [
+      "नागरिकों के कर्तव्य",
+      "अनुच्छेद 51A – अब 11 कर्तव्य",
+      "42वें संशोधन, 1976 से जुड़े",
+      "सीधे अदालत से लागू नहीं"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "In which Part of the Constitution are the Directive Principles?",
+    "steps": [
+     "Directive Principles guide the State.",
+     "They are in Articles 36 to 51."
+    ],
+    "answer": "Part IV."
+   },
+   "hi": {
+    "problem": "नीति निदेशक तत्व संविधान के किस भाग में हैं?",
+    "steps": [
+     "नीति निदेशक तत्व राज्य का मार्गदर्शन करते हैं।",
+     "ये अनुच्छेद 36 से 51 में हैं।"
+    ],
+    "answer": "भाग IV।"
+   }
+  },
+  {
+   "en": {
+    "problem": "'To safeguard public property and to abjure violence' – Directive Principle or Fundamental Duty?",
+    "steps": [
+     "Who must act? Each citizen.",
+     "Citizens' duties are in Article 51A."
+    ],
+    "answer": "Fundamental Duty – Part IVA."
+   },
+   "hi": {
+    "problem": "'सार्वजनिक संपत्ति की रक्षा और हिंसा से दूर रहना' – नीति निदेशक तत्व या मौलिक कर्तव्य?",
+    "steps": [
+     "काम किसे करना है? हर नागरिक को।",
+     "नागरिकों के कर्तव्य अनुच्छेद 51A में हैं।"
+    ],
+    "answer": "मौलिक कर्तव्य – भाग IVA।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which amendment added the Fundamental Duties, and in which year?",
+    "steps": [
+     "They were recommended by the Swaran Singh Committee.",
+     "They were added during the Emergency period."
+    ],
+    "answer": "The 42nd Amendment, 1976."
+   },
+   "hi": {
+    "problem": "मौलिक कर्तव्य किस संशोधन से और किस वर्ष जोड़े गए?",
+    "steps": [
+     "स्वर्ण सिंह समिति ने इनकी सिफ़ारिश की।",
+     "इन्हें आपातकाल के दौर में जोड़ा गया।"
+    ],
+    "answer": "42वाँ संशोधन, 1976।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Article 48A and Article 51A both mention the environment. How are they different?",
+    "steps": [
+     "Article 48A is in Part IV – addressed to the State.",
+     "Article 51A is in Part IVA – addressed to citizens."
+    ],
+    "answer": "48A: the State must protect it; 51A: every citizen must protect it."
+   },
+   "hi": {
+    "problem": "अनुच्छेद 48A और 51A दोनों पर्यावरण की बात करते हैं। अंतर क्या है?",
+    "steps": [
+     "अनुच्छेद 48A भाग IV में है – राज्य के लिए।",
+     "अनुच्छेद 51A भाग IVA में है – नागरिकों के लिए।"
+    ],
+    "answer": "48A: राज्य रक्षा करे; 51A: हर नागरिक रक्षा करे।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Can a citizen go to court to force the State to bring in a uniform civil code?",
+    "steps": [
+     "A uniform civil code is a Directive Principle (Article 44).",
+     "Article 37: Directive Principles cannot be enforced by any court."
+    ],
+    "answer": "No – it is a goal for the State, not an enforceable right."
+   },
+   "hi": {
+    "problem": "क्या कोई नागरिक राज्य से समान नागरिक संहिता लागू कराने के लिए अदालत जा सकता है?",
+    "steps": [
+     "समान नागरिक संहिता नीति निदेशक तत्व है (अनुच्छेद 44)।",
+     "अनुच्छेद 37: नीति निदेशक तत्व किसी अदालत से लागू नहीं कराए जा सकते।"
+    ],
+    "answer": "नहीं – यह राज्य का लक्ष्य है, लागू कराने योग्य अधिकार नहीं।"
+   }
+  }
+ ]
+}

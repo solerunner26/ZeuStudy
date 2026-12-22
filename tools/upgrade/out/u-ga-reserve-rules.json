@@ -1,0 +1,439 @@
+{
+ "id": "u-ga-reserve-rules",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "CRR and SLR: reserves banks must keep",
+  "idea": "When you deposit money in a bank, the bank lends most of it out. If it lent everything, it could not repay depositors who ask for their money. So the RBI makes banks keep part of their deposits safe. Two such rules are the CRR and the SLR. Both are a percentage of a bank's net demand and time liabilities (NDTL), which are, roughly, its deposits.\n\nCRR (Cash Reserve Ratio): the share of NDTL that a bank must keep as a cash balance with the RBI. The RBI pays no interest on it, and the bank cannot lend it. The CRR is set under the RBI Act, 1934.\n\nSLR (Statutory Liquidity Ratio): the share of NDTL that a bank must keep with itself in safe, liquid assets – cash, gold or approved securities such as government securities. The bank earns interest on those securities. The SLR comes from the Banking Regulation Act, 1949.\n\nMethod: 1) Kept with the RBI, only as cash → CRR. 2) Kept by the bank itself, in cash, gold or government securities → SLR. 3) For sums: reserve = rate × NDTL. Raising either ratio leaves banks less to lend, which reduces money in the economy; cutting it does the opposite. Illustration (rates made up for practice): NDTL ₹1,000 crore, CRR 4% and SLR 18%. CRR = ₹40 crore at the RBI, SLR = ₹180 crore in safe assets, leaving at most ₹780 crore for lending.",
+  "example": [
+   "A bank's NDTL is ₹500 crore and the CRR is 3%. How much must it keep with the RBI?",
+   "CRR amount = rate × NDTL.",
+   "500 × 3 ÷ 100 = 15.",
+   "₹15 crore as cash with the RBI."
+  ]
+ },
+ "hi": {
+  "title": "CRR और SLR: बैंकों को रखने वाले आरक्षित धन",
+  "idea": "जब आप बैंक में पैसा जमा करते हैं, तो बैंक उसका ज़्यादातर हिस्सा उधार दे देता है। अगर वह सब उधार दे दे, तो पैसा माँगने वाले जमाकर्ताओं को लौटा नहीं पाएगा। इसलिए RBI बैंकों से जमा का कुछ हिस्सा सुरक्षित रखवाता है। ऐसे दो नियम हैं CRR और SLR। दोनों बैंक की शुद्ध माँग और सावधि देनदारियों (NDTL – net demand and time liabilities), यानी मोटे तौर पर उसकी जमाओं, का प्रतिशत हैं।\n\nCRR (नकद आरक्षित अनुपात, Cash Reserve Ratio): NDTL का वह हिस्सा जो बैंक को RBI के पास नकद शेष के रूप में रखना होता है। RBI इस पर कोई ब्याज नहीं देता, और बैंक इसे उधार नहीं दे सकता। CRR, RBI अधिनियम, 1934 के तहत तय होता है।\n\nSLR (वैधानिक तरलता अनुपात, Statutory Liquidity Ratio): NDTL का वह हिस्सा जो बैंक को अपने पास सुरक्षित, तरल संपत्तियों में रखना होता है – नकद, सोना या सरकारी प्रतिभूतियों जैसी स्वीकृत प्रतिभूतियाँ। इन प्रतिभूतियों पर बैंक को ब्याज मिलता है। SLR बैंकिंग विनियमन अधिनियम, 1949 से आता है।\n\nतरीका: 1) RBI के पास, केवल नकद → CRR। 2) बैंक के अपने पास, नकद, सोना या सरकारी प्रतिभूतियाँ → SLR। 3) सवालों में: आरक्षित राशि = दर × NDTL। किसी भी अनुपात को बढ़ाने से बैंकों के पास उधार देने को कम पैसा बचता है, जिससे अर्थव्यवस्था में पैसा घटता है; घटाने से उल्टा होता है। उदाहरण (अभ्यास के लिए मानी गई दरें): NDTL ₹1,000 करोड़, CRR 4% और SLR 18%। CRR = RBI के पास ₹40 करोड़, SLR = सुरक्षित संपत्तियों में ₹180 करोड़, उधार के लिए अधिकतम ₹780 करोड़ बचे।",
+  "example": [
+   "एक बैंक का NDTL ₹500 करोड़ है और CRR 3% है। उसे RBI के पास कितना रखना होगा?",
+   "CRR राशि = दर × NDTL।",
+   "500 × 3 ÷ 100 = 15।",
+   "RBI के पास ₹15 करोड़ नकद।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_18_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which ratio is met with cash balances maintained by a scheduled bank at the RBI?",
+    "options": [
+     "CRR",
+     "SLR"
+    ],
+    "why": "The CRR is met only with cash balances a bank keeps with the RBI.",
+    "alternate": "The SLR is kept by the bank itself, in cash, gold or securities – not with the RBI.",
+    "hint": "'Cash' Reserve Ratio – cash kept where?"
+   },
+   "hi": {
+    "stem": "अनुसूचित बैंक रिज़र्व बैंक में नकद शेष रखकर कौन सा अनुपात पूरा करता है?",
+    "options": [
+     "सीआरआर",
+     "एसएलआर"
+    ],
+    "why": "CRR केवल बैंक के RBI के पास रखे नकद शेष से पूरा होता है।",
+    "alternate": "SLR बैंक अपने पास नकद, सोने या प्रतिभूतियों में रखता है – RBI के पास नहीं।",
+    "hint": "'नकद' आरक्षित अनुपात – नकद कहाँ रखा जाता है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_18_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which statutory ratio can be met using qualifying government securities?",
+    "options": [
+     "SLR",
+     "CRR"
+    ],
+    "why": "The SLR can be met with cash, gold or approved securities such as government securities.",
+    "alternate": "Securities never count for the CRR, which needs cash with the RBI.",
+    "hint": "Which ratio allows assets other than cash?"
+   },
+   "hi": {
+    "stem": "पात्र सरकारी प्रतिभूतियों से कौन सा वैधानिक अनुपात पूरा किया जा सकता है?",
+    "options": [
+     "एसएलआर",
+     "सीआरआर"
+    ],
+    "why": "SLR नकद, सोने या सरकारी प्रतिभूतियों जैसी स्वीकृत प्रतिभूतियों से पूरा हो सकता है।",
+    "alternate": "प्रतिभूतियाँ CRR में कभी नहीं गिनी जातीं; उसके लिए RBI के पास नकद चाहिए।",
+    "hint": "कौन सा अनुपात नकद के अलावा संपत्तियाँ मानता है?"
+   },
+   "level": 2
+  },
+  {
+   "id": "GA_18_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Under the CRR, banks keep a part of their deposits:",
+    "options": [
+     "In their own vaults",
+     "With SEBI",
+     "With the Finance Ministry",
+     "With the Reserve Bank of India"
+    ],
+    "why": "The CRR is a cash balance that banks must keep with the RBI.",
+    "alternate": "Cash in a bank's own vault may count for the SLR, but not for the CRR.",
+    "hint": "Which body sets and holds this reserve?"
+   },
+   "hi": {
+    "stem": "CRR के तहत बैंक अपनी जमा का एक हिस्सा कहाँ रखते हैं?",
+    "options": [
+     "अपनी तिजोरियों में",
+     "SEBI के पास",
+     "वित्त मंत्रालय के पास",
+     "भारतीय रिज़र्व बैंक के पास"
+    ],
+    "why": "CRR वह नकद शेष है जो बैंकों को RBI के पास रखना होता है।",
+    "alternate": "बैंक की अपनी तिजोरी का नकद SLR में गिना जा सकता है, CRR में नहीं।",
+    "hint": "यह आरक्षित धन कौन तय करता और रखता है?"
+   }
+  },
+  {
+   "id": "GA_18_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Which of these can be used to meet the SLR but not the CRR?",
+    "options": [
+     "Cash balance with the RBI",
+     "Government securities",
+     "Loans given to customers",
+     "Fixed deposits of customers"
+    ],
+    "why": "Government securities are approved SLR assets; the CRR accepts only cash with the RBI.",
+    "alternate": "Loans are not reserves at all, and customers' deposits are what the reserves are calculated on.",
+    "hint": "Think of an interest-earning safe asset."
+   },
+   "hi": {
+    "stem": "इनमें से किससे SLR पूरा हो सकता है पर CRR नहीं?",
+    "options": [
+     "RBI के पास नकद शेष",
+     "सरकारी प्रतिभूतियाँ",
+     "ग्राहकों को दिए ऋण",
+     "ग्राहकों की सावधि जमा"
+    ],
+    "why": "सरकारी प्रतिभूतियाँ SLR की स्वीकृत संपत्ति हैं; CRR केवल RBI के पास नकद मानता है।",
+    "alternate": "ऋण आरक्षित धन नहीं हैं, और ग्राहकों की जमा पर ही आरक्षित धन की गणना होती है।",
+    "hint": "ब्याज देने वाली सुरक्षित संपत्ति सोचें।"
+   }
+  },
+  {
+   "id": "GA_18_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "A bank's NDTL is ₹600 crore and the CRR is 4%. The required CRR balance is:",
+    "options": [
+     "₹2.4 crore",
+     "₹240 crore",
+     "₹60 crore",
+     "₹24 crore"
+    ],
+    "why": "600 × 4 ÷ 100 = 24.",
+    "alternate": "1% of 600 is 6, so 4% is 4 × 6 = 24. The other figures misplace the decimal or use 10%.",
+    "hint": "Find 1% first."
+   },
+   "hi": {
+    "stem": "एक बैंक का NDTL ₹600 करोड़ और CRR 4% है। आवश्यक CRR शेष कितना है?",
+    "options": [
+     "₹2.4 करोड़",
+     "₹240 करोड़",
+     "₹60 करोड़",
+     "₹24 करोड़"
+    ],
+    "why": "600 × 4 ÷ 100 = 24।",
+    "alternate": "600 का 1% = 6, तो 4% = 4 × 6 = 24। बाकी आँकड़ों में दशमलव ग़लत है या 10% लिया गया है।",
+    "hint": "पहले 1% निकालें।"
+   }
+  },
+  {
+   "id": "GA_18_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "If the RBI raises the CRR, what is the most likely effect?",
+    "options": [
+     "Banks can lend more",
+     "Banks can lend less",
+     "Banks earn more interest from the RBI",
+     "Bank deposits increase"
+    ],
+    "why": "A higher CRR locks more deposits with the RBI, leaving less for loans.",
+    "alternate": "The RBI pays no interest on CRR balances, so banks do not earn more.",
+    "hint": "More locked up means less available."
+   },
+   "hi": {
+    "stem": "अगर RBI, CRR बढ़ाता है, तो सबसे संभावित असर क्या होगा?",
+    "options": [
+     "बैंक ज़्यादा उधार दे सकेंगे",
+     "बैंक कम उधार दे पाएँगे",
+     "बैंकों को RBI से ज़्यादा ब्याज मिलेगा",
+     "बैंकों की जमा बढ़ेगी"
+    ],
+    "why": "ऊँचा CRR ज़्यादा जमा RBI के पास बंद करता है, जिससे ऋण के लिए कम बचता है।",
+    "alternate": "RBI, CRR शेष पर कोई ब्याज नहीं देता, इसलिए बैंकों की कमाई नहीं बढ़ती।",
+    "hint": "ज़्यादा बंद यानी कम उपलब्ध।"
+   }
+  },
+  {
+   "id": "GA_18_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "NDTL ₹1,500 crore, CRR 4% and SLR 18%. What is the most the bank can lend?",
+    "options": [
+     "₹1,230 crore",
+     "₹1,440 crore",
+     "₹330 crore",
+     "₹1,170 crore"
+    ],
+    "why": "Reserves = 22% of 1,500 = 330. Lendable = 1,500 − 330 = 1,170.",
+    "alternate": "₹1,230 crore removes only the SLR (270), ₹1,440 crore only the CRR (60), and ₹330 crore is the reserve itself.",
+    "hint": "Add both ratios, then subtract from NDTL."
+   },
+   "hi": {
+    "stem": "NDTL ₹1,500 करोड़, CRR 4% और SLR 18%। बैंक अधिकतम कितना उधार दे सकता है?",
+    "options": [
+     "₹1,230 करोड़",
+     "₹1,440 करोड़",
+     "₹330 करोड़",
+     "₹1,170 करोड़"
+    ],
+    "why": "आरक्षित = 1,500 का 22% = 330। उधार योग्य = 1,500 − 330 = 1,170।",
+    "alternate": "₹1,230 करोड़ में केवल SLR (270) हटा, ₹1,440 करोड़ में केवल CRR (60), और ₹330 करोड़ ख़ुद आरक्षित राशि है।",
+    "hint": "दोनों अनुपात जोड़ें, फिर NDTL से घटाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "CRR and SLR keep depositors' money safe and are tools the RBI uses to control how much money flows in the economy; changes in the CRR make headlines after RBI policy meetings. SSC asks the full forms, where each reserve is kept, which assets count, the effect of raising or cutting them, and simple sums.",
+   "examples": [
+    {
+     "text": "Cash a bank keeps in its account with the RBI",
+     "note": "Counts for the CRR."
+    },
+    {
+     "text": "Government securities held by a bank",
+     "note": "Count for the SLR, not the CRR."
+    },
+    {
+     "text": "Gold held by a bank",
+     "note": "One of the liquid assets allowed for the SLR."
+    },
+    {
+     "text": "The RBI raises the CRR.",
+     "note": "More money is locked with the RBI, so banks can lend less."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The CRR cannot be met with government securities.",
+     "note": "Only the cash balance with the RBI counts; securities count for the SLR."
+    },
+    {
+     "text": "A higher CRR does not give banks more money.",
+     "note": "It locks up more of their deposits, so they lend less."
+    },
+    {
+     "text": "The rates change over time.",
+     "note": "The RBI revises them; check the latest values before the exam instead of memorising old ones."
+    }
+   ]
+  },
+  "hi": {
+   "why": "CRR और SLR जमाकर्ताओं का पैसा सुरक्षित रखते हैं और RBI इनसे अर्थव्यवस्था में पैसे के प्रवाह को नियंत्रित करता है; RBI की नीति बैठकों के बाद CRR में बदलाव सुर्ख़ियाँ बनते हैं। SSC पूरे नाम, कौन सा आरक्षित धन कहाँ रखा जाता है, कौन सी संपत्तियाँ गिनी जाती हैं, बढ़ाने या घटाने का असर और आसान सवाल पूछता है।",
+   "examples": [
+    {
+     "text": "बैंक का RBI के पास अपने खाते में रखा नकद",
+     "note": "CRR में गिना जाता है।"
+    },
+    {
+     "text": "बैंक के पास रखी सरकारी प्रतिभूतियाँ",
+     "note": "SLR में गिनी जाती हैं, CRR में नहीं।"
+    },
+    {
+     "text": "बैंक के पास रखा सोना",
+     "note": "SLR के लिए मान्य तरल संपत्तियों में से एक।"
+    },
+    {
+     "text": "RBI, CRR बढ़ाता है।",
+     "note": "RBI के पास ज़्यादा पैसा बंद हो जाता है, इसलिए बैंक कम उधार दे पाते हैं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "CRR सरकारी प्रतिभूतियों से पूरा नहीं हो सकता।",
+     "note": "केवल RBI के पास नकद शेष गिना जाता है; प्रतिभूतियाँ SLR में गिनी जाती हैं।"
+    },
+    {
+     "text": "ऊँचा CRR बैंकों को ज़्यादा पैसा नहीं देता।",
+     "note": "यह उनकी जमा का ज़्यादा हिस्सा बंद कर देता है, इसलिए वे कम उधार देते हैं।"
+    },
+    {
+     "text": "दरें समय के साथ बदलती हैं।",
+     "note": "RBI इन्हें बदलता रहता है; पुराने आँकड़े रटने की बजाय परीक्षा से पहले ताज़ा दरें देखें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two reserves, two places",
+    "left": {
+     "title": "CRR",
+     "items": [
+      "Kept with the RBI",
+      "Only as cash balance",
+      "No interest earned",
+      "RBI Act, 1934"
+     ]
+    },
+    "right": {
+     "title": "SLR",
+     "items": [
+      "Kept by the bank itself",
+      "Cash, gold or approved securities",
+      "Interest earned on securities",
+      "Banking Regulation Act, 1949"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "दो आरक्षित धन, दो जगह",
+    "left": {
+     "title": "CRR",
+     "items": [
+      "RBI के पास",
+      "केवल नकद शेष",
+      "कोई ब्याज नहीं",
+      "RBI अधिनियम, 1934"
+     ]
+    },
+    "right": {
+     "title": "SLR",
+     "items": [
+      "बैंक के अपने पास",
+      "नकद, सोना या स्वीकृत प्रतिभूतियाँ",
+      "प्रतिभूतियों पर ब्याज मिलता है",
+      "बैंकिंग विनियमन अधिनियम, 1949"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A bank's NDTL is ₹500 crore and the CRR is 3%. How much must it keep with the RBI?",
+    "steps": [
+     "CRR amount = rate × NDTL.",
+     "500 × 3 ÷ 100 = 15."
+    ],
+    "answer": "₹15 crore as cash with the RBI."
+   },
+   "hi": {
+    "problem": "एक बैंक का NDTL ₹500 करोड़ है और CRR 3% है। उसे RBI के पास कितना रखना होगा?",
+    "steps": [
+     "CRR राशि = दर × NDTL।",
+     "500 × 3 ÷ 100 = 15।"
+    ],
+    "answer": "RBI के पास ₹15 करोड़ नकद।"
+   }
+  },
+  {
+   "en": {
+    "problem": "NDTL is ₹800 crore and the SLR is 18%. How much must the bank hold in liquid assets?",
+    "steps": [
+     "SLR amount = rate × NDTL.",
+     "800 × 18 ÷ 100 = 144."
+    ],
+    "answer": "₹144 crore in cash, gold or approved securities."
+   },
+   "hi": {
+    "problem": "NDTL ₹800 करोड़ है और SLR 18% है। बैंक को तरल संपत्तियों में कितना रखना होगा?",
+    "steps": [
+     "SLR राशि = दर × NDTL।",
+     "800 × 18 ÷ 100 = 144।"
+    ],
+    "answer": "नकद, सोना या स्वीकृत प्रतिभूतियों में ₹144 करोड़।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which ratio can a bank meet by holding government securities?",
+    "steps": [
+     "The CRR is only cash with the RBI.",
+     "The SLR allows approved securities."
+    ],
+    "answer": "The SLR."
+   },
+   "hi": {
+    "problem": "बैंक सरकारी प्रतिभूतियाँ रखकर कौन सा अनुपात पूरा कर सकता है?",
+    "steps": [
+     "CRR केवल RBI के पास नकद है।",
+     "SLR में स्वीकृत प्रतिभूतियाँ मान्य हैं।"
+    ],
+    "answer": "SLR।"
+   }
+  },
+  {
+   "en": {
+    "problem": "NDTL ₹2,000 crore, CRR 4%, SLR 18%. What is the most the bank can lend?",
+    "steps": [
+     "Total locked = 4% + 18% = 22%.",
+     "22% of 2,000 = 440.",
+     "2,000 − 440 = 1,560."
+    ],
+    "answer": "₹1,560 crore."
+   },
+   "hi": {
+    "problem": "NDTL ₹2,000 करोड़, CRR 4%, SLR 18%। बैंक अधिकतम कितना उधार दे सकता है?",
+    "steps": [
+     "कुल बंद = 4% + 18% = 22%।",
+     "2,000 का 22% = 440।",
+     "2,000 − 440 = 1,560।"
+    ],
+    "answer": "₹1,560 करोड़।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The RBI cuts the CRR from 4% to 3%. A bank's NDTL is ₹1,000 crore. How much money is freed for lending?",
+    "steps": [
+     "Before: 4% of 1,000 = 40.",
+     "After: 3% of 1,000 = 30.",
+     "40 − 30 = 10."
+    ],
+    "answer": "₹10 crore – a CRR cut lets banks lend more."
+   },
+   "hi": {
+    "problem": "RBI, CRR को 4% से घटाकर 3% करता है। बैंक का NDTL ₹1,000 करोड़ है। उधार के लिए कितना पैसा मुक्त हुआ?",
+    "steps": [
+     "पहले: 1,000 का 4% = 40।",
+     "बाद में: 1,000 का 3% = 30।",
+     "40 − 30 = 10।"
+    ],
+    "answer": "₹10 करोड़ – CRR घटने से बैंक ज़्यादा उधार दे पाते हैं।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "id": "u-gk-time-and-cycles",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Time and frequency: second and hertz",
+  "idea": "Many things repeat: a swinging pendulum, a vibrating guitar string, the alternating current in our homes, a sound wave. For anything that repeats we can ask two linked questions: how long does one cycle take, and how many cycles happen each second?\n\nThe time for one full cycle is the time period (T), measured in seconds (s). The second is an SI base unit. Today it is defined very precisely using caesium-133 atoms: one second is the time of 9192631770 cycles of a particular radiation from that atom, which is how atomic clocks keep time. The number of cycles per second is the frequency (f), measured in hertz (Hz), named after Heinrich Hertz, who first produced radio waves in the lab. 1 Hz = 1 cycle per second. Hertz is a derived unit: it is simply 1 ÷ second.\n\nThe two are opposites: f = 1 ÷ T and T = 1 ÷ f. A long period means a low frequency; a short period means a high frequency. Method: 1) 'How long' or 'duration' → second. 2) 'How many per second', 'how often' → hertz. 3) For numbers, take the reciprocal: divide 1 by the given value. Bigger multiples are common: kHz (1000 Hz), MHz (FM radio), GHz (computer processors).\n\nIllustration: a pendulum makes 30 swings in 60 seconds. Period = 60 ÷ 30 = 2 s. Frequency = 1 ÷ 2 = 0.5 Hz. The electricity in Indian homes alternates at 50 Hz, so one cycle takes 1 ÷ 50 = 0.02 s.\n\nMemory aid: Second = how long one lasts; Hertz = how many in a second.",
+  "example": [
+   "A pendulum makes 30 swings in 60 s. Find its time period and frequency.",
+   "Period = time ÷ number of swings = 60 ÷ 30 = 2 s.",
+   "Frequency = 1 ÷ period = 1 ÷ 2 = 0.5.",
+   "T = 2 s and f = 0.5 Hz."
+  ]
+ },
+ "hi": {
+  "title": "समय और आवृत्ति: सेकंड और हर्ट्ज़",
+  "idea": "कई चीज़ें बार-बार दोहराती हैं: झूलता लोलक (pendulum), कंपन करता गिटार का तार, हमारे घरों की प्रत्यावर्ती धारा (AC), ध्वनि तरंग। हर दोहराने वाली चीज़ के लिए दो जुड़े प्रश्न पूछे जा सकते हैं: एक चक्र में कितना समय लगता है, और हर सेकंड में कितने चक्र होते हैं?\n\nएक पूरे चक्र का समय आवर्तकाल (time period, T) है, जो सेकंड (s) में मापा जाता है। सेकंड एक मूल SI मात्रक है। आज इसे सीज़ियम-133 परमाणुओं से बहुत सटीक तय किया जाता है: एक सेकंड उस परमाणु के एक ख़ास विकिरण के 9192631770 चक्रों का समय है; परमाणु घड़ियाँ इसी से समय रखती हैं। प्रति सेकंड चक्रों की संख्या आवृत्ति (frequency, f) है, जो हर्ट्ज़ (Hz) में मापी जाती है, हाइनरिख़ हर्ट्ज़ के नाम पर, जिन्होंने सबसे पहले प्रयोगशाला में रेडियो तरंगें बनाईं। 1 Hz = प्रति सेकंड 1 चक्र। हर्ट्ज़ व्युत्पन्न (derived) मात्रक है: यह बस 1 ÷ सेकंड है।\n\nदोनों एक-दूसरे के उल्टे हैं: f = 1 ÷ T और T = 1 ÷ f। लंबा आवर्तकाल यानी कम आवृत्ति; छोटा आवर्तकाल यानी ज़्यादा आवृत्ति। तरीका: 1) 'कितनी देर' या 'अवधि' → सेकंड। 2) 'प्रति सेकंड कितने', 'कितनी बार' → हर्ट्ज़। 3) संख्या में, उल्टा लें: 1 को दिए मान से भाग दें। बड़े गुणज आम हैं: kHz (1000 Hz), MHz (FM रेडियो), GHz (कंप्यूटर प्रोसेसर)।\n\nउदाहरण: एक लोलक 60 सेकंड में 30 बार झूलता है। आवर्तकाल = 60 ÷ 30 = 2 s। आवृत्ति = 1 ÷ 2 = 0.5 Hz। भारत के घरों की बिजली 50 Hz पर बदलती है, तो एक चक्र में 1 ÷ 50 = 0.02 s लगते हैं।\n\nयाद रखने का तरीका: सेकंड = एक चक्र कितनी देर; हर्ट्ज़ = एक सेकंड में कितने।",
+  "example": [
+   "एक लोलक 60 s में 30 बार झूलता है। इसका आवर्तकाल और आवृत्ति ज्ञात करें।",
+   "आवर्तकाल = समय ÷ झूलों की संख्या = 60 ÷ 30 = 2 s।",
+   "आवृत्ति = 1 ÷ आवर्तकाल = 1 ÷ 2 = 0.5।",
+   "T = 2 s और f = 0.5 Hz।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_22_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which SI base unit measures the duration of a single swing?",
+    "options": [
+     "ohm",
+     "hertz",
+     "second",
+     "becquerel"
+    ],
+    "why": "The duration of one swing is a time interval, measured in seconds, an SI base unit. Hertz counts swings per second; ohm and becquerel are unrelated.",
+    "alternate": "'Duration' = how long → second.",
+    "hint": "second (s) → SI base unit of time: how long something lasts. hertz (Hz) → frequency: how many cycles happen in one second; 1 Hz = 1 cycle per second."
+   },
+   "hi": {
+    "stem": "एक दोलन का समय किस मूल एसआई मात्रक में मापेंगे?",
+    "options": [
+     "ओम",
+     "हर्ट्ज़",
+     "सेकंड",
+     "बेकरेल"
+    ],
+    "why": "एक दोलन की अवधि एक समय अंतराल है, जो सेकंड में मापी जाती है, जो मूल SI मात्रक है। हर्ट्ज़ प्रति सेकंड दोलन गिनता है; ओम और बेकरेल से संबंध नहीं।",
+    "alternate": "'अवधि' = कितनी देर → सेकंड।",
+    "hint": "सेकंड (s) → समय का मूल SI मात्रक: कोई चीज़ कितनी देर चलती है। हर्ट्ज़ (Hz) → आवृत्ति: एक सेकंड में कितने चक्र होते हैं; 1 Hz = प्रति सेकंड 1 चक्र।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_22_2",
+   "answer": 3,
+   "en": {
+    "stem": "Name the special SI unit of frequency for a vibrating string.",
+    "options": [
+     "second",
+     "kelvin",
+     "pascal",
+     "hertz"
+    ],
+    "why": "Frequency – vibrations per second – is measured in hertz. Second is time, kelvin is temperature and pascal is pressure.",
+    "alternate": "'How many per second' → hertz.",
+    "hint": "second (s) → SI base unit of time: how long something lasts. hertz (Hz) → frequency: how many cycles happen in one second; 1 Hz = 1 cycle per second."
+   },
+   "hi": {
+    "stem": "कंपित तार की आवृत्ति का विशेष एसआई मात्रक बताइए।",
+    "options": [
+     "सेकंड",
+     "केल्विन",
+     "पास्कल",
+     "हर्ट्ज़"
+    ],
+    "why": "आवृत्ति – प्रति सेकंड कंपन – हर्ट्ज़ में मापी जाती है। सेकंड समय, केल्विन ताप और पास्कल दाब है।",
+    "alternate": "'प्रति सेकंड कितने' → हर्ट्ज़।",
+    "hint": "सेकंड (s) → समय का मूल SI मात्रक: कोई चीज़ कितनी देर चलती है। हर्ट्ज़ (Hz) → आवृत्ति: एक सेकंड में कितने चक्र होते हैं; 1 Hz = प्रति सेकंड 1 चक्र।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_22_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "What is the frequency of the electricity supplied to homes in India?",
+    "options": [
+     "60 Hz",
+     "50 Hz",
+     "220 Hz",
+     "100 Hz"
+    ],
+    "why": "India's AC supply runs at 50 Hz. 60 Hz is used in some other countries, and 220 is the voltage (in volts), not a frequency.",
+    "alternate": "Separate the two familiar numbers: 220 V is voltage, 50 Hz is frequency.",
+    "hint": "Not the voltage number."
+   },
+   "hi": {
+    "stem": "भारत में घरों को दी जाने वाली बिजली की आवृत्ति कितनी है?",
+    "options": [
+     "60 Hz",
+     "50 Hz",
+     "220 Hz",
+     "100 Hz"
+    ],
+    "why": "भारत की AC आपूर्ति 50 Hz पर चलती है। 60 Hz कुछ दूसरे देशों में इस्तेमाल होता है, और 220 वोल्टेज (वोल्ट में) है, आवृत्ति नहीं।",
+    "alternate": "दो जानी-पहचानी संख्याएँ अलग करें: 220 V वोल्टेज, 50 Hz आवृत्ति।",
+    "hint": "वोल्टेज वाली संख्या नहीं।"
+   }
+  },
+  {
+   "id": "GK_22_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "A wave has a time period of 0.25 s. Its frequency is:",
+    "options": [
+     "0.25 Hz",
+     "25 Hz",
+     "2.5 Hz",
+     "4 Hz"
+    ],
+    "why": "f = 1 ÷ T = 1 ÷ 0.25 = 4 Hz. 0.25 Hz forgets to take the reciprocal; 25 and 2.5 misplace the decimal.",
+    "alternate": "0.25 s is a quarter second, so 4 cycles fit in 1 second.",
+    "hint": "Divide 1 by the period."
+   },
+   "hi": {
+    "stem": "एक तरंग का आवर्तकाल 0.25 s है। उसकी आवृत्ति है:",
+    "options": [
+     "0.25 Hz",
+     "25 Hz",
+     "2.5 Hz",
+     "4 Hz"
+    ],
+    "why": "f = 1 ÷ T = 1 ÷ 0.25 = 4 Hz। 0.25 Hz में उल्टा लेना भूल गए; 25 और 2.5 में दशमलव गलत जगह है।",
+    "alternate": "0.25 s चौथाई सेकंड है, तो 1 सेकंड में 4 चक्र आते हैं।",
+    "hint": "1 को आवर्तकाल से भाग दें।"
+   }
+  },
+  {
+   "id": "GK_22_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "One hertz is equal to:",
+    "options": [
+     "one second per cycle",
+     "one cycle per second",
+     "one cycle per minute",
+     "one metre per second"
+    ],
+    "why": "Hertz counts cycles in each second, so 1 Hz = one cycle per second. 'Second per cycle' is the time period, and 'metre per second' is speed.",
+    "alternate": "Frequency answers 'how many per second?'",
+    "hint": "How many in a second."
+   },
+   "hi": {
+    "stem": "एक हर्ट्ज़ बराबर है:",
+    "options": [
+     "प्रति चक्र एक सेकंड",
+     "प्रति सेकंड एक चक्र",
+     "प्रति मिनट एक चक्र",
+     "प्रति सेकंड एक मीटर"
+    ],
+    "why": "हर्ट्ज़ हर सेकंड के चक्र गिनता है, इसलिए 1 Hz = प्रति सेकंड एक चक्र। 'प्रति चक्र सेकंड' आवर्तकाल है, और 'प्रति सेकंड मीटर' चाल है।",
+    "alternate": "आवृत्ति उत्तर देती है 'प्रति सेकंड कितने?'",
+    "hint": "एक सेकंड में कितने।"
+   }
+  },
+  {
+   "id": "GK_22_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "The frequency of a tuning fork is 200 Hz. Its time period is:",
+    "options": [
+     "0.05 s",
+     "200 s",
+     "0.5 s",
+     "0.005 s"
+    ],
+    "why": "T = 1 ÷ f = 1 ÷ 200 = 0.005 s. 0.05 and 0.5 put the decimal in the wrong place, and 200 s forgets to take the reciprocal.",
+    "alternate": "Check: 200 cycles × 0.005 s = 1 s.",
+    "hint": "T = 1 ÷ f."
+   },
+   "hi": {
+    "stem": "एक स्वरित्र (tuning fork) की आवृत्ति 200 Hz है। उसका आवर्तकाल है:",
+    "options": [
+     "0.05 s",
+     "200 s",
+     "0.5 s",
+     "0.005 s"
+    ],
+    "why": "T = 1 ÷ f = 1 ÷ 200 = 0.005 s। 0.05 और 0.5 में दशमलव गलत जगह है, और 200 s में उल्टा लेना भूल गए।",
+    "alternate": "जाँच: 200 चक्र × 0.005 s = 1 s।",
+    "hint": "T = 1 ÷ f।"
+   }
+  },
+  {
+   "id": "GK_22_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "The SI second is defined using the radiation of which atom?",
+    "options": [
+     "carbon-12",
+     "caesium-133",
+     "hydrogen-1",
+     "uranium-235"
+    ],
+    "why": "The second is defined as 9192631770 cycles of a radiation from the caesium-133 atom; atomic clocks use this. Carbon-12 is used for atomic mass, and uranium-235 is a nuclear fuel.",
+    "alternate": "Think 'caesium clock' – the atomic clock.",
+    "hint": "The atom used in atomic clocks."
+   },
+   "hi": {
+    "stem": "SI सेकंड किस परमाणु के विकिरण से परिभाषित है?",
+    "options": [
+     "कार्बन-12",
+     "सीज़ियम-133",
+     "हाइड्रोजन-1",
+     "यूरेनियम-235"
+    ],
+    "why": "सेकंड को सीज़ियम-133 परमाणु के एक विकिरण के 9192631770 चक्रों के रूप में परिभाषित किया गया है; परमाणु घड़ियाँ इसी का उपयोग करती हैं। कार्बन-12 परमाणु द्रव्यमान के लिए और यूरेनियम-235 परमाणु ईंधन है।",
+    "alternate": "'सीज़ियम घड़ी' सोचें – परमाणु घड़ी।",
+    "hint": "परमाणु घड़ियों वाला परमाणु।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC asks the SI unit of frequency, the base unit of time, the relation f = 1 ÷ T, and facts such as India's 50 Hz power supply. Frequency is everywhere in daily life: radio and mobile signals, sound and music, processor speed, and the AC electricity that runs fans and lights.",
+   "examples": [
+    {
+     "text": "Indian household supply: 50 Hz",
+     "note": "The current changes direction in 50 full cycles every second."
+    },
+    {
+     "text": "A pendulum swing takes 2 s.",
+     "note": "Time for one cycle → second (time period)."
+    },
+    {
+     "text": "1 Hz = 1 s⁻¹",
+     "note": "Hertz is 'per second', the reciprocal of the second."
+    },
+    {
+     "text": "Human hearing: about 20 Hz to 20000 Hz",
+     "note": "Above 20000 Hz is ultrasound; below 20 Hz is infrasound."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: hertz is not a base unit.",
+     "note": "The base unit is the second; hertz is derived from it as 1 ÷ s."
+    },
+    {
+     "text": "Trap: 220 V and 50 Hz are different things.",
+     "note": "In India, 220 V (nominal 230 V) is the voltage; 50 Hz is the frequency of the supply."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC में आवृत्ति का SI मात्रक, समय का मूल मात्रक, संबंध f = 1 ÷ T, और भारत की 50 Hz बिजली आपूर्ति जैसे तथ्य पूछे जाते हैं। आवृत्ति रोज़मर्रा में हर जगह है: रेडियो और मोबाइल सिग्नल, ध्वनि और संगीत, प्रोसेसर की गति, और पंखे-बत्ती चलाने वाली AC बिजली।",
+   "examples": [
+    {
+     "text": "भारत के घरों की आपूर्ति: 50 Hz",
+     "note": "धारा हर सेकंड 50 पूरे चक्रों में दिशा बदलती है।"
+    },
+    {
+     "text": "लोलक का एक झूला 2 s लेता है।",
+     "note": "एक चक्र का समय → सेकंड (आवर्तकाल)।"
+    },
+    {
+     "text": "1 Hz = 1 s⁻¹",
+     "note": "हर्ट्ज़ यानी 'प्रति सेकंड', सेकंड का उल्टा।"
+    },
+    {
+     "text": "मनुष्य की सुनने की सीमा: लगभग 20 Hz से 20000 Hz",
+     "note": "20000 Hz से ऊपर पराश्रव्य (ultrasound); 20 Hz से नीचे अवश्रव्य (infrasound)।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: हर्ट्ज़ मूल मात्रक नहीं है।",
+     "note": "मूल मात्रक सेकंड है; हर्ट्ज़ उससे 1 ÷ s के रूप में बनता है।"
+    },
+    {
+     "text": "जाल: 220 V और 50 Hz अलग चीज़ें हैं।",
+     "note": "भारत में 220 V (नाममात्र 230 V) वोल्टेज है; 50 Hz आपूर्ति की आवृत्ति है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Frequency and period are reciprocals",
+    "parts": [
+     {
+      "text": "f",
+      "tag": "frequency – hertz (Hz)"
+     },
+     {
+      "text": "=",
+      "tag": "equals"
+     },
+     {
+      "text": "1",
+      "tag": "one cycle"
+     },
+     {
+      "text": "÷ T",
+      "tag": "time period – second (s)"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "आवृत्ति और आवर्तकाल एक-दूसरे के उल्टे हैं",
+    "parts": [
+     {
+      "text": "f",
+      "tag": "आवृत्ति – हर्ट्ज़ (Hz)"
+     },
+     {
+      "text": "=",
+      "tag": "बराबर"
+     },
+     {
+      "text": "1",
+      "tag": "एक चक्र"
+     },
+     {
+      "text": "÷ T",
+      "tag": "आवर्तकाल – सेकंड (s)"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A pendulum makes 30 swings in 60 s. Find its time period and frequency.",
+    "steps": [
+     "Period = time ÷ number of swings = 60 ÷ 30 = 2 s.",
+     "Frequency = 1 ÷ period = 1 ÷ 2 = 0.5."
+    ],
+    "answer": "T = 2 s and f = 0.5 Hz."
+   },
+   "hi": {
+    "problem": "एक लोलक 60 s में 30 बार झूलता है। इसका आवर्तकाल और आवृत्ति ज्ञात करें।",
+    "steps": [
+     "आवर्तकाल = समय ÷ झूलों की संख्या = 60 ÷ 30 = 2 s।",
+     "आवृत्ति = 1 ÷ आवर्तकाल = 1 ÷ 2 = 0.5।"
+    ],
+    "answer": "T = 2 s और f = 0.5 Hz।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The supply in Indian homes is 50 Hz. How long is one cycle?",
+    "steps": [
+     "T = 1 ÷ f.",
+     "1 ÷ 50 = 0.02."
+    ],
+    "answer": "0.02 s."
+   },
+   "hi": {
+    "problem": "भारत के घरों की आपूर्ति 50 Hz है। एक चक्र कितनी देर का है?",
+    "steps": [
+     "T = 1 ÷ f।",
+     "1 ÷ 50 = 0.02।"
+    ],
+    "answer": "0.02 s।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A wave has a time period of 0.25 s. Find its frequency.",
+    "steps": [
+     "f = 1 ÷ T.",
+     "1 ÷ 0.25 = 4."
+    ],
+    "answer": "4 Hz."
+   },
+   "hi": {
+    "problem": "एक तरंग का आवर्तकाल 0.25 s है। इसकी आवृत्ति ज्ञात करें।",
+    "steps": [
+     "f = 1 ÷ T।",
+     "1 ÷ 0.25 = 4।"
+    ],
+    "answer": "4 Hz।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which is the SI base unit: second or hertz?",
+    "steps": [
+     "The 7 base units include the second.",
+     "Hertz = 1 ÷ second, so it is built from the second."
+    ],
+    "answer": "Second; hertz is a derived unit."
+   },
+   "hi": {
+    "problem": "मूल SI मात्रक कौन है: सेकंड या हर्ट्ज़?",
+    "steps": [
+     "7 मूल मात्रकों में सेकंड है।",
+     "हर्ट्ज़ = 1 ÷ सेकंड, यानी सेकंड से बना है।"
+    ],
+    "answer": "सेकंड; हर्ट्ज़ व्युत्पन्न मात्रक है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A sound has a frequency of 25000 Hz. Can a human hear it?",
+    "steps": [
+     "Human hearing range: about 20 Hz to 20000 Hz.",
+     "25000 Hz is above 20000 Hz."
+    ],
+    "answer": "No – it is ultrasound."
+   },
+   "hi": {
+    "problem": "एक ध्वनि की आवृत्ति 25000 Hz है। क्या मनुष्य इसे सुन सकता है?",
+    "steps": [
+     "मनुष्य की सुनने की सीमा: लगभग 20 Hz से 20000 Hz।",
+     "25000 Hz, 20000 Hz से ऊपर है।"
+    ],
+    "answer": "नहीं – यह पराश्रव्य (ultrasound) है।"
+   }
+  }
+ ]
+}

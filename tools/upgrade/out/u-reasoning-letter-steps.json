@@ -1,0 +1,455 @@
+{
+ "id": "u-reasoning-letter-steps",
+ "subject": "reasoning",
+ "chapter": "series",
+ "en": {
+  "title": "Letter series: steps in the alphabet",
+  "idea": "A letter series is a list of letters that follows a rule, such as C, E, G, I. To find the next letter, change each letter into its position in the alphabet (A = 1, B = 2 … Z = 26) and look at the gap between neighbours, just as you do with numbers. Memory help EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25.\n\nA step is the number of places you move, so the starting letter is not counted. From C to E: D is the 1st place, E is the 2nd, so the step is + 2. With positions it is easy: E (5) − C (3) = 2.\n\nThe alphabet is a circle: after Z comes A again. If a position goes above 26, subtract 26; if it goes below 1, add 26. Example: Y (25) + 4 = 29, and 29 − 26 = 3 = C.\n\nMethod: 1) Write the position under each letter. 2) Find the gaps between neighbours. 3) Check whether the gap is the same every time (forward or backward), or grows in a pattern such as + 1, + 2, + 3. 4) Find the next gap and add it to the last letter, wrapping round if needed. Example: C, E, G, I has gaps of + 2, so the next letter is I (9) + 2 = 11 = K.",
+  "example": [
+   "Find the next letter: D, F, H, J, ?",
+   "Positions: 4, 6, 8, 10.",
+   "Each gap is + 2.",
+   "J (10) + 2 = 12 = L.",
+   "L – the step + 2 continues."
+  ]
+ },
+ "hi": {
+  "title": "अक्षर श्रेणी: वर्णमाला में कदम",
+  "idea": "अक्षर श्रेणी किसी नियम से चलने वाले अक्षरों की सूची है, जैसे C, E, G, I। अगला अक्षर खोजने के लिए हर अक्षर को वर्णमाला में उसके स्थान में बदलें (A = 1, B = 2 … Z = 26) और पड़ोसियों के बीच अंतर देखें, बिल्कुल संख्याओं की तरह। याद रखने के लिए EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25।\n\nकदम का अर्थ है कितने स्थान चले, इसलिए शुरुआती अक्षर नहीं गिना जाता। C से E: D पहला स्थान (1), E दूसरा (2), इसलिए कदम + 2 है। स्थान से यह आसान है: E (5) − C (3) = 2।\n\nवर्णमाला एक गोला है: Z के बाद फिर A आता है। स्थान 26 से ऊपर जाए तो 26 घटाएँ; 1 से नीचे जाए तो 26 जोड़ें। उदाहरण: Y (25) + 4 = 29, और 29 − 26 = 3 = C।\n\nतरीका: 1) हर अक्षर के नीचे उसका स्थान लिखें। 2) पड़ोसियों के बीच अंतर निकालें। 3) देखें कि अंतर हर बार समान है (आगे या पीछे), या किसी क्रम में बढ़ता है जैसे + 1, + 2, + 3। 4) अगला अंतर निकालकर आखिरी अक्षर में जोड़ें, ज़रूरत हो तो घुमाकर। उदाहरण: C, E, G, I में अंतर + 2 है, इसलिए अगला अक्षर I (9) + 2 = 11 = K।",
+  "example": [
+   "अगला अक्षर: D, F, H, J, ?",
+   "स्थान: 4, 6, 8, 10।",
+   "हर अंतर + 2।",
+   "J (10) + 2 = 12 = L।",
+   "L – + 2 का कदम जारी रहता है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-02-1",
+   "answer": 2,
+   "en": {
+    "stem": "Same step forward each time. Continue C → E → G → I → ?",
+    "options": [
+     "L",
+     "J",
+     "K",
+     "M"
+    ],
+    "why": "Positions: C = 3, E = 5, G = 7, I = 9. Each step is +2. Next: I (9) + 2 = 11 = K.",
+    "alternate": "Count forward from I without counting I itself: J, K. You land on K.",
+    "hint": "Find the gap between C and E, then move the same number of places forward from I."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम आगे बढ़ें। अगला अक्षर चुनें। C → E → G → I → ?",
+    "options": [
+     "L",
+     "J",
+     "K",
+     "M"
+    ],
+    "why": "स्थान: C = 3, E = 5, G = 7, I = 9। हर कदम +2 है। अगला: I (9) + 2 = 11 = K।",
+    "alternate": "I को छोड़कर आगे गिनें: J, K। आप K पर पहुँचते हैं।",
+    "hint": "C और E के बीच का अंतर निकालें, फिर I से उतने ही स्थान आगे चलें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-02-2",
+   "answer": 0,
+   "en": {
+    "stem": "Same step forward each time. Continue D → G → J → M → ?",
+    "options": [
+     "P",
+     "O",
+     "Q",
+     "R"
+    ],
+    "why": "Positions: D = 4, G = 7, J = 10, M = 13. Each step is +3. Next: M (13) + 3 = 16 = P.",
+    "alternate": "Count forward from M without counting M itself: N, O, P. You land on P.",
+    "hint": "Find the gap between D and G, then move the same number of places forward from M."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम आगे बढ़ें। अगला अक्षर चुनें। D → G → J → M → ?",
+    "options": [
+     "P",
+     "O",
+     "Q",
+     "R"
+    ],
+    "why": "स्थान: D = 4, G = 7, J = 10, M = 13। हर कदम +3 है। अगला: M (13) + 3 = 16 = P।",
+    "alternate": "M को छोड़कर आगे गिनें: N, O, P। आप P पर पहुँचते हैं।",
+    "hint": "D और G के बीच का अंतर निकालें, फिर M से उतने ही स्थान आगे चलें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-12-1",
+   "answer": 2,
+   "en": {
+    "stem": "Same step backward each time. Continue W → T → Q → N → ?",
+    "options": [
+     "J",
+     "L",
+     "K",
+     "M"
+    ],
+    "why": "Positions: W = 23, T = 20, Q = 17, N = 14. Each step is −3. Next: N (14) − 3 = 11 = K.",
+    "alternate": "Count backward from N without counting N itself: M, L, K. You land on K.",
+    "hint": "Find the gap between W and T, then move the same number of places backward from N."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम पीछे बढ़ें। अगला अक्षर चुनें। W → T → Q → N → ?",
+    "options": [
+     "J",
+     "L",
+     "K",
+     "M"
+    ],
+    "why": "स्थान: W = 23, T = 20, Q = 17, N = 14। हर कदम −3 है। अगला: N (14) − 3 = 11 = K।",
+    "alternate": "N को छोड़कर पीछे गिनें: M, L, K। आप K पर पहुँचते हैं।",
+    "hint": "W और T के बीच का अंतर निकालें, फिर N से उतने ही स्थान पीछे चलें।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-12-2",
+   "answer": 0,
+   "en": {
+    "stem": "Same step backward each time. Continue X → T → P → L → ?",
+    "options": [
+     "H",
+     "G",
+     "J",
+     "I"
+    ],
+    "why": "Positions: X = 24, T = 20, P = 16, L = 12. Each step is −4. Next: L (12) − 4 = 8 = H.",
+    "alternate": "Count backward from L without counting L itself: K, J, I, H. You land on H.",
+    "hint": "Find the gap between X and T, then move the same number of places backward from L."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम पीछे बढ़ें। अगला अक्षर चुनें। X → T → P → L → ?",
+    "options": [
+     "H",
+     "G",
+     "J",
+     "I"
+    ],
+    "why": "स्थान: X = 24, T = 20, P = 16, L = 12। हर कदम −4 है। अगला: L (12) − 4 = 8 = H।",
+    "alternate": "L को छोड़कर पीछे गिनें: K, J, I, H। आप H पर पहुँचते हैं।",
+    "hint": "X और T के बीच का अंतर निकालें, फिर L से उतने ही स्थान पीछे चलें।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-22-1",
+   "answer": 3,
+   "en": {
+    "stem": "Same step forward each time. Continue Y → C → G → K → ?",
+    "options": [
+     "Q",
+     "N",
+     "P",
+     "O"
+    ],
+    "why": "Positions: Y = 25, C = 3, G = 7, K = 11. Each step is +4. The wrap: Y (25) + 4 = 29, 29 − 26 = 3 = C. Next: K (11) + 4 = 15 = O.",
+    "alternate": "Count forward from K without counting K itself: L, M, N, O. You land on O.",
+    "hint": "Find the gap between Y and C, then move the same number of places forward from K."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम आगे बढ़ें। अगला अक्षर चुनें। Y → C → G → K → ?",
+    "options": [
+     "Q",
+     "N",
+     "P",
+     "O"
+    ],
+    "why": "स्थान: Y = 25, C = 3, G = 7, K = 11। हर कदम +4 है। घुमाव: Y (25) + 4 = 29, 29 − 26 = 3 = C। अगला: K (11) + 4 = 15 = O।",
+    "alternate": "K को छोड़कर आगे गिनें: L, M, N, O। आप O पर पहुँचते हैं।",
+    "hint": "Y और C के बीच का अंतर निकालें, फिर K से उतने ही स्थान आगे चलें।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-22-2",
+   "answer": 2,
+   "en": {
+    "stem": "Same step forward each time. Continue Z → E → J → O → ?",
+    "options": [
+     "U",
+     "S",
+     "T",
+     "V"
+    ],
+    "why": "Positions: Z = 26, E = 5, J = 10, O = 15. Each step is +5. The wrap: Z (26) + 5 = 31, 31 − 26 = 5 = E. Next: O (15) + 5 = 20 = T.",
+    "alternate": "Count forward from O without counting O itself: P, Q, R, S, T. You land on T.",
+    "hint": "Find the gap between Z and E, then move the same number of places forward from O."
+   },
+   "hi": {
+    "stem": "हर बार बराबर कदम आगे बढ़ें। अगला अक्षर चुनें। Z → E → J → O → ?",
+    "options": [
+     "U",
+     "S",
+     "T",
+     "V"
+    ],
+    "why": "स्थान: Z = 26, E = 5, J = 10, O = 15। हर कदम +5 है। घुमाव: Z (26) + 5 = 31, 31 − 26 = 5 = E। अगला: O (15) + 5 = 20 = T।",
+    "alternate": "O को छोड़कर आगे गिनें: P, Q, R, S, T। आप T पर पहुँचते हैं।",
+    "hint": "Z और E के बीच का अंतर निकालें, फिर O से उतने ही स्थान आगे चलें।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-22-3",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Find the next letter: C, D, F, I, M, ?",
+    "options": [
+     "Q",
+     "S",
+     "R",
+     "N"
+    ],
+    "why": "Positions: C = 3, D = 4, F = 6, I = 9, M = 13. The gaps are +1, +2, +3, +4, so the next gap is +5: 13 + 5 = 18 = R.",
+    "alternate": "Count the letters skipped: none between C and D, one (E) between D and F, two (G, H) between F and I, three (J, K, L) between I and M. So now skip four (N, O, P, Q) and land on R.",
+    "hint": "The gap is not the same each time. Write the gaps and see how they change."
+   },
+   "hi": {
+    "stem": "अगला अक्षर चुनें: C, D, F, I, M, ?",
+    "options": [
+     "Q",
+     "S",
+     "R",
+     "N"
+    ],
+    "why": "स्थान: C = 3, D = 4, F = 6, I = 9, M = 13। अंतर +1, +2, +3, +4 हैं, इसलिए अगला अंतर +5: 13 + 5 = 18 = R।",
+    "alternate": "छोड़े गए अक्षर गिनें: C और D के बीच कोई नहीं, D और F के बीच एक (E), F और I के बीच दो (G, H), I और M के बीच तीन (J, K, L)। अब चार (N, O, P, Q) छोड़कर R पर पहुँचें।",
+    "hint": "अंतर हर बार समान नहीं है। अंतर लिखें और देखें वे कैसे बदलते हैं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Letter series is a regular SSC reasoning question: find the next letter, or the missing letter, in a series. It uses the same gap idea as number series, so learning it once helps in both. Quick letter positions (EJOTY) and the wrap from Z to A also make coding–decoding questions faster.",
+   "examples": [
+    {
+     "text": "B, D, F, H, J",
+     "note": "Positions 2, 4, 6, 8, 10: every step is + 2."
+    },
+    {
+     "text": "Z, W, T, Q, N",
+     "note": "Positions 26, 23, 20, 17, 14: every step is − 3 (backward)."
+    },
+    {
+     "text": "W, A, E, I",
+     "note": "Step + 4 with a wrap: W (23) + 4 = 27, 27 − 26 = 1 = A."
+    },
+    {
+     "text": "A, C, F, J, O",
+     "note": "Gaps + 2, + 3, + 4, + 5: the gap itself grows by 1."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "From C, 2 steps forward is E, not D",
+     "note": "Do not count the starting letter. Count the letters you land on: D (1), E (2)."
+    },
+    {
+     "text": "After Z, the next letter forward is A",
+     "note": "Do not stop at Z or jump to a symbol: the alphabet is a circle, so subtract 26."
+    }
+   ]
+  },
+  "hi": {
+   "why": "अक्षर श्रेणी SSC reasoning का नियमित प्रश्न है: श्रेणी में अगला या छूटा हुआ अक्षर खोजना। इसमें संख्या श्रेणी वाला अंतर का ही विचार लगता है, इसलिए एक बार सीखने से दोनों में मदद मिलती है। अक्षरों के स्थान (EJOTY) और Z से A का घुमाव coding–decoding प्रश्नों को भी तेज़ बनाते हैं।",
+   "examples": [
+    {
+     "text": "B, D, F, H, J",
+     "note": "स्थान 2, 4, 6, 8, 10: हर कदम + 2।"
+    },
+    {
+     "text": "Z, W, T, Q, N",
+     "note": "स्थान 26, 23, 20, 17, 14: हर कदम − 3 (पीछे)।"
+    },
+    {
+     "text": "W, A, E, I",
+     "note": "+ 4 का कदम, घुमाव के साथ: W (23) + 4 = 27, 27 − 26 = 1 = A।"
+    },
+    {
+     "text": "A, C, F, J, O",
+     "note": "अंतर + 2, + 3, + 4, + 5: अंतर खुद हर बार 1 बढ़ता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "C से 2 कदम आगे E है, D नहीं",
+     "note": "शुरुआती अक्षर न गिनें। जिन पर पहुँचते हैं वे गिनें: D (1), E (2)।"
+    },
+    {
+     "text": "Z के बाद आगे का अक्षर A है",
+     "note": "Z पर रुकें नहीं: वर्णमाला एक गोला है, इसलिए 26 घटाएँ।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "C, E, G, I, ?: write positions, find the gap, add it",
+    "parts": [
+     {
+      "text": "C = 3",
+      "tag": "start"
+     },
+     {
+      "text": "E = 5",
+      "tag": "+ 2"
+     },
+     {
+      "text": "G = 7",
+      "tag": "+ 2"
+     },
+     {
+      "text": "I = 9",
+      "tag": "+ 2"
+     },
+     {
+      "text": "? = 11 = K",
+      "tag": "next: + 2"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "C, E, G, I, ?: स्थान लिखें, अंतर खोजें, जोड़ें",
+    "parts": [
+     {
+      "text": "C = 3",
+      "tag": "शुरुआत"
+     },
+     {
+      "text": "E = 5",
+      "tag": "+ 2"
+     },
+     {
+      "text": "G = 7",
+      "tag": "+ 2"
+     },
+     {
+      "text": "I = 9",
+      "tag": "+ 2"
+     },
+     {
+      "text": "? = 11 = K",
+      "tag": "अगला: + 2"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Find the next letter: D, F, H, J, ?",
+    "steps": [
+     "Positions: 4, 6, 8, 10.",
+     "Each gap is + 2.",
+     "J (10) + 2 = 12 = L."
+    ],
+    "answer": "L – the step + 2 continues."
+   },
+   "hi": {
+    "problem": "अगला अक्षर: D, F, H, J, ?",
+    "steps": [
+     "स्थान: 4, 6, 8, 10।",
+     "हर अंतर + 2।",
+     "J (10) + 2 = 12 = L।"
+    ],
+    "answer": "L – + 2 का कदम जारी रहता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the next letter: P, M, J, G, ?",
+    "steps": [
+     "Positions: 16, 13, 10, 7.",
+     "Each gap is − 3 (backward).",
+     "G (7) − 3 = 4 = D."
+    ],
+    "answer": "D – a backward series."
+   },
+   "hi": {
+    "problem": "अगला अक्षर: P, M, J, G, ?",
+    "steps": [
+     "स्थान: 16, 13, 10, 7।",
+     "हर अंतर − 3 (पीछे)।",
+     "G (7) − 3 = 4 = D।"
+    ],
+    "answer": "D – पीछे चलने वाली श्रेणी।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the next letter: U, X, A, D, ?",
+    "steps": [
+     "U = 21, X = 24: step + 3.",
+     "X (24) + 3 = 27, 27 − 26 = 1 = A: the wrap.",
+     "A (1) + 3 = 4 = D, so next is D (4) + 3 = 7."
+    ],
+    "answer": "G – after Z the count starts again at A."
+   },
+   "hi": {
+    "problem": "अगला अक्षर: U, X, A, D, ?",
+    "steps": [
+     "U = 21, X = 24: कदम + 3।",
+     "X (24) + 3 = 27, 27 − 26 = 1 = A: घुमाव।",
+     "A (1) + 3 = 4 = D, इसलिए अगला D (4) + 3 = 7।"
+    ],
+    "answer": "G – Z के बाद गिनती फिर A से शुरू होती है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the next letter: B, C, E, H, L, ?",
+    "steps": [
+     "Positions: 2, 3, 5, 8, 12.",
+     "Gaps: + 1, + 2, + 3, + 4 – they grow by 1.",
+     "Next gap + 5: L (12) + 5 = 17."
+    ],
+    "answer": "Q – the gaps follow their own pattern."
+   },
+   "hi": {
+    "problem": "अगला अक्षर: B, C, E, H, L, ?",
+    "steps": [
+     "स्थान: 2, 3, 5, 8, 12।",
+     "अंतर: + 1, + 2, + 3, + 4 – हर बार 1 बढ़ता है।",
+     "अगला अंतर + 5: L (12) + 5 = 17।"
+    ],
+    "answer": "Q – अंतर खुद एक क्रम में चलते हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the missing letter: C, G, ?, O, S",
+    "steps": [
+     "Positions: C = 3, G = 7, O = 15, S = 19.",
+     "G − C = 4 and S − O = 4: the step is + 4.",
+     "G (7) + 4 = 11 = K; check K (11) + 4 = 15 = O."
+    ],
+    "answer": "K – the gap must fit on both sides of the blank."
+   },
+   "hi": {
+    "problem": "छूटा अक्षर खोजें: C, G, ?, O, S",
+    "steps": [
+     "स्थान: C = 3, G = 7, O = 15, S = 19।",
+     "G − C = 4 और S − O = 4: कदम + 4।",
+     "G (7) + 4 = 11 = K; जाँच K (11) + 4 = 15 = O।"
+    ],
+    "answer": "K – अंतर खाली जगह के दोनों ओर सही बैठना चाहिए।"
+   }
+  }
+ ]
+}

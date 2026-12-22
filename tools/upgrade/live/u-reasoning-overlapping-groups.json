@@ -1,0 +1,193 @@
+{
+ "id": "u-reasoning-overlapping-groups",
+ "subject": "reasoning",
+ "chapter": "venn",
+ "en": {
+  "title": "Overlapping groups",
+  "idea": "Adding both group sizes counts the overlap twice. Keep one copy for at least one, none for exactly one.",
+  "example": [
+   "Tea 8, coffee 6, both 3 → at least one 11, exactly one 8."
+  ]
+ },
+ "hi": {
+  "title": "दो समूहों की गिनती",
+  "idea": "दोनों समूह जोड़ने पर साझा लोग दो बार गिने जाते हैं। कम से कम एक में उन्हें एक बार गिनें और ठीक एक में बिल्कुल नहीं।",
+  "example": [
+   "चाय 8, कॉफ़ी 6, दोनों 3 → कम से कम एक 11, ठीक एक 8।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-07-1",
+   "answer": 0,
+   "en": {
+    "stem": "24 like tea, 18 like coffee and 7 like both. How many like at least one?",
+    "options": [
+     "35",
+     "34",
+     "42",
+     "28"
+    ],
+    "why": "24 + 18 − 7 = 35",
+    "alternate": "Draw two circles. Fill their shared part before the outside parts.",
+    "hint": "Adding both group sizes counts the overlap twice. Keep one copy for at least one, none for exactly one."
+   },
+   "hi": {
+    "stem": "24 को चाय, 18 को कॉफ़ी और 7 को दोनों पसंद हैं। कम से कम एक पसंद करने वाले कितने हैं?",
+    "options": [
+     "35",
+     "34",
+     "42",
+     "28"
+    ],
+    "why": "24 + 18 − 7 = 35",
+    "alternate": "दो गोले बनाएँ। बाहरी हिस्सों से पहले बीच का साझा हिस्सा भरें।",
+    "hint": "दोनों समूह जोड़ने पर साझा लोग दो बार गिने जाते हैं। कम से कम एक में उन्हें एक बार गिनें और ठीक एक में बिल्कुल नहीं।"
+   }
+  },
+  {
+   "id": "reasoning-07-2",
+   "answer": 3,
+   "en": {
+    "stem": "27 like tea, 19 like coffee and 8 like both. How many like at least one?",
+    "options": [
+     "46",
+     "30",
+     "37",
+     "38"
+    ],
+    "why": "27 + 19 − 8 = 38",
+    "alternate": "Draw two circles. Fill their shared part before the outside parts.",
+    "hint": "Adding both group sizes counts the overlap twice. Keep one copy for at least one, none for exactly one."
+   },
+   "hi": {
+    "stem": "27 को चाय, 19 को कॉफ़ी और 8 को दोनों पसंद हैं। कम से कम एक पसंद करने वाले कितने हैं?",
+    "options": [
+     "46",
+     "30",
+     "37",
+     "38"
+    ],
+    "why": "27 + 19 − 8 = 38",
+    "alternate": "दो गोले बनाएँ। बाहरी हिस्सों से पहले बीच का साझा हिस्सा भरें।",
+    "hint": "दोनों समूह जोड़ने पर साझा लोग दो बार गिने जाते हैं। कम से कम एक में उन्हें एक बार गिनें और ठीक एक में बिल्कुल नहीं।"
+   }
+  },
+  {
+   "id": "reasoning-17-1",
+   "answer": 1,
+   "en": {
+    "stem": "30 like tea, 20 like coffee and 9 like both. How many like exactly one?",
+    "options": [
+     "41",
+     "32",
+     "31",
+     "50"
+    ],
+    "why": "(30 − 9) + (20 − 9) = 32",
+    "alternate": "Draw two circles. Fill their shared part before the outside parts.",
+    "hint": "Adding both group sizes counts the overlap twice. Keep one copy for at least one, none for exactly one."
+   },
+   "hi": {
+    "stem": "30 को चाय, 20 को कॉफ़ी और 9 को दोनों पसंद हैं। ठीक एक पसंद करने वाले कितने हैं?",
+    "options": [
+     "41",
+     "32",
+     "31",
+     "50"
+    ],
+    "why": "(30 − 9) + (20 − 9) = 32",
+    "alternate": "दो गोले बनाएँ। बाहरी हिस्सों से पहले बीच का साझा हिस्सा भरें।",
+    "hint": "दोनों समूह जोड़ने पर साझा लोग दो बार गिने जाते हैं। कम से कम एक में उन्हें एक बार गिनें और ठीक एक में बिल्कुल नहीं।"
+   }
+  },
+  {
+   "id": "reasoning-17-2",
+   "answer": 2,
+   "en": {
+    "stem": "33 like tea, 21 like coffee and 10 like both. How many like exactly one?",
+    "options": [
+     "54",
+     "44",
+     "34",
+     "33"
+    ],
+    "why": "(33 − 10) + (21 − 10) = 34",
+    "alternate": "Draw two circles. Fill their shared part before the outside parts.",
+    "hint": "Adding both group sizes counts the overlap twice. Keep one copy for at least one, none for exactly one."
+   },
+   "hi": {
+    "stem": "33 को चाय, 21 को कॉफ़ी और 10 को दोनों पसंद हैं। ठीक एक पसंद करने वाले कितने हैं?",
+    "options": [
+     "54",
+     "44",
+     "34",
+     "33"
+    ],
+    "why": "(33 − 10) + (21 − 10) = 34",
+    "alternate": "दो गोले बनाएँ। बाहरी हिस्सों से पहले बीच का साझा हिस्सा भरें।",
+    "hint": "दोनों समूह जोड़ने पर साझा लोग दो बार गिने जाते हैं। कम से कम एक में उन्हें एक बार गिनें और ठीक एक में बिल्कुल नहीं।"
+   }
+  },
+  {
+   "id": "reasoning-27-1",
+   "answer": 2,
+   "en": {
+    "stem": "36 like tea, 22 like coffee and 11 like both. Among 56 people, how many like neither?",
+    "options": [
+     "58",
+     "20",
+     "9",
+     "8"
+    ],
+    "why": "56 − (36 + 22 − 11) = 9",
+    "alternate": "Draw two circles. Fill their shared part before the outside parts.",
+    "hint": "Adding both group sizes counts the overlap twice. Keep one copy for at least one, none for exactly one."
+   },
+   "hi": {
+    "stem": "36 को चाय, 22 को कॉफ़ी और 11 को दोनों पसंद हैं। कुल 56 लोगों में दोनों में से कोई भी पसंद न करने वाले कितने हैं?",
+    "options": [
+     "58",
+     "20",
+     "9",
+     "8"
+    ],
+    "why": "56 − (36 + 22 − 11) = 9",
+    "alternate": "दो गोले बनाएँ। बाहरी हिस्सों से पहले बीच का साझा हिस्सा भरें।",
+    "hint": "दोनों समूह जोड़ने पर साझा लोग दो बार गिने जाते हैं। कम से कम एक में उन्हें एक बार गिनें और ठीक एक में बिल्कुल नहीं।"
+   }
+  },
+  {
+   "id": "reasoning-27-2",
+   "answer": 2,
+   "en": {
+    "stem": "39 like tea, 23 like coffee and 12 like both. Among 60 people, how many like neither?",
+    "options": [
+     "9",
+     "22",
+     "10",
+     "62"
+    ],
+    "why": "60 − (39 + 23 − 12) = 10",
+    "alternate": "Draw two circles. Fill their shared part before the outside parts.",
+    "hint": "Adding both group sizes counts the overlap twice. Keep one copy for at least one, none for exactly one."
+   },
+   "hi": {
+    "stem": "39 को चाय, 23 को कॉफ़ी और 12 को दोनों पसंद हैं। कुल 60 लोगों में दोनों में से कोई भी पसंद न करने वाले कितने हैं?",
+    "options": [
+     "9",
+     "22",
+     "10",
+     "62"
+    ],
+    "why": "60 − (39 + 23 − 12) = 10",
+    "alternate": "दो गोले बनाएँ। बाहरी हिस्सों से पहले बीच का साझा हिस्सा भरें।",
+    "hint": "दोनों समूह जोड़ने पर साझा लोग दो बार गिने जाते हैं। कम से कम एक में उन्हें एक बार गिनें और ठीक एक में बिल्कुल नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

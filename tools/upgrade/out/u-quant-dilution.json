@@ -1,0 +1,448 @@
+{
+ "id": "u-quant-dilution",
+ "subject": "quant",
+ "chapter": "mixtures",
+ "en": {
+  "title": "Mixtures: adding water (dilution)",
+  "idea": "A mixture is made of parts, such as juice and water. Its strength (concentration) is the share of juice in the whole: juice ÷ total × 100%. A drink with 12 ml juice and 24 ml water holds 36 ml in all, so it is 12 ÷ 36 = 1/3 juice.\n\nDilution means adding only water. The water and the total go up, but the amount of juice does not change, because nothing that was added contains juice. So the strength falls. This fixed quantity is the key to every dilution question: juice before = juice after.\n\nOnce the drink is well mixed, every part of it has the same strength. If you take half the drink, you get half the juice and half the water. Method: 1) Find the amount of the part that does not change (the juice). 2) Find the new total after adding water. 3) New strength = juice ÷ new total. 4) For a portion, multiply each ingredient by that fraction. To reach a target strength, find the total for which juice ÷ total equals the target, then subtract the old total.\n\nIllustration: 12 ml juice + 24 ml water, then add 4 ml water. Juice stays 12 ml, the total becomes 40 ml, and the strength is 12 ÷ 40 = 30%. Half of the drink (20 ml) holds 12 ÷ 2 = 6 ml of juice.",
+  "example": [
+   "A drink has 12 ml juice and 24 ml water. 4 ml water is added. How many ml of juice are in half the mixed drink?",
+   "Only water was added, so juice stays 12 ml.",
+   "Total = 12 + 24 + 4 = 40 ml.",
+   "Half the drink (20 ml) holds half the juice: 12 ÷ 2 = 6.",
+   "6 ml."
+  ]
+ },
+ "hi": {
+  "title": "मिश्रण: पानी मिलाकर पतला करना (Dilution)",
+  "idea": "मिश्रण कई हिस्सों से बनता है, जैसे जूस और पानी। उसकी तीव्रता (concentration) पूरे में जूस का हिस्सा है: जूस ÷ कुल × 100%। 12 ml जूस और 24 ml पानी वाले पेय में कुल 36 ml है, इसलिए उसमें 12 ÷ 36 = 1/3 जूस है।\n\nपतला करना (dilution) यानी केवल पानी मिलाना। पानी और कुल मात्रा बढ़ती है, पर जूस की मात्रा नहीं बदलती, क्योंकि जो मिलाया गया उसमें जूस नहीं है। इसलिए तीव्रता घटती है। यही स्थिर मात्रा हर ऐसे प्रश्न की कुंजी है: पहले का जूस = बाद का जूस।\n\nपेय अच्छी तरह मिल जाए तो उसके हर हिस्से की तीव्रता बराबर होती है। आधा पेय लेंगे तो आधा जूस और आधा पानी मिलेगा। तरीका: 1) वह हिस्सा निकालें जो नहीं बदलता (जूस)। 2) पानी मिलाने के बाद नई कुल मात्रा निकालें। 3) नई तीव्रता = जूस ÷ नई कुल मात्रा। 4) किसी हिस्से के लिए हर चीज़ को उसी भिन्न से गुणा करें। किसी लक्ष्य तीव्रता के लिए वह कुल मात्रा निकालें जिस पर जूस ÷ कुल = लक्ष्य हो, फिर पुरानी कुल मात्रा घटाएँ।\n\nउदाहरण: 12 ml जूस + 24 ml पानी, फिर 4 ml पानी और मिलाया। जूस 12 ml ही रहा, कुल 40 ml हुआ, और तीव्रता 12 ÷ 40 = 30% है। आधे पेय (20 ml) में 12 ÷ 2 = 6 ml जूस है।",
+  "example": [
+   "एक पेय में 12 ml जूस और 24 ml पानी है। 4 ml पानी और मिलाया गया। मिले हुए पेय के आधे में कितने ml जूस है?",
+   "केवल पानी मिला, इसलिए जूस 12 ml ही है।",
+   "कुल = 12 + 24 + 4 = 40 ml।",
+   "आधे पेय (20 ml) में आधा जूस: 12 ÷ 2 = 6।",
+   "6 ml।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-10-1",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "A drink has 12 ml juice and 24 ml water. Add 4 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "12",
+     "20",
+     "6",
+     "24"
+    ],
+    "why": "Adding water does not change the juice: it stays 12 ml (total 12 + 24 + 4 = 40 ml). Half the drink holds half of it: 12 ÷ 2 = 6.",
+    "alternate": "Strength = 12/40. Half the drink is 20 ml, and 20 × 12 ÷ 40 = 6 ml of juice.",
+    "hint": "Only water was added, so the amount of juice is unchanged. Half the drink has half the juice."
+   },
+   "hi": {
+    "stem": "पेय में 12 मिली रस और 24 मिली पानी है। 4 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "12",
+     "20",
+     "6",
+     "24"
+    ],
+    "why": "पानी मिलाने से जूस नहीं बदलता: वह 12 ml ही है (कुल 12 + 24 + 4 = 40 ml)। आधे पेय में उसका आधा: 12 ÷ 2 = 6।",
+    "alternate": "तीव्रता = 12/40। आधा पेय 20 ml है, और 20 × 12 ÷ 40 = 6 ml जूस।",
+    "hint": "केवल पानी मिलाया गया, इसलिए जूस की मात्रा नहीं बदली। आधे पेय में आधा जूस है।"
+   }
+  },
+  {
+   "id": "Maths-10-2",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "A drink has 20 ml juice and 35 ml water. Add 5 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "35",
+     "30",
+     "20",
+     "10"
+    ],
+    "why": "Adding water does not change the juice: it stays 20 ml (total 20 + 35 + 5 = 60 ml). Half the drink holds half of it: 20 ÷ 2 = 10.",
+    "alternate": "Strength = 20/60. Half the drink is 30 ml, and 30 × 20 ÷ 60 = 10 ml of juice.",
+    "hint": "Only water was added, so the amount of juice is unchanged. Half the drink has half the juice."
+   },
+   "hi": {
+    "stem": "पेय में 20 मिली रस और 35 मिली पानी है। 5 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "35",
+     "30",
+     "20",
+     "10"
+    ],
+    "why": "पानी मिलाने से जूस नहीं बदलता: वह 20 ml ही है (कुल 20 + 35 + 5 = 60 ml)। आधे पेय में उसका आधा: 20 ÷ 2 = 10।",
+    "alternate": "तीव्रता = 20/60। आधा पेय 30 ml है, और 30 × 20 ÷ 60 = 10 ml जूस।",
+    "hint": "केवल पानी मिलाया गया, इसलिए जूस की मात्रा नहीं बदली। आधे पेय में आधा जूस है।"
+   }
+  },
+  {
+   "id": "Maths-10-3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A drink has 30 ml juice and 48 ml water. Add 6 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "15",
+     "30",
+     "42",
+     "48"
+    ],
+    "why": "Adding water does not change the juice: it stays 30 ml (total 30 + 48 + 6 = 84 ml). Half the drink holds half of it: 30 ÷ 2 = 15.",
+    "alternate": "Strength = 30/84. Half the drink is 42 ml, and 42 × 30 ÷ 84 = 15 ml of juice.",
+    "hint": "Only water was added, so the amount of juice is unchanged. Half the drink has half the juice."
+   },
+   "hi": {
+    "stem": "पेय में 30 मिली रस और 48 मिली पानी है। 6 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "15",
+     "30",
+     "42",
+     "48"
+    ],
+    "why": "पानी मिलाने से जूस नहीं बदलता: वह 30 ml ही है (कुल 30 + 48 + 6 = 84 ml)। आधे पेय में उसका आधा: 30 ÷ 2 = 15।",
+    "alternate": "तीव्रता = 30/84। आधा पेय 42 ml है, और 42 × 30 ÷ 84 = 15 ml जूस।",
+    "hint": "केवल पानी मिलाया गया, इसलिए जूस की मात्रा नहीं बदली। आधे पेय में आधा जूस है।"
+   }
+  },
+  {
+   "id": "Maths-25-1",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "A drink has 42 ml juice and 63 ml water. Add 7 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "63",
+     "56",
+     "42",
+     "21"
+    ],
+    "why": "Adding water does not change the juice: it stays 42 ml (total 42 + 63 + 7 = 112 ml). Half the drink holds half of it: 42 ÷ 2 = 21.",
+    "alternate": "Strength = 42/112. Half the drink is 56 ml, and 56 × 42 ÷ 112 = 21 ml of juice.",
+    "hint": "Only water was added, so the amount of juice is unchanged. Half the drink has half the juice."
+   },
+   "hi": {
+    "stem": "पेय में 42 मिली रस और 63 मिली पानी है। 7 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "63",
+     "56",
+     "42",
+     "21"
+    ],
+    "why": "पानी मिलाने से जूस नहीं बदलता: वह 42 ml ही है (कुल 42 + 63 + 7 = 112 ml)। आधे पेय में उसका आधा: 42 ÷ 2 = 21।",
+    "alternate": "तीव्रता = 42/112। आधा पेय 56 ml है, और 56 × 42 ÷ 112 = 21 ml जूस।",
+    "hint": "केवल पानी मिलाया गया, इसलिए जूस की मात्रा नहीं बदली। आधे पेय में आधा जूस है।"
+   }
+  },
+  {
+   "id": "Maths-25-2",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A drink has 56 ml juice and 80 ml water. Add 8 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "28",
+     "56",
+     "72",
+     "80"
+    ],
+    "why": "Adding water does not change the juice: it stays 56 ml (total 56 + 80 + 8 = 144 ml). Half the drink holds half of it: 56 ÷ 2 = 28.",
+    "alternate": "Strength = 56/144. Half the drink is 72 ml, and 72 × 56 ÷ 144 = 28 ml of juice.",
+    "hint": "Only water was added, so the amount of juice is unchanged. Half the drink has half the juice."
+   },
+   "hi": {
+    "stem": "पेय में 56 मिली रस और 80 मिली पानी है। 8 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "28",
+     "56",
+     "72",
+     "80"
+    ],
+    "why": "पानी मिलाने से जूस नहीं बदलता: वह 56 ml ही है (कुल 56 + 80 + 8 = 144 ml)। आधे पेय में उसका आधा: 56 ÷ 2 = 28।",
+    "alternate": "तीव्रता = 56/144। आधा पेय 72 ml है, और 72 × 56 ÷ 144 = 28 ml जूस।",
+    "hint": "केवल पानी मिलाया गया, इसलिए जूस की मात्रा नहीं बदली। आधे पेय में आधा जूस है।"
+   }
+  },
+  {
+   "id": "Maths-25-3",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A drink has 72 ml juice and 99 ml water. Add 9 ml water. How many ml of juice are in half the mixed drink?",
+    "options": [
+     "99",
+     "36",
+     "90",
+     "72"
+    ],
+    "why": "Adding water does not change the juice: it stays 72 ml (total 72 + 99 + 9 = 180 ml). Half the drink holds half of it: 72 ÷ 2 = 36.",
+    "alternate": "Strength = 72/180. Half the drink is 90 ml, and 90 × 72 ÷ 180 = 36 ml of juice.",
+    "hint": "Only water was added, so the amount of juice is unchanged. Half the drink has half the juice."
+   },
+   "hi": {
+    "stem": "पेय में 72 मिली रस और 99 मिली पानी है। 9 मिली पानी और मिलाएँ। अच्छी तरह मिले पेय के आधे भाग में कितना रस है, मिली में?",
+    "options": [
+     "99",
+     "36",
+     "90",
+     "72"
+    ],
+    "why": "पानी मिलाने से जूस नहीं बदलता: वह 72 ml ही है (कुल 72 + 99 + 9 = 180 ml)। आधे पेय में उसका आधा: 72 ÷ 2 = 36।",
+    "alternate": "तीव्रता = 72/180। आधा पेय 90 ml है, और 90 × 72 ÷ 180 = 36 ml जूस।",
+    "hint": "केवल पानी मिलाया गया, इसलिए जूस की मात्रा नहीं बदली। आधे पेय में आधा जूस है।"
+   }
+  },
+  {
+   "id": "Maths-25-4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A 40 L mixture contains milk and water in the ratio 3 : 1. How many litres of water must be added to make the ratio 3 : 2?",
+    "options": [
+     "10",
+     "20",
+     "5",
+     "15"
+    ],
+    "why": "Milk = 30 L, water = 10 L. For 3 : 2 with 30 L milk, water must be 20 L. Add 20 − 10 = 10 L.",
+    "alternate": "Milk stays 30 L = 3 parts, so 1 part = 10 L. Water must go from 1 part to 2 parts: add 1 part = 10 L.",
+    "hint": "The milk does not change. Find how much water 3 : 2 needs with that milk."
+   },
+   "hi": {
+    "stem": "40 L मिश्रण में दूध और पानी 3 : 1 में है। अनुपात 3 : 2 करने के लिए कितने लीटर पानी मिलाना होगा?",
+    "options": [
+     "10",
+     "20",
+     "5",
+     "15"
+    ],
+    "why": "दूध = 30 L, पानी = 10 L। 30 L दूध के साथ 3 : 2 के लिए पानी 20 L होना चाहिए। मिलाएँ 20 − 10 = 10 L।",
+    "alternate": "दूध 30 L = 3 भाग ही रहता है, तो 1 भाग = 10 L। पानी 1 भाग से 2 भाग करना है: 1 भाग = 10 L मिलाएँ।",
+    "hint": "दूध नहीं बदलता। उसी दूध के साथ 3 : 2 के लिए कितना पानी चाहिए, यह निकालें।"
+   }
+  },
+  {
+   "id": "Maths-25-5",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "How many litres of water must be added to 45 L of a 20% salt solution so that it becomes a 15% solution?",
+    "options": [
+     "5",
+     "60",
+     "15",
+     "10"
+    ],
+    "why": "Salt = 20% of 45 = 9 L, and it stays fixed. 9 must be 15% of the new total: total = 9 × 100 ÷ 15 = 60 L. Water to add = 60 − 45 = 15 L.",
+    "alternate": "Check: 9 ÷ (45 + 15) = 9 ÷ 60 = 15%.",
+    "hint": "Keep the salt fixed and find the total in which it makes 15%."
+   },
+   "hi": {
+    "stem": "20% नमक वाले 45 L घोल में कितने लीटर पानी मिलाया जाए कि वह 15% का घोल बन जाए?",
+    "options": [
+     "5",
+     "60",
+     "15",
+     "10"
+    ],
+    "why": "नमक = 45 का 20% = 9 L, और यह स्थिर है। 9 नई कुल मात्रा का 15% होना चाहिए: कुल = 9 × 100 ÷ 15 = 60 L। मिलाना है = 60 − 45 = 15 L।",
+    "alternate": "जाँच: 9 ÷ (45 + 15) = 9 ÷ 60 = 15%।",
+    "hint": "नमक स्थिर रखें और वह कुल मात्रा निकालें जिसमें वह 15% बने।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Mixing milk and water, diluting medicines and cleaning liquids, fuel blends and sugar syrup in a kitchen all follow this rule. SSC asks it in the Mixture and Alligation chapter: how much water to add to reach a strength, the new ratio after adding water, or how much of one part is in a portion.",
+   "examples": [
+    {
+     "text": "20 L milk + 5 L water: milk share = 20 ÷ 25 = 80%.",
+     "note": "Strength = the part you track ÷ the whole."
+    },
+    {
+     "text": "20 L of 40% acid solution + 12 L water: 8 ÷ 32 = 25% acid.",
+     "note": "The acid stays 8 L (40% of 20); only the total changes."
+    },
+    {
+     "text": "Milk : water = 3 : 1 in 40 L; add 10 L water: 30 : 20 = 3 : 2.",
+     "note": "Milk stays 30 L; water becomes 10 + 10 = 20 L."
+    },
+    {
+     "text": "Half of a 50 ml drink with 10 ml juice holds 5 ml juice.",
+     "note": "A well-mixed drink has the same strength everywhere."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Do not subtract percentages when water is added.",
+     "note": "Recompute the strength as juice ÷ new total; the fall is not equal to the water added."
+    },
+    {
+     "text": "Taking out some mixture removes both parts.",
+     "note": "If you pour out part of the drink, juice leaves too — unlike adding water, when the juice stays the same."
+    }
+   ]
+  },
+  "hi": {
+   "why": "दूध में पानी मिलाना, दवा और सफ़ाई के घोल पतले करना, ईंधन मिलाना और रसोई में चाशनी बनाना, सब इसी नियम पर चलते हैं। SSC इसे मिश्रण और एलिगेशन (Mixture and Alligation) अध्याय में पूछता है: किसी तीव्रता तक पहुँचने के लिए कितना पानी मिलाएँ, पानी मिलाने के बाद नया अनुपात, या किसी हिस्से में एक चीज़ कितनी है।",
+   "examples": [
+    {
+     "text": "20 L दूध + 5 L पानी: दूध का हिस्सा = 20 ÷ 25 = 80%।",
+     "note": "तीव्रता = जिस हिस्से को देख रहे हैं ÷ पूरा।"
+    },
+    {
+     "text": "40% अम्ल वाला 20 L घोल + 12 L पानी: 8 ÷ 32 = 25% अम्ल।",
+     "note": "अम्ल 8 L (20 का 40%) ही रहता है; केवल कुल मात्रा बदलती है।"
+    },
+    {
+     "text": "40 L में दूध : पानी = 3 : 1; 10 L पानी मिलाएँ: 30 : 20 = 3 : 2।",
+     "note": "दूध 30 L ही रहता है; पानी 10 + 10 = 20 L हो जाता है।"
+    },
+    {
+     "text": "10 ml जूस वाले 50 ml पेय के आधे में 5 ml जूस है।",
+     "note": "अच्छी तरह मिले पेय की तीव्रता हर जगह बराबर होती है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "पानी मिलाने पर प्रतिशत सीधे न घटाएँ।",
+     "note": "तीव्रता फिर से जूस ÷ नई कुल मात्रा से निकालें; कमी मिलाए गए पानी के बराबर नहीं होती।"
+    },
+    {
+     "text": "मिश्रण का कुछ हिस्सा निकालने पर दोनों चीज़ें निकलती हैं।",
+     "note": "पेय का कुछ भाग निकालें तो जूस भी निकलता है — पानी मिलाने में जूस वही रहता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Solving a dilution question",
+    "steps": [
+     "Find the fixed part (juice)",
+     "Add water: new total = old total + water",
+     "Strength = juice ÷ new total",
+     "A portion has the same strength: multiply by its fraction"
+    ]
+   },
+   "hi": {
+    "caption": "पतला करने वाला प्रश्न हल करना",
+    "steps": [
+     "स्थिर हिस्सा (जूस) निकालें",
+     "पानी मिलाएँ: नई कुल मात्रा = पुरानी मात्रा + पानी",
+     "तीव्रता = जूस ÷ नई कुल मात्रा",
+     "किसी हिस्से की तीव्रता वही: उसकी भिन्न से गुणा करें"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A drink has 12 ml juice and 24 ml water. 4 ml water is added. How many ml of juice are in half the mixed drink?",
+    "steps": [
+     "Only water was added, so juice stays 12 ml.",
+     "Total = 12 + 24 + 4 = 40 ml.",
+     "Half the drink (20 ml) holds half the juice: 12 ÷ 2 = 6."
+    ],
+    "answer": "6 ml."
+   },
+   "hi": {
+    "problem": "एक पेय में 12 ml जूस और 24 ml पानी है। 4 ml पानी और मिलाया गया। मिले हुए पेय के आधे में कितने ml जूस है?",
+    "steps": [
+     "केवल पानी मिला, इसलिए जूस 12 ml ही है।",
+     "कुल = 12 + 24 + 4 = 40 ml।",
+     "आधे पेय (20 ml) में आधा जूस: 12 ÷ 2 = 6।"
+    ],
+    "answer": "6 ml।"
+   }
+  },
+  {
+   "en": {
+    "problem": "In 60 L of milk and water the ratio is 2 : 1. 20 L of water is added. Find the new ratio.",
+    "steps": [
+     "Milk = 60 × 2/3 = 40 L; water = 20 L.",
+     "Water after = 20 + 20 = 40 L.",
+     "Milk : water = 40 : 40 = 1 : 1."
+    ],
+    "answer": "1 : 1."
+   },
+   "hi": {
+    "problem": "60 L दूध और पानी में अनुपात 2 : 1 है। 20 L पानी मिलाया गया। नया अनुपात ज्ञात करें।",
+    "steps": [
+     "दूध = 60 × 2/3 = 40 L; पानी = 20 L।",
+     "बाद में पानी = 20 + 20 = 40 L।",
+     "दूध : पानी = 40 : 40 = 1 : 1।"
+    ],
+    "answer": "1 : 1।"
+   }
+  },
+  {
+   "en": {
+    "problem": "How much water must be added to 30 L of 60% sugar syrup to make it 40%?",
+    "steps": [
+     "Sugar = 60% of 30 = 18 L (fixed).",
+     "18 must be 40% of the new total: total = 18 × 100 ÷ 40 = 45 L.",
+     "Water to add = 45 − 30 = 15 L."
+    ],
+    "answer": "15 L."
+   },
+   "hi": {
+    "problem": "60% चीनी वाले 30 L शरबत को 40% बनाने के लिए कितना पानी मिलाना होगा?",
+    "steps": [
+     "चीनी = 30 का 60% = 18 L (स्थिर)।",
+     "18 नई कुल मात्रा का 40% होना चाहिए: कुल = 18 × 100 ÷ 40 = 45 L।",
+     "मिलाना है = 45 − 30 = 15 L।"
+    ],
+    "answer": "15 L।"
+   }
+  },
+  {
+   "en": {
+    "problem": "10 L of juice is mixed with 30 L of water, and then 10 L more water is added. What percentage of the drink is juice?",
+    "steps": [
+     "Total = 10 + 30 + 10 = 50 L.",
+     "Juice share = 10 ÷ 50 × 100 = 20."
+    ],
+    "answer": "20% juice."
+   },
+   "hi": {
+    "problem": "10 L जूस को 30 L पानी में मिलाया, फिर 10 L पानी और मिलाया। पेय का कितना प्रतिशत जूस है?",
+    "steps": [
+     "कुल = 10 + 30 + 10 = 50 L।",
+     "जूस का हिस्सा = 10 ÷ 50 × 100 = 20।"
+    ],
+    "answer": "20% जूस।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A 40 L mixture has milk and water in the ratio 3 : 1. 8 L of the mixture is taken out. How much milk is taken out?",
+    "steps": [
+     "Milk is 3/4 of every part of the mixture.",
+     "8 × 3/4 = 6."
+    ],
+    "answer": "6 L of milk (and 2 L of water)."
+   },
+   "hi": {
+    "problem": "40 L मिश्रण में दूध और पानी 3 : 1 में है। 8 L मिश्रण निकाला गया। कितना दूध निकला?",
+    "steps": [
+     "मिश्रण के हर हिस्से में दूध 3/4 है।",
+     "8 × 3/4 = 6।"
+    ],
+    "answer": "6 L दूध (और 2 L पानी)।"
+   }
+  }
+ ]
+}

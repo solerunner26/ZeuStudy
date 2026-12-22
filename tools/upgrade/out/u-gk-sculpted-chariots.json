@@ -1,0 +1,437 @@
+{
+ "id": "u-gk-sculpted-chariots",
+ "subject": "gk",
+ "chapter": "history_culture",
+ "en": {
+  "title": "Stone chariots of India: Konark and Mahabalipuram",
+  "idea": "In Indian temple art, a 'ratha' (chariot) is both a vehicle of the gods and a shape for a shrine. Two famous coastal sites use this idea in different ways, and exams love to mix them up: Konark in Odisha on the east coast, and Mahabalipuram (Mamallapuram) in Tamil Nadu further south.\n\nKonark Sun Temple is a whole temple designed as the chariot of Surya, the Sun god. It stands on 24 huge carved stone wheels and is pulled by 7 stone horses. It was built in the 13th century by King Narasimhadeva I of the Eastern Ganga dynasty. European sailors called it the 'Black Pagoda'. It is a UNESCO World Heritage Site (1984), and the new ₹10 note shows it.\n\nMahabalipuram is a group of monuments made by the Pallava kings in the 7th and 8th centuries. Its 'rathas' are not moving chariots: the Pancha Rathas are five temples, each carved from a single rock (monolithic), named after the Pandavas and Draupadi. The site also has the Shore Temple by the sea and a huge rock carving called Arjuna's Penance (Descent of the Ganga). The town is named after the Pallava king Narasimhavarman I, called 'Mamalla'. It is also a UNESCO site (1984).\n\nMethod: 1) Sun, wheels, horses, Odisha → Konark. 2) Pallava, monolithic rathas, Shore Temple, Tamil Nadu → Mahabalipuram. 3) A stone chariot at Hampi, Karnataka (Vijayanagara) is a third one, shown on the ₹50 note.\n\nMemory aid: Konark = Kalinga (Odisha) + Sun's Car; Mamallapuram = Mamalla's Pallava rocks.",
+  "example": [
+   "Clue: 'a Sun temple built like a chariot with carved stone wheels'. Which site?",
+   "Sun + chariot + wheels → the temple is a chariot.",
+   "That is the Sun Temple in Odisha.",
+   "Konark."
+  ]
+ },
+ "hi": {
+  "title": "भारत के पत्थर के रथ: कोणार्क और महाबलीपुरम",
+  "idea": "भारतीय मंदिर कला में 'रथ' देवताओं का वाहन भी है और मंदिर का एक आकार भी। दो प्रसिद्ध तटीय स्थल इस विचार को अलग-अलग तरीके से अपनाते हैं, और परीक्षा में इन्हें अक्सर उलझाया जाता है: पूर्वी तट पर ओडिशा का कोणार्क, और उससे दक्षिण में तमिलनाडु का महाबलीपुरम (मामल्लपुरम)।\n\nकोणार्क सूर्य मंदिर पूरा मंदिर है जिसे सूर्यदेव के रथ के रूप में बनाया गया। यह पत्थर पर नक्काशी किए 24 विशाल पहियों पर खड़ा है और 7 पत्थर के घोड़े इसे खींचते हैं। इसे 13वीं सदी में पूर्वी गंग वंश के राजा नरसिंहदेव प्रथम ने बनवाया। यूरोपीय नाविक इसे 'ब्लैक पैगोडा' कहते थे। यह UNESCO विश्व धरोहर स्थल (1984) है, और ₹10 के नए नोट पर इसका चित्र है।\n\nमहाबलीपुरम पल्लव राजाओं द्वारा 7वीं और 8वीं सदी में बनाए गए स्मारकों का समूह है। इसके 'रथ' चलने वाले रथ नहीं हैं: पंच रथ पाँच मंदिर हैं, हर एक एक ही चट्टान से काटा गया (एकाश्म, monolithic), जिनके नाम पांडवों और द्रौपदी पर हैं। यहाँ समुद्र किनारे तट मंदिर (Shore Temple) और 'अर्जुन की तपस्या' (गंगा अवतरण) नाम की विशाल चट्टानी नक्काशी भी है। नगर का नाम पल्लव राजा नरसिंहवर्मन प्रथम, जिन्हें 'मामल्ल' कहा जाता था, पर है। यह भी UNESCO स्थल (1984) है।\n\nतरीका: 1) सूर्य, पहिए, घोड़े, ओडिशा → कोणार्क। 2) पल्लव, एकाश्म रथ, तट मंदिर, तमिलनाडु → महाबलीपुरम। 3) हम्पी, कर्नाटक (विजयनगर) का पत्थर का रथ तीसरा है, जो ₹50 के नोट पर है।\n\nयाद रखने का तरीका: कोणार्क = कलिंग (ओडिशा) + सूर्य का रथ; मामल्लपुरम = मामल्ल के पल्लव पत्थर।",
+  "example": [
+   "संकेत: 'नक्काशीदार पत्थर के पहियों वाला, रथ जैसा बना सूर्य मंदिर'। कौन-सा स्थल?",
+   "सूर्य + रथ + पहिए → मंदिर ही रथ है।",
+   "यह ओडिशा का सूर्य मंदिर है।",
+   "कोणार्क।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_09_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which temple site depicts the sun god's chariot with carved stone wheels?",
+    "options": [
+     "Konark",
+     "Jantar Mantar, Jaipur",
+     "Agra Fort",
+     "Mahabalipuram"
+    ],
+    "why": "Konark Sun Temple in Odisha is built as the Sun god's chariot, with carved stone wheels and horses. Mahabalipuram has rathas without wheels; Jantar Mantar and Agra Fort are not temples.",
+    "alternate": "Sun god + wheels → Sun's Car → Konark.",
+    "hint": "Konark → Sun Temple in Odisha shaped like the Sun god's chariot (Eastern Ganga dynasty). Mahabalipuram → Pallava rock monuments on the Tamil Nadu coast (rathas, Shore Temple)."
+   },
+   "hi": {
+    "stem": "किस स्थल पर सूर्यदेव का रथ पत्थर के नक्काशीदार पहियों समेत दिखता है?",
+    "options": [
+     "कोणार्क",
+     "जंतर मंतर, जयपुर",
+     "आगरा किला",
+     "महाबलीपुरम"
+    ],
+    "why": "ओडिशा का कोणार्क सूर्य मंदिर सूर्यदेव के रथ के रूप में बना है, नक्काशीदार पत्थर के पहियों और घोड़ों के साथ। महाबलीपुरम के रथों में पहिए नहीं हैं; जंतर मंतर और आगरा किला मंदिर नहीं हैं।",
+    "alternate": "सूर्यदेव + पहिए → सूर्य का रथ → कोणार्क।",
+    "hint": "कोणार्क → ओडिशा का सूर्य मंदिर, सूर्यदेव के रथ के आकार का (पूर्वी गंग वंश)। महाबलीपुरम → तमिलनाडु तट पर पल्लवों के पत्थर के स्मारक (रथ, तट मंदिर)।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_09_2",
+   "answer": 3,
+   "en": {
+    "stem": "Find the group containing monolithic rathas and the Shore Temple.",
+    "options": [
+     "Qutb Minar",
+     "Taj Mahal",
+     "Konark",
+     "Mahabalipuram"
+    ],
+    "why": "Monolithic rathas and the Shore Temple are both at Mahabalipuram, built by the Pallavas on the Tamil Nadu coast. Konark is in Odisha; Qutb Minar and the Taj are not temples.",
+    "alternate": "'Monolithic rathas' (cut from one rock) → Pallava → Mahabalipuram.",
+    "hint": "Konark → Sun Temple in Odisha shaped like the Sun god's chariot (Eastern Ganga dynasty). Mahabalipuram → Pallava rock monuments on the Tamil Nadu coast (rathas, Shore Temple)."
+   },
+   "hi": {
+    "stem": "एकाश्म रथों और तट मंदिर वाला स्मारक समूह पहचानें।",
+    "options": [
+     "कुतुब मीनार",
+     "ताजमहल",
+     "कोणार्क",
+     "महाबलीपुरम"
+    ],
+    "why": "एकाश्म रथ और तट मंदिर दोनों महाबलीपुरम में हैं, जो पल्लवों ने तमिलनाडु तट पर बनवाए। कोणार्क ओडिशा में है; कुतुब मीनार और ताज मंदिर नहीं हैं।",
+    "alternate": "'एकाश्म रथ' (एक चट्टान से कटे) → पल्लव → महाबलीपुरम।",
+    "hint": "कोणार्क → ओडिशा का सूर्य मंदिर, सूर्यदेव के रथ के आकार का (पूर्वी गंग वंश)। महाबलीपुरम → तमिलनाडु तट पर पल्लवों के पत्थर के स्मारक (रथ, तट मंदिर)।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_09_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "The Konark Sun Temple is located in which state?",
+    "options": [
+     "Tamil Nadu",
+     "Odisha",
+     "West Bengal",
+     "Karnataka"
+    ],
+    "why": "Konark is on the Odisha coast. Tamil Nadu has Mahabalipuram and Karnataka has Hampi.",
+    "alternate": "Konark = Kalinga = Odisha.",
+    "hint": "The state also has Puri."
+   },
+   "hi": {
+    "stem": "कोणार्क सूर्य मंदिर किस राज्य में है?",
+    "options": [
+     "तमिलनाडु",
+     "ओडिशा",
+     "पश्चिम बंगाल",
+     "कर्नाटक"
+    ],
+    "why": "कोणार्क ओडिशा के तट पर है। तमिलनाडु में महाबलीपुरम और कर्नाटक में हम्पी है।",
+    "alternate": "कोणार्क = कलिंग = ओडिशा।",
+    "hint": "इसी राज्य में पुरी भी है।"
+   }
+  },
+  {
+   "id": "GK_09_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The chariot of the Konark Sun Temple has:",
+    "options": [
+     "12 wheels and 7 horses",
+     "24 wheels and 12 horses",
+     "7 wheels and 24 horses",
+     "24 wheels and 7 horses"
+    ],
+    "why": "Konark's chariot stands on 24 carved stone wheels and is pulled by 7 horses. The other choices swap or change these two numbers.",
+    "alternate": "7 horses like the 7 days of the week; 24 wheels like the 24 hours of a day.",
+    "hint": "Wheels: twice twelve."
+   },
+   "hi": {
+    "stem": "कोणार्क सूर्य मंदिर के रथ में हैं:",
+    "options": [
+     "12 पहिए और 7 घोड़े",
+     "24 पहिए और 12 घोड़े",
+     "7 पहिए और 24 घोड़े",
+     "24 पहिए और 7 घोड़े"
+    ],
+    "why": "कोणार्क का रथ 24 नक्काशीदार पत्थर के पहियों पर खड़ा है और 7 घोड़े इसे खींचते हैं। बाकी विकल्प इन दो संख्याओं को बदलते या उलटते हैं।",
+    "alternate": "7 घोड़े जैसे हफ़्ते के 7 दिन; 24 पहिए जैसे दिन के 24 घंटे।",
+    "hint": "पहिए: बारह का दोगुना।"
+   }
+  },
+  {
+   "id": "GK_09_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The monuments at Mahabalipuram were built by which dynasty?",
+    "options": [
+     "Cholas",
+     "Pallavas",
+     "Chalukyas",
+     "Eastern Gangas"
+    ],
+    "why": "The Pallavas built Mahabalipuram in the 7th–8th centuries; the town is named after their king Narasimhavarman I 'Mamalla'. The Eastern Gangas built Konark.",
+    "alternate": "Mamalla-puram → Mamalla → Pallava king.",
+    "hint": "Think of the name 'Mamallapuram'."
+   },
+   "hi": {
+    "stem": "महाबलीपुरम के स्मारक किस वंश ने बनवाए?",
+    "options": [
+     "चोल",
+     "पल्लव",
+     "चालुक्य",
+     "पूर्वी गंग"
+    ],
+    "why": "पल्लवों ने 7वीं–8वीं सदी में महाबलीपुरम बनवाया; नगर का नाम उनके राजा नरसिंहवर्मन प्रथम 'मामल्ल' पर है। पूर्वी गंगों ने कोणार्क बनवाया।",
+    "alternate": "मामल्ल-पुरम → मामल्ल → पल्लव राजा।",
+    "hint": "'मामल्लपुरम' नाम सोचें।"
+   }
+  },
+  {
+   "id": "GK_09_6",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The stone chariot shown on India's ₹50 note is at:",
+    "options": [
+     "Konark",
+     "Mahabalipuram",
+     "Ellora",
+     "Hampi"
+    ],
+    "why": "The new ₹50 note shows the stone chariot of the Vijaya Vittala temple at Hampi, Karnataka. Konark is on the ₹10 note.",
+    "alternate": "Separate the two notes: Konark on ₹10, Hampi on ₹50.",
+    "hint": "A Vijayanagara site in Karnataka."
+   },
+   "hi": {
+    "stem": "भारत के ₹50 के नोट पर दिखा पत्थर का रथ कहाँ है?",
+    "options": [
+     "कोणार्क",
+     "महाबलीपुरम",
+     "एलोरा",
+     "हम्पी"
+    ],
+    "why": "₹50 के नए नोट पर हम्पी, कर्नाटक के विजय विट्ठल मंदिर का पत्थर का रथ है। कोणार्क ₹10 के नोट पर है।",
+    "alternate": "दोनों नोट अलग करें: ₹10 पर कोणार्क, ₹50 पर हम्पी।",
+    "hint": "कर्नाटक का विजयनगर स्थल।"
+   }
+  },
+  {
+   "id": "GK_09_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Who built the Konark Sun Temple?",
+    "options": [
+     "Rajaraja Chola I",
+     "Narasimhadeva I of the Eastern Ganga dynasty",
+     "Narasimhavarman I of the Pallava dynasty",
+     "Krishnadevaraya of Vijayanagara"
+    ],
+    "why": "Konark was built in the 13th century by Narasimhadeva I of the Eastern Ganga dynasty. Narasimhavarman I was the Pallava king linked with Mahabalipuram – a deliberately similar name.",
+    "alternate": "Match the dynasty to the state: Odisha → Eastern Ganga; Tamil Nadu → Pallava.",
+    "hint": "Two names start with 'Narasimha' – check the dynasty."
+   },
+   "hi": {
+    "stem": "कोणार्क सूर्य मंदिर किसने बनवाया?",
+    "options": [
+     "राजराज चोल प्रथम",
+     "पूर्वी गंग वंश के नरसिंहदेव प्रथम",
+     "पल्लव वंश के नरसिंहवर्मन प्रथम",
+     "विजयनगर के कृष्णदेवराय"
+    ],
+    "why": "कोणार्क 13वीं सदी में पूर्वी गंग वंश के नरसिंहदेव प्रथम ने बनवाया। नरसिंहवर्मन प्रथम महाबलीपुरम से जुड़े पल्लव राजा थे – जानबूझकर मिलता-जुलता नाम।",
+    "alternate": "वंश को राज्य से मिलाएँ: ओडिशा → पूर्वी गंग; तमिलनाडु → पल्लव।",
+    "hint": "दो नाम 'नरसिंह' से शुरू होते हैं – वंश देखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Temple architecture is a regular SSC art-and-culture topic: which state, which dynasty, and which feature (wheels, horses, monolithic rathas). Konark and Mahabalipuram are top favourites, and Konark and Hampi also appear on Indian currency notes, which gives another common question.",
+   "examples": [
+    {
+     "text": "Konark: 24 wheels, 7 horses",
+     "note": "The temple itself is the Sun god's chariot."
+    },
+    {
+     "text": "Narasimhadeva I – Konark",
+     "note": "Eastern Ganga king, 13th century."
+    },
+    {
+     "text": "Pancha Rathas – Mahabalipuram",
+     "note": "Five monolithic temples named after the Pandavas and Draupadi."
+    },
+    {
+     "text": "Shore Temple – Mahabalipuram",
+     "note": "A Pallava temple right on the Bay of Bengal coast."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: Mahabalipuram's 'rathas' are not chariots.",
+     "note": "They are temple shapes carved from single rocks; they have no wheels to pull."
+    },
+    {
+     "text": "Trap: Konark is also called the 'Black Pagoda'.",
+     "note": "Do not confuse it with the 'White Pagoda', a name used for the Jagannath temple at Puri."
+    }
+   ]
+  },
+  "hi": {
+   "why": "मंदिर स्थापत्य SSC कला-संस्कृति का नियमित विषय है: कौन-सा राज्य, कौन-सा वंश, और कौन-सी विशेषता (पहिए, घोड़े, एकाश्म रथ)। कोणार्क और महाबलीपुरम सबसे पसंदीदा हैं, और कोणार्क व हम्पी भारतीय नोटों पर भी हैं, जिससे एक और आम प्रश्न बनता है।",
+   "examples": [
+    {
+     "text": "कोणार्क: 24 पहिए, 7 घोड़े",
+     "note": "मंदिर खुद सूर्यदेव का रथ है।"
+    },
+    {
+     "text": "नरसिंहदेव प्रथम – कोणार्क",
+     "note": "पूर्वी गंग वंश के राजा, 13वीं सदी।"
+    },
+    {
+     "text": "पंच रथ – महाबलीपुरम",
+     "note": "पांडवों और द्रौपदी के नाम वाले पाँच एकाश्म मंदिर।"
+    },
+    {
+     "text": "तट मंदिर – महाबलीपुरम",
+     "note": "बंगाल की खाड़ी के तट पर पल्लव मंदिर।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: महाबलीपुरम के 'रथ' असली रथ नहीं हैं।",
+     "note": "ये एक-एक चट्टान से कटे मंदिर के आकार हैं; इनमें खींचने के पहिए नहीं हैं।"
+    },
+    {
+     "text": "जाल: कोणार्क को 'ब्लैक पैगोडा' भी कहते हैं।",
+     "note": "इसे 'व्हाइट पैगोडा' से न मिलाएँ, जो पुरी के जगन्नाथ मंदिर का नाम है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "A temple as a chariot vs temples called rathas",
+    "left": {
+     "title": "Konark (Odisha)",
+     "items": [
+      "Sun Temple shaped as Surya's chariot",
+      "24 wheels, 7 horses",
+      "Eastern Ganga, Narasimhadeva I, 13th century",
+      "On the ₹10 note"
+     ]
+    },
+    "right": {
+     "title": "Mahabalipuram (Tamil Nadu)",
+     "items": [
+      "Pallava monuments, 7th–8th century",
+      "Pancha Rathas – monolithic",
+      "Shore Temple, Arjuna's Penance",
+      "Named after 'Mamalla'"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "रथ के रूप में मंदिर बनाम रथ कहलाने वाले मंदिर",
+    "left": {
+     "title": "कोणार्क (ओडिशा)",
+     "items": [
+      "सूर्य के रथ के आकार का सूर्य मंदिर",
+      "24 पहिए, 7 घोड़े",
+      "पूर्वी गंग, नरसिंहदेव प्रथम, 13वीं सदी",
+      "₹10 के नोट पर"
+     ]
+    },
+    "right": {
+     "title": "महाबलीपुरम (तमिलनाडु)",
+     "items": [
+      "पल्लव स्मारक, 7वीं–8वीं सदी",
+      "पंच रथ – एकाश्म",
+      "तट मंदिर, अर्जुन की तपस्या",
+      "'मामल्ल' के नाम पर"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Clue: 'a Sun temple built like a chariot with carved stone wheels'. Which site?",
+    "steps": [
+     "Sun + chariot + wheels → the temple is a chariot.",
+     "That is the Sun Temple in Odisha."
+    ],
+    "answer": "Konark."
+   },
+   "hi": {
+    "problem": "संकेत: 'नक्काशीदार पत्थर के पहियों वाला, रथ जैसा बना सूर्य मंदिर'। कौन-सा स्थल?",
+    "steps": [
+     "सूर्य + रथ + पहिए → मंदिर ही रथ है।",
+     "यह ओडिशा का सूर्य मंदिर है।"
+    ],
+    "answer": "कोणार्क।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which dynasty made the monuments of Mahabalipuram?",
+    "steps": [
+     "The town is named after 'Mamalla'.",
+     "Mamalla = Narasimhavarman I, a Pallava king."
+    ],
+    "answer": "The Pallavas."
+   },
+   "hi": {
+    "problem": "महाबलीपुरम के स्मारक किस वंश ने बनवाए?",
+    "steps": [
+     "नगर का नाम 'मामल्ल' पर है।",
+     "मामल्ल = नरसिंहवर्मन प्रथम, पल्लव राजा।"
+    ],
+    "answer": "पल्लव।"
+   }
+  },
+  {
+   "en": {
+    "problem": "How many wheels and horses does the Konark chariot have?",
+    "steps": [
+     "Wheels: 24.",
+     "Horses: 7."
+    ],
+    "answer": "24 wheels and 7 horses."
+   },
+   "hi": {
+    "problem": "कोणार्क के रथ में कितने पहिए और घोड़े हैं?",
+    "steps": [
+     "पहिए: 24।",
+     "घोड़े: 7।"
+    ],
+    "answer": "24 पहिए और 7 घोड़े।"
+   }
+  },
+  {
+   "en": {
+    "problem": "What are the Pancha Rathas?",
+    "steps": [
+     "'Pancha' = five.",
+     "At Mahabalipuram, each is a temple cut from one rock.",
+     "They are named after the Pandavas and Draupadi."
+    ],
+    "answer": "Five monolithic Pallava temples at Mahabalipuram."
+   },
+   "hi": {
+    "problem": "पंच रथ क्या हैं?",
+    "steps": [
+     "'पंच' = पाँच।",
+     "महाबलीपुरम में हर एक, एक चट्टान से कटा मंदिर है।",
+     "इनके नाम पांडवों और द्रौपदी पर हैं।"
+    ],
+    "answer": "महाबलीपुरम के पाँच एकाश्म पल्लव मंदिर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which monument appears on the new ₹10 note, and which stone chariot is on the ₹50 note?",
+    "steps": [
+     "₹10: the Sun Temple, Konark.",
+     "₹50: the stone chariot of Hampi, Karnataka."
+    ],
+    "answer": "Konark on ₹10; Hampi on ₹50."
+   },
+   "hi": {
+    "problem": "₹10 के नए नोट पर कौन-सा स्मारक है, और ₹50 के नोट पर कौन-सा पत्थर का रथ है?",
+    "steps": [
+     "₹10: सूर्य मंदिर, कोणार्क।",
+     "₹50: हम्पी, कर्नाटक का पत्थर का रथ।"
+    ],
+    "answer": "₹10 पर कोणार्क; ₹50 पर हम्पी।"
+   }
+  }
+ ]
+}

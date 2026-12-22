@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-reserve-rules",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Reserve rules",
+  "idea": "CRR → required cash balances with the RBI for scheduled banks. SLR → eligible liquid assets including specified securities.",
+  "example": [
+   "Clue: eligible liquid assets including specified securities. Match: SLR. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "आरक्षित अनुपात",
+  "idea": "सीआरआर → अनुसूचित बैंकों का रिज़र्व बैंक में अनिवार्य नकद शेष। एसएलआर → निर्धारित प्रतिभूतियों सहित पात्र तरल संपत्तियाँ।",
+  "example": [
+   "संकेत: निर्धारित प्रतिभूतियों सहित पात्र तरल संपत्तियाँ। सही जोड़ी: एसएलआर। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_18_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which ratio is met with cash balances maintained by a scheduled bank at the RBI?",
+    "options": [
+     "CRR",
+     "SLR"
+    ],
+    "why": "CRR fits the clue: required cash balances with the RBI for scheduled banks. Compare SLR: eligible liquid assets including specified securities.",
+    "alternate": "Swap the clue. If the question were about eligible liquid assets including specified securities, choose SLR. Here look for required cash balances with the RBI for scheduled banks.",
+    "hint": "CRR → required cash balances with the RBI for scheduled banks. SLR → eligible liquid assets including specified securities."
+   },
+   "hi": {
+    "stem": "अनुसूचित बैंक रिज़र्व बैंक में नकद शेष रखकर कौन सा अनुपात पूरा करता है?",
+    "options": [
+     "सीआरआर",
+     "एसएलआर"
+    ],
+    "why": "सीआरआर का संकेत है: अनुसूचित बैंकों का रिज़र्व बैंक में अनिवार्य नकद शेष। तुलना करें: एसएलआर — निर्धारित प्रतिभूतियों सहित पात्र तरल संपत्तियाँ।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘निर्धारित प्रतिभूतियों सहित पात्र तरल संपत्तियाँ’ की, तो उत्तर होता एसएलआर। यहाँ देखें: अनुसूचित बैंकों का रिज़र्व बैंक में अनिवार्य नकद शेष।",
+    "hint": "सीआरआर → अनुसूचित बैंकों का रिज़र्व बैंक में अनिवार्य नकद शेष। एसएलआर → निर्धारित प्रतिभूतियों सहित पात्र तरल संपत्तियाँ।"
+   }
+  },
+  {
+   "id": "GA_18_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which statutory ratio can be met using qualifying government securities?",
+    "options": [
+     "SLR",
+     "CRR"
+    ],
+    "why": "SLR fits the clue: eligible liquid assets including specified securities. Compare CRR: required cash balances with the RBI for scheduled banks.",
+    "alternate": "Swap the clue. If the question were about required cash balances with the RBI for scheduled banks, choose CRR. Here look for eligible liquid assets including specified securities.",
+    "hint": "CRR → required cash balances with the RBI for scheduled banks. SLR → eligible liquid assets including specified securities."
+   },
+   "hi": {
+    "stem": "पात्र सरकारी प्रतिभूतियों से कौन सा वैधानिक अनुपात पूरा किया जा सकता है?",
+    "options": [
+     "एसएलआर",
+     "सीआरआर"
+    ],
+    "why": "एसएलआर का संकेत है: निर्धारित प्रतिभूतियों सहित पात्र तरल संपत्तियाँ। तुलना करें: सीआरआर — अनुसूचित बैंकों का रिज़र्व बैंक में अनिवार्य नकद शेष।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘अनुसूचित बैंकों का रिज़र्व बैंक में अनिवार्य नकद शेष’ की, तो उत्तर होता सीआरआर। यहाँ देखें: निर्धारित प्रतिभूतियों सहित पात्र तरल संपत्तियाँ।",
+    "hint": "सीआरआर → अनुसूचित बैंकों का रिज़र्व बैंक में अनिवार्य नकद शेष। एसएलआर → निर्धारित प्रतिभूतियों सहित पात्र तरल संपत्तियाँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

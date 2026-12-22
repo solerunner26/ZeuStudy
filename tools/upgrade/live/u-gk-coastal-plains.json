@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-coastal-plains",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "Coastal plains",
+  "idea": "Konkan → the west coast section from Mumbai towards Goa. Coromandel → the southern section of the eastern coastal plain.",
+  "example": [
+   "Clue: the southern section of the eastern coastal plain. Match: Coromandel. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "तटीय मैदान",
+  "idea": "कोंकण → मुंबई से गोवा की ओर पश्चिमी तटीय भाग। कोरोमंडल → पूर्वी तटीय मैदान का दक्षिणी भाग।",
+  "example": [
+   "संकेत: पूर्वी तटीय मैदान का दक्षिणी भाग। सही जोड़ी: कोरोमंडल। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_05_1",
+   "answer": 3,
+   "en": {
+    "stem": "A traveller follows the coast from Mumbai to Goa. Name this coastal stretch.",
+    "options": [
+     "Terai",
+     "Coromandel",
+     "Eastern Ghats",
+     "Konkan"
+    ],
+    "why": "Konkan fits the clue: the west coast section from Mumbai towards Goa. Compare Coromandel: the southern section of the eastern coastal plain.",
+    "alternate": "Swap the clue. If the question were about the southern section of the eastern coastal plain, choose Coromandel. Here look for the west coast section from Mumbai towards Goa.",
+    "hint": "Konkan → the west coast section from Mumbai towards Goa. Coromandel → the southern section of the eastern coastal plain."
+   },
+   "hi": {
+    "stem": "मुंबई से गोवा तक तटीय रास्ते का नाम बताइए।",
+    "options": [
+     "तराई",
+     "कोरोमंडल",
+     "पूर्वी घाट",
+     "कोंकण"
+    ],
+    "why": "कोंकण का संकेत है: मुंबई से गोवा की ओर पश्चिमी तटीय भाग। तुलना करें: कोरोमंडल — पूर्वी तटीय मैदान का दक्षिणी भाग।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘पूर्वी तटीय मैदान का दक्षिणी भाग’ की, तो उत्तर होता कोरोमंडल। यहाँ देखें: मुंबई से गोवा की ओर पश्चिमी तटीय भाग।",
+    "hint": "कोंकण → मुंबई से गोवा की ओर पश्चिमी तटीय भाग। कोरोमंडल → पूर्वी तटीय मैदान का दक्षिणी भाग।"
+   }
+  },
+  {
+   "id": "GK_05_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which coastal plain runs along the southeastern Tamil Nadu shore?",
+    "options": [
+     "Bhangar",
+     "Konkan",
+     "Khadar",
+     "Coromandel"
+    ],
+    "why": "Coromandel fits the clue: the southern section of the eastern coastal plain. Compare Konkan: the west coast section from Mumbai towards Goa.",
+    "alternate": "Swap the clue. If the question were about the west coast section from Mumbai towards Goa, choose Konkan. Here look for the southern section of the eastern coastal plain.",
+    "hint": "Konkan → the west coast section from Mumbai towards Goa. Coromandel → the southern section of the eastern coastal plain."
+   },
+   "hi": {
+    "stem": "तमिलनाडु के दक्षिण-पूर्वी तट पर कौन सा तटीय मैदान है?",
+    "options": [
+     "बांगर",
+     "कोंकण",
+     "खादर",
+     "कोरोमंडल"
+    ],
+    "why": "कोरोमंडल का संकेत है: पूर्वी तटीय मैदान का दक्षिणी भाग। तुलना करें: कोंकण — मुंबई से गोवा की ओर पश्चिमी तटीय भाग।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘मुंबई से गोवा की ओर पश्चिमी तटीय भाग’ की, तो उत्तर होता कोंकण। यहाँ देखें: पूर्वी तटीय मैदान का दक्षिणी भाग।",
+    "hint": "कोंकण → मुंबई से गोवा की ओर पश्चिमी तटीय भाग। कोरोमंडल → पूर्वी तटीय मैदान का दक्षिणी भाग।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

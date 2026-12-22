@@ -1,0 +1,439 @@
+{
+ "id": "u-gk-indian-islands",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "Indian island groups: Lakshadweep and Andaman & Nicobar",
+  "idea": "India has two island groups, one on each side of the peninsula. Lakshadweep lies in the Arabian Sea, west of Kerala. Andaman and Nicobar lies in the Bay of Bengal, far to the east. Both are union territories. They were formed in very different ways, and that difference explains most exam facts about them.\n\nLakshadweep is made of coral. Tiny sea animals called corals build limestone reefs in warm, shallow, clear water. Over time the reefs become low, flat islands and ring-shaped atolls around lagoons. So these islands are small and low; together they make India's smallest union territory by area. The capital is Kavaratti.\n\nThe Andaman and Nicobar Islands are the tops of an undersea mountain range that continues the Arakan Yoma hills of Myanmar. That is why they form a long north–south chain with hills and thick forest. The area also has volcanoes: Barren Island is India's only active volcano. The capital, earlier Port Blair, was renamed Sri Vijaya Puram in 2024.\n\nMethod: 1) Sea or side? Arabian Sea/west → Lakshadweep; Bay of Bengal/east → Andaman and Nicobar. 2) Origin? Coral, atoll, lagoon → Lakshadweep; volcano, mountain chain → Andaman and Nicobar. 3) Place names: Kavaratti, Minicoy → Lakshadweep; Sri Vijaya Puram, Barren Island, Great Nicobar → Andaman and Nicobar.\n\nMemory aid: L for Lakshadweep, Lagoons and the Left (west) side of the map.",
+  "example": [
+   "Clue: 'atolls and lagoons in the Arabian Sea'. Which island group?",
+   "Sea: Arabian Sea → west side.",
+   "Atolls and lagoons → coral origin.",
+   "Lakshadweep – both clues point to the coral group in the west."
+  ]
+ },
+ "hi": {
+  "title": "भारत के द्वीपसमूह: लक्षद्वीप और अंडमान-निकोबार",
+  "idea": "भारत के दो द्वीपसमूह हैं, प्रायद्वीप के दोनों ओर एक-एक। लक्षद्वीप अरब सागर में केरल के पश्चिम में है। अंडमान और निकोबार बंगाल की खाड़ी में, दूर पूर्व में है। दोनों केंद्रशासित प्रदेश (union territory) हैं। दोनों बिल्कुल अलग तरीके से बने, और यही अंतर परीक्षा के ज़्यादातर तथ्य समझा देता है।\n\nलक्षद्वीप प्रवाल (coral) से बना है। कोरल नाम के छोटे समुद्री जीव गर्म, उथले और साफ़ पानी में चूने की चट्टानें (reef) बनाते हैं। समय के साथ ये नीचे, सपाट द्वीप और लैगून को घेरे हुए छल्लेनुमा एटॉल (atoll) बन जाते हैं। इसलिए ये द्वीप छोटे और नीचे हैं; मिलकर ये क्षेत्रफल में भारत का सबसे छोटा केंद्रशासित प्रदेश हैं। राजधानी कवरत्ती है।\n\nअंडमान और निकोबार समुद्र में डूबी एक पर्वतमाला की चोटियाँ हैं, जो म्यांमार की अराकान योमा पहाड़ियों का ही आगे का हिस्सा है। इसीलिए ये उत्तर से दक्षिण लंबी शृंखला बनाते हैं, जिनमें पहाड़ियाँ और घने जंगल हैं। यहाँ ज्वालामुखी भी हैं: बैरन द्वीप भारत का एकमात्र सक्रिय ज्वालामुखी है। राजधानी, जिसका पुराना नाम पोर्ट ब्लेयर था, 2024 में श्री विजय पुरम कर दी गई।\n\nतरीका: 1) कौन-सा सागर या दिशा? अरब सागर/पश्चिम → लक्षद्वीप; बंगाल की खाड़ी/पूर्व → अंडमान और निकोबार। 2) कैसे बना? प्रवाल, एटॉल, लैगून → लक्षद्वीप; ज्वालामुखी, पर्वत शृंखला → अंडमान और निकोबार। 3) जगहों के नाम: कवरत्ती, मिनिकॉय → लक्षद्वीप; श्री विजय पुरम, बैरन द्वीप, ग्रेट निकोबार → अंडमान और निकोबार।\n\nयाद रखने का तरीका: L से लक्षद्वीप, Lagoon और नक्शे का Left (पश्चिम) हिस्सा।",
+  "example": [
+   "संकेत: 'अरब सागर में एटॉल और लैगून'। कौन-सा द्वीपसमूह?",
+   "सागर: अरब सागर → पश्चिमी हिस्सा।",
+   "एटॉल और लैगून → प्रवाल से बने।",
+   "लक्षद्वीप – दोनों संकेत पश्चिम के प्रवाल समूह की ओर हैं।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_06_1",
+   "answer": 1,
+   "en": {
+    "stem": "Find the Indian coral island group off Kerala.",
+    "options": [
+     "Terai",
+     "Lakshadweep",
+     "Coromandel",
+     "Andaman and Nicobar"
+    ],
+    "why": "Lakshadweep is the coral island group in the Arabian Sea, just west of Kerala. Andaman and Nicobar is in the Bay of Bengal, far from Kerala, and is not coral-built.",
+    "alternate": "Use the side of India: Kerala is on the west coast, so the island group must be in the Arabian Sea.",
+    "hint": "Lakshadweep → coral islands in the Arabian Sea (west). Andaman and Nicobar → a mountain-top island chain in the Bay of Bengal (east)."
+   },
+   "hi": {
+    "stem": "केरल के निकट भारतीय प्रवाल द्वीपसमूह पहचानें।",
+    "options": [
+     "तराई",
+     "लक्षद्वीप",
+     "कोरोमंडल",
+     "अंडमान और निकोबार"
+    ],
+    "why": "लक्षद्वीप अरब सागर में केरल के ठीक पश्चिम में प्रवाल द्वीपसमूह है। अंडमान और निकोबार बंगाल की खाड़ी में है, केरल से दूर, और प्रवाल से नहीं बना।",
+    "alternate": "भारत का हिस्सा देखें: केरल पश्चिमी तट पर है, तो द्वीपसमूह अरब सागर में होगा।",
+    "hint": "लक्षद्वीप → अरब सागर (पश्चिम) के प्रवाल द्वीप। अंडमान और निकोबार → बंगाल की खाड़ी (पूर्व) में पहाड़ों की चोटियों से बनी द्वीपशृंखला।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_06_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which Indian island group includes Barren Island?",
+    "options": [
+     "Lakshadweep",
+     "Andaman and Nicobar",
+     "Coromandel",
+     "Khadar"
+    ],
+    "why": "Barren Island, India's only active volcano, is part of the Andaman and Nicobar Islands. Coral islands such as Lakshadweep do not have volcanoes.",
+    "alternate": "Link volcano to mountains: only the mountain-top chain in the Bay of Bengal can have one.",
+    "hint": "Lakshadweep → coral islands in the Arabian Sea (west). Andaman and Nicobar → a mountain-top island chain in the Bay of Bengal (east)."
+   },
+   "hi": {
+    "stem": "बैरन द्वीप किस भारतीय द्वीपसमूह में है?",
+    "options": [
+     "लक्षद्वीप",
+     "अंडमान और निकोबार",
+     "कोरोमंडल",
+     "खादर"
+    ],
+    "why": "बैरन द्वीप, भारत का एकमात्र सक्रिय ज्वालामुखी, अंडमान और निकोबार द्वीपसमूह का हिस्सा है। लक्षद्वीप जैसे प्रवाल द्वीपों पर ज्वालामुखी नहीं होते।",
+    "alternate": "ज्वालामुखी को पहाड़ से जोड़ें: केवल बंगाल की खाड़ी की पर्वत-चोटी वाली शृंखला में ही यह हो सकता है।",
+    "hint": "लक्षद्वीप → अरब सागर (पश्चिम) के प्रवाल द्वीप। अंडमान और निकोबार → बंगाल की खाड़ी (पूर्व) में पहाड़ों की चोटियों से बनी द्वीपशृंखला।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_06_3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "What is the capital of Lakshadweep?",
+    "options": [
+     "Agatti",
+     "Minicoy",
+     "Kavaratti",
+     "Sri Vijaya Puram"
+    ],
+    "why": "Kavaratti is the capital of Lakshadweep. Agatti and Minicoy are other Lakshadweep islands, and Sri Vijaya Puram is the capital of Andaman and Nicobar.",
+    "alternate": "Pair the capitals: K for Kavaratti goes with the coral group; Sri Vijaya Puram goes with the Andaman group.",
+    "hint": "Two choices are islands of Lakshadweep, but only one is the capital."
+   },
+   "hi": {
+    "stem": "लक्षद्वीप की राजधानी क्या है?",
+    "options": [
+     "अगत्ती",
+     "मिनिकॉय",
+     "कवरत्ती",
+     "श्री विजय पुरम"
+    ],
+    "why": "कवरत्ती लक्षद्वीप की राजधानी है। अगत्ती और मिनिकॉय लक्षद्वीप के दूसरे द्वीप हैं, और श्री विजय पुरम अंडमान और निकोबार की राजधानी है।",
+    "alternate": "राजधानियों की जोड़ी बनाएँ: कवरत्ती प्रवाल समूह की; श्री विजय पुरम अंडमान समूह की।",
+    "hint": "दो विकल्प लक्षद्वीप के द्वीप हैं, पर राजधानी केवल एक है।"
+   }
+  },
+  {
+   "id": "GK_06_4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "The Ten Degree Channel separates which two island groups?",
+    "options": [
+     "Andaman and Nicobar",
+     "Lakshadweep and Minicoy",
+     "Minicoy and the Maldives",
+     "India and Sri Lanka"
+    ],
+    "why": "The Ten Degree Channel lies between Little Andaman and Car Nicobar, so it separates the Andaman group from the Nicobar group. Minicoy and the Maldives are separated by the Eight Degree Channel; India and Sri Lanka by the Palk Strait.",
+    "alternate": "Think of latitude: 10° N passes between the Andamans and the Nicobars in the Bay of Bengal.",
+    "hint": "This channel is in the Bay of Bengal, not the Arabian Sea."
+   },
+   "hi": {
+    "stem": "टेन डिग्री चैनल किन दो द्वीप समूहों को अलग करता है?",
+    "options": [
+     "अंडमान और निकोबार",
+     "लक्षद्वीप और मिनिकॉय",
+     "मिनिकॉय और मालदीव",
+     "भारत और श्रीलंका"
+    ],
+    "why": "टेन डिग्री चैनल लिटिल अंडमान और कार निकोबार के बीच है, इसलिए यह अंडमान समूह को निकोबार समूह से अलग करता है। मिनिकॉय और मालदीव को एट डिग्री चैनल अलग करता है; भारत और श्रीलंका को पाक जलडमरूमध्य।",
+    "alternate": "अक्षांश सोचें: 10° उत्तर बंगाल की खाड़ी में अंडमान और निकोबार के बीच से गुज़रती है।",
+    "hint": "यह चैनल बंगाल की खाड़ी में है, अरब सागर में नहीं।"
+   }
+  },
+  {
+   "id": "GK_06_5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "In 2024 the capital Port Blair was given which new name?",
+    "options": [
+     "Swaraj Dweep",
+     "Shaheed Dweep",
+     "Sri Vijaya Puram",
+     "Kavaratti"
+    ],
+    "why": "Port Blair, capital of Andaman and Nicobar, was renamed Sri Vijaya Puram in 2024. Swaraj Dweep and Shaheed Dweep are new names of two other Andaman islands (Havelock and Neil), and Kavaratti is the capital of Lakshadweep.",
+    "alternate": "Remove what you know: Kavaratti is the other group's capital; the 'Dweep' names are islands, not a capital city.",
+    "hint": "Look for a 'city' (puram) name, not an island (dweep) name."
+   },
+   "hi": {
+    "stem": "2024 में राजधानी पोर्ट ब्लेयर को कौन-सा नया नाम दिया गया?",
+    "options": [
+     "स्वराज द्वीप",
+     "शहीद द्वीप",
+     "श्री विजय पुरम",
+     "कवरत्ती"
+    ],
+    "why": "अंडमान और निकोबार की राजधानी पोर्ट ब्लेयर का नाम 2024 में श्री विजय पुरम रखा गया। स्वराज द्वीप और शहीद द्वीप दो दूसरे अंडमान द्वीपों (हैवलॉक और नील) के नए नाम हैं, और कवरत्ती लक्षद्वीप की राजधानी है।",
+    "alternate": "जो पता है उसे हटाएँ: कवरत्ती दूसरे समूह की राजधानी है; 'द्वीप' वाले नाम द्वीप हैं, राजधानी शहर नहीं।",
+    "hint": "'पुरम' (नगर) वाला नाम ढूँढें, 'द्वीप' वाला नहीं।"
+   }
+  },
+  {
+   "id": "GK_06_6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Consider: 1. Lakshadweep islands are mainly of coral origin. 2. The Andaman Islands are an extension of the Arakan Yoma range. Which is correct?",
+    "options": [
+     "Both 1 and 2",
+     "Only 1",
+     "Only 2",
+     "Neither 1 nor 2"
+    ],
+    "why": "Both are true. Lakshadweep is built by coral reefs and atolls. The Andaman and Nicobar Islands are the tops of a drowned mountain range that continues the Arakan Yoma of Myanmar.",
+    "alternate": "Check each statement on its own against the two origins: coral (west) and mountains (east).",
+    "hint": "Recall how each group was formed."
+   },
+   "hi": {
+    "stem": "विचार करें: 1. लक्षद्वीप के द्वीप मुख्यतः प्रवाल से बने हैं। 2. अंडमान द्वीप अराकान योमा पर्वतमाला का विस्तार हैं। कौन-सा सही है?",
+    "options": [
+     "1 और 2 दोनों",
+     "केवल 1",
+     "केवल 2",
+     "न 1, न 2"
+    ],
+    "why": "दोनों सही हैं। लक्षद्वीप प्रवाल चट्टानों और एटॉल से बना है। अंडमान और निकोबार म्यांमार की अराकान योमा का आगे का हिस्सा, यानी डूबी पर्वतमाला की चोटियाँ हैं।",
+    "alternate": "हर कथन को अलग से दोनों उत्पत्तियों से मिलाएँ: प्रवाल (पश्चिम) और पर्वत (पूर्व)।",
+    "hint": "याद करें कि हर समूह कैसे बना।"
+   }
+  },
+  {
+   "id": "GK_06_7",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Indira Point, the southernmost point of India, is located on which island?",
+    "options": [
+     "Minicoy",
+     "Rameswaram",
+     "Great Nicobar",
+     "Car Nicobar"
+    ],
+    "why": "Indira Point is at the southern tip of Great Nicobar, the last island of the Andaman and Nicobar chain. Car Nicobar lies further north in the same group; Minicoy and Rameswaram are not as far south.",
+    "alternate": "The chain runs north to south, so the southernmost point is on its biggest southern island, Great Nicobar.",
+    "hint": "Do not confuse it with Kanyakumari, the tip of the mainland."
+   },
+   "hi": {
+    "stem": "भारत का सबसे दक्षिणी बिंदु, इंदिरा पॉइंट, किस द्वीप पर है?",
+    "options": [
+     "मिनिकॉय",
+     "रामेश्वरम",
+     "ग्रेट निकोबार",
+     "कार निकोबार"
+    ],
+    "why": "इंदिरा पॉइंट ग्रेट निकोबार के दक्षिणी छोर पर है, जो अंडमान और निकोबार शृंखला का आख़िरी द्वीप है। कार निकोबार इसी समूह में और उत्तर में है; मिनिकॉय और रामेश्वरम इतने दक्षिण में नहीं हैं।",
+    "alternate": "शृंखला उत्तर से दक्षिण जाती है, तो सबसे दक्षिणी बिंदु इसके दक्षिण के सबसे बड़े द्वीप ग्रेट निकोबार पर होगा।",
+    "hint": "इसे कन्याकुमारी (मुख्य भूमि का छोर) से न मिलाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Island questions appear often in SSC geography: which sea, how the islands formed, capitals, channels and India's only active volcano. They also matter in real life for India's sea borders, navy, fishing and tourism. If you link each fact to how the islands were formed, you will not mix up the two groups.",
+   "examples": [
+    {
+     "text": "Kavaratti is the capital of Lakshadweep.",
+     "note": "Kavaratti is itself a coral island in the Arabian Sea."
+    },
+    {
+     "text": "Barren Island has India's only active volcano.",
+     "note": "Volcanoes fit the Andaman side, formed where plates of the Earth meet, not the coral side."
+    },
+    {
+     "text": "The Ten Degree Channel separates the Andaman Islands from the Nicobar Islands.",
+     "note": "It is named after the 10° north line of latitude that runs through it."
+    },
+    {
+     "text": "Indira Point on Great Nicobar is the southernmost point of India.",
+     "note": "Great Nicobar is the last island at the southern end of the north–south chain."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: Kanyakumari vs Indira Point.",
+     "note": "Kanyakumari is the southern tip of mainland India; Indira Point is the southernmost point of all of India."
+    },
+    {
+     "text": "Trap: Port Blair in old books.",
+     "note": "Old books say Port Blair; since 2024 the capital's name is Sri Vijaya Puram. It is the same city."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC भूगोल में द्वीपों पर प्रश्न अक्सर आते हैं: कौन-सा सागर, द्वीप कैसे बने, राजधानी, चैनल और भारत का एकमात्र सक्रिय ज्वालामुखी। असल जीवन में भी ये भारत की समुद्री सीमा, नौसेना, मछली पकड़ने और पर्यटन के लिए ज़रूरी हैं। हर तथ्य को द्वीपों के बनने के तरीके से जोड़ेंगे तो दोनों समूह आपस में नहीं मिलेंगे।",
+   "examples": [
+    {
+     "text": "कवरत्ती लक्षद्वीप की राजधानी है।",
+     "note": "कवरत्ती खुद अरब सागर का एक प्रवाल द्वीप है।"
+    },
+    {
+     "text": "बैरन द्वीप पर भारत का एकमात्र सक्रिय ज्वालामुखी है।",
+     "note": "ज्वालामुखी अंडमान वाले हिस्से से मेल खाता है, जहाँ पृथ्वी की प्लेटें मिलती हैं; प्रवाल वाले हिस्से से नहीं।"
+    },
+    {
+     "text": "टेन डिग्री चैनल अंडमान द्वीपों को निकोबार द्वीपों से अलग करता है।",
+     "note": "इसका नाम इसके बीच से गुज़रने वाली 10° उत्तर अक्षांश रेखा पर है।"
+    },
+    {
+     "text": "ग्रेट निकोबार पर स्थित इंदिरा पॉइंट भारत का सबसे दक्षिणी बिंदु है।",
+     "note": "ग्रेट निकोबार उत्तर-दक्षिण शृंखला के दक्षिणी छोर का आख़िरी द्वीप है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: कन्याकुमारी बनाम इंदिरा पॉइंट।",
+     "note": "कन्याकुमारी मुख्य भूमि (mainland) का दक्षिणी छोर है; इंदिरा पॉइंट पूरे भारत का सबसे दक्षिणी बिंदु है।"
+    },
+    {
+     "text": "जाल: पुरानी किताबों में पोर्ट ब्लेयर।",
+     "note": "पुरानी किताबों में पोर्ट ब्लेयर लिखा है; 2024 से राजधानी का नाम श्री विजय पुरम है। शहर वही है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two island groups, two origins",
+    "left": {
+     "title": "Lakshadweep",
+     "items": [
+      "Arabian Sea, west of Kerala",
+      "Made of coral: atolls and lagoons",
+      "Small, low, flat islands",
+      "Capital: Kavaratti"
+     ]
+    },
+    "right": {
+     "title": "Andaman and Nicobar",
+     "items": [
+      "Bay of Bengal, far east",
+      "Tops of an undersea mountain range",
+      "Hilly, forested; Barren Island volcano",
+      "Capital: Sri Vijaya Puram"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "दो द्वीपसमूह, बनने के दो तरीके",
+    "left": {
+     "title": "लक्षद्वीप",
+     "items": [
+      "अरब सागर, केरल के पश्चिम में",
+      "प्रवाल से बने: एटॉल और लैगून",
+      "छोटे, नीचे, सपाट द्वीप",
+      "राजधानी: कवरत्ती"
+     ]
+    },
+    "right": {
+     "title": "अंडमान और निकोबार",
+     "items": [
+      "बंगाल की खाड़ी, दूर पूर्व में",
+      "समुद्र में डूबी पर्वतमाला की चोटियाँ",
+      "पहाड़ी, जंगल; बैरन द्वीप ज्वालामुखी",
+      "राजधानी: श्री विजय पुरम"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Clue: 'atolls and lagoons in the Arabian Sea'. Which island group?",
+    "steps": [
+     "Sea: Arabian Sea → west side.",
+     "Atolls and lagoons → coral origin."
+    ],
+    "answer": "Lakshadweep – both clues point to the coral group in the west."
+   },
+   "hi": {
+    "problem": "संकेत: 'अरब सागर में एटॉल और लैगून'। कौन-सा द्वीपसमूह?",
+    "steps": [
+     "सागर: अरब सागर → पश्चिमी हिस्सा।",
+     "एटॉल और लैगून → प्रवाल से बने।"
+    ],
+    "answer": "लक्षद्वीप – दोनों संकेत पश्चिम के प्रवाल समूह की ओर हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Where is India's only active volcano?",
+    "steps": [
+     "Volcanoes do not form from coral reefs.",
+     "The mountain-chain group is the Andaman and Nicobar."
+    ],
+    "answer": "Barren Island, in the Andaman and Nicobar Islands."
+   },
+   "hi": {
+    "problem": "भारत का एकमात्र सक्रिय ज्वालामुखी कहाँ है?",
+    "steps": [
+     "प्रवाल चट्टानों से ज्वालामुखी नहीं बनते।",
+     "पर्वत शृंखला वाला समूह अंडमान और निकोबार है।"
+    ],
+    "answer": "बैरन द्वीप, अंडमान और निकोबार द्वीपसमूह में।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which channel lies between the Andaman group and the Nicobar group?",
+    "steps": [
+     "Channels near India are named after latitude lines.",
+     "The gap between Little Andaman and Car Nicobar is near 10° N."
+    ],
+    "answer": "The Ten Degree Channel."
+   },
+   "hi": {
+    "problem": "अंडमान समूह और निकोबार समूह के बीच कौन-सा चैनल है?",
+    "steps": [
+     "भारत के पास के चैनलों के नाम अक्षांश रेखाओं पर हैं।",
+     "लिटिल अंडमान और कार निकोबार के बीच का खाली हिस्सा लगभग 10° उत्तर पर है।"
+    ],
+    "answer": "टेन डिग्री चैनल।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A question says the capital of Andaman and Nicobar is 'Port Blair'. What should you know?",
+    "steps": [
+     "Port Blair was renamed in 2024.",
+     "New name: Sri Vijaya Puram.",
+     "If only one of the two names is in the options, pick that one."
+    ],
+    "answer": "Same city – today it is called Sri Vijaya Puram."
+   },
+   "hi": {
+    "problem": "प्रश्न में अंडमान और निकोबार की राजधानी 'पोर्ट ब्लेयर' लिखी है। आपको क्या पता होना चाहिए?",
+    "steps": [
+     "पोर्ट ब्लेयर का नाम 2024 में बदला गया।",
+     "नया नाम: श्री विजय पुरम।",
+     "अगर विकल्पों में दोनों में से एक ही नाम है, तो वही चुनें।"
+    ],
+    "answer": "शहर एक ही है – आज इसे श्री विजय पुरम कहते हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Statement check: 'Lakshadweep is India's smallest union territory by area, and its islands are of volcanic origin.' True or false?",
+    "steps": [
+     "First part: smallest UT by area – correct.",
+     "Second part: Lakshadweep is coral, not volcanic – wrong.",
+     "One wrong part makes the whole statement false."
+    ],
+    "answer": "False – the origin part is wrong."
+   },
+   "hi": {
+    "problem": "कथन जाँचें: 'लक्षद्वीप क्षेत्रफल में भारत का सबसे छोटा केंद्रशासित प्रदेश है, और इसके द्वीप ज्वालामुखी से बने हैं।' सही या गलत?",
+    "steps": [
+     "पहला भाग: क्षेत्रफल में सबसे छोटा UT – सही।",
+     "दूसरा भाग: लक्षद्वीप प्रवाल से बना है, ज्वालामुखी से नहीं – गलत।",
+     "एक भाग गलत हो तो पूरा कथन गलत है।"
+    ],
+    "answer": "गलत – बनने वाला भाग गलत है।"
+   }
+  }
+ ]
+}

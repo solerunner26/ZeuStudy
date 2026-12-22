@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-gas-giants",
+ "subject": "gk",
+ "chapter": "space",
+ "en": {
+  "title": "Gas giants",
+  "idea": "Jupiter → the largest planet in our Solar System. Saturn → the second largest planet with conspicuous rings.",
+  "example": [
+   "Clue: the second largest planet with conspicuous rings. Match: Saturn. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "गैसीय दानव",
+  "idea": "बृहस्पति → सौरमंडल का सबसे बड़ा ग्रह। शनि → प्रमुख वलयों वाला दूसरा सबसे बड़ा ग्रह।",
+  "example": [
+   "संकेत: प्रमुख वलयों वाला दूसरा सबसे बड़ा ग्रह। सही जोड़ी: शनि। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_14_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which planet contains the Great Red Spot storm?",
+    "options": [
+     "Saturn",
+     "Mars",
+     "Jupiter",
+     "Mercury"
+    ],
+    "why": "Jupiter fits the clue: the largest planet in our Solar System. Compare Saturn: the second largest planet with conspicuous rings.",
+    "alternate": "Swap the clue. If the question were about the second largest planet with conspicuous rings, choose Saturn. Here look for the largest planet in our Solar System.",
+    "hint": "Jupiter → the largest planet in our Solar System. Saturn → the second largest planet with conspicuous rings."
+   },
+   "hi": {
+    "stem": "विशाल लाल धब्बा नामक तूफ़ान किस ग्रह पर है?",
+    "options": [
+     "शनि",
+     "मंगल",
+     "बृहस्पति",
+     "बुध"
+    ],
+    "why": "बृहस्पति का संकेत है: सौरमंडल का सबसे बड़ा ग्रह। तुलना करें: शनि — प्रमुख वलयों वाला दूसरा सबसे बड़ा ग्रह।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘प्रमुख वलयों वाला दूसरा सबसे बड़ा ग्रह’ की, तो उत्तर होता शनि। यहाँ देखें: सौरमंडल का सबसे बड़ा ग्रह।",
+    "hint": "बृहस्पति → सौरमंडल का सबसे बड़ा ग्रह। शनि → प्रमुख वलयों वाला दूसरा सबसे बड़ा ग्रह।"
+   }
+  },
+  {
+   "id": "GK_14_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which gas giant orbits between Jupiter and Uranus?",
+    "options": [
+     "Saturn",
+     "Mars",
+     "Jupiter",
+     "Venus"
+    ],
+    "why": "Saturn fits the clue: the second largest planet with conspicuous rings. Compare Jupiter: the largest planet in our Solar System.",
+    "alternate": "Swap the clue. If the question were about the largest planet in our Solar System, choose Jupiter. Here look for the second largest planet with conspicuous rings.",
+    "hint": "Jupiter → the largest planet in our Solar System. Saturn → the second largest planet with conspicuous rings."
+   },
+   "hi": {
+    "stem": "बृहस्पति और अरुण के बीच कौन सा गैसीय ग्रह है?",
+    "options": [
+     "शनि",
+     "मंगल",
+     "बृहस्पति",
+     "शुक्र"
+    ],
+    "why": "शनि का संकेत है: प्रमुख वलयों वाला दूसरा सबसे बड़ा ग्रह। तुलना करें: बृहस्पति — सौरमंडल का सबसे बड़ा ग्रह।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सौरमंडल का सबसे बड़ा ग्रह’ की, तो उत्तर होता बृहस्पति। यहाँ देखें: प्रमुख वलयों वाला दूसरा सबसे बड़ा ग्रह।",
+    "hint": "बृहस्पति → सौरमंडल का सबसे बड़ा ग्रह। शनि → प्रमुख वलयों वाला दूसरा सबसे बड़ा ग्रह।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

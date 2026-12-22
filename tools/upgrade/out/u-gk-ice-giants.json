@@ -1,0 +1,435 @@
+{
+ "id": "u-gk-ice-giants",
+ "subject": "gk",
+ "chapter": "space",
+ "en": {
+  "title": "Ice giants: Uranus and Neptune",
+  "idea": "The two outermost planets, Uranus (7th) and Neptune (8th), are called ice giants. They are much bigger than the Earth but smaller than Jupiter and Saturn. Below their hydrogen–helium air, most of their mass is made of 'ices': water, ammonia and methane in hot, dense forms. That is why they are grouped apart from the gas giants. Both look blue or blue-green. The methane gas in their atmospheres absorbs red light from the Sun, so mostly blue light is reflected back to us.\n\nUranus is known for its tilt. Its axis is tipped over by about 98°, so it rolls round the Sun on its side, and each pole faces the Sun for many years at a time. Uranus was the first planet discovered with a telescope, by William Herschel in 1781. It takes about 84 Earth years to go round the Sun.\n\nNeptune is the outermost of the eight planets. It was found in 1846 after scientists predicted its position by mathematics from small pulls on Uranus's orbit: the first planet found by calculation before it was seen. It takes about 165 Earth years to go round the Sun. Its largest moon, Triton, goes round it in the opposite direction to Neptune's spin.\n\nMethod: 1) Tilted on its side, 7th planet, Herschel 1781 → Uranus. 2) Outermost, 8th planet, found by mathematics, Triton → Neptune. 3) Pluto is not the answer for 'outermost planet': since 2006 it is a dwarf planet.\n\nMemory aid: 'Uranus rolls Upside-down; Neptune is No. 8, the last'.",
+  "example": [
+   "Name the 7th planet from the Sun.",
+   "Use the line: My Very Educated Mother Just Served Us Noodles.",
+   "The 7th word is \"Us\".",
+   "Uranus."
+  ]
+ },
+ "hi": {
+  "title": "बर्फीले दानव: अरुण और वरुण",
+  "idea": "दो सबसे बाहरी ग्रह, अरुण (Uranus, 7th) और वरुण (Neptune, 8th), बर्फीले दानव (ice giants) कहलाते हैं। ये पृथ्वी से बहुत बड़े हैं पर बृहस्पति और शनि से छोटे। इनकी हाइड्रोजन–हीलियम वाली हवा के नीचे इनका ज़्यादातर द्रव्यमान 'बर्फ़' (ices) से बना है: गर्म, घने रूप में पानी, अमोनिया और मीथेन। इसीलिए इन्हें गैसीय दानवों से अलग समूह में रखा जाता है। दोनों नीले या नीले-हरे दिखते हैं। इनके वायुमंडल की मीथेन गैस सूर्य के लाल प्रकाश को सोख लेती है, इसलिए ज़्यादातर नीला प्रकाश हमारी ओर लौटता है।\n\nअरुण अपने झुकाव के लिए जाना जाता है। इसका अक्ष लगभग 98° झुका है, इसलिए यह करवट के बल लुढ़कता हुआ सूर्य का चक्कर लगाता है, और हर ध्रुव कई वर्षों तक सूर्य की ओर रहता है। अरुण दूरबीन से खोजा गया पहला ग्रह है, जिसे विलियम हर्शल ने 1781 में खोजा। इसे सूर्य का चक्कर लगाने में लगभग 84 पृथ्वी-वर्ष लगते हैं।\n\nवरुण आठ ग्रहों में सबसे बाहरी है। यह 1846 में मिला, जब वैज्ञानिकों ने अरुण की कक्षा पर छोटे खिंचावों से गणित द्वारा इसकी जगह का अनुमान लगाया: देखे जाने से पहले गणना से खोजा गया पहला ग्रह। इसे सूर्य का चक्कर लगाने में लगभग 165 पृथ्वी-वर्ष लगते हैं। इसका सबसे बड़ा उपग्रह ट्राइटन (Triton) वरुण के घूर्णन की उलटी दिशा में इसकी परिक्रमा करता है।\n\nतरीका: 1) करवट पर झुका, 7th ग्रह, हर्शल 1781 → अरुण। 2) सबसे बाहरी, 8th ग्रह, गणित से खोजा, ट्राइटन → वरुण। 3) 'सबसे बाहरी ग्रह' का उत्तर प्लूटो नहीं: 2006 से यह बौना ग्रह (dwarf planet) है।\n\nयाद रखने का तरीका: 'अरुण करवट पर लुढ़कता है; वरुण नंबर 8, सबसे आख़िरी'।",
+  "example": [
+   "सूर्य से 7th ग्रह का नाम बताइए।",
+   "पंक्ति लें: My Very Educated Mother Just Served Us Noodles।",
+   "7th शब्द \"Us\" है।",
+   "अरुण (Uranus)।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_15_1",
+   "answer": 3,
+   "en": {
+    "stem": "Name the seventh planet from the Sun.",
+    "options": [
+     "Jupiter",
+     "Neptune",
+     "Earth",
+     "Uranus"
+    ],
+    "why": "In order from the Sun, the 7th planet is Uranus, just before Neptune.",
+    "alternate": "Jupiter is 5th, Earth is 3rd and Neptune is 8th.",
+    "hint": "\"Served Us Noodles\": 6th, 7th, 8th."
+   },
+   "hi": {
+    "stem": "सूर्य से सातवें ग्रह का नाम बताइए।",
+    "options": [
+     "बृहस्पति",
+     "वरुण",
+     "पृथ्वी",
+     "अरुण"
+    ],
+    "why": "सूर्य से क्रम में 7th ग्रह अरुण है, वरुण से ठीक पहले।",
+    "alternate": "बृहस्पति 5th, पृथ्वी 3rd और वरुण 8th है।",
+    "hint": "\"Served Us Noodles\": 6th, 7th, 8th।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_15_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which ice giant orbits beyond Uranus?",
+    "options": [
+     "Saturn",
+     "Neptune",
+     "Venus",
+     "Uranus"
+    ],
+    "why": "Neptune, the 8th planet, orbits beyond Uranus and is the outermost planet.",
+    "alternate": "Saturn and Venus are inside Uranus's orbit, and Uranus cannot be beyond itself.",
+    "hint": "The last planet."
+   },
+   "hi": {
+    "stem": "अरुण की कक्षा के पार कौन सा बर्फीला ग्रह है?",
+    "options": [
+     "शनि",
+     "वरुण",
+     "शुक्र",
+     "अरुण"
+    ],
+    "why": "8th ग्रह वरुण, अरुण के पार परिक्रमा करता है और सबसे बाहरी ग्रह है।",
+    "alternate": "शनि और शुक्र अरुण की कक्षा के अंदर हैं, और अरुण खुद अपने पार नहीं हो सकता।",
+    "hint": "आख़िरी ग्रह।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_15_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Which planet rotates almost on its side because its axis is tilted about 98°?",
+    "options": [
+     "Uranus",
+     "Neptune",
+     "Jupiter",
+     "Mars"
+    ],
+    "why": "Uranus has an axial tilt of about 98°, so it rolls round the Sun on its side.",
+    "alternate": "Mars and Jupiter are tilted only a little; the extreme tilt is the special mark of Uranus.",
+    "hint": "Uranus rolls Upside-down."
+   },
+   "hi": {
+    "stem": "कौन-सा ग्रह अक्ष के लगभग 98° झुके होने से करवट पर घूमता है?",
+    "options": [
+     "अरुण",
+     "वरुण",
+     "बृहस्पति",
+     "मंगल"
+    ],
+    "why": "अरुण का अक्षीय झुकाव लगभग 98° है, इसलिए यह करवट के बल सूर्य का चक्कर लगाता है।",
+    "alternate": "मंगल और बृहस्पति थोड़ा ही झुके हैं; बहुत ज़्यादा झुकाव अरुण की ख़ास पहचान है।",
+    "hint": "अरुण करवट पर लुढ़कता है।"
+   }
+  },
+  {
+   "id": "GK_15_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Since 2006, Pluto has been classified as a:",
+    "options": [
+     "Ninth planet",
+     "Moon of Neptune",
+     "Dwarf planet",
+     "Comet"
+    ],
+    "why": "In 2006 the International Astronomical Union reclassified Pluto as a dwarf planet, leaving eight planets.",
+    "alternate": "Pluto goes round the Sun, not round Neptune, so it is not Neptune's moon.",
+    "hint": "Not a full planet any more."
+   },
+   "hi": {
+    "stem": "2006 से प्लूटो को किस श्रेणी में रखा गया है?",
+    "options": [
+     "नौवाँ ग्रह",
+     "वरुण का उपग्रह",
+     "बौना ग्रह",
+     "धूमकेतु"
+    ],
+    "why": "2006 में अंतरराष्ट्रीय खगोलीय संघ ने प्लूटो को बौना ग्रह घोषित किया, जिससे आठ ग्रह बचे।",
+    "alternate": "प्लूटो सूर्य का चक्कर लगाता है, वरुण का नहीं, इसलिए यह वरुण का उपग्रह नहीं।",
+    "hint": "अब पूरा ग्रह नहीं।"
+   }
+  },
+  {
+   "id": "GK_15_5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Who discovered the planet Uranus in 1781?",
+    "options": [
+     "William Herschel",
+     "Galileo Galilei",
+     "Isaac Newton",
+     "Johannes Kepler"
+    ],
+    "why": "William Herschel discovered Uranus in 1781 with a telescope, the first planet found that way.",
+    "alternate": "Galileo, Kepler and Newton had all died before 1781.",
+    "hint": "He also built large telescopes."
+   },
+   "hi": {
+    "stem": "1781 में अरुण ग्रह की खोज किसने की?",
+    "options": [
+     "विलियम हर्शल",
+     "गैलीलियो गैलिली",
+     "आइज़ैक न्यूटन",
+     "योहानेस केप्लर"
+    ],
+    "why": "विलियम हर्शल ने 1781 में दूरबीन से अरुण की खोज की, इस तरह मिला पहला ग्रह।",
+    "alternate": "गैलीलियो, केप्लर और न्यूटन सब 1781 से पहले गुज़र चुके थे।",
+    "hint": "उन्होंने बड़ी दूरबीनें भी बनाईं।"
+   }
+  },
+  {
+   "id": "GK_15_6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Uranus and Neptune look blue mainly because:",
+    "options": [
+     "They are covered by oceans of liquid water",
+     "Their rings reflect blue sunlight",
+     "Methane in their atmospheres absorbs red light",
+     "Their surfaces are extremely hot"
+    ],
+    "why": "Methane absorbs the red part of sunlight, so mostly blue light is reflected back.",
+    "alternate": "These planets are very cold and have no surface oceans, and their rings are faint; the colour comes from the atmosphere.",
+    "hint": "Which gas is in their atmospheres?"
+   },
+   "hi": {
+    "stem": "अरुण और वरुण मुख्यतः किस कारण नीले दिखते हैं?",
+    "options": [
+     "ये द्रव जल के महासागरों से ढके हैं",
+     "इनके वलय नीला सूर्य प्रकाश परावर्तित करते हैं",
+     "इनके वायुमंडल की मीथेन लाल प्रकाश सोखती है",
+     "इनकी सतहें बेहद गर्म हैं"
+    ],
+    "why": "मीथेन सूर्य के प्रकाश का लाल भाग सोख लेती है, इसलिए ज़्यादातर नीला प्रकाश लौटता है।",
+    "alternate": "ये ग्रह बहुत ठंडे हैं, इनकी सतह पर महासागर नहीं, और इनके वलय धुंधले हैं; रंग वायुमंडल से आता है।",
+    "hint": "इनके वायुमंडल में कौन-सी गैस है?"
+   }
+  },
+  {
+   "id": "GK_15_7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Which planet was first predicted by mathematical calculation and then found in 1846?",
+    "options": [
+     "Neptune",
+     "Uranus",
+     "Saturn",
+     "Mars"
+    ],
+    "why": "Small unexplained pulls on Uranus led scientists to calculate where another planet should be; Neptune was found there in 1846.",
+    "alternate": "Saturn and Mars are visible to the naked eye and were known since ancient times; Uranus was found by telescope in 1781.",
+    "hint": "It was found by watching Uranus."
+   },
+   "hi": {
+    "stem": "किस ग्रह का पहले गणितीय गणना से अनुमान लगाया गया और फिर 1846 में वह मिला?",
+    "options": [
+     "वरुण",
+     "अरुण",
+     "शनि",
+     "मंगल"
+    ],
+    "why": "अरुण पर बिना कारण के छोटे खिंचावों से वैज्ञानिकों ने गणना की कि एक और ग्रह कहाँ होना चाहिए; 1846 में वरुण वहीं मिला।",
+    "alternate": "शनि और मंगल बिना दूरबीन दिखते हैं और प्राचीन काल से ज्ञात हैं; अरुण 1781 में दूरबीन से मिला।",
+    "hint": "यह अरुण को देखकर मिला।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Uranus and Neptune mark the edge of the planetary family, and their discovery stories show how science works: one found with a better telescope, the other predicted by mathematics. SSC asks the 7th and 8th planets, the outermost planet, the planet tilted on its side, who discovered Uranus, why they look blue, and Pluto's status as a dwarf planet.",
+   "examples": [
+    {
+     "text": "Uranus – axis tilted about 98°",
+     "note": "It rolls round the Sun on its side."
+    },
+    {
+     "text": "Neptune – the 8th and outermost planet",
+     "note": "It takes about 165 Earth years to go round the Sun."
+    },
+    {
+     "text": "Uranus discovered by William Herschel in 1781",
+     "note": "The first planet discovered with a telescope."
+    },
+    {
+     "text": "Blue colour of both planets",
+     "note": "Methane in the atmosphere absorbs red light."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Pluto is not the outermost planet.",
+     "note": "In 2006 the International Astronomical Union reclassified Pluto as a dwarf planet, so Neptune is the outermost planet."
+    },
+    {
+     "text": "Uranus is the 7th planet, not the 8th.",
+     "note": "Students swap the last two; in \"…Served Us Noodles\", Uranus (Us) comes before Neptune (Noodles)."
+    }
+   ]
+  },
+  "hi": {
+   "why": "अरुण और वरुण ग्रह परिवार की सीमा बताते हैं, और इनकी खोज की कहानियाँ दिखाती हैं कि विज्ञान कैसे काम करता है: एक बेहतर दूरबीन से मिला, दूसरा गणित से पहले ही बता दिया गया। SSC पूछता है कि 7th और 8th ग्रह कौन हैं, सबसे बाहरी ग्रह, करवट पर झुका ग्रह, अरुण की खोज किसने की, ये नीले क्यों दिखते हैं, और प्लूटो का बौने ग्रह का दर्जा।",
+   "examples": [
+    {
+     "text": "अरुण – अक्ष लगभग 98° झुका",
+     "note": "यह करवट के बल सूर्य का चक्कर लगाता है।"
+    },
+    {
+     "text": "वरुण – 8th और सबसे बाहरी ग्रह",
+     "note": "इसे सूर्य का चक्कर लगाने में लगभग 165 पृथ्वी-वर्ष लगते हैं।"
+    },
+    {
+     "text": "अरुण की खोज विलियम हर्शल ने 1781 में की",
+     "note": "दूरबीन से खोजा गया पहला ग्रह।"
+    },
+    {
+     "text": "दोनों ग्रहों का नीला रंग",
+     "note": "वायुमंडल की मीथेन लाल प्रकाश सोख लेती है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "प्लूटो सबसे बाहरी ग्रह नहीं है।",
+     "note": "2006 में अंतरराष्ट्रीय खगोलीय संघ (IAU) ने प्लूटो को बौना ग्रह घोषित किया, इसलिए वरुण सबसे बाहरी ग्रह है।"
+    },
+    {
+     "text": "अरुण 7th ग्रह है, 8th नहीं।",
+     "note": "छात्र आख़िरी दो को उलट देते हैं; \"…Served Us Noodles\" में Uranus (Us) Neptune (Noodles) से पहले आता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "The two ice giants",
+    "left": {
+     "title": "Uranus – 7th planet",
+     "items": [
+      "Axis tilted about 98°: on its side",
+      "Found by Herschel, 1781",
+      "Year: about 84 Earth years"
+     ]
+    },
+    "right": {
+     "title": "Neptune – 8th planet",
+     "items": [
+      "Outermost planet",
+      "Predicted by maths, found 1846",
+      "Year: about 165 Earth years"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "दो बर्फीले दानव",
+    "left": {
+     "title": "अरुण – 7th ग्रह",
+     "items": [
+      "अक्ष लगभग 98° झुका: करवट पर",
+      "हर्शल ने खोजा, 1781",
+      "वर्ष: लगभग 84 पृथ्वी-वर्ष"
+     ]
+    },
+    "right": {
+     "title": "वरुण – 8th ग्रह",
+     "items": [
+      "सबसे बाहरी ग्रह",
+      "गणित से अनुमान, 1846 में मिला",
+      "वर्ष: लगभग 165 पृथ्वी-वर्ष"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Name the 7th planet from the Sun.",
+    "steps": [
+     "Use the line: My Very Educated Mother Just Served Us Noodles.",
+     "The 7th word is \"Us\"."
+    ],
+    "answer": "Uranus."
+   },
+   "hi": {
+    "problem": "सूर्य से 7th ग्रह का नाम बताइए।",
+    "steps": [
+     "पंक्ति लें: My Very Educated Mother Just Served Us Noodles।",
+     "7th शब्द \"Us\" है।"
+    ],
+    "answer": "अरुण (Uranus)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which planet seems to roll round the Sun on its side?",
+    "steps": [
+     "Rolling on its side means a huge axial tilt.",
+     "Uranus's axis is tilted about 98°."
+    ],
+    "answer": "Uranus."
+   },
+   "hi": {
+    "problem": "कौन-सा ग्रह करवट के बल लुढ़कता हुआ सूर्य का चक्कर लगाता दिखता है?",
+    "steps": [
+     "करवट पर लुढ़कना यानी अक्ष का बहुत ज़्यादा झुकाव।",
+     "अरुण का अक्ष लगभग 98° झुका है।"
+    ],
+    "answer": "अरुण।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Why do Uranus and Neptune look blue?",
+    "steps": [
+     "Sunlight contains all colours.",
+     "Methane in their atmospheres absorbs the red part.",
+     "The remaining blue light is reflected to us."
+    ],
+    "answer": "Because methane absorbs red light, leaving blue."
+   },
+   "hi": {
+    "problem": "अरुण और वरुण नीले क्यों दिखते हैं?",
+    "steps": [
+     "सूर्य के प्रकाश में सभी रंग हैं।",
+     "इनके वायुमंडल की मीथेन लाल भाग सोख लेती है।",
+     "बचा हुआ नीला प्रकाश हमारी ओर परावर्तित होता है।"
+    ],
+    "answer": "क्योंकि मीथेन लाल प्रकाश सोख लेती है और नीला बचता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which is the outermost planet: Neptune or Pluto?",
+    "steps": [
+     "Pluto lies farther out on average.",
+     "But since 2006 Pluto is classed as a dwarf planet."
+    ],
+    "answer": "Neptune – the outermost of the eight planets."
+   },
+   "hi": {
+    "problem": "सबसे बाहरी ग्रह कौन है: वरुण या प्लूटो?",
+    "steps": [
+     "प्लूटो औसतन और दूर है।",
+     "पर 2006 से प्लूटो को बौना ग्रह माना जाता है।"
+    ],
+    "answer": "वरुण – आठ ग्रहों में सबसे बाहरी।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which planet was predicted by mathematics before anyone saw it?",
+    "steps": [
+     "Uranus was not moving exactly as expected.",
+     "Scientists calculated that an unseen planet was pulling it.",
+     "Astronomers looked there and found it in 1846."
+    ],
+    "answer": "Neptune."
+   },
+   "hi": {
+    "problem": "किस ग्रह का अनुमान किसी के देखने से पहले गणित से लगाया गया?",
+    "steps": [
+     "अरुण ठीक अपेक्षा के अनुसार नहीं चल रहा था।",
+     "वैज्ञानिकों ने गणना की कि कोई अनदेखा ग्रह उसे खींच रहा है।",
+     "खगोलविदों ने वहाँ देखा और 1846 में उसे पा लिया।"
+    ],
+    "answer": "वरुण।"
+   }
+  }
+ ]
+}

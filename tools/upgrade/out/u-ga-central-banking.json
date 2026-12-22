@@ -1,0 +1,400 @@
+{
+ "id": "u-ga-central-banking",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "RBI's currency and foreign exchange management",
+  "idea": "A central bank is the bank that manages a country's money system. India's central bank is the Reserve Bank of India (RBI). It was set up on 1 April 1935 under the RBI Act, 1934, was nationalised in 1949, and has its central office in Mumbai. Two of its key jobs are managing the rupee notes in our pockets and managing foreign currency.\n\nCurrency management: RBI is the only authority that issues banknotes in India. It estimates how many notes of each value the country needs, gets them printed, sends them out through currency chests (stores of notes kept with banks), and withdraws soiled or torn notes. Coins and the ₹1 note are issued by the Government of India, but RBI distributes them. That is why most notes carry the RBI Governor's signature, while the ₹1 note carries the Finance Secretary's.\n\nForeign exchange management: under the Foreign Exchange Management Act (FEMA), 1999, RBI makes the rules for dealings in foreign currency, such as payments for imports, money sent from abroad, and travel money. It authorises banks to deal in foreign exchange, holds and manages India's foreign exchange reserves, and can buy or sell dollars to calm sharp swings in the rupee.\n\nMethod: 1) Is the clue about Indian rupee notes or coins — printing, supply, soiled notes? → currency management. 2) Is it about dollars or other foreign currency, imports, remittances, reserves? → foreign exchange management. Illustration: banks ask for more ₹100 notes before Diwali — currency management. An exporter wants to convert dollars to rupees under FEMA rules — foreign exchange management.",
+  "example": [
+   "A bank branch needs extra ₹100 notes before Diwali. Which RBI function arranges this?",
+   "The clue is about Indian rupee notes.",
+   "Supplying notes through currency chests is part of note issue.",
+   "Currency management."
+  ]
+ },
+ "hi": {
+  "title": "RBI का मुद्रा प्रबंधन और विदेशी मुद्रा प्रबंधन",
+  "idea": "केंद्रीय बैंक वह बैंक है जो देश की मुद्रा व्यवस्था संभालता है। भारत का केंद्रीय बैंक भारतीय रिज़र्व बैंक (RBI) है। इसकी स्थापना 1 अप्रैल 1935 को RBI अधिनियम, 1934 के तहत हुई, 1949 में इसका राष्ट्रीयकरण हुआ, और इसका केंद्रीय कार्यालय मुंबई में है। इसके दो मुख्य काम हैं: हमारी जेब के रुपये के नोट संभालना और विदेशी मुद्रा संभालना।\n\nमुद्रा प्रबंधन (currency management): भारत में बैंक नोट जारी करने का अधिकार केवल RBI को है। वह अनुमान लगाता है कि हर मूल्य के कितने नोट चाहिए, उन्हें छपवाता है, करेंसी चेस्ट (बैंकों के पास रखे नोटों के भंडार) से बाँटता है, और गंदे या फटे नोट वापस लेता है। सिक्के और ₹1 का नोट भारत सरकार जारी करती है, पर उन्हें RBI बाँटता है। इसीलिए ज़्यादातर नोटों पर RBI गवर्नर के हस्ताक्षर होते हैं, जबकि ₹1 के नोट पर वित्त सचिव के।\n\nविदेशी मुद्रा प्रबंधन (foreign exchange management): विदेशी मुद्रा प्रबंध अधिनियम (FEMA), 1999 के तहत RBI विदेशी मुद्रा के लेनदेन के नियम बनाता है, जैसे आयात का भुगतान, विदेश से आया पैसा और यात्रा के लिए विदेशी मुद्रा। वह बैंकों को विदेशी मुद्रा में काम करने की अनुमति देता है, भारत का विदेशी मुद्रा भंडार रखता और संभालता है, और रुपये में तेज़ उतार-चढ़ाव रोकने के लिए डॉलर खरीद या बेच सकता है।\n\nतरीका: 1) संकेत भारतीय रुपये के नोट या सिक्कों का है — छपाई, आपूर्ति, गंदे नोट? → मुद्रा प्रबंधन। 2) डॉलर या अन्य विदेशी मुद्रा, आयात, विदेश से पैसा, भंडार का है? → विदेशी मुद्रा प्रबंधन। उदाहरण: दिवाली से पहले बैंक ज़्यादा ₹100 के नोट माँगते हैं — मुद्रा प्रबंधन। एक निर्यातक FEMA नियमों के तहत डॉलर को रुपये में बदलना चाहता है — विदेशी मुद्रा प्रबंधन।",
+  "example": [
+   "दिवाली से पहले एक बैंक शाखा को ज़्यादा ₹100 के नोट चाहिए। RBI का कौन-सा कार्य इसकी व्यवस्था करता है?",
+   "संकेत भारतीय रुपये के नोटों का है।",
+   "करेंसी चेस्ट से नोटों की आपूर्ति नोट जारी करने का हिस्सा है।",
+   "मुद्रा प्रबंधन।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "Every rupee note you use and every rupee you pay for imported goods depends on these two RBI jobs. A steady supply of clean notes keeps daily trade running, and careful forex management protects the rupee and India's ability to pay for oil and other imports. SSC and banking exams ask about note issue, signatures on notes, FEMA and RBI's history.",
+   "examples": [
+    {
+     "text": "RBI supplies fresh ₹500 notes to banks through currency chests.",
+     "note": "Supply of banknotes: currency management."
+    },
+    {
+     "text": "Torn and soiled notes are withdrawn and destroyed.",
+     "note": "Keeping notes in good condition: currency management."
+    },
+    {
+     "text": "A bank is authorised to sell foreign currency to travellers.",
+     "note": "Rules for foreign currency dealings under FEMA: forex management."
+    },
+    {
+     "text": "RBI sells dollars from India's reserves when the rupee falls sharply.",
+     "note": "Managing reserves and the exchange rate: forex management."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The ₹1 note and coins are issued by the Government of India, not RBI.",
+     "note": "RBI only distributes them; the ₹1 note is signed by the Finance Secretary."
+    },
+    {
+     "text": "Foreign exchange law today is FEMA, 1999, not FERA.",
+     "note": "FEMA replaced the stricter Foreign Exchange Regulation Act; FERA is now history."
+    }
+   ]
+  },
+  "hi": {
+   "why": "आपके हाथ का हर नोट और आयातित सामान के लिए दिया हर रुपया RBI के इन दो कामों पर निर्भर है। साफ़ नोटों की लगातार आपूर्ति रोज़ का व्यापार चलाती है, और विदेशी मुद्रा का सावधान प्रबंधन रुपये को और तेल व अन्य आयात का भुगतान करने की भारत की क्षमता को बचाता है। SSC और बैंकिंग परीक्षाएँ नोट जारी करने, नोटों पर हस्ताक्षर, FEMA और RBI के इतिहास पर प्रश्न पूछती हैं।",
+   "examples": [
+    {
+     "text": "RBI करेंसी चेस्ट के ज़रिए बैंकों को नए ₹500 के नोट देता है।",
+     "note": "बैंक नोटों की आपूर्ति: मुद्रा प्रबंधन।"
+    },
+    {
+     "text": "फटे और गंदे नोट वापस लेकर नष्ट किए जाते हैं।",
+     "note": "नोटों को अच्छी हालत में रखना: मुद्रा प्रबंधन।"
+    },
+    {
+     "text": "किसी बैंक को यात्रियों को विदेशी मुद्रा बेचने की अनुमति दी जाती है।",
+     "note": "FEMA के तहत विदेशी मुद्रा लेनदेन के नियम: विदेशी मुद्रा प्रबंधन।"
+    },
+    {
+     "text": "रुपया तेज़ी से गिरने पर RBI भारत के भंडार से डॉलर बेचता है।",
+     "note": "भंडार और विनिमय दर संभालना: विदेशी मुद्रा प्रबंधन।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "₹1 का नोट और सिक्के भारत सरकार जारी करती है, RBI नहीं।",
+     "note": "RBI केवल उन्हें बाँटता है; ₹1 के नोट पर वित्त सचिव के हस्ताक्षर होते हैं।"
+    },
+    {
+     "text": "आज विदेशी मुद्रा का कानून FEMA, 1999 है, FERA नहीं।",
+     "note": "FEMA ने सख़्त विदेशी मुद्रा विनियमन अधिनियम (FERA) की जगह ली; FERA अब इतिहास है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two RBI jobs side by side",
+    "left": {
+     "title": "Currency management",
+     "items": [
+      "Sole issuer of banknotes",
+      "Supply through currency chests",
+      "Withdraws soiled notes",
+      "Distributes coins issued by the government"
+     ]
+    },
+    "right": {
+     "title": "Foreign exchange management",
+     "items": [
+      "Rules under FEMA, 1999",
+      "Authorises banks to deal in forex",
+      "Manages India's forex reserves",
+      "Calms sharp swings in the rupee"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "RBI के दो काम आमने-सामने",
+    "left": {
+     "title": "मुद्रा प्रबंधन",
+     "items": [
+      "बैंक नोट जारी करने का एकमात्र अधिकारी",
+      "करेंसी चेस्ट से आपूर्ति",
+      "गंदे नोट वापस लेता है",
+      "सरकार द्वारा जारी सिक्के बाँटता है"
+     ]
+    },
+    "right": {
+     "title": "विदेशी मुद्रा प्रबंधन",
+     "items": [
+      "FEMA, 1999 के तहत नियम",
+      "बैंकों को विदेशी मुद्रा के लेनदेन की अनुमति",
+      "भारत का विदेशी मुद्रा भंडार संभालता है",
+      "रुपये के तेज़ उतार-चढ़ाव को शांत करता है"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A bank branch needs extra ₹100 notes before Diwali. Which RBI function arranges this?",
+    "steps": [
+     "The clue is about Indian rupee notes.",
+     "Supplying notes through currency chests is part of note issue."
+    ],
+    "answer": "Currency management."
+   },
+   "hi": {
+    "problem": "दिवाली से पहले एक बैंक शाखा को ज़्यादा ₹100 के नोट चाहिए। RBI का कौन-सा कार्य इसकी व्यवस्था करता है?",
+    "steps": [
+     "संकेत भारतीय रुपये के नोटों का है।",
+     "करेंसी चेस्ट से नोटों की आपूर्ति नोट जारी करने का हिस्सा है।"
+    ],
+    "answer": "मुद्रा प्रबंधन।"
+   }
+  },
+  {
+   "en": {
+    "problem": "An exporter receives payment in US dollars and must follow rules on bringing the money into India. Which function sets these rules?",
+    "steps": [
+     "The clue is about foreign currency.",
+     "Such dealings are governed by FEMA, 1999, administered by RBI."
+    ],
+    "answer": "Foreign exchange management."
+   },
+   "hi": {
+    "problem": "एक निर्यातक को अमेरिकी डॉलर में भुगतान मिलता है और पैसा भारत लाने के नियम मानने हैं। ये नियम कौन-सा कार्य तय करता है?",
+    "steps": [
+     "संकेत विदेशी मुद्रा का है।",
+     "ऐसे लेनदेन FEMA, 1999 से चलते हैं, जिसे RBI लागू करता है।"
+    ],
+    "answer": "विदेशी मुद्रा प्रबंधन।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Who issues the ₹1 note, and whose signature does it carry?",
+    "steps": [
+     "RBI issues banknotes in general.",
+     "The ₹1 note, like coins, is an exception issued by the Government of India.",
+     "So it carries the Finance Secretary's signature."
+    ],
+    "answer": "Government of India; signed by the Finance Secretary."
+   },
+   "hi": {
+    "problem": "₹1 का नोट कौन जारी करता है, और उस पर किसके हस्ताक्षर होते हैं?",
+    "steps": [
+     "सामान्यतः बैंक नोट RBI जारी करता है।",
+     "₹1 का नोट, सिक्कों की तरह, अपवाद है जिसे भारत सरकार जारी करती है।",
+     "इसलिए उस पर वित्त सचिव के हस्ताक्षर होते हैं।"
+    ],
+    "answer": "भारत सरकार; हस्ताक्षर वित्त सचिव के।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The rupee falls quickly against the dollar and RBI sells dollars from the reserves. Which function is this?",
+    "steps": [
+     "Dollars and reserves are foreign currency matters.",
+     "Selling dollars adds supply and slows the fall of the rupee."
+    ],
+    "answer": "Foreign exchange management – managing reserves and the exchange rate."
+   },
+   "hi": {
+    "problem": "डॉलर के मुकाबले रुपया तेज़ी से गिरता है और RBI भंडार से डॉलर बेचता है। यह कौन-सा कार्य है?",
+    "steps": [
+     "डॉलर और भंडार विदेशी मुद्रा के मामले हैं।",
+     "डॉलर बेचने से आपूर्ति बढ़ती है और रुपये की गिरावट धीमी होती है।"
+    ],
+    "answer": "विदेशी मुद्रा प्रबंधन – भंडार और विनिमय दर संभालना।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Statement: \"RBI was set up in 1949.\" Correct it.",
+    "steps": [
+     "RBI began work on 1 April 1935 under the RBI Act, 1934.",
+     "1949 is the year it was nationalised."
+    ],
+    "answer": "RBI was set up in 1935 and nationalised in 1949."
+   },
+   "hi": {
+    "problem": "कथन: \"RBI की स्थापना 1949 में हुई।\" इसे सुधारें।",
+    "steps": [
+     "RBI ने 1 अप्रैल 1935 को RBI अधिनियम, 1934 के तहत काम शुरू किया।",
+     "1949 वह वर्ष है जब इसका राष्ट्रीयकरण हुआ।"
+    ],
+    "answer": "RBI की स्थापना 1935 में हुई और राष्ट्रीयकरण 1949 में।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_15_1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Which RBI function manages the supply of banknotes to the public?",
+    "options": [
+     "Currency management",
+     "Foreign exchange management"
+    ],
+    "why": "Currency management fits the clue: issue and supply of banknotes. Compare Foreign exchange management: oversight of foreign exchange dealings.",
+    "alternate": "Swap the clue. If the question were about oversight of foreign exchange dealings, choose Foreign exchange management. Here look for issue and supply of banknotes.",
+    "hint": "Currency management → issue and supply of banknotes. Foreign exchange management → oversight of foreign exchange dealings."
+   },
+   "hi": {
+    "stem": "जनता को बैंक नोटों की आपूर्ति रिज़र्व बैंक का कौन सा कार्य है?",
+    "options": [
+     "मुद्रा प्रबंधन",
+     "विदेशी मुद्रा प्रबंधन"
+    ],
+    "why": "मुद्रा प्रबंधन का संकेत है: बैंक नोटों का निर्गम और आपूर्ति। तुलना करें: विदेशी मुद्रा प्रबंधन — विदेशी मुद्रा लेनदेन का प्रबंधन।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘विदेशी मुद्रा लेनदेन का प्रबंधन’ की, तो उत्तर होता विदेशी मुद्रा प्रबंधन। यहाँ देखें: बैंक नोटों का निर्गम और आपूर्ति।",
+    "hint": "मुद्रा प्रबंधन → बैंक नोटों का निर्गम और आपूर्ति। विदेशी मुद्रा प्रबंधन → विदेशी मुद्रा लेनदेन का प्रबंधन।"
+   }
+  },
+  {
+   "id": "GA_15_2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "An RBI file concerns transactions in foreign currency.",
+    "options": [
+     "Currency management",
+     "Foreign exchange management"
+    ],
+    "why": "Foreign exchange management fits the clue: oversight of foreign exchange dealings. Compare Currency management: issue and supply of banknotes.",
+    "alternate": "Swap the clue. If the question were about issue and supply of banknotes, choose Currency management. Here look for oversight of foreign exchange dealings.",
+    "hint": "Currency management → issue and supply of banknotes. Foreign exchange management → oversight of foreign exchange dealings."
+   },
+   "hi": {
+    "stem": "रिज़र्व बैंक की फ़ाइल विदेशी मुद्राओं में लेनदेन की है।",
+    "options": [
+     "मुद्रा प्रबंधन",
+     "विदेशी मुद्रा प्रबंधन"
+    ],
+    "why": "विदेशी मुद्रा प्रबंधन का संकेत है: विदेशी मुद्रा लेनदेन का प्रबंधन। तुलना करें: मुद्रा प्रबंधन — बैंक नोटों का निर्गम और आपूर्ति।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘बैंक नोटों का निर्गम और आपूर्ति’ की, तो उत्तर होता मुद्रा प्रबंधन। यहाँ देखें: विदेशी मुद्रा लेनदेन का प्रबंधन।",
+    "hint": "मुद्रा प्रबंधन → बैंक नोटों का निर्गम और आपूर्ति। विदेशी मुद्रा प्रबंधन → विदेशी मुद्रा लेनदेन का प्रबंधन।"
+   }
+  },
+  {
+   "id": "GA_15_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Which law governs the foreign exchange dealings that RBI regulates?",
+    "options": [
+     "Foreign Exchange Management Act, 1999",
+     "Banking Regulation Act, 1949",
+     "Negotiable Instruments Act, 1881",
+     "Companies Act, 2013"
+    ],
+    "why": "FEMA, 1999 is the law for foreign exchange. The Banking Regulation Act governs banks, the Negotiable Instruments Act covers cheques, and the Companies Act covers companies.",
+    "alternate": "The name says it: Foreign Exchange Management.",
+    "hint": "Look for \"foreign exchange\" in the name."
+   },
+   "hi": {
+    "stem": "RBI जिन विदेशी मुद्रा लेनदेन का नियमन करता है, वे किस कानून के अधीन हैं?",
+    "options": [
+     "विदेशी मुद्रा प्रबंध अधिनियम (FEMA), 1999",
+     "बैंकिंग विनियमन अधिनियम, 1949",
+     "परक्राम्य लिखत अधिनियम, 1881",
+     "कंपनी अधिनियम, 2013"
+    ],
+    "why": "FEMA, 1999 विदेशी मुद्रा का कानून है। बैंकिंग विनियमन अधिनियम बैंकों के लिए, परक्राम्य लिखत अधिनियम चेक के लिए और कंपनी अधिनियम कंपनियों के लिए है।",
+    "alternate": "नाम ही बताता है: विदेशी मुद्रा प्रबंध।",
+    "hint": "नाम में \"विदेशी मुद्रा\" खोजें।"
+   }
+  },
+  {
+   "id": "GA_15_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Whose signature appears on the ₹1 currency note?",
+    "options": [
+     "Governor of RBI",
+     "Union Finance Minister",
+     "Finance Secretary, Government of India",
+     "President of India"
+    ],
+    "why": "The ₹1 note is issued by the Government of India, so the Finance Secretary signs it. Other notes are issued by RBI and signed by its Governor.",
+    "alternate": "Whoever issues the note signs it: government note → government official.",
+    "hint": "The ₹1 note is the exception to RBI note issue."
+   },
+   "hi": {
+    "stem": "₹1 के नोट पर किसके हस्ताक्षर होते हैं?",
+    "options": [
+     "RBI के गवर्नर",
+     "केंद्रीय वित्त मंत्री",
+     "भारत सरकार के वित्त सचिव",
+     "भारत के राष्ट्रपति"
+    ],
+    "why": "₹1 का नोट भारत सरकार जारी करती है, इसलिए उस पर वित्त सचिव हस्ताक्षर करते हैं। बाकी नोट RBI जारी करता है और उन पर गवर्नर के हस्ताक्षर होते हैं।",
+    "alternate": "जो नोट जारी करता है वही हस्ताक्षर करता है: सरकारी नोट → सरकारी अधिकारी।",
+    "hint": "₹1 का नोट RBI द्वारा नोट जारी करने का अपवाद है।"
+   }
+  },
+  {
+   "id": "GA_15_5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "In which year was the Reserve Bank of India established?",
+    "options": [
+     "1935",
+     "1949",
+     "1969",
+     "1947"
+    ],
+    "why": "RBI started on 1 April 1935 under the RBI Act, 1934. It was nationalised in 1949; 1969 is the year 14 major commercial banks were nationalised.",
+    "alternate": "RBI is older than independence: Act in 1934, bank in 1935.",
+    "hint": "One year after its Act of 1934."
+   },
+   "hi": {
+    "stem": "भारतीय रिज़र्व बैंक की स्थापना किस वर्ष हुई?",
+    "options": [
+     "1935",
+     "1949",
+     "1969",
+     "1947"
+    ],
+    "why": "RBI ने 1 अप्रैल 1935 को RBI अधिनियम, 1934 के तहत काम शुरू किया। 1949 में उसका राष्ट्रीयकरण हुआ; 1969 में 14 बड़े वाणिज्यिक बैंकों का राष्ट्रीयकरण हुआ था।",
+    "alternate": "RBI आज़ादी से पुराना है: अधिनियम 1934 में, बैंक 1935 में।",
+    "hint": "उसके 1934 के अधिनियम के एक साल बाद।"
+   }
+  },
+  {
+   "id": "GA_15_6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Which statement about the issue of currency in India is correct?",
+    "options": [
+     "RBI mints all coins in its own mints",
+     "The Government of India issues all notes of ₹10 and above",
+     "RBI issues banknotes, while coins are issued by the Government of India",
+     "Commercial banks may issue their own notes with RBI approval"
+    ],
+    "why": "RBI is the sole issuer of banknotes (except the ₹1 note), and coins are issued by the Government of India and minted in government mints; RBI only distributes them. Commercial banks cannot issue notes.",
+    "alternate": "Split the job: notes → RBI, coins → government. Any statement mixing these up is wrong.",
+    "hint": "Who issues notes, and who issues coins?"
+   },
+   "hi": {
+    "stem": "भारत में मुद्रा जारी करने के बारे में कौन-सा कथन सही है?",
+    "options": [
+     "RBI सभी सिक्के अपनी टकसालों में ढालता है",
+     "भारत सरकार ₹10 और उससे ऊपर के सभी नोट जारी करती है",
+     "बैंक नोट RBI जारी करता है, जबकि सिक्के भारत सरकार जारी करती है",
+     "वाणिज्यिक बैंक RBI की अनुमति से अपने नोट जारी कर सकते हैं"
+    ],
+    "why": "RBI बैंक नोटों का एकमात्र जारीकर्ता है (₹1 के नोट को छोड़कर), और सिक्के भारत सरकार जारी करती है और सरकारी टकसालों में ढलते हैं; RBI केवल बाँटता है। वाणिज्यिक बैंक नोट जारी नहीं कर सकते।",
+    "alternate": "काम बाँटें: नोट → RBI, सिक्के → सरकार। जो कथन इन्हें मिलाए वह गलत है।",
+    "hint": "नोट कौन जारी करता है, और सिक्के कौन?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

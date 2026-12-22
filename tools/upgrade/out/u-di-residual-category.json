@@ -1,0 +1,546 @@
+{
+ "id": "u-di-residual-category",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "The missing (residual) category",
+  "idea": "Often a table gives a total and all categories but one. If every item belongs to exactly one category (no item in two, none left out), the categories add up to the total. Then the missing category is simply what is left: missing = total − sum of the known categories.\n\nThe same idea works for percentages (all shares make 100%) and for pie charts (all angles make 360°). The words 'the rest', 'others' or 'remaining' tell you the residual is being asked.\n\nMethod: 1) Check that the categories do not overlap and together cover everything. 2) Add the known categories. 3) Subtract that sum from the total (or from 100% or 360°). 4) Check: known + missing = total.\n\nIllustration: seats – Total 111, Paid 25, Free 26. Each seat is paid, free or vacant. Vacant = 111 − (25 + 26) = 111 − 51 = 60. Check: 25 + 26 + 60 = 111.\n\nThe Total row is not a category. Never add it to the other rows: 111 + 25 + 26 counts the same seats twice.",
+  "example": [
+   "Seats: Total 111, Paid 25, Free 26. Each seat is paid, free or vacant. How many are vacant?",
+   "Occupied = 25 + 26 = 51.",
+   "Vacant = 111 − 51 = 60.",
+   "60 – check: 25 + 26 + 60 = 111."
+  ]
+ },
+ "hi": {
+  "title": "छूटी हुई (शेष) श्रेणी",
+  "idea": "अक्सर तालिका में कुल और एक को छोड़कर सभी श्रेणियाँ दी होती हैं। अगर हर वस्तु ठीक एक श्रेणी में है (कोई दो में नहीं, कोई छूटी नहीं), तो श्रेणियों का योग कुल के बराबर होता है। तब छूटी श्रेणी बस बचा हुआ हिस्सा है: छूटी = कुल − ज्ञात श्रेणियों का योग।\n\nयही विचार प्रतिशत (सभी हिस्से मिलकर 100%) और वृत्त आरेख (सभी कोण मिलकर 360°) पर भी चलता है। 'बाकी', 'अन्य' या 'शेष' जैसे शब्द बताते हैं कि बची हुई श्रेणी पूछी गई है।\n\nतरीका: 1) जाँचें कि श्रेणियाँ एक-दूसरे में नहीं घुसतीं और मिलकर सब कुछ ढकती हैं। 2) ज्ञात श्रेणियाँ जोड़ें। 3) यह योग कुल से (या 100% या 360° से) घटाएँ। 4) जाँच: ज्ञात + छूटी = कुल।\n\nउदाहरण: सीटें – कुल 111, सशुल्क 25, निःशुल्क 26। हर सीट सशुल्क, निःशुल्क या खाली है। खाली = 111 − (25 + 26) = 111 − 51 = 60। जाँच: 25 + 26 + 60 = 111।\n\nकुल वाली पंक्ति कोई श्रेणी नहीं है। उसे बाकी पंक्तियों में कभी न जोड़ें: 111 + 25 + 26 उन्हीं सीटों को दो बार गिनता है।",
+  "example": [
+   "सीटें: कुल 111, सशुल्क 25, निःशुल्क 26। हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+   "भरी = 25 + 26 = 51।",
+   "खाली = 111 − 51 = 60।",
+   "60 – जाँच: 25 + 26 + 60 = 111।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-07-1",
+   "answer": 2,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "55",
+     "14",
+     "36",
+     "19"
+    ],
+    "why": "Data: Total (seats) = 69, Paid (seats) = 19, Free (seats) = 14.\nRemove all occupied seats from the total.\n69 − 19 − 14 = 36",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "The Total bar already includes paid and free seats. Subtract both from it."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "55",
+     "14",
+     "36",
+     "19"
+    ],
+    "why": "आँकड़े: कुल (सीटें) = 69, सशुल्क (सीटें) = 19, निःशुल्क (सीटें) = 14।\nकुल से सभी भरी सीटें घटाएँ।\n69 − 19 − 14 = 36",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "कुल वाले बार में सशुल्क और निःशुल्क सीटें पहले से हैं। उसमें से दोनों घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     69,
+     19,
+     14
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-07-2",
+   "answer": 3,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "20",
+     "16",
+     "60",
+     "40"
+    ],
+    "why": "Data: Total (seats) = 76, Paid (seats) = 20, Free (seats) = 16.\nRemove all occupied seats from the total.\n76 − 20 − 16 = 40",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "The Total bar already includes paid and free seats. Subtract both from it."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "20",
+     "16",
+     "60",
+     "40"
+    ],
+    "why": "आँकड़े: कुल (सीटें) = 76, सशुल्क (सीटें) = 20, निःशुल्क (सीटें) = 16।\nकुल से सभी भरी सीटें घटाएँ।\n76 − 20 − 16 = 40",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "कुल वाले बार में सशुल्क और निःशुल्क सीटें पहले से हैं। उसमें से दोनों घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     76,
+     20,
+     16
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-07-3",
+   "answer": 0,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "44",
+     "65",
+     "18",
+     "21"
+    ],
+    "why": "Data: Total (seats) = 83, Paid (seats) = 21, Free (seats) = 18.\nRemove all occupied seats from the total.\n83 − 21 − 18 = 44",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "The Total bar already includes paid and free seats. Subtract both from it."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "44",
+     "65",
+     "18",
+     "21"
+    ],
+    "why": "आँकड़े: कुल (सीटें) = 83, सशुल्क (सीटें) = 21, निःशुल्क (सीटें) = 18।\nकुल से सभी भरी सीटें घटाएँ।\n83 − 21 − 18 = 44",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "कुल वाले बार में सशुल्क और निःशुल्क सीटें पहले से हैं। उसमें से दोनों घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     83,
+     21,
+     18
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-22-1",
+   "answer": 3,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "22",
+     "20",
+     "70",
+     "48"
+    ],
+    "why": "Data: Total (seats) = 90, Paid (seats) = 22, Free (seats) = 20.\nRemove all occupied seats from the total.\n90 − 22 − 20 = 48",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "The Total bar already includes paid and free seats. Subtract both from it."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "22",
+     "20",
+     "70",
+     "48"
+    ],
+    "why": "आँकड़े: कुल (सीटें) = 90, सशुल्क (सीटें) = 22, निःशुल्क (सीटें) = 20।\nकुल से सभी भरी सीटें घटाएँ।\n90 − 22 − 20 = 48",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "कुल वाले बार में सशुल्क और निःशुल्क सीटें पहले से हैं। उसमें से दोनों घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     90,
+     22,
+     20
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-22-2",
+   "answer": 0,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "52",
+     "75",
+     "22",
+     "23"
+    ],
+    "why": "Data: Total (seats) = 97, Paid (seats) = 23, Free (seats) = 22.\nRemove all occupied seats from the total.\n97 − 23 − 22 = 52",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "The Total bar already includes paid and free seats. Subtract both from it."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "52",
+     "75",
+     "22",
+     "23"
+    ],
+    "why": "आँकड़े: कुल (सीटें) = 97, सशुल्क (सीटें) = 23, निःशुल्क (सीटें) = 22।\nकुल से सभी भरी सीटें घटाएँ।\n97 − 23 − 22 = 52",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "कुल वाले बार में सशुल्क और निःशुल्क सीटें पहले से हैं। उसमें से दोनों घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     97,
+     23,
+     22
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-22-3",
+   "answer": 1,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "24",
+     "56",
+     "80",
+     "57"
+    ],
+    "why": "Data: Total (seats) = 104, Paid (seats) = 24, Free (seats) = 24.\nRemove all occupied seats from the total.\n104 − 24 − 24 = 56",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "The Total bar already includes paid and free seats. Subtract both from it."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "24",
+     "56",
+     "80",
+     "57"
+    ],
+    "why": "आँकड़े: कुल (सीटें) = 104, सशुल्क (सीटें) = 24, निःशुल्क (सीटें) = 24।\nकुल से सभी भरी सीटें घटाएँ।\n104 − 24 − 24 = 56",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "कुल वाले बार में सशुल्क और निःशुल्क सीटें पहले से हैं। उसमें से दोनों घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     104,
+     24,
+     24
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-22-4",
+   "answer": 1,
+   "level": 2,
+   "en": {
+    "stem": "A school has 640 students in Classes 9 to 12. Class 9 has 180, Class 10 has 165 and Class 11 has 150. How many are in Class 12?",
+    "options": [
+     "1135",
+     "145",
+     "155",
+     "495"
+    ],
+    "why": "Known = 180 + 165 + 150 = 495. Class 12 = 640 − 495 = 145.",
+    "alternate": "Check: 180 + 165 + 150 + 145 = 640.",
+    "hint": "640 is the total. Subtract the three known classes from it."
+   },
+   "hi": {
+    "stem": "एक स्कूल में कक्षा 9 से 12 तक 640 विद्यार्थी हैं। कक्षा 9 में 180, कक्षा 10 में 165 और कक्षा 11 में 150 हैं। कक्षा 12 में कितने हैं?",
+    "options": [
+     "1135",
+     "145",
+     "155",
+     "495"
+    ],
+    "why": "ज्ञात = 180 + 165 + 150 = 495। कक्षा 12 = 640 − 495 = 145।",
+    "alternate": "जाँच: 180 + 165 + 150 + 145 = 640।",
+    "hint": "640 कुल है। उसमें से तीनों ज्ञात कक्षाएँ घटाएँ।"
+   }
+  },
+  {
+   "id": "DI-22-5",
+   "answer": 3,
+   "level": 3,
+   "en": {
+    "stem": "A family spends ₹36000 a month: Rent 30%, Food 25%, Education 15%, Travel ₹3600, and the rest is saved. How much is saved?",
+    "options": [
+     "₹10800",
+     "₹3600",
+     "₹9000",
+     "₹7200"
+    ],
+    "why": "Travel = 3600 × 100 ÷ 36000 = 10%. Savings = 100 − (30 + 25 + 15 + 10) = 20%. 20% of 36000 = 7200.",
+    "alternate": "In rupees: Rent 10800, Food 9000, Education 5400, Travel 3600; total 28800; savings = 36000 − 28800 = 7200.",
+    "hint": "One item is given in rupees, not percent. Put everything in the same unit before subtracting."
+   },
+   "hi": {
+    "stem": "एक परिवार महीने में ₹36000 ख़र्च करता है: किराया 30%, भोजन 25%, शिक्षा 15%, यात्रा ₹3600, और बाकी बचत। बचत कितनी है?",
+    "options": [
+     "₹10800",
+     "₹3600",
+     "₹9000",
+     "₹7200"
+    ],
+    "why": "यात्रा = 3600 × 100 ÷ 36000 = 10%। बचत = 100 − (30 + 25 + 15 + 10) = 20%। 36000 का 20% = 7200।",
+    "alternate": "रुपयों में: किराया 10800, भोजन 9000, शिक्षा 5400, यात्रा 3600; योग 28800; बचत = 36000 − 28800 = 7200।",
+    "hint": "एक मद रुपयों में दी है, प्रतिशत में नहीं। घटाने से पहले सब एक ही इकाई में लाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC DI tables and pie charts often hide one value as 'others' or 'remaining' and ask for it, or build a later question on it. Budgets, land use, election results and seat charts work the same way. It is an easy mark if you subtract from the total, and a lost one if you add the Total row to its own parts.",
+   "examples": [
+    {
+     "text": "Total 111, Paid 25, Free 26",
+     "note": "Vacant = 111 − 25 − 26 = 60."
+    },
+    {
+     "text": "Shares 35%, 28%, 22% and Others",
+     "note": "Others = 100 − (35 + 28 + 22) = 15%."
+    },
+    {
+     "text": "Pie sectors 120°, 90°, 75° and one more",
+     "note": "Missing sector = 360 − 285 = 75°."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Overlapping categories, such as \"reserved\" seats that can also be \"paid\".",
+     "note": "If an item can be in two categories, simple subtraction double-counts it. The rule works only when every item is in exactly one category."
+    },
+    {
+     "text": "Trap: adding the Total row, 111 + 25 + 26 = 162.",
+     "note": "The total already contains the paid and free seats. Subtract from it; never add to it."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC DI तालिकाएँ और वृत्त आरेख अक्सर एक मान को 'अन्य' या 'शेष' के रूप में छिपाते हैं और उसे पूछते हैं, या अगला प्रश्न उसी पर बनाते हैं। बजट, भूमि उपयोग, चुनाव परिणाम और सीट चार्ट भी ऐसे ही चलते हैं। कुल से घटाएँ तो आसान अंक, और कुल वाली पंक्ति को उसी के भागों में जोड़ दें तो अंक गया।",
+   "examples": [
+    {
+     "text": "कुल 111, सशुल्क 25, निःशुल्क 26",
+     "note": "खाली = 111 − 25 − 26 = 60।"
+    },
+    {
+     "text": "हिस्से 35%, 28%, 22% और अन्य",
+     "note": "अन्य = 100 − (35 + 28 + 22) = 15%।"
+    },
+    {
+     "text": "वृत्त के टुकड़े 120°, 90°, 75° और एक और",
+     "note": "छूटा टुकड़ा = 360 − 285 = 75°।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "एक-दूसरे में घुसी श्रेणियाँ, जैसे \"आरक्षित\" सीटें जो \"सशुल्क\" भी हो सकती हैं।",
+     "note": "अगर कोई वस्तु दो श्रेणियों में हो सकती है तो सीधा घटाना उसे दो बार गिनता है। नियम तभी चलता है जब हर वस्तु ठीक एक श्रेणी में हो।"
+    },
+    {
+     "text": "जाल: कुल वाली पंक्ति जोड़ना, 111 + 25 + 26 = 162।",
+     "note": "कुल में सशुल्क और निःशुल्क सीटें पहले से हैं। उसमें से घटाएँ; उसमें कभी न जोड़ें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Missing = total − known parts",
+    "parts": [
+     {
+      "text": "Total 111",
+      "tag": "the whole"
+     },
+     {
+      "text": "− Paid 25",
+      "tag": "known part"
+     },
+     {
+      "text": "− Free 26",
+      "tag": "known part"
+     },
+     {
+      "text": "= Vacant 60",
+      "tag": "the residual"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "छूटा = कुल − ज्ञात भाग",
+    "parts": [
+     {
+      "text": "कुल 111",
+      "tag": "पूरा"
+     },
+     {
+      "text": "− सशुल्क 25",
+      "tag": "ज्ञात भाग"
+     },
+     {
+      "text": "− निःशुल्क 26",
+      "tag": "ज्ञात भाग"
+     },
+     {
+      "text": "= खाली 60",
+      "tag": "शेष श्रेणी"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Seats: Total 111, Paid 25, Free 26. Each seat is paid, free or vacant. How many are vacant?",
+    "steps": [
+     "Occupied = 25 + 26 = 51.",
+     "Vacant = 111 − 51 = 60."
+    ],
+    "answer": "60 – check: 25 + 26 + 60 = 111."
+   },
+   "hi": {
+    "problem": "सीटें: कुल 111, सशुल्क 25, निःशुल्क 26। हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "steps": [
+     "भरी = 25 + 26 = 51।",
+     "खाली = 111 − 51 = 60।"
+    ],
+    "answer": "60 – जाँच: 25 + 26 + 60 = 111।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A budget of ₹800 crore: Education 30%, Health 25%, Defence 20%, Others the rest. How much goes to Others?",
+    "steps": [
+     "Others share = 100 − (30 + 25 + 20) = 25%.",
+     "25% of 800 = 200."
+    ],
+    "answer": "₹200 crore."
+   },
+   "hi": {
+    "problem": "₹800 करोड़ का बजट: शिक्षा 30%, स्वास्थ्य 25%, रक्षा 20%, बाकी अन्य। अन्य को कितना मिलता है?",
+    "steps": [
+     "अन्य का हिस्सा = 100 − (30 + 25 + 20) = 25%।",
+     "800 का 25% = 200।"
+    ],
+    "answer": "₹200 करोड़।"
+   }
+  },
+  {
+   "en": {
+    "problem": "200 students chose one subject each: Hindi 70, English 50, and Maths and Science equally. How many chose Maths?",
+    "steps": [
+     "Remaining = 200 − 70 − 50 = 80.",
+     "Shared equally: 80 ÷ 2 = 40."
+    ],
+    "answer": "40 students."
+   },
+   "hi": {
+    "problem": "200 विद्यार्थियों ने एक-एक विषय चुना: हिंदी 70, अंग्रेज़ी 50, और गणित व विज्ञान बराबर। कितनों ने गणित चुना?",
+    "steps": [
+     "शेष = 200 − 70 − 50 = 80।",
+     "बराबर बँटा: 80 ÷ 2 = 40।"
+    ],
+    "answer": "40 विद्यार्थी।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A pie chart shows 1800 workers. Three sectors are 100°, 80° and 120°. How many workers are in the fourth sector?",
+    "steps": [
+     "Fourth angle = 360 − 300 = 60°.",
+     "60 ÷ 360 × 1800 = 300."
+    ],
+    "answer": "300 workers."
+   },
+   "hi": {
+    "problem": "एक वृत्त आरेख 1800 मज़दूर दिखाता है। तीन टुकड़े 100°, 80° और 120° हैं। चौथे टुकड़े में कितने मज़दूर हैं?",
+    "steps": [
+     "चौथा कोण = 360 − 300 = 60°।",
+     "60 ÷ 360 × 1800 = 300।"
+    ],
+    "answer": "300 मज़दूर।"
+   }
+  }
+ ]
+}

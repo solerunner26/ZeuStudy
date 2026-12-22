@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-edges-of-the-plateau",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "Edges of the plateau",
+  "idea": "Western Ghats → a more continuous rim near the Arabian Sea. Eastern Ghats → a broken rim dissected by east-flowing rivers.",
+  "example": [
+   "Clue: a broken rim dissected by east-flowing rivers. Match: Eastern Ghats. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "पठार के किनारे",
+  "idea": "पश्चिमी घाट → अरब सागर की ओर अधिक सतत पर्वतीय किनारा। पूर्वी घाट → पूर्ववाहिनी नदियों से कटा असतत किनारा।",
+  "example": [
+   "संकेत: पूर्ववाहिनी नदियों से कटा असतत किनारा। सही जोड़ी: पूर्वी घाट। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_04_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which chain is crossed mainly through passes on the western margin of the Deccan?",
+    "options": [
+     "Eastern Ghats",
+     "Andaman and Nicobar",
+     "Terai",
+     "Western Ghats"
+    ],
+    "why": "Western Ghats fits the clue: a more continuous rim near the Arabian Sea. Compare Eastern Ghats: a broken rim dissected by east-flowing rivers.",
+    "alternate": "Swap the clue. If the question were about a broken rim dissected by east-flowing rivers, choose Eastern Ghats. Here look for a more continuous rim near the Arabian Sea.",
+    "hint": "Western Ghats → a more continuous rim near the Arabian Sea. Eastern Ghats → a broken rim dissected by east-flowing rivers."
+   },
+   "hi": {
+    "stem": "दक्कन की पश्चिमी सीमा पर मुख्यतः दर्रों से कौन सी श्रेणी पार होती है?",
+    "options": [
+     "पूर्वी घाट",
+     "अंडमान और निकोबार",
+     "तराई",
+     "पश्चिमी घाट"
+    ],
+    "why": "पश्चिमी घाट का संकेत है: अरब सागर की ओर अधिक सतत पर्वतीय किनारा। तुलना करें: पूर्वी घाट — पूर्ववाहिनी नदियों से कटा असतत किनारा।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘पूर्ववाहिनी नदियों से कटा असतत किनारा’ की, तो उत्तर होता पूर्वी घाट। यहाँ देखें: अरब सागर की ओर अधिक सतत पर्वतीय किनारा।",
+    "hint": "पश्चिमी घाट → अरब सागर की ओर अधिक सतत पर्वतीय किनारा। पूर्वी घाट → पूर्ववाहिनी नदियों से कटा असतत किनारा।"
+   }
+  },
+  {
+   "id": "GK_04_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which range is interrupted by rivers approaching the Bay of Bengal?",
+    "options": [
+     "Western Ghats",
+     "Eastern Ghats",
+     "Konkan",
+     "Lakshadweep"
+    ],
+    "why": "Eastern Ghats fits the clue: a broken rim dissected by east-flowing rivers. Compare Western Ghats: a more continuous rim near the Arabian Sea.",
+    "alternate": "Swap the clue. If the question were about a more continuous rim near the Arabian Sea, choose Western Ghats. Here look for a broken rim dissected by east-flowing rivers.",
+    "hint": "Western Ghats → a more continuous rim near the Arabian Sea. Eastern Ghats → a broken rim dissected by east-flowing rivers."
+   },
+   "hi": {
+    "stem": "बंगाल की खाड़ी की ओर नदियाँ किस घाट को बीच-बीच में काटती हैं?",
+    "options": [
+     "पश्चिमी घाट",
+     "पूर्वी घाट",
+     "कोंकण",
+     "लक्षद्वीप"
+    ],
+    "why": "पूर्वी घाट का संकेत है: पूर्ववाहिनी नदियों से कटा असतत किनारा। तुलना करें: पश्चिमी घाट — अरब सागर की ओर अधिक सतत पर्वतीय किनारा।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘अरब सागर की ओर अधिक सतत पर्वतीय किनारा’ की, तो उत्तर होता पश्चिमी घाट। यहाँ देखें: पूर्ववाहिनी नदियों से कटा असतत किनारा।",
+    "hint": "पश्चिमी घाट → अरब सागर की ओर अधिक सतत पर्वतीय किनारा। पूर्वी घाट → पूर्ववाहिनी नदियों से कटा असतत किनारा।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

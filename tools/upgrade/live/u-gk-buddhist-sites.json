@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-buddhist-sites",
+ "subject": "gk",
+ "chapter": "history_culture",
+ "en": {
+  "title": "Buddhist sites",
+  "idea": "Sanchi → stupas and carved gateways in Madhya Pradesh. Bodh Gaya → the Mahabodhi complex in Bihar.",
+  "example": [
+   "Clue: the Mahabodhi complex in Bihar. Match: Bodh Gaya. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "बौद्ध स्थल",
+  "idea": "साँची → मध्य प्रदेश के स्तूप और अलंकृत तोरण। बोधगया → बिहार का महाबोधि परिसर।",
+  "example": [
+   "संकेत: बिहार का महाबोधि परिसर। सही जोड़ी: बोधगया। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_10_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which hill near Bhopal is known for the Great Stupa?",
+    "options": [
+     "Konark",
+     "Bodh Gaya",
+     "Sanchi",
+     "Jantar Mantar, Jaipur"
+    ],
+    "why": "Sanchi fits the clue: stupas and carved gateways in Madhya Pradesh. Compare Bodh Gaya: the Mahabodhi complex in Bihar.",
+    "alternate": "Swap the clue. If the question were about the Mahabodhi complex in Bihar, choose Bodh Gaya. Here look for stupas and carved gateways in Madhya Pradesh.",
+    "hint": "Sanchi → stupas and carved gateways in Madhya Pradesh. Bodh Gaya → the Mahabodhi complex in Bihar."
+   },
+   "hi": {
+    "stem": "भोपाल के निकट कौन सी पहाड़ी महान स्तूप के लिए प्रसिद्ध है?",
+    "options": [
+     "कोणार्क",
+     "बोधगया",
+     "साँची",
+     "जंतर मंतर, जयपुर"
+    ],
+    "why": "साँची का संकेत है: मध्य प्रदेश के स्तूप और अलंकृत तोरण। तुलना करें: बोधगया — बिहार का महाबोधि परिसर।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘बिहार का महाबोधि परिसर’ की, तो उत्तर होता बोधगया। यहाँ देखें: मध्य प्रदेश के स्तूप और अलंकृत तोरण।",
+    "hint": "साँची → मध्य प्रदेश के स्तूप और अलंकृत तोरण। बोधगया → बिहार का महाबोधि परिसर।"
+   }
+  },
+  {
+   "id": "GK_10_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which site marks the Buddha's enlightenment?",
+    "options": [
+     "Konark",
+     "Sanchi",
+     "Qutb Minar",
+     "Bodh Gaya"
+    ],
+    "why": "Bodh Gaya fits the clue: the Mahabodhi complex in Bihar. Compare Sanchi: stupas and carved gateways in Madhya Pradesh.",
+    "alternate": "Swap the clue. If the question were about stupas and carved gateways in Madhya Pradesh, choose Sanchi. Here look for the Mahabodhi complex in Bihar.",
+    "hint": "Sanchi → stupas and carved gateways in Madhya Pradesh. Bodh Gaya → the Mahabodhi complex in Bihar."
+   },
+   "hi": {
+    "stem": "बुद्ध के ज्ञान प्राप्ति का स्थल कौन सा है?",
+    "options": [
+     "कोणार्क",
+     "साँची",
+     "कुतुब मीनार",
+     "बोधगया"
+    ],
+    "why": "बोधगया का संकेत है: बिहार का महाबोधि परिसर। तुलना करें: साँची — मध्य प्रदेश के स्तूप और अलंकृत तोरण।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘मध्य प्रदेश के स्तूप और अलंकृत तोरण’ की, तो उत्तर होता साँची। यहाँ देखें: बिहार का महाबोधि परिसर।",
+    "hint": "साँची → मध्य प्रदेश के स्तूप और अलंकृत तोरण। बोधगया → बिहार का महाबोधि परिसर।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

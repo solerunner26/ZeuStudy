@@ -1,0 +1,437 @@
+{
+ "id": "u-reasoning-number-properties",
+ "subject": "reasoning",
+ "chapter": "series",
+ "en": {
+  "title": "Number properties: squares, cubes and multiples",
+  "idea": "Many reasoning questions ask you to pick the number that has a special property, or to find the odd one out. Three properties come up most often. A perfect square is a whole number multiplied by itself: 5 × 5 = 25. A perfect cube is a whole number used three times: 4 × 4 × 4 = 64. A multiple of 7 is 7 times a whole number (7, 14, 21 …), so it leaves remainder 0 when divided by 7.\n\nLearn the lists by heart. Squares: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225. Cubes: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000. A quick filter: a perfect square never ends in 2, 3, 7 or 8.\n\nMethod: 1) Read which property is asked. 2) Test every option against the definition, not just the one that looks right. 3) For squares and cubes, find the known square or cube nearest to the numbers: between 14 × 14 = 196 and 15 × 15 = 225 there is no other square. 4) For a multiple, divide and check that the remainder is 0.\n\nIllustration: which of 48, 49, 50, 51 is a perfect square? 7 × 7 = 49. The squares around it are 6 × 6 = 36 and 8 × 8 = 64, so 48, 50 and 51 cannot be squares. Only 49 fits.",
+  "example": [
+   "Which of 80, 81, 82, 83 is a perfect square?",
+   "9 × 9 = 81.",
+   "The next square is 10 × 10 = 100.",
+   "82 and 83 end in 2 and 3, so they cannot be squares anyway.",
+   "81 – the only square between 64 and 100 here."
+  ]
+ },
+ "hi": {
+  "title": "संख्या के गुण: वर्ग, घन और गुणज",
+  "idea": "कई reasoning प्रश्न किसी खास गुण वाली संख्या चुनने, या बेमेल संख्या (odd one out) खोजने को कहते हैं। तीन गुण सबसे ज़्यादा आते हैं। पूर्ण वर्ग (perfect square) किसी पूर्ण संख्या का उसी से गुणा है: 5 × 5 = 25। पूर्ण घन (perfect cube) किसी पूर्ण संख्या का तीन बार गुणा है: 4 × 4 × 4 = 64। 7 का गुणज (multiple) 7 गुणा कोई पूर्ण संख्या है (7, 14, 21 …), इसलिए उसे 7 से भाग देने पर शेषफल 0 आता है।\n\nसूचियाँ याद कर लें। वर्ग: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225। घन: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000। एक तेज़ छलनी: पूर्ण वर्ग कभी 2, 3, 7 या 8 पर खत्म नहीं होता।\n\nतरीका: 1) देखें कौन-सा गुण पूछा है। 2) हर विकल्प को परिभाषा से जाँचें, केवल सही दिखने वाले को नहीं। 3) वर्ग और घन के लिए संख्याओं के सबसे पास का ज्ञात वर्ग या घन खोजें: 14 × 14 = 196 और 15 × 15 = 225 के बीच कोई और वर्ग नहीं है। 4) गुणज के लिए भाग देकर देखें कि शेषफल 0 है।\n\nउदाहरण: 48, 49, 50, 51 में पूर्ण वर्ग कौन है? 7 × 7 = 49। इसके आसपास के वर्ग 6 × 6 = 36 और 8 × 8 = 64 हैं, इसलिए 48, 50 और 51 वर्ग नहीं हो सकते। केवल 49 सही है।",
+  "example": [
+   "80, 81, 82, 83 में पूर्ण वर्ग कौन है?",
+   "9 × 9 = 81।",
+   "अगला वर्ग 10 × 10 = 100 है।",
+   "82 और 83 का अंतिम अंक 2 और 3 है, इसलिए वे वैसे भी वर्ग नहीं हो सकते।",
+   "81 – यहाँ 64 और 100 के बीच अकेला वर्ग।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-10-1",
+   "answer": 2,
+   "en": {
+    "stem": "Which number among 15, 16, 17, 18 is a perfect square?",
+    "options": [
+     "15",
+     "17",
+     "16",
+     "18"
+    ],
+    "why": "4 × 4 = 16. The squares next to it are 9 and 25, so 15, 17, 18 cannot be squares.",
+    "alternate": "Use the last digit: a square never ends in 2, 3, 7 or 8, which already removes 17 and 18.",
+    "hint": "Which whole number times itself gives a number near 15?"
+   },
+   "hi": {
+    "stem": "15, 16, 17, 18 में कौन-सी संख्या पूर्ण वर्ग है?",
+    "options": [
+     "15",
+     "17",
+     "16",
+     "18"
+    ],
+    "why": "4 × 4 = 16। इसके पास के वर्ग 9 और 25 हैं, इसलिए 15, 17, 18 वर्ग नहीं हो सकते।",
+    "alternate": "अंतिम अंक देखें: वर्ग कभी 2, 3, 7 या 8 पर खत्म नहीं होता, इससे 17 और 18 तुरंत हट जाते हैं।",
+    "hint": "कौन-सी पूर्ण संख्या खुद से गुणा होकर 15 के पास की संख्या देती है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-10-2",
+   "answer": 2,
+   "en": {
+    "stem": "Which number among 24, 25, 26, 27 is a perfect square?",
+    "options": [
+     "26",
+     "27",
+     "25",
+     "24"
+    ],
+    "why": "5 × 5 = 25. The squares next to it are 16 and 36, so 24, 26, 27 cannot be squares.",
+    "alternate": "Use the last digit: a square never ends in 2, 3, 7 or 8, which already removes 27.",
+    "hint": "Which whole number times itself gives a number near 24?"
+   },
+   "hi": {
+    "stem": "24, 25, 26, 27 में कौन-सी संख्या पूर्ण वर्ग है?",
+    "options": [
+     "26",
+     "27",
+     "25",
+     "24"
+    ],
+    "why": "5 × 5 = 25। इसके पास के वर्ग 16 और 36 हैं, इसलिए 24, 26, 27 वर्ग नहीं हो सकते।",
+    "alternate": "अंतिम अंक देखें: वर्ग कभी 2, 3, 7 या 8 पर खत्म नहीं होता, इससे 27 तुरंत हट जाते हैं।",
+    "hint": "कौन-सी पूर्ण संख्या खुद से गुणा होकर 24 के पास की संख्या देती है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-20-1",
+   "answer": 0,
+   "en": {
+    "stem": "Which number among 215, 216, 217, 218 is a perfect cube?",
+    "options": [
+     "216",
+     "218",
+     "215",
+     "217"
+    ],
+    "why": "6 × 6 × 6 = 216. The cubes next to it are 125 and 343, so 215, 217, 218 cannot be cubes.",
+    "alternate": "Learn the cubes 1 to 10: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000. Only 216 is in the list.",
+    "hint": "Try 5 × 5 × 5 and 6 × 6 × 6."
+   },
+   "hi": {
+    "stem": "215, 216, 217, 218 में कौन-सी संख्या पूर्ण घन है?",
+    "options": [
+     "216",
+     "218",
+     "215",
+     "217"
+    ],
+    "why": "6 × 6 × 6 = 216। इसके पास के घन 125 और 343 हैं, इसलिए 215, 217, 218 घन नहीं हो सकते।",
+    "alternate": "1 से 10 तक के घन याद करें: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000। सूची में केवल 216 है।",
+    "hint": "5 × 5 × 5 और 6 × 6 × 6 आज़माएँ।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-20-2",
+   "answer": 0,
+   "en": {
+    "stem": "Which number among 342, 343, 344, 345 is a perfect cube?",
+    "options": [
+     "343",
+     "342",
+     "344",
+     "345"
+    ],
+    "why": "7 × 7 × 7 = 343. The cubes next to it are 216 and 512, so 342, 344, 345 cannot be cubes.",
+    "alternate": "Learn the cubes 1 to 10: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000. Only 343 is in the list.",
+    "hint": "Try 6 × 6 × 6 and 7 × 7 × 7."
+   },
+   "hi": {
+    "stem": "342, 343, 344, 345 में कौन-सी संख्या पूर्ण घन है?",
+    "options": [
+     "343",
+     "342",
+     "344",
+     "345"
+    ],
+    "why": "7 × 7 × 7 = 343। इसके पास के घन 216 और 512 हैं, इसलिए 342, 344, 345 घन नहीं हो सकते।",
+    "alternate": "1 से 10 तक के घन याद करें: 1, 8, 27, 64, 125, 216, 343, 512, 729, 1000। सूची में केवल 343 है।",
+    "hint": "6 × 6 × 6 और 7 × 7 × 7 आज़माएँ।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-30-1",
+   "answer": 3,
+   "en": {
+    "stem": "Which number among 55, 56, 57, 58 is a multiple of 7?",
+    "options": [
+     "58",
+     "55",
+     "57",
+     "56"
+    ],
+    "why": "7 × 8 = 56, remainder 0. The others leave remainders: 55 → 6, 57 → 1, 58 → 2.",
+    "alternate": "Multiples of 7 come every 7 numbers, so among 4 numbers in a row there can be only one. Find the nearest: 7 × 8 = 56.",
+    "hint": "Recall the table of 7 near 55."
+   },
+   "hi": {
+    "stem": "55, 56, 57, 58 में कौन-सी संख्या 7 का गुणज है?",
+    "options": [
+     "58",
+     "55",
+     "57",
+     "56"
+    ],
+    "why": "7 × 8 = 56, शेषफल 0। बाकी के शेषफल: 55 → 6, 57 → 1, 58 → 2।",
+    "alternate": "7 के गुणज हर 7 संख्याओं पर आते हैं, इसलिए लगातार 4 संख्याओं में केवल एक हो सकता है। सबसे पास वाला: 7 × 8 = 56।",
+    "hint": "55 के पास 7 का पहाड़ा याद करें।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-30-2",
+   "answer": 2,
+   "en": {
+    "stem": "Which number among 62, 63, 64, 65 is a multiple of 7?",
+    "options": [
+     "64",
+     "65",
+     "63",
+     "62"
+    ],
+    "why": "7 × 9 = 63, remainder 0. The others leave remainders: 62 → 6, 64 → 1, 65 → 2.",
+    "alternate": "Multiples of 7 come every 7 numbers, so among 4 numbers in a row there can be only one. Find the nearest: 7 × 9 = 63.",
+    "hint": "Recall the table of 7 near 62."
+   },
+   "hi": {
+    "stem": "62, 63, 64, 65 में कौन-सी संख्या 7 का गुणज है?",
+    "options": [
+     "64",
+     "65",
+     "63",
+     "62"
+    ],
+    "why": "7 × 9 = 63, शेषफल 0। बाकी के शेषफल: 62 → 6, 64 → 1, 65 → 2।",
+    "alternate": "7 के गुणज हर 7 संख्याओं पर आते हैं, इसलिए लगातार 4 संख्याओं में केवल एक हो सकता है। सबसे पास वाला: 7 × 9 = 63।",
+    "hint": "62 के पास 7 का पहाड़ा याद करें।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-30-3",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Which of these numbers is both a perfect cube and a multiple of 7?",
+    "options": [
+     "343",
+     "49",
+     "512",
+     "196"
+    ],
+    "why": "343 = 7 × 7 × 7, so it is a cube and a multiple of 7. 49 = 7 × 7 and 196 = 7 × 28 are multiples of 7 but not cubes; 512 = 8 × 8 × 8 is a cube but not a multiple of 7.",
+    "alternate": "A cube that is a multiple of 7 must be (7 × k) × (7 × k) × (7 × k); the smallest is 7 × 7 × 7 = 343.",
+    "hint": "Test each number for both properties: is it in the list of cubes, and does 7 divide it exactly?"
+   },
+   "hi": {
+    "stem": "इनमें से कौन-सी संख्या पूर्ण घन भी है और 7 का गुणज भी?",
+    "options": [
+     "343",
+     "49",
+     "512",
+     "196"
+    ],
+    "why": "343 = 7 × 7 × 7, इसलिए यह घन भी है और 7 का गुणज भी। 49 = 7 × 7 और 196 = 7 × 28, 7 के गुणज हैं पर घन नहीं; 512 = 8 × 8 × 8 घन है पर 7 का गुणज नहीं।",
+    "alternate": "7 का गुणज वाला घन (7 × k) × (7 × k) × (7 × k) होगा; सबसे छोटा 7 × 7 × 7 = 343 है।",
+    "hint": "हर संख्या में दोनों गुण जाँचें: क्या वह घनों की सूची में है, और क्या 7 से पूरी बँटती है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC reasoning often asks you to pick the number with a property, or the odd one out from four numbers, and number series are frequently built from squares and cubes. Knowing squares up to 15 × 15 and cubes up to 10 × 10 × 10 by heart saves a lot of time. The same facts are used again in Quant for square roots, areas and volumes.",
+   "examples": [
+    {
+     "text": "144 = 12 × 12",
+     "note": "A whole number times itself, so 144 is a perfect square."
+    },
+    {
+     "text": "125 = 5 × 5 × 5",
+     "note": "The same whole number three times, so 125 is a perfect cube."
+    },
+    {
+     "text": "91 = 7 × 13",
+     "note": "91 looks like a prime number, but it is a multiple of 7 (remainder 0)."
+    },
+    {
+     "text": "64 = 8 × 8 = 4 × 4 × 4",
+     "note": "A number can have two properties: 64 is both a square and a cube."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "26 ends in 6 but is not a square",
+     "note": "The last-digit rule only removes numbers ending in 2, 3, 7 or 8. A number ending in 0, 1, 4, 5, 6 or 9 still has to be checked."
+    },
+    {
+     "text": "1 = 1 × 1 = 1 × 1 × 1",
+     "note": "1 is both a perfect square and a perfect cube; do not forget it in counting questions."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC reasoning में अक्सर किसी गुण वाली संख्या चुनने, या चार संख्याओं में बेमेल खोजने को कहा जाता है, और संख्या श्रेणियाँ भी अक्सर वर्ग और घन से बनती हैं। 15 × 15 तक के वर्ग और 10 × 10 × 10 तक के घन याद हों तो बहुत समय बचता है। यही तथ्य Quant में वर्गमूल, क्षेत्रफल और आयतन में फिर काम आते हैं।",
+   "examples": [
+    {
+     "text": "144 = 12 × 12",
+     "note": "पूर्ण संख्या का उसी से गुणा, इसलिए 144 पूर्ण वर्ग है।"
+    },
+    {
+     "text": "125 = 5 × 5 × 5",
+     "note": "वही पूर्ण संख्या तीन बार, इसलिए 125 पूर्ण घन है।"
+    },
+    {
+     "text": "91 = 7 × 13",
+     "note": "91 अभाज्य (prime) जैसी लगती है, पर यह 7 का गुणज है (शेषफल 0)।"
+    },
+    {
+     "text": "64 = 8 × 8 = 4 × 4 × 4",
+     "note": "एक संख्या में दो गुण हो सकते हैं: 64 वर्ग भी है और घन भी।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "26 का अंतिम अंक 6 है, पर यह वर्ग नहीं है",
+     "note": "अंतिम अंक का नियम केवल 2, 3, 7 या 8 पर खत्म होने वाली संख्याएँ हटाता है। 0, 1, 4, 5, 6 या 9 पर खत्म होने वाली संख्या फिर भी जाँचनी पड़ती है।"
+    },
+    {
+     "text": "1 = 1 × 1 = 1 × 1 × 1",
+     "note": "1 पूर्ण वर्ग भी है और पूर्ण घन भी; गिनती वाले प्रश्नों में इसे न भूलें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Perfect square or perfect cube?",
+    "left": {
+     "title": "Perfect square",
+     "items": [
+      "n × n",
+      "16 = 4 × 4",
+      "Never ends in 2, 3, 7 or 8"
+     ]
+    },
+    "right": {
+     "title": "Perfect cube",
+     "items": [
+      "n × n × n",
+      "216 = 6 × 6 × 6",
+      "343 = 7 × 7 × 7"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "पूर्ण वर्ग या पूर्ण घन?",
+    "left": {
+     "title": "पूर्ण वर्ग",
+     "items": [
+      "n × n",
+      "16 = 4 × 4",
+      "कभी 2, 3, 7 या 8 पर खत्म नहीं"
+     ]
+    },
+    "right": {
+     "title": "पूर्ण घन",
+     "items": [
+      "n × n × n",
+      "216 = 6 × 6 × 6",
+      "343 = 7 × 7 × 7"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which of 80, 81, 82, 83 is a perfect square?",
+    "steps": [
+     "9 × 9 = 81.",
+     "The next square is 10 × 10 = 100.",
+     "82 and 83 end in 2 and 3, so they cannot be squares anyway."
+    ],
+    "answer": "81 – the only square between 64 and 100 here."
+   },
+   "hi": {
+    "problem": "80, 81, 82, 83 में पूर्ण वर्ग कौन है?",
+    "steps": [
+     "9 × 9 = 81।",
+     "अगला वर्ग 10 × 10 = 100 है।",
+     "82 और 83 का अंतिम अंक 2 और 3 है, इसलिए वे वैसे भी वर्ग नहीं हो सकते।"
+    ],
+    "answer": "81 – यहाँ 64 और 100 के बीच अकेला वर्ग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which of 120, 125, 130, 135 is a perfect cube?",
+    "steps": [
+     "4 × 4 × 4 = 64 and 5 × 5 × 5 = 125.",
+     "6 × 6 × 6 = 216 is too big."
+    ],
+    "answer": "125 – the only cube between 64 and 216."
+   },
+   "hi": {
+    "problem": "120, 125, 130, 135 में पूर्ण घन कौन है?",
+    "steps": [
+     "4 × 4 × 4 = 64 और 5 × 5 × 5 = 125।",
+     "6 × 6 × 6 = 216 बहुत बड़ा है।"
+    ],
+    "answer": "125 – 64 और 216 के बीच अकेला घन।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which of 84, 85, 86, 87 is a multiple of 7?",
+    "steps": [
+     "7 × 12 = 84.",
+     "Remainders of the others: 85 → 1, 86 → 2, 87 → 3."
+    ],
+    "answer": "84 – remainder 0 when divided by 7."
+   },
+   "hi": {
+    "problem": "84, 85, 86, 87 में 7 का गुणज कौन है?",
+    "steps": [
+     "7 × 12 = 84।",
+     "बाकी के शेषफल: 85 → 1, 86 → 2, 87 → 3।"
+    ],
+    "answer": "84 – 7 से भाग देने पर शेषफल 0।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the odd one out: 36, 49, 63, 81",
+    "steps": [
+     "36 = 6 × 6, 49 = 7 × 7, 81 = 9 × 9.",
+     "63 = 7 × 9 is not a square."
+    ],
+    "answer": "63 – the other three are perfect squares."
+   },
+   "hi": {
+    "problem": "बेमेल संख्या खोजें: 36, 49, 63, 81",
+    "steps": [
+     "36 = 6 × 6, 49 = 7 × 7, 81 = 9 × 9।",
+     "63 = 7 × 9 वर्ग नहीं है।"
+    ],
+    "answer": "63 – बाकी तीनों पूर्ण वर्ग हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which perfect square between 150 and 200 ends in 9?",
+    "steps": [
+     "Squares in this range: 13 × 13 = 169 and 14 × 14 = 196.",
+     "12 × 12 = 144 is too small; 15 × 15 = 225 is too big.",
+     "169 ends in 9; 196 ends in 6."
+    ],
+    "answer": "169 – list the squares in the range, then apply the second condition."
+   },
+   "hi": {
+    "problem": "150 और 200 के बीच कौन-सा पूर्ण वर्ग 9 पर खत्म होता है?",
+    "steps": [
+     "इस सीमा में वर्ग: 13 × 13 = 169 और 14 × 14 = 196।",
+     "12 × 12 = 144 बहुत छोटा है; 15 × 15 = 225 बहुत बड़ा है।",
+     "169 का अंतिम अंक 9 है; 196 का 6।"
+    ],
+    "answer": "169 – पहले सीमा के वर्ग लिखें, फिर दूसरी शर्त लगाएँ।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,566 @@
+{
+ "id": "u-di-pooled-success-rate",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Pooled (combined) success rate",
+  "idea": "A success rate is successes ÷ attempts × 100, for example passed ÷ tested × 100. When two or more groups are put together, the combined (pooled) rate is found from the combined counts: total passed ÷ total tested × 100.\n\nIt is not the plain average of the group percentages, unless the groups are the same size. A big group should count more than a small one, and adding the counts does this automatically. The pooled rate always lies between the group rates, closer to the bigger group's rate.\n\nMethod: 1) Add the successes of all groups. 2) Add the attempts of all groups. 3) Divide and multiply by 100. For a target: needed successes = target % × total attempts ÷ 100, and extra needed = that number − successes already made.\n\nIllustration: Batch A: 108 tested, 27 passed (25%). Batch B: 68 tested, 34 passed (50%). Pooled = (27 + 34) ÷ (108 + 68) × 100 = 61 ÷ 176 × 100 ≈ 34.66%, not (25 + 50) ÷ 2 = 37.5%. For a 50% overall rate, 176 ÷ 2 = 88 passes are needed, so 88 − 61 = 27 more.",
+  "example": [
+   "Batch A: 108 tested, 27 passed. Batch B: 68 tested, 34 passed. How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+   "Total tested = 108 + 68 = 176.",
+   "Needed for 50% = 176 ÷ 2 = 88.",
+   "Already passed = 27 + 34 = 61; 88 − 61 = 27.",
+   "27 more passes – B is already at 50%, so the gap is all in A."
+  ]
+ },
+ "hi": {
+  "title": "संयुक्त (pooled) सफलता दर",
+  "idea": "सफलता दर = सफल ÷ प्रयास × 100, जैसे उत्तीर्ण ÷ परीक्षार्थी × 100। जब दो या अधिक समूह मिलाए जाते हैं, तो संयुक्त (pooled) दर मिली हुई गिनतियों से निकलती है: कुल उत्तीर्ण ÷ कुल परीक्षार्थी × 100।\n\nयह समूहों के प्रतिशतों का साधारण औसत नहीं है, जब तक समूह बराबर आकार के न हों। बड़े समूह का वज़न छोटे से ज़्यादा होना चाहिए, और गिनतियाँ जोड़ने से यह अपने आप होता है। संयुक्त दर हमेशा समूहों की दरों के बीच होती है, बड़े समूह की दर के पास।\n\nतरीका: 1) सभी समूहों की सफलताएँ जोड़ें। 2) सभी समूहों के प्रयास जोड़ें। 3) भाग देकर 100 से गुणा करें। लक्ष्य के लिए: ज़रूरी सफलताएँ = लक्ष्य % × कुल प्रयास ÷ 100, और अतिरिक्त ज़रूरत = यह संख्या − पहले की सफलताएँ।\n\nउदाहरण: बैच A: 108 परीक्षार्थी, 27 उत्तीर्ण (25%)। बैच B: 68 परीक्षार्थी, 34 उत्तीर्ण (50%)। संयुक्त = (27 + 34) ÷ (108 + 68) × 100 = 61 ÷ 176 × 100 ≈ 34.66%, न कि (25 + 50) ÷ 2 = 37.5%। कुल 50% के लिए 176 ÷ 2 = 88 उत्तीर्ण चाहिए, यानी 88 − 61 = 27 और।",
+  "example": [
+   "बैच A: 108 परीक्षार्थी, 27 उत्तीर्ण। बैच B: 68 परीक्षार्थी, 34 उत्तीर्ण। कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+   "कुल परीक्षार्थी = 108 + 68 = 176।",
+   "50% के लिए ज़रूरी = 176 ÷ 2 = 88।",
+   "पहले से उत्तीर्ण = 27 + 34 = 61; 88 − 61 = 27।",
+   "27 और – B पहले से 50% पर है, इसलिए पूरी कमी A की है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-08-1",
+   "answer": 1,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "22",
+     "21",
+     "43",
+     "20"
+    ],
+    "why": "Data: A (tested) = 84, A (passed) = 21, B (tested) = 44, B (passed) = 22.\nFind half of all tested, then remove the passes already recorded.\n(84 + 44) ÷ 2 − (21 + 22) = 21",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "Read the four bars: tested and passed for A and B. Half of all tested is the 50% target; subtract the passes already made."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "22",
+     "21",
+     "43",
+     "20"
+    ],
+    "why": "आँकड़े: A (परीक्षार्थी) = 84, A (उत्तीर्ण) = 21, B (परीक्षार्थी) = 44, B (उत्तीर्ण) = 22।\nकुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(84 + 44) ÷ 2 − (21 + 22) = 21",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "चारों बार पढ़ें: A और B के परीक्षार्थी और उत्तीर्ण। कुल परीक्षार्थियों का आधा 50% का लक्ष्य है; पहले से उत्तीर्ण घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     84,
+     21,
+     44,
+     22
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-08-2",
+   "answer": 2,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "23",
+     "46",
+     "22",
+     "24"
+    ],
+    "why": "Data: A (tested) = 88, A (passed) = 22, B (tested) = 48, B (passed) = 24.\nFind half of all tested, then remove the passes already recorded.\n(88 + 48) ÷ 2 − (22 + 24) = 22",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "Read the four bars: tested and passed for A and B. Half of all tested is the 50% target; subtract the passes already made."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "23",
+     "46",
+     "22",
+     "24"
+    ],
+    "why": "आँकड़े: A (परीक्षार्थी) = 88, A (उत्तीर्ण) = 22, B (परीक्षार्थी) = 48, B (उत्तीर्ण) = 24।\nकुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(88 + 48) ÷ 2 − (22 + 24) = 22",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "चारों बार पढ़ें: A और B के परीक्षार्थी और उत्तीर्ण। कुल परीक्षार्थियों का आधा 50% का लक्ष्य है; पहले से उत्तीर्ण घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     88,
+     22,
+     48,
+     24
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-08-3",
+   "answer": 3,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "26",
+     "49",
+     "24",
+     "23"
+    ],
+    "why": "Data: A (tested) = 92, A (passed) = 23, B (tested) = 52, B (passed) = 26.\nFind half of all tested, then remove the passes already recorded.\n(92 + 52) ÷ 2 − (23 + 26) = 23",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "Read the four bars: tested and passed for A and B. Half of all tested is the 50% target; subtract the passes already made."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "26",
+     "49",
+     "24",
+     "23"
+    ],
+    "why": "आँकड़े: A (परीक्षार्थी) = 92, A (उत्तीर्ण) = 23, B (परीक्षार्थी) = 52, B (उत्तीर्ण) = 26।\nकुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(92 + 52) ÷ 2 − (23 + 26) = 23",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "चारों बार पढ़ें: A और B के परीक्षार्थी और उत्तीर्ण। कुल परीक्षार्थियों का आधा 50% का लक्ष्य है; पहले से उत्तीर्ण घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     92,
+     23,
+     52,
+     26
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-23-1",
+   "answer": 2,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "25",
+     "52",
+     "24",
+     "28"
+    ],
+    "why": "Data: A (tested) = 96, A (passed) = 24, B (tested) = 56, B (passed) = 28.\nFind half of all tested, then remove the passes already recorded.\n(96 + 56) ÷ 2 − (24 + 28) = 24",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "Read the four bars: tested and passed for A and B. Half of all tested is the 50% target; subtract the passes already made."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "25",
+     "52",
+     "24",
+     "28"
+    ],
+    "why": "आँकड़े: A (परीक्षार्थी) = 96, A (उत्तीर्ण) = 24, B (परीक्षार्थी) = 56, B (उत्तीर्ण) = 28।\nकुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(96 + 56) ÷ 2 − (24 + 28) = 24",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "चारों बार पढ़ें: A और B के परीक्षार्थी और उत्तीर्ण। कुल परीक्षार्थियों का आधा 50% का लक्ष्य है; पहले से उत्तीर्ण घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     96,
+     24,
+     56,
+     28
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-23-2",
+   "answer": 3,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "30",
+     "55",
+     "26",
+     "25"
+    ],
+    "why": "Data: A (tested) = 100, A (passed) = 25, B (tested) = 60, B (passed) = 30.\nFind half of all tested, then remove the passes already recorded.\n(100 + 60) ÷ 2 − (25 + 30) = 25",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "Read the four bars: tested and passed for A and B. Half of all tested is the 50% target; subtract the passes already made."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "30",
+     "55",
+     "26",
+     "25"
+    ],
+    "why": "आँकड़े: A (परीक्षार्थी) = 100, A (उत्तीर्ण) = 25, B (परीक्षार्थी) = 60, B (उत्तीर्ण) = 30।\nकुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(100 + 60) ÷ 2 − (25 + 30) = 25",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "चारों बार पढ़ें: A और B के परीक्षार्थी और उत्तीर्ण। कुल परीक्षार्थियों का आधा 50% का लक्ष्य है; पहले से उत्तीर्ण घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     100,
+     25,
+     60,
+     30
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-23-3",
+   "answer": 0,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "26",
+     "27",
+     "58",
+     "32"
+    ],
+    "why": "Data: A (tested) = 104, A (passed) = 26, B (tested) = 64, B (passed) = 32.\nFind half of all tested, then remove the passes already recorded.\n(104 + 64) ÷ 2 − (26 + 32) = 26",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "Read the four bars: tested and passed for A and B. Half of all tested is the 50% target; subtract the passes already made."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "26",
+     "27",
+     "58",
+     "32"
+    ],
+    "why": "आँकड़े: A (परीक्षार्थी) = 104, A (उत्तीर्ण) = 26, B (परीक्षार्थी) = 64, B (उत्तीर्ण) = 32।\nकुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(104 + 64) ÷ 2 − (26 + 32) = 26",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "चारों बार पढ़ें: A और B के परीक्षार्थी और उत्तीर्ण। कुल परीक्षार्थियों का आधा 50% का लक्ष्य है; पहले से उत्तीर्ण घटाएँ।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     104,
+     26,
+     64,
+     32
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-23-4",
+   "answer": 0,
+   "level": 2,
+   "en": {
+    "stem": "Centre P: 300 appeared, 210 passed. Centre Q: 200 appeared, 90 passed. What is the overall pass percentage of the two centres?",
+    "options": [
+     "60%",
+     "57.5%",
+     "70%",
+     "50%"
+    ],
+    "why": "Passed = 210 + 90 = 300. Appeared = 300 + 200 = 500. 300 × 100 ÷ 500 = 60.",
+    "alternate": "P is 70% and Q is 45%. P is bigger, so the pooled rate is above their plain average 57.5%: it is 60%.",
+    "hint": "Add the passed counts and the appeared counts separately, then divide."
+   },
+   "hi": {
+    "stem": "केंद्र P: 300 बैठे, 210 उत्तीर्ण। केंद्र Q: 200 बैठे, 90 उत्तीर्ण। दोनों केंद्रों का कुल उत्तीर्ण प्रतिशत क्या है?",
+    "options": [
+     "60%",
+     "57.5%",
+     "70%",
+     "50%"
+    ],
+    "why": "उत्तीर्ण = 210 + 90 = 300। बैठे = 300 + 200 = 500। 300 × 100 ÷ 500 = 60।",
+    "alternate": "P 70% और Q 45% है। P बड़ा है, इसलिए संयुक्त दर उनके साधारण औसत 57.5% से ऊपर है: 60%।",
+    "hint": "उत्तीर्ण और बैठे की गिनतियाँ अलग-अलग जोड़ें, फिर भाग दें।"
+   }
+  },
+  {
+   "id": "DI-23-5",
+   "answer": 2,
+   "level": 3,
+   "en": {
+    "stem": "Batch A: 150 tested, 60 passed. Batch B: 90 tested, 45 passed. With the same total tested, how many more passes are needed for an overall pass rate of 60%?",
+    "options": [
+     "36",
+     "144",
+     "39",
+     "30"
+    ],
+    "why": "Total tested = 150 + 90 = 240. Needed = 60% of 240 = 144. Already passed = 60 + 45 = 105. Extra = 144 − 105 = 39.",
+    "alternate": "Batch by batch: A needs 60% of 150 = 90, short by 30; B needs 60% of 90 = 54, short by 9; 30 + 9 = 39.",
+    "hint": "The plain average of 40% and 50% (45%) misleads here. Work with the counts of passes."
+   },
+   "hi": {
+    "stem": "बैच A: 150 परीक्षार्थी, 60 उत्तीर्ण। बैच B: 90 परीक्षार्थी, 45 उत्तीर्ण। कुल परीक्षार्थी समान रहें तो कुल 60% उत्तीर्ण दर के लिए कितने और उत्तीर्ण चाहिए?",
+    "options": [
+     "36",
+     "144",
+     "39",
+     "30"
+    ],
+    "why": "कुल परीक्षार्थी = 150 + 90 = 240। ज़रूरी = 240 का 60% = 144। पहले से उत्तीर्ण = 60 + 45 = 105। अतिरिक्त = 144 − 105 = 39।",
+    "alternate": "बैच-वार: A को 150 का 60% = 90 चाहिए, 30 कम; B को 90 का 60% = 54 चाहिए, 9 कम; 30 + 9 = 39।",
+    "hint": "40% और 50% का साधारण औसत (45%) यहाँ भटकाता है। उत्तीर्णों की गिनती से हल करें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC DI tables list appeared and passed candidates for several schools, states or years and ask for the overall pass percentage, and the averages chapter asks for the combined average of two sections. Election turnout, exam results and success rates of schemes are combined the same way. The plain average of percentages is the ready-made wrong option.",
+   "examples": [
+    {
+     "text": "A: 27 of 108 passed (25%). B: 34 of 68 passed (50%).",
+     "note": "Pooled = 61 × 100 ÷ 176 ≈ 34.66%, closer to A because A is bigger."
+    },
+    {
+     "text": "Same batches: passes needed for 50% overall.",
+     "note": "50% of 176 = 88; already 61; so 27 more."
+    },
+    {
+     "text": "Section X: 30 students, average 60. Section Y: 20 students, average 70.",
+     "note": "Combined average = (1800 + 1400) ÷ 50 = 64, not 65."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Equal group sizes: 40 of 100 and 60 of 100.",
+     "note": "Pooled = 100 ÷ 200 = 50%, the same as the plain average of 40% and 60%. Only equal sizes allow the shortcut."
+    },
+    {
+     "text": "Trap: (25% + 50%) ÷ 2 = 37.5%.",
+     "note": "This treats a group of 68 as equal to a group of 108. Pool the counts instead."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC DI तालिकाएँ कई स्कूलों, राज्यों या वर्षों के बैठे और उत्तीर्ण उम्मीदवार देती हैं और कुल उत्तीर्ण प्रतिशत पूछती हैं, और औसत वाला अध्याय दो वर्गों का संयुक्त औसत पूछता है। मतदान प्रतिशत, परीक्षा परिणाम और योजनाओं की सफलता दर भी ऐसे ही मिलाई जाती हैं। प्रतिशतों का साधारण औसत तैयार गलत विकल्प होता है।",
+   "examples": [
+    {
+     "text": "A: 108 में 27 उत्तीर्ण (25%)। B: 68 में 34 उत्तीर्ण (50%)।",
+     "note": "संयुक्त = 61 × 100 ÷ 176 ≈ 34.66%, A के पास क्योंकि A बड़ा है।"
+    },
+    {
+     "text": "वही बैच: कुल 50% के लिए ज़रूरी उत्तीर्ण।",
+     "note": "176 का 50% = 88; पहले से 61; इसलिए 27 और।"
+    },
+    {
+     "text": "वर्ग X: 30 विद्यार्थी, औसत 60। वर्ग Y: 20 विद्यार्थी, औसत 70।",
+     "note": "संयुक्त औसत = (1800 + 1400) ÷ 50 = 64, 65 नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "बराबर आकार के समूह: 100 में 40 और 100 में 60।",
+     "note": "संयुक्त = 100 ÷ 200 = 50%, जो 40% और 60% के साधारण औसत के बराबर है। यह छोटा तरीका केवल बराबर आकार पर चलता है।"
+    },
+    {
+     "text": "जाल: (25% + 50%) ÷ 2 = 37.5%।",
+     "note": "यह 68 के समूह को 108 के समूह के बराबर मान लेता है। इसकी जगह गिनतियाँ मिलाएँ।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Average the rates vs pool the counts",
+    "left": {
+     "title": "Wrong: average the percentages",
+     "items": [
+      "A 25%, B 50%",
+      "(25 + 50) ÷ 2 = 37.5%"
+     ]
+    },
+    "right": {
+     "title": "Right: pool the counts",
+     "items": [
+      "Passed 27 + 34 = 61",
+      "Tested 108 + 68 = 176",
+      "61 × 100 ÷ 176 ≈ 34.66%"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "दरों का औसत बनाम गिनतियाँ मिलाना",
+    "left": {
+     "title": "गलत: प्रतिशतों का औसत",
+     "items": [
+      "A 25%, B 50%",
+      "(25 + 50) ÷ 2 = 37.5%"
+     ]
+    },
+    "right": {
+     "title": "सही: गिनतियाँ मिलाएँ",
+     "items": [
+      "उत्तीर्ण 27 + 34 = 61",
+      "परीक्षार्थी 108 + 68 = 176",
+      "61 × 100 ÷ 176 ≈ 34.66%"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Batch A: 108 tested, 27 passed. Batch B: 68 tested, 34 passed. How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "steps": [
+     "Total tested = 108 + 68 = 176.",
+     "Needed for 50% = 176 ÷ 2 = 88.",
+     "Already passed = 27 + 34 = 61; 88 − 61 = 27."
+    ],
+    "answer": "27 more passes – B is already at 50%, so the gap is all in A."
+   },
+   "hi": {
+    "problem": "बैच A: 108 परीक्षार्थी, 27 उत्तीर्ण। बैच B: 68 परीक्षार्थी, 34 उत्तीर्ण। कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "steps": [
+     "कुल परीक्षार्थी = 108 + 68 = 176।",
+     "50% के लिए ज़रूरी = 176 ÷ 2 = 88।",
+     "पहले से उत्तीर्ण = 27 + 34 = 61; 88 − 61 = 27।"
+    ],
+    "answer": "27 और – B पहले से 50% पर है, इसलिए पूरी कमी A की है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "School X: 240 appeared, 180 passed. School Y: 160 appeared, 80 passed. Find the overall pass percentage.",
+    "steps": [
+     "Passed = 180 + 80 = 260.",
+     "Appeared = 240 + 160 = 400.",
+     "260 × 100 ÷ 400 = 65."
+    ],
+    "answer": "65% – not the plain average of 75% and 50%, which is 62.5%."
+   },
+   "hi": {
+    "problem": "स्कूल X: 240 बैठे, 180 उत्तीर्ण। स्कूल Y: 160 बैठे, 80 उत्तीर्ण। कुल उत्तीर्ण प्रतिशत निकालें।",
+    "steps": [
+     "उत्तीर्ण = 180 + 80 = 260।",
+     "बैठे = 240 + 160 = 400।",
+     "260 × 100 ÷ 400 = 65।"
+    ],
+    "answer": "65% – 75% और 50% का साधारण औसत 62.5% नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Section X: 30 students, average mark 60. Section Y: 20 students, average mark 70. Find the average of all 50 students.",
+    "steps": [
+     "Totals: 30 × 60 = 1800 and 20 × 70 = 1400.",
+     "(1800 + 1400) ÷ 50 = 64."
+    ],
+    "answer": "64 – closer to 60 because section X is bigger."
+   },
+   "hi": {
+    "problem": "वर्ग X: 30 विद्यार्थी, औसत अंक 60। वर्ग Y: 20 विद्यार्थी, औसत अंक 70। सभी 50 विद्यार्थियों का औसत निकालें।",
+    "steps": [
+     "योग: 30 × 60 = 1800 और 20 × 70 = 1400।",
+     "(1800 + 1400) ÷ 50 = 64।"
+    ],
+    "answer": "64 – 60 के पास क्योंकि वर्ग X बड़ा है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "200 students in two batches had an overall pass rate of 60%. Batch A had 120 students and a 50% pass rate. What was the pass rate of batch B?",
+    "steps": [
+     "Total passed = 60% of 200 = 120.",
+     "A passed = 50% of 120 = 60, so B passed = 120 − 60 = 60.",
+     "B had 200 − 120 = 80 students; 60 × 100 ÷ 80 = 75."
+    ],
+    "answer": "75% – work with counts, then turn back into a rate."
+   },
+   "hi": {
+    "problem": "दो बैचों के 200 विद्यार्थियों की कुल उत्तीर्ण दर 60% थी। बैच A में 120 विद्यार्थी थे और उत्तीर्ण दर 50% थी। बैच B की उत्तीर्ण दर क्या थी?",
+    "steps": [
+     "कुल उत्तीर्ण = 200 का 60% = 120।",
+     "A उत्तीर्ण = 120 का 50% = 60, इसलिए B उत्तीर्ण = 120 − 60 = 60।",
+     "B में 200 − 120 = 80 विद्यार्थी; 60 × 100 ÷ 80 = 75।"
+    ],
+    "answer": "75% – गिनतियों से हल करें, फिर दर में बदलें।"
+   }
+  }
+ ]
+}

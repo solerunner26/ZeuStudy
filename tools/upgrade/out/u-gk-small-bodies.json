@@ -1,0 +1,403 @@
+{
+ "id": "u-gk-small-bodies",
+ "subject": "gk",
+ "chapter": "space",
+ "en": {
+  "title": "Small bodies of the solar system: asteroid belt and Kuiper belt",
+  "idea": "Besides the 8 planets, the Sun is circled by millions of smaller bodies left over from when the solar system formed. Most of them are gathered in two great rings, or belts. Where a belt lies decides what its bodies are made of: close to the Sun it is warm, so only rock and metal survive; far away it is very cold, so ice stays frozen.\n\nThe asteroid belt lies between Mars and Jupiter, between the rocky inner planets and the giant outer ones. It holds rocky and metallic bodies called asteroids. Scientists think Jupiter's strong gravity stopped them from joining into one planet. The largest object there is Ceres, which is now called a dwarf planet.\n\nThe Kuiper belt lies beyond Neptune, the last planet. It is much wider and holds icy bodies. Pluto is its best-known member. In 2006 the International Astronomical Union (IAU) reclassified Pluto as a dwarf planet, because it has not cleared other bodies from its path. Many comets with short orbits come from this cold outer region; when a comet comes near the Sun, its ice turns to gas and forms a glowing tail that points away from the Sun.\n\nMethod: 1) Between Mars and Jupiter, rocky, Ceres → asteroid belt. 2) Beyond Neptune, icy, Pluto → Kuiper belt. 3) A streak of light in the sky is a meteor ('shooting star'); a piece that reaches the ground is a meteorite.\n\nMemory aid: Asteroid belt = 'MAJ' – Mars And Jupiter; Kuiper = Kold and far, after Neptune.",
+  "example": [
+   "Where does the dwarf planet Ceres orbit?",
+   "Ceres is a rocky body, not icy.",
+   "Rocky small bodies gather between Mars and Jupiter.",
+   "In the asteroid belt – it is the largest object there."
+  ]
+ },
+ "hi": {
+  "title": "सौरमंडल के छोटे पिंड: क्षुद्रग्रह पट्टी और काइपर पट्टी",
+  "idea": "8 ग्रहों के अलावा सूर्य के चारों ओर लाखों छोटे पिंड घूमते हैं, जो सौरमंडल बनने के समय बच गए थे। इनमें से ज़्यादातर दो बड़े छल्लों या पट्टियों (belt) में इकट्ठा हैं। पट्टी कहाँ है, इससे तय होता है कि उसके पिंड किससे बने हैं: सूर्य के पास गर्मी है, इसलिए केवल चट्टान और धातु बचते हैं; दूर बहुत ठंड है, इसलिए बर्फ़ जमी रहती है।\n\nक्षुद्रग्रह पट्टी (asteroid belt) मंगल और बृहस्पति के बीच है, यानी भीतरी पथरीले ग्रहों और बाहरी विशाल ग्रहों के बीच। इसमें चट्टान और धातु के पिंड हैं, जिन्हें क्षुद्रग्रह (asteroid) कहते हैं। वैज्ञानिक मानते हैं कि बृहस्पति के तेज़ गुरुत्व ने इन्हें मिलकर एक ग्रह बनने से रोका। यहाँ का सबसे बड़ा पिंड सीरीस (Ceres) है, जिसे अब बौना ग्रह (dwarf planet) कहा जाता है।\n\nकाइपर पट्टी (Kuiper belt) आख़िरी ग्रह वरुण (नेप्च्यून) के पार है। यह बहुत चौड़ी है और इसमें बर्फ़ीले पिंड हैं। प्लूटो इसका सबसे प्रसिद्ध सदस्य है। 2006 में अंतरराष्ट्रीय खगोलीय संघ (IAU) ने प्लूटो को बौना ग्रह घोषित किया, क्योंकि उसने अपने रास्ते से दूसरे पिंडों को साफ़ नहीं किया है। छोटी कक्षा वाले कई धूमकेतु (comet) इसी ठंडे बाहरी क्षेत्र से आते हैं; धूमकेतु सूर्य के पास आता है तो उसकी बर्फ़ गैस बनकर चमकती पूँछ बनाती है, जो सूर्य से उल्टी दिशा में रहती है।\n\nतरीका: 1) मंगल और बृहस्पति के बीच, पथरीला, सीरीस → क्षुद्रग्रह पट्टी। 2) वरुण के पार, बर्फ़ीला, प्लूटो → काइपर पट्टी। 3) आकाश में रोशनी की लकीर उल्का (meteor, 'टूटता तारा') है; जो टुकड़ा ज़मीन तक पहुँचे वह उल्कापिंड (meteorite) है।\n\nयाद रखने का तरीका: क्षुद्रग्रह पट्टी = 'MAJ' – Mars And Jupiter; काइपर = Kold (ठंडी) और दूर, वरुण के बाद।",
+  "example": [
+   "बौना ग्रह सीरीस कहाँ परिक्रमा करता है?",
+   "सीरीस पथरीला पिंड है, बर्फ़ीला नहीं।",
+   "पथरीले छोटे पिंड मंगल और बृहस्पति के बीच इकट्ठा हैं।",
+   "क्षुद्रग्रह पट्टी में – यह वहाँ का सबसे बड़ा पिंड है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_16_1",
+   "answer": 1,
+   "en": {
+    "stem": "Where does the dwarf planet Ceres orbit?",
+    "options": [
+     "Kuiper belt",
+     "Asteroid belt"
+    ],
+    "why": "Ceres is the largest object in the asteroid belt, the rocky ring between Mars and Jupiter. The Kuiper belt is the icy region beyond Neptune, where Pluto is.",
+    "alternate": "Pair the two dwarf planets: Ceres – inner rocky belt; Pluto – outer icy belt.",
+    "hint": "Asteroid belt → rocky bodies between Mars and Jupiter (Ceres is the largest). Kuiper belt → icy bodies beyond Neptune (Pluto lives here)."
+   },
+   "hi": {
+    "stem": "बौना ग्रह सीरीस किस पट्टी में परिक्रमा करता है?",
+    "options": [
+     "काइपर पट्टी",
+     "क्षुद्रग्रह पट्टी"
+    ],
+    "why": "सीरीस क्षुद्रग्रह पट्टी का सबसे बड़ा पिंड है, जो मंगल और बृहस्पति के बीच का पथरीला छल्ला है। काइपर पट्टी वरुण के पार का बर्फ़ीला क्षेत्र है, जहाँ प्लूटो है।",
+    "alternate": "दोनों बौने ग्रहों की जोड़ी बनाएँ: सीरीस – भीतरी पथरीली पट्टी; प्लूटो – बाहरी बर्फ़ीली पट्टी।",
+    "hint": "क्षुद्रग्रह पट्टी → मंगल और बृहस्पति के बीच पथरीले पिंड (सबसे बड़ा सीरीस)। काइपर पट्टी → वरुण के पार बर्फ़ीले पिंड (प्लूटो यहीं है)।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_16_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which outer belt is home to Pluto?",
+    "options": [
+     "Kuiper belt",
+     "Asteroid belt"
+    ],
+    "why": "Pluto is an icy body beyond Neptune, in the Kuiper belt. The asteroid belt is much closer, between Mars and Jupiter, and holds rocky bodies.",
+    "alternate": "'Outer belt' → beyond the last planet → Kuiper.",
+    "hint": "Asteroid belt → rocky bodies between Mars and Jupiter (Ceres is the largest). Kuiper belt → icy bodies beyond Neptune (Pluto lives here)."
+   },
+   "hi": {
+    "stem": "प्लूटो किस बाहरी पट्टी का सदस्य है?",
+    "options": [
+     "काइपर पट्टी",
+     "क्षुद्रग्रह पट्टी"
+    ],
+    "why": "प्लूटो वरुण के पार काइपर पट्टी का बर्फ़ीला पिंड है। क्षुद्रग्रह पट्टी बहुत पास, मंगल और बृहस्पति के बीच है, और उसमें पथरीले पिंड हैं।",
+    "alternate": "'बाहरी पट्टी' → आख़िरी ग्रह के पार → काइपर।",
+    "hint": "क्षुद्रग्रह पट्टी → मंगल और बृहस्पति के बीच पथरीले पिंड (सबसे बड़ा सीरीस)। काइपर पट्टी → वरुण के पार बर्फ़ीले पिंड (प्लूटो यहीं है)।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_16_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "The asteroid belt lies between the orbits of:",
+    "options": [
+     "Earth and Mars",
+     "Mars and Jupiter",
+     "Jupiter and Saturn",
+     "Uranus and Neptune"
+    ],
+    "why": "The asteroid belt lies between Mars and Jupiter, separating the rocky inner planets from the giant outer planets.",
+    "alternate": "'MAJ' – Mars And Jupiter.",
+    "hint": "Between the last rocky planet and the first giant."
+   },
+   "hi": {
+    "stem": "क्षुद्रग्रह पट्टी किनकी कक्षाओं के बीच है?",
+    "options": [
+     "पृथ्वी और मंगल",
+     "मंगल और बृहस्पति",
+     "बृहस्पति और शनि",
+     "अरुण और वरुण"
+    ],
+    "why": "क्षुद्रग्रह पट्टी मंगल और बृहस्पति के बीच है, जो भीतरी पथरीले ग्रहों को बाहरी विशाल ग्रहों से अलग करती है।",
+    "alternate": "'MAJ' – Mars And Jupiter।",
+    "hint": "आख़िरी पथरीले और पहले विशाल ग्रह के बीच।"
+   }
+  },
+  {
+   "id": "GK_16_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The largest object in the asteroid belt is:",
+    "options": [
+     "Pluto",
+     "Titan",
+     "Phobos",
+     "Ceres"
+    ],
+    "why": "Ceres, a dwarf planet, is the largest object in the asteroid belt. Pluto is in the Kuiper belt, Titan is a moon of Saturn and Phobos is a moon of Mars.",
+    "alternate": "Remove the two moons and the Kuiper-belt object; one remains.",
+    "hint": "A dwarf planet in the inner belt."
+   },
+   "hi": {
+    "stem": "क्षुद्रग्रह पट्टी का सबसे बड़ा पिंड है:",
+    "options": [
+     "प्लूटो",
+     "टाइटन",
+     "फ़ोबोस",
+     "सीरीस"
+    ],
+    "why": "बौना ग्रह सीरीस क्षुद्रग्रह पट्टी का सबसे बड़ा पिंड है। प्लूटो काइपर पट्टी में है, टाइटन शनि का और फ़ोबोस मंगल का चंद्रमा है।",
+    "alternate": "दोनों चंद्रमा और काइपर पट्टी वाला पिंड हटाएँ; एक बचता है।",
+    "hint": "भीतरी पट्टी का बौना ग्रह।"
+   }
+  },
+  {
+   "id": "GK_16_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "In 2006, Pluto was reclassified by the IAU as a:",
+    "options": [
+     "comet",
+     "dwarf planet",
+     "moon of Neptune",
+     "asteroid"
+    ],
+    "why": "The IAU called Pluto a dwarf planet in 2006 because it has not cleared its orbit of other Kuiper belt bodies. It is not a comet, an asteroid or a moon of Neptune.",
+    "alternate": "Pluto still orbits the Sun and is round – so it is a kind of planet, just a 'dwarf' one.",
+    "hint": "Same category as Ceres."
+   },
+   "hi": {
+    "stem": "2006 में IAU ने प्लूटो को किस रूप में फिर से वर्गीकृत किया?",
+    "options": [
+     "धूमकेतु",
+     "बौना ग्रह",
+     "वरुण का चंद्रमा",
+     "क्षुद्रग्रह"
+    ],
+    "why": "IAU ने 2006 में प्लूटो को बौना ग्रह कहा क्योंकि इसने अपनी कक्षा को काइपर पट्टी के दूसरे पिंडों से साफ़ नहीं किया है। यह धूमकेतु, क्षुद्रग्रह या वरुण का चंद्रमा नहीं है।",
+    "alternate": "प्लूटो अब भी सूर्य की परिक्रमा करता है और गोल है – यानी एक तरह का ग्रह, बस 'बौना'।",
+    "hint": "सीरीस वाली श्रेणी।"
+   }
+  },
+  {
+   "id": "GK_16_6",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "What is a 'shooting star' actually?",
+    "options": [
+     "a star falling from the galaxy",
+     "a comet's tail",
+     "a planet passing the Moon",
+     "a meteor burning in Earth's atmosphere"
+    ],
+    "why": "A shooting star is a meteor: a small rock that burns up as it rushes through Earth's atmosphere. Real stars do not fall, and a comet's tail lasts for days, not a second.",
+    "alternate": "It lasts only a second and is very close – so it is in our own air.",
+    "hint": "It is not a star at all."
+   },
+   "hi": {
+    "stem": "'टूटता तारा' असल में क्या है?",
+    "options": [
+     "आकाशगंगा से गिरता तारा",
+     "धूमकेतु की पूँछ",
+     "चंद्रमा के पास से गुज़रता ग्रह",
+     "पृथ्वी के वायुमंडल में जलता उल्का"
+    ],
+    "why": "टूटता तारा एक उल्का है: एक छोटा पत्थर जो पृथ्वी के वायुमंडल में तेज़ी से घुसते हुए जल जाता है। असली तारे गिरते नहीं, और धूमकेतु की पूँछ दिनों तक दिखती है, एक पल नहीं।",
+    "alternate": "यह केवल एक पल रहता है और बहुत पास है – तो यह हमारी अपनी हवा में है।",
+    "hint": "यह तारा है ही नहीं।"
+   }
+  },
+  {
+   "id": "GK_16_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Which statement is correct?",
+    "options": [
+     "The asteroid belt lies beyond Neptune.",
+     "Kuiper belt bodies are mostly icy, while asteroid belt bodies are mostly rocky.",
+     "Pluto orbits in the asteroid belt.",
+     "Ceres is a moon of Mars."
+    ],
+    "why": "Distance from the Sun decides the material: the cold Kuiper belt beyond Neptune keeps ice, while the warmer asteroid belt between Mars and Jupiter has rock and metal. The other statements put the belts and bodies in the wrong place.",
+    "alternate": "Check each statement against the pairs: asteroid belt – Mars/Jupiter – Ceres – rock; Kuiper – beyond Neptune – Pluto – ice.",
+    "hint": "Near the Sun is warm; far is cold."
+   },
+   "hi": {
+    "stem": "कौन-सा कथन सही है?",
+    "options": [
+     "क्षुद्रग्रह पट्टी वरुण के पार है।",
+     "काइपर पट्टी के पिंड ज़्यादातर बर्फ़ीले हैं, जबकि क्षुद्रग्रह पट्टी के पिंड ज़्यादातर पथरीले।",
+     "प्लूटो क्षुद्रग्रह पट्टी में परिक्रमा करता है।",
+     "सीरीस मंगल का चंद्रमा है।"
+    ],
+    "why": "सूर्य से दूरी पदार्थ तय करती है: वरुण के पार ठंडी काइपर पट्टी में बर्फ़ रहती है, जबकि मंगल और बृहस्पति के बीच गर्म क्षुद्रग्रह पट्टी में चट्टान और धातु। बाकी कथन पट्टियों और पिंडों को गलत जगह रखते हैं।",
+    "alternate": "हर कथन को जोड़ियों से जाँचें: क्षुद्रग्रह पट्टी – मंगल/बृहस्पति – सीरीस – चट्टान; काइपर – वरुण के पार – प्लूटो – बर्फ़।",
+    "hint": "सूर्य के पास गर्मी; दूर ठंड।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC General Science asks where the asteroid belt lies, why Pluto is no longer a planet, what Ceres is, and the difference between meteors and meteorites. These small bodies also matter in real life: space agencies track asteroids that come near Earth, and comets and meteor showers are events people watch in the sky.",
+   "examples": [
+    {
+     "text": "Ceres – asteroid belt",
+     "note": "Largest object between Mars and Jupiter; a dwarf planet."
+    },
+    {
+     "text": "Pluto – Kuiper belt",
+     "note": "Icy body beyond Neptune; a dwarf planet since 2006."
+    },
+    {
+     "text": "A comet's tail points away from the Sun.",
+     "note": "Ice turns to gas near the Sun and is pushed outward."
+    },
+    {
+     "text": "Shooting star = meteor",
+     "note": "A small rock burning in Earth's air – not a star at all."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: Ceres is not in the Kuiper belt.",
+     "note": "Ceres and Pluto are both dwarf planets, but Ceres is in the asteroid belt and Pluto in the Kuiper belt."
+    },
+    {
+     "text": "Trap: meteor vs meteorite.",
+     "note": "Meteor = the streak of light; meteorite = the piece that lands on the ground."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC सामान्य विज्ञान में पूछा जाता है कि क्षुद्रग्रह पट्टी कहाँ है, प्लूटो अब ग्रह क्यों नहीं है, सीरीस क्या है, और उल्का व उल्कापिंड में क्या अंतर है। ये छोटे पिंड असल जीवन में भी ज़रूरी हैं: अंतरिक्ष एजेंसियाँ पृथ्वी के पास आने वाले क्षुद्रग्रहों पर नज़र रखती हैं, और धूमकेतु व उल्का वर्षा लोग आकाश में देखते हैं।",
+   "examples": [
+    {
+     "text": "सीरीस – क्षुद्रग्रह पट्टी",
+     "note": "मंगल और बृहस्पति के बीच का सबसे बड़ा पिंड; बौना ग्रह।"
+    },
+    {
+     "text": "प्लूटो – काइपर पट्टी",
+     "note": "वरुण के पार बर्फ़ीला पिंड; 2006 से बौना ग्रह।"
+    },
+    {
+     "text": "धूमकेतु की पूँछ सूर्य से उल्टी दिशा में होती है।",
+     "note": "सूर्य के पास बर्फ़ गैस बनती है और बाहर की ओर धकेली जाती है।"
+    },
+    {
+     "text": "टूटता तारा = उल्का",
+     "note": "पृथ्वी की हवा में जलता छोटा पत्थर – तारा बिल्कुल नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: सीरीस काइपर पट्टी में नहीं है।",
+     "note": "सीरीस और प्लूटो दोनों बौने ग्रह हैं, पर सीरीस क्षुद्रग्रह पट्टी में और प्लूटो काइपर पट्टी में है।"
+    },
+    {
+     "text": "जाल: उल्का बनाम उल्कापिंड।",
+     "note": "उल्का = रोशनी की लकीर; उल्कापिंड = ज़मीन पर गिरा टुकड़ा।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Moving out from the Sun",
+    "steps": [
+     "Mercury, Venus, Earth, Mars – rocky planets",
+     "Asteroid belt – rocky, metallic; Ceres",
+     "Jupiter, Saturn, Uranus, Neptune – giant planets",
+     "Kuiper belt – icy bodies; Pluto"
+    ]
+   },
+   "hi": {
+    "caption": "सूर्य से बाहर की ओर",
+    "steps": [
+     "बुध, शुक्र, पृथ्वी, मंगल – पथरीले ग्रह",
+     "क्षुद्रग्रह पट्टी – पथरीले, धात्विक; सीरीस",
+     "बृहस्पति, शनि, अरुण, वरुण – विशाल ग्रह",
+     "काइपर पट्टी – बर्फ़ीले पिंड; प्लूटो"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Where does the dwarf planet Ceres orbit?",
+    "steps": [
+     "Ceres is a rocky body, not icy.",
+     "Rocky small bodies gather between Mars and Jupiter."
+    ],
+    "answer": "In the asteroid belt – it is the largest object there."
+   },
+   "hi": {
+    "problem": "बौना ग्रह सीरीस कहाँ परिक्रमा करता है?",
+    "steps": [
+     "सीरीस पथरीला पिंड है, बर्फ़ीला नहीं।",
+     "पथरीले छोटे पिंड मंगल और बृहस्पति के बीच इकट्ठा हैं।"
+    ],
+    "answer": "क्षुद्रग्रह पट्टी में – यह वहाँ का सबसे बड़ा पिंड है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Why was Pluto reclassified as a dwarf planet in 2006?",
+    "steps": [
+     "A full planet must clear its path of other bodies.",
+     "Pluto shares its region (the Kuiper belt) with many icy bodies."
+    ],
+    "answer": "It has not cleared its orbit, so the IAU called it a dwarf planet."
+   },
+   "hi": {
+    "problem": "2006 में प्लूटो को बौना ग्रह क्यों घोषित किया गया?",
+    "steps": [
+     "पूरे ग्रह को अपना रास्ता दूसरे पिंडों से साफ़ करना होता है।",
+     "प्लूटो अपना क्षेत्र (काइपर पट्टी) कई बर्फ़ीले पिंडों के साथ बाँटता है।"
+    ],
+    "answer": "इसने अपनी कक्षा साफ़ नहीं की, इसलिए IAU ने इसे बौना ग्रह कहा।"
+   }
+  },
+  {
+   "en": {
+    "problem": "An icy body is found beyond Neptune. Which belt is it in?",
+    "steps": [
+     "Beyond Neptune → outer, very cold region.",
+     "Icy bodies there form the Kuiper belt."
+    ],
+    "answer": "The Kuiper belt."
+   },
+   "hi": {
+    "problem": "वरुण के पार एक बर्फ़ीला पिंड मिला। यह किस पट्टी में है?",
+    "steps": [
+     "वरुण के पार → बाहरी, बहुत ठंडा क्षेत्र।",
+     "वहाँ के बर्फ़ीले पिंड काइपर पट्टी बनाते हैं।"
+    ],
+    "answer": "काइपर पट्टी।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A 'shooting star' is seen, and later a stone from it is found in a field. Name both.",
+    "steps": [
+     "The streak of light in the sky is a meteor.",
+     "The piece that reaches the ground is a meteorite."
+    ],
+    "answer": "Meteor (light) and meteorite (stone)."
+   },
+   "hi": {
+    "problem": "एक 'टूटता तारा' दिखा, और बाद में उसका एक पत्थर खेत में मिला। दोनों के नाम बताइए।",
+    "steps": [
+     "आकाश में रोशनी की लकीर उल्का है।",
+     "ज़मीन तक पहुँचा टुकड़ा उल्कापिंड है।"
+    ],
+    "answer": "उल्का (रोशनी) और उल्कापिंड (पत्थर)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Statement: 'The asteroid belt lies between Jupiter and Saturn and is mostly icy.' Correct it.",
+    "steps": [
+     "Position: it is between Mars and Jupiter.",
+     "Material: mostly rock and metal; icy bodies belong to the Kuiper belt."
+    ],
+    "answer": "The asteroid belt lies between Mars and Jupiter and is mostly rocky."
+   },
+   "hi": {
+    "problem": "कथन: 'क्षुद्रग्रह पट्टी बृहस्पति और शनि के बीच है और ज़्यादातर बर्फ़ीली है।' इसे सुधारें।",
+    "steps": [
+     "स्थिति: यह मंगल और बृहस्पति के बीच है।",
+     "पदार्थ: ज़्यादातर चट्टान और धातु; बर्फ़ीले पिंड काइपर पट्टी के हैं।"
+    ],
+    "answer": "क्षुद्रग्रह पट्टी मंगल और बृहस्पति के बीच है और ज़्यादातर पथरीली है।"
+   }
+  }
+ ]
+}

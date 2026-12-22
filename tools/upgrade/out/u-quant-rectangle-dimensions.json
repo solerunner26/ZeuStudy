@@ -1,0 +1,472 @@
+{
+ "id": "u-quant-rectangle-dimensions",
+ "subject": "quant",
+ "chapter": "mensuration",
+ "en": {
+  "title": "Rectangle: perimeter and area",
+  "idea": "A rectangle has two pairs of equal sides: the length (l) and the breadth or width (b). The perimeter is the distance around the boundary — what a fence would cover: P = l + b + l + b = 2 × (l + b). The area is the surface inside — what a carpet would cover: A = l × b. Perimeter is measured in metres (m), area in square metres (m²).\n\nWhy the area is l × b: a floor 4 m long and 3 m wide can be covered by 3 rows of 4 one-metre squares, which is 4 × 3 = 12 square metres. And because the perimeter counts each side twice, half the perimeter is exactly l + b.\n\nMethod when one side is missing: 1) Halve the perimeter: l + b = P ÷ 2. 2) Subtract the known side to get the other side. 3) Multiply length × breadth for the area. Going the other way, if the area and one side are known, the other side = area ÷ known side. Always check the units.\n\nIllustration: perimeter 36 m and length 12 m. Half the perimeter = 18 = l + b, so b = 18 − 12 = 6 m. Area = 12 × 6 = 72 m². A common mistake is 12 × 12 = 144, which uses the length twice.",
+  "example": [
+   "A rectangle has perimeter 36 m and length 12 m. What is its area?",
+   "l + b = 36 ÷ 2 = 18.",
+   "b = 18 − 12 = 6 m.",
+   "Area = 12 × 6 = 72.",
+   "72 m²."
+  ]
+ },
+ "hi": {
+  "title": "आयत: परिमाप और क्षेत्रफल (Perimeter and area)",
+  "idea": "आयत में बराबर भुजाओं के दो जोड़े होते हैं: लंबाई (l) और चौड़ाई (b)। परिमाप (perimeter) सीमा के चारों ओर की दूरी है — जितनी बाड़ (fence) लगेगी: P = l + b + l + b = 2 × (l + b)। क्षेत्रफल (area) अंदर की सतह है — जितना कालीन लगेगा: A = l × b। परिमाप मीटर (m) में, क्षेत्रफल वर्ग मीटर (m²) में मापा जाता है।\n\nक्षेत्रफल l × b क्यों: 4 m लंबे और 3 m चौड़े फ़र्श को एक-एक मीटर के 4 वर्गों की 3 पंक्तियों से ढका जा सकता है, यानी 4 × 3 = 12 वर्ग मीटर। और परिमाप में हर भुजा दो बार गिनी जाती है, इसलिए आधा परिमाप ठीक l + b है।\n\nजब एक भुजा पता न हो, तरीका: 1) परिमाप आधा करें: l + b = P ÷ 2। 2) ज्ञात भुजा घटाकर दूसरी भुजा निकालें। 3) क्षेत्रफल के लिए लंबाई × चौड़ाई करें। उल्टा, अगर क्षेत्रफल और एक भुजा पता हो, तो दूसरी भुजा = क्षेत्रफल ÷ ज्ञात भुजा। इकाइयाँ हमेशा जाँचें।\n\nउदाहरण: परिमाप 36 m और लंबाई 12 m। आधा परिमाप = 18 = l + b, तो b = 18 − 12 = 6 m। क्षेत्रफल = 12 × 6 = 72 m²। आम गलती 12 × 12 = 144 है, जिसमें लंबाई दो बार ली गई।",
+  "example": [
+   "एक आयत का परिमाप 36 m और लंबाई 12 m है। उसका क्षेत्रफल क्या है?",
+   "l + b = 36 ÷ 2 = 18।",
+   "b = 18 − 12 = 6 m।",
+   "क्षेत्रफल = 12 × 6 = 72।",
+   "72 m²।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-11-1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "A rectangle has perimeter 36 m and length 12 m. What is its area in square metres?",
+    "options": [
+     "144",
+     "72",
+     "36",
+     "18"
+    ],
+    "why": "Half the perimeter: 36 ÷ 2 = 18 = l + b. Width = 18 − 12 = 6 m. Area = 12 × 6 = 72 m².",
+    "alternate": "Take away both lengths from the perimeter: 36 − 2 × 12 = 12, which is two widths, so width = 6 m and area = 12 × 6 = 72 m².",
+    "hint": "First find the missing side from the perimeter, then multiply length × width."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 36 मीटर और लंबाई 12 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "144",
+     "72",
+     "36",
+     "18"
+    ],
+    "why": "आधा परिमाप: 36 ÷ 2 = 18 = l + b। चौड़ाई = 18 − 12 = 6 m। क्षेत्रफल = 12 × 6 = 72 m²।",
+    "alternate": "परिमाप में से दोनों लंबाइयाँ घटाएँ: 36 − 2 × 12 = 12, जो दो चौड़ाइयाँ हैं, तो चौड़ाई = 6 m और क्षेत्रफल = 12 × 6 = 72 m²।",
+    "hint": "पहले परिमाप से छूटी भुजा निकालें, फिर लंबाई × चौड़ाई करें।"
+   }
+  },
+  {
+   "id": "Maths-11-2",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "A rectangle has perimeter 42 m and length 14 m. What is its area in square metres?",
+    "options": [
+     "21",
+     "42",
+     "98",
+     "196"
+    ],
+    "why": "Half the perimeter: 42 ÷ 2 = 21 = l + b. Width = 21 − 14 = 7 m. Area = 14 × 7 = 98 m².",
+    "alternate": "Take away both lengths from the perimeter: 42 − 2 × 14 = 14, which is two widths, so width = 7 m and area = 14 × 7 = 98 m².",
+    "hint": "First find the missing side from the perimeter, then multiply length × width."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 42 मीटर और लंबाई 14 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "21",
+     "42",
+     "98",
+     "196"
+    ],
+    "why": "आधा परिमाप: 42 ÷ 2 = 21 = l + b। चौड़ाई = 21 − 14 = 7 m। क्षेत्रफल = 14 × 7 = 98 m²।",
+    "alternate": "परिमाप में से दोनों लंबाइयाँ घटाएँ: 42 − 2 × 14 = 14, जो दो चौड़ाइयाँ हैं, तो चौड़ाई = 7 m और क्षेत्रफल = 14 × 7 = 98 m²।",
+    "hint": "पहले परिमाप से छूटी भुजा निकालें, फिर लंबाई × चौड़ाई करें।"
+   }
+  },
+  {
+   "id": "Maths-11-3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "A rectangle has perimeter 48 m and length 16 m. What is its area in square metres?",
+    "options": [
+     "256",
+     "48",
+     "24",
+     "128"
+    ],
+    "why": "Half the perimeter: 48 ÷ 2 = 24 = l + b. Width = 24 − 16 = 8 m. Area = 16 × 8 = 128 m².",
+    "alternate": "Take away both lengths from the perimeter: 48 − 2 × 16 = 16, which is two widths, so width = 8 m and area = 16 × 8 = 128 m².",
+    "hint": "First find the missing side from the perimeter, then multiply length × width."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 48 मीटर और लंबाई 16 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "256",
+     "48",
+     "24",
+     "128"
+    ],
+    "why": "आधा परिमाप: 48 ÷ 2 = 24 = l + b। चौड़ाई = 24 − 16 = 8 m। क्षेत्रफल = 16 × 8 = 128 m²।",
+    "alternate": "परिमाप में से दोनों लंबाइयाँ घटाएँ: 48 − 2 × 16 = 16, जो दो चौड़ाइयाँ हैं, तो चौड़ाई = 8 m और क्षेत्रफल = 16 × 8 = 128 m²।",
+    "hint": "पहले परिमाप से छूटी भुजा निकालें, फिर लंबाई × चौड़ाई करें।"
+   }
+  },
+  {
+   "id": "Maths-26-1",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "A rectangle has perimeter 54 m and length 18 m. What is its area in square metres?",
+    "options": [
+     "27",
+     "54",
+     "162",
+     "324"
+    ],
+    "why": "Half the perimeter: 54 ÷ 2 = 27 = l + b. Width = 27 − 18 = 9 m. Area = 18 × 9 = 162 m².",
+    "alternate": "Take away both lengths from the perimeter: 54 − 2 × 18 = 18, which is two widths, so width = 9 m and area = 18 × 9 = 162 m².",
+    "hint": "First find the missing side from the perimeter, then multiply length × width."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 54 मीटर और लंबाई 18 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "27",
+     "54",
+     "162",
+     "324"
+    ],
+    "why": "आधा परिमाप: 54 ÷ 2 = 27 = l + b। चौड़ाई = 27 − 18 = 9 m। क्षेत्रफल = 18 × 9 = 162 m²।",
+    "alternate": "परिमाप में से दोनों लंबाइयाँ घटाएँ: 54 − 2 × 18 = 18, जो दो चौड़ाइयाँ हैं, तो चौड़ाई = 9 m और क्षेत्रफल = 18 × 9 = 162 m²।",
+    "hint": "पहले परिमाप से छूटी भुजा निकालें, फिर लंबाई × चौड़ाई करें।"
+   }
+  },
+  {
+   "id": "Maths-26-2",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "A rectangle has perimeter 60 m and length 20 m. What is its area in square metres?",
+    "options": [
+     "400",
+     "60",
+     "30",
+     "200"
+    ],
+    "why": "Half the perimeter: 60 ÷ 2 = 30 = l + b. Width = 30 − 20 = 10 m. Area = 20 × 10 = 200 m².",
+    "alternate": "Take away both lengths from the perimeter: 60 − 2 × 20 = 20, which is two widths, so width = 10 m and area = 20 × 10 = 200 m².",
+    "hint": "First find the missing side from the perimeter, then multiply length × width."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 60 मीटर और लंबाई 20 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "400",
+     "60",
+     "30",
+     "200"
+    ],
+    "why": "आधा परिमाप: 60 ÷ 2 = 30 = l + b। चौड़ाई = 30 − 20 = 10 m। क्षेत्रफल = 20 × 10 = 200 m²।",
+    "alternate": "परिमाप में से दोनों लंबाइयाँ घटाएँ: 60 − 2 × 20 = 20, जो दो चौड़ाइयाँ हैं, तो चौड़ाई = 10 m और क्षेत्रफल = 20 × 10 = 200 m²।",
+    "hint": "पहले परिमाप से छूटी भुजा निकालें, फिर लंबाई × चौड़ाई करें।"
+   }
+  },
+  {
+   "id": "Maths-26-3",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A rectangle has perimeter 66 m and length 22 m. What is its area in square metres?",
+    "options": [
+     "242",
+     "33",
+     "66",
+     "484"
+    ],
+    "why": "Half the perimeter: 66 ÷ 2 = 33 = l + b. Width = 33 − 22 = 11 m. Area = 22 × 11 = 242 m².",
+    "alternate": "Take away both lengths from the perimeter: 66 − 2 × 22 = 22, which is two widths, so width = 11 m and area = 22 × 11 = 242 m².",
+    "hint": "First find the missing side from the perimeter, then multiply length × width."
+   },
+   "hi": {
+    "stem": "आयत का परिमाप 66 मीटर और लंबाई 22 मीटर है। क्षेत्रफल कितने वर्ग मीटर है?",
+    "options": [
+     "242",
+     "33",
+     "66",
+     "484"
+    ],
+    "why": "आधा परिमाप: 66 ÷ 2 = 33 = l + b। चौड़ाई = 33 − 22 = 11 m। क्षेत्रफल = 22 × 11 = 242 m²।",
+    "alternate": "परिमाप में से दोनों लंबाइयाँ घटाएँ: 66 − 2 × 22 = 22, जो दो चौड़ाइयाँ हैं, तो चौड़ाई = 11 m और क्षेत्रफल = 22 × 11 = 242 m²।",
+    "hint": "पहले परिमाप से छूटी भुजा निकालें, फिर लंबाई × चौड़ाई करें।"
+   }
+  },
+  {
+   "id": "Maths-26-4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "The area of a rectangular room is 96 m² and its length is 12 m. Find its perimeter in metres.",
+    "options": [
+     "40",
+     "20",
+     "48",
+     "96"
+    ],
+    "why": "Breadth = 96 ÷ 12 = 8 m. Perimeter = 2 × (12 + 8) = 40 m.",
+    "alternate": "l + b = 12 + 8 = 20 is only half the boundary; double it to get 40.",
+    "hint": "Find the breadth from the area first, then go round all four sides."
+   },
+   "hi": {
+    "stem": "एक आयताकार कमरे का क्षेत्रफल 96 m² और लंबाई 12 m है। उसका परिमाप मीटर में ज्ञात करें।",
+    "options": [
+     "40",
+     "20",
+     "48",
+     "96"
+    ],
+    "why": "चौड़ाई = 96 ÷ 12 = 8 m। परिमाप = 2 × (12 + 8) = 40 m।",
+    "alternate": "l + b = 12 + 8 = 20 केवल आधी सीमा है; दोगुना करने पर 40।",
+    "hint": "पहले क्षेत्रफल से चौड़ाई निकालें, फिर चारों भुजाओं का योग लें।"
+   }
+  },
+  {
+   "id": "Maths-26-5",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "The length of a rectangle is 4 m more than its breadth, and its perimeter is 56 m. Find its area in square metres.",
+    "options": [
+     "196",
+     "180",
+     "192",
+     "224"
+    ],
+    "why": "l + b = 56 ÷ 2 = 28 and l − b = 4. So l = (28 + 4) ÷ 2 = 16 m and b = 12 m. Area = 16 × 12 = 192.",
+    "alternate": "Let b = x, l = x + 4: 2(2x + 4) = 56, so x = 12. Area = 12 × 16 = 192.",
+    "hint": "Half the perimeter gives l + b; you also know l − b. Find both sides before multiplying."
+   },
+   "hi": {
+    "stem": "एक आयत की लंबाई उसकी चौड़ाई से 4 m ज़्यादा है, और उसका परिमाप 56 m है। उसका क्षेत्रफल वर्ग मीटर में ज्ञात करें।",
+    "options": [
+     "196",
+     "180",
+     "192",
+     "224"
+    ],
+    "why": "l + b = 56 ÷ 2 = 28 और l − b = 4। तो l = (28 + 4) ÷ 2 = 16 m और b = 12 m। क्षेत्रफल = 16 × 12 = 192।",
+    "alternate": "b = x, l = x + 4 मानें: 2(2x + 4) = 56, तो x = 12। क्षेत्रफल = 12 × 16 = 192।",
+    "hint": "आधे परिमाप से l + b मिलता है; l − b भी पता है। गुणा करने से पहले दोनों भुजाएँ निकालें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Mensuration questions about fields, rooms, carpets, fencing, painting and tiles appear in every SSC paper, and rectangles are the base of most of them. Many questions give the perimeter and one side, or the area and one side, and ask for the rest. Mixing up perimeter (boundary) and area (surface) is the most common error.",
+   "examples": [
+    {
+     "text": "l = 8 m, b = 5 m: P = 2 × 13 = 26 m, A = 40 m².",
+     "note": "Perimeter adds the sides; area multiplies them."
+    },
+    {
+     "text": "P = 30 m, b = 6 m: l = 15 − 6 = 9 m.",
+     "note": "Half the perimeter is l + b."
+    },
+    {
+     "text": "A = 48 m², l = 8 m: b = 48 ÷ 8 = 6 m.",
+     "note": "Area ÷ one side gives the other side."
+    },
+    {
+     "text": "A square of side 7 m: P = 4 × 7 = 28 m, A = 49 m².",
+     "note": "A square is a rectangle with l = b."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The same perimeter can give different areas.",
+     "note": "A 9 m × 1 m rectangle and a 5 m × 5 m square both have perimeter 20 m, but their areas are 9 m² and 25 m²."
+    },
+    {
+     "text": "Units of area are squared.",
+     "note": "1 m = 100 cm, but 1 m² = 100 × 100 = 10000 cm²."
+    }
+   ]
+  },
+  "hi": {
+   "why": "खेत, कमरे, कालीन, बाड़, पुताई और टाइलों पर क्षेत्रमिति (Mensuration) के प्रश्न हर SSC पेपर में आते हैं, और इनमें से ज़्यादातर का आधार आयत है। कई प्रश्न परिमाप और एक भुजा, या क्षेत्रफल और एक भुजा देकर बाकी पूछते हैं। परिमाप (सीमा) और क्षेत्रफल (सतह) को मिला देना सबसे आम गलती है।",
+   "examples": [
+    {
+     "text": "l = 8 m, b = 5 m: P = 2 × 13 = 26 m, A = 40 m²।",
+     "note": "परिमाप में भुजाएँ जुड़ती हैं; क्षेत्रफल में गुणा होती हैं।"
+    },
+    {
+     "text": "P = 30 m, b = 6 m: l = 15 − 6 = 9 m।",
+     "note": "आधा परिमाप l + b है।"
+    },
+    {
+     "text": "A = 48 m², l = 8 m: b = 48 ÷ 8 = 6 m।",
+     "note": "क्षेत्रफल ÷ एक भुजा = दूसरी भुजा।"
+    },
+    {
+     "text": "7 m भुजा वाला वर्ग: P = 4 × 7 = 28 m, A = 49 m²।",
+     "note": "वर्ग वह आयत है जिसमें l = b।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "एक जैसे परिमाप से अलग क्षेत्रफल हो सकते हैं।",
+     "note": "9 m × 1 m आयत और 5 m × 5 m वर्ग दोनों का परिमाप 20 m है, पर क्षेत्रफल 9 m² और 25 m² हैं।"
+    },
+    {
+     "text": "क्षेत्रफल की इकाई वर्ग में होती है।",
+     "note": "1 m = 100 cm, पर 1 m² = 100 × 100 = 10000 cm²।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Perimeter 36 m, length 12 m",
+    "parts": [
+     {
+      "text": "P = 36 m",
+      "tag": "boundary: 2 × (l + b)"
+     },
+     {
+      "text": "l + b = 18",
+      "tag": "half the perimeter"
+     },
+     {
+      "text": "b = 18 − 12 = 6 m",
+      "tag": "the missing side"
+     },
+     {
+      "text": "A = 12 × 6 = 72 m²",
+      "tag": "surface: l × b"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "परिमाप 36 m, लंबाई 12 m",
+    "parts": [
+     {
+      "text": "P = 36 m",
+      "tag": "सीमा: 2 × (l + b)"
+     },
+     {
+      "text": "l + b = 18",
+      "tag": "आधा परिमाप"
+     },
+     {
+      "text": "b = 18 − 12 = 6 m",
+      "tag": "छूटी हुई भुजा"
+     },
+     {
+      "text": "A = 12 × 6 = 72 m²",
+      "tag": "सतह: l × b"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A rectangle has perimeter 36 m and length 12 m. What is its area?",
+    "steps": [
+     "l + b = 36 ÷ 2 = 18.",
+     "b = 18 − 12 = 6 m.",
+     "Area = 12 × 6 = 72."
+    ],
+    "answer": "72 m²."
+   },
+   "hi": {
+    "problem": "एक आयत का परिमाप 36 m और लंबाई 12 m है। उसका क्षेत्रफल क्या है?",
+    "steps": [
+     "l + b = 36 ÷ 2 = 18।",
+     "b = 18 − 12 = 6 m।",
+     "क्षेत्रफल = 12 × 6 = 72।"
+    ],
+    "answer": "72 m²।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A rectangular plot has area 180 m² and breadth 12 m. Find its perimeter.",
+    "steps": [
+     "l = 180 ÷ 12 = 15 m.",
+     "P = 2 × (15 + 12) = 54."
+    ],
+    "answer": "54 m."
+   },
+   "hi": {
+    "problem": "एक आयताकार भूखंड का क्षेत्रफल 180 m² और चौड़ाई 12 m है। उसका परिमाप ज्ञात करें।",
+    "steps": [
+     "l = 180 ÷ 12 = 15 m।",
+     "P = 2 × (15 + 12) = 54।"
+    ],
+    "answer": "54 m।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A field 40 m long and 25 m wide is to be fenced at ₹15 per metre. Find the cost.",
+    "steps": [
+     "Fence = perimeter = 2 × (40 + 25) = 130 m.",
+     "Cost = 130 × 15 = 1950."
+    ],
+    "answer": "₹1950."
+   },
+   "hi": {
+    "problem": "40 m लंबे और 25 m चौड़े खेत पर ₹15 प्रति मीटर से बाड़ लगानी है। खर्च ज्ञात करें।",
+    "steps": [
+     "बाड़ = परिमाप = 2 × (40 + 25) = 130 m।",
+     "खर्च = 130 × 15 = 1950।"
+    ],
+    "answer": "₹1950।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The sides of a rectangle are in the ratio 3 : 2 and its perimeter is 50 m. Find its area.",
+    "steps": [
+     "l + b = 50 ÷ 2 = 25 = 5 parts.",
+     "1 part = 5, so l = 15 m and b = 10 m.",
+     "Area = 15 × 10 = 150."
+    ],
+    "answer": "150 m²."
+   },
+   "hi": {
+    "problem": "एक आयत की भुजाएँ 3 : 2 के अनुपात में हैं और परिमाप 50 m है। उसका क्षेत्रफल ज्ञात करें।",
+    "steps": [
+     "l + b = 50 ÷ 2 = 25 = 5 हिस्से।",
+     "1 हिस्सा = 5, तो l = 15 m और b = 10 m।",
+     "क्षेत्रफल = 15 × 10 = 150।"
+    ],
+    "answer": "150 m²।"
+   }
+  },
+  {
+   "en": {
+    "problem": "How many square tiles of side 50 cm are needed to cover a floor 5 m by 4 m?",
+    "steps": [
+     "Floor = 500 cm × 400 cm.",
+     "Tiles along the length = 500 ÷ 50 = 10; along the width = 400 ÷ 50 = 8.",
+     "Tiles = 10 × 8 = 80."
+    ],
+    "answer": "80 tiles."
+   },
+   "hi": {
+    "problem": "5 m × 4 m के फ़र्श को ढकने के लिए 50 cm भुजा वाली कितनी वर्गाकार टाइलें चाहिए?",
+    "steps": [
+     "फ़र्श = 500 cm × 400 cm।",
+     "लंबाई में टाइलें = 500 ÷ 50 = 10; चौड़ाई में = 400 ÷ 50 = 8।",
+     "टाइलें = 10 × 8 = 80।"
+    ],
+    "answer": "80 टाइलें।"
+   }
+  }
+ ]
+}

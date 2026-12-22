@@ -1,0 +1,488 @@
+{
+ "id": "u-quant-percentage-growth",
+ "subject": "quant",
+ "chapter": "percentage",
+ "en": {
+  "title": "Percentage increase and decrease",
+  "idea": "Per cent means 'out of 100'. 10% of a number is 10 out of every 100, so 10% of 500 = 500 × 10 ÷ 100 = 50. A percentage change compares how much something changed with where it started.\n\nFormula: percentage change = (new − old) ÷ old × 100. The old (starting) value is the base, the 100%. If a fee rises from ₹500 to ₹550, the rise is ₹50, and 50 out of 500 is 10%. If the price later falls back from ₹550 to ₹500, the fall is again ₹50, but now the base is 550, so the fall is only about 9.09%. The same change gives different percentages because the base is different.\n\nMethod: 1) Find the change = new − old. 2) Circle the old value: that is the base. 3) Divide the change by the old value and multiply by 100. To go forward from a percentage: new = old × (100 + r) ÷ 100 for a rise of r%, and old × (100 − r) ÷ 100 for a fall of r%.\n\nIllustration: a fee goes from ₹600 to ₹750. Change = 150. Base = 600. 150 ÷ 600 × 100 = 25%. Check: 25% of 600 = 150, and 600 + 150 = 750.",
+  "example": [
+   "A course fee rises from ₹500 to ₹550. What is the percentage increase?",
+   "Change = 550 − 500 = 50.",
+   "Base = the old fee, 500.",
+   "50 ÷ 500 × 100 = 10.",
+   "10%."
+  ]
+ },
+ "hi": {
+  "title": "प्रतिशत वृद्धि और कमी (Percentage change)",
+  "idea": "प्रतिशत (per cent) का अर्थ है 'हर 100 में से'। किसी संख्या का 10% यानी हर 100 में से 10, तो 500 का 10% = 500 × 10 ÷ 100 = 50। प्रतिशत बदलाव यह बताता है कि कोई चीज़ अपनी शुरुआत की तुलना में कितनी बदली।\n\nसूत्र: प्रतिशत बदलाव = (नया − पुराना) ÷ पुराना × 100। पुराना (शुरुआती) मान आधार है, यही 100% है। अगर फ़ीस ₹500 से ₹550 होती है, तो बढ़त ₹50 है, और 500 में से 50 यानी 10%। अगर बाद में कीमत ₹550 से वापस ₹500 हो जाए, तो कमी फिर ₹50 है, पर अब आधार 550 है, इसलिए कमी लगभग 9.09% ही है। आधार अलग होने से एक जैसा बदलाव अलग प्रतिशत देता है।\n\nतरीका: 1) बदलाव = नया − पुराना निकालें। 2) पुराने मान पर गोला लगाएँ: वही आधार है। 3) बदलाव को पुराने मान से भाग दें और 100 से गुणा करें। प्रतिशत से आगे जाना हो तो: r% बढ़त पर नया = पुराना × (100 + r) ÷ 100, और r% कमी पर पुराना × (100 − r) ÷ 100।\n\nउदाहरण: फ़ीस ₹600 से ₹750 होती है। बदलाव = 150। आधार = 600। 150 ÷ 600 × 100 = 25%। जाँच: 600 का 25% = 150, और 600 + 150 = 750।",
+  "example": [
+   "एक कोर्स की फ़ीस ₹500 से ₹550 हो जाती है। प्रतिशत वृद्धि कितनी है?",
+   "बदलाव = 550 − 500 = 50।",
+   "आधार = पुरानी फ़ीस, 500।",
+   "50 ÷ 500 × 100 = 10।",
+   "10%।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-01-1",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "A course fee rises from ₹500 to ₹550. What is the percentage increase?",
+    "options": [
+     "20",
+     "5",
+     "15",
+     "10"
+    ],
+    "why": "Rise = 550 − 500 = 50. Base = the old fee, 500. 50 ÷ 500 × 100 = 10%.",
+    "alternate": "New ÷ old = 550 ÷ 500 = 1.1, so the new fee is 110% of the old one: a rise of 10%.",
+    "hint": "Divide the change by the old (starting) fee, not by the new one."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹500 से ₹550 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "20",
+     "5",
+     "15",
+     "10"
+    ],
+    "why": "बढ़त = 550 − 500 = 50। आधार = पुरानी फ़ीस, 500। 50 ÷ 500 × 100 = 10%।",
+    "alternate": "नया ÷ पुराना = 550 ÷ 500 = 1.1, यानी नई फ़ीस पुरानी की 110% है: 10% की बढ़त।",
+    "hint": "बदलाव को पुरानी (शुरुआती) फ़ीस से भाग दें, नई से नहीं।"
+   }
+  },
+  {
+   "id": "Maths-01-2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A course fee rises from ₹600 to ₹750. What is the percentage increase?",
+    "options": [
+     "25",
+     "30",
+     "20",
+     "50"
+    ],
+    "why": "Rise = 750 − 600 = 150. Base = the old fee, 600. 150 ÷ 600 × 100 = 25%.",
+    "alternate": "New ÷ old = 750 ÷ 600 = 1.25, so the new fee is 125% of the old one: a rise of 25%.",
+    "hint": "Divide the change by the old (starting) fee, not by the new one."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹600 से ₹750 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "25",
+     "30",
+     "20",
+     "50"
+    ],
+    "why": "बढ़त = 750 − 600 = 150। आधार = पुरानी फ़ीस, 600। 150 ÷ 600 × 100 = 25%।",
+    "alternate": "नया ÷ पुराना = 750 ÷ 600 = 1.25, यानी नई फ़ीस पुरानी की 125% है: 25% की बढ़त।",
+    "hint": "बदलाव को पुरानी (शुरुआती) फ़ीस से भाग दें, नई से नहीं।"
+   }
+  },
+  {
+   "id": "Maths-01-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "A course fee rises from ₹700 to ₹840. What is the percentage increase?",
+    "options": [
+     "40",
+     "20",
+     "15",
+     "25"
+    ],
+    "why": "Rise = 840 − 700 = 140. Base = the old fee, 700. 140 ÷ 700 × 100 = 20%.",
+    "alternate": "New ÷ old = 840 ÷ 700 = 1.2, so the new fee is 120% of the old one: a rise of 20%.",
+    "hint": "Divide the change by the old (starting) fee, not by the new one."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹700 से ₹840 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "40",
+     "20",
+     "15",
+     "25"
+    ],
+    "why": "बढ़त = 840 − 700 = 140। आधार = पुरानी फ़ीस, 700। 140 ÷ 700 × 100 = 20%।",
+    "alternate": "नया ÷ पुराना = 840 ÷ 700 = 1.2, यानी नई फ़ीस पुरानी की 120% है: 20% की बढ़त।",
+    "hint": "बदलाव को पुरानी (शुरुआती) फ़ीस से भाग दें, नई से नहीं।"
+   }
+  },
+  {
+   "id": "Maths-16-1",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A course fee rises from ₹800 to ₹920. What is the percentage increase?",
+    "options": [
+     "15",
+     "20",
+     "10",
+     "30"
+    ],
+    "why": "Rise = 920 − 800 = 120. Base = the old fee, 800. 120 ÷ 800 × 100 = 15%.",
+    "alternate": "New ÷ old = 920 ÷ 800 = 1.15, so the new fee is 115% of the old one: a rise of 15%.",
+    "hint": "Divide the change by the old (starting) fee, not by the new one."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹800 से ₹920 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "15",
+     "20",
+     "10",
+     "30"
+    ],
+    "why": "बढ़त = 920 − 800 = 120। आधार = पुरानी फ़ीस, 800। 120 ÷ 800 × 100 = 15%।",
+    "alternate": "नया ÷ पुराना = 920 ÷ 800 = 1.15, यानी नई फ़ीस पुरानी की 115% है: 15% की बढ़त।",
+    "hint": "बदलाव को पुरानी (शुरुआती) फ़ीस से भाग दें, नई से नहीं।"
+   }
+  },
+  {
+   "id": "Maths-16-2",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A course fee rises from ₹900 to ₹1170. What is the percentage increase?",
+    "options": [
+     "60",
+     "30",
+     "25",
+     "35"
+    ],
+    "why": "Rise = 1170 − 900 = 270. Base = the old fee, 900. 270 ÷ 900 × 100 = 30%.",
+    "alternate": "New ÷ old = 1170 ÷ 900 = 1.3, so the new fee is 130% of the old one: a rise of 30%.",
+    "hint": "Divide the change by the old (starting) fee, not by the new one."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹900 से ₹1170 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "60",
+     "30",
+     "25",
+     "35"
+    ],
+    "why": "बढ़त = 1170 − 900 = 270। आधार = पुरानी फ़ीस, 900। 270 ÷ 900 × 100 = 30%।",
+    "alternate": "नया ÷ पुराना = 1170 ÷ 900 = 1.3, यानी नई फ़ीस पुरानी की 130% है: 30% की बढ़त।",
+    "hint": "बदलाव को पुरानी (शुरुआती) फ़ीस से भाग दें, नई से नहीं।"
+   }
+  },
+  {
+   "id": "Maths-16-3",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "A course fee rises from ₹1000 to ₹1400. What is the percentage increase?",
+    "options": [
+     "45",
+     "35",
+     "40",
+     "80"
+    ],
+    "why": "Rise = 1400 − 1000 = 400. Base = the old fee, 1000. 400 ÷ 1000 × 100 = 40%.",
+    "alternate": "New ÷ old = 1400 ÷ 1000 = 1.4, so the new fee is 140% of the old one: a rise of 40%.",
+    "hint": "Divide the change by the old (starting) fee, not by the new one."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹1000 से ₹1400 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "45",
+     "35",
+     "40",
+     "80"
+    ],
+    "why": "बढ़त = 1400 − 1000 = 400। आधार = पुरानी फ़ीस, 1000। 400 ÷ 1000 × 100 = 40%।",
+    "alternate": "नया ÷ पुराना = 1400 ÷ 1000 = 1.4, यानी नई फ़ीस पुरानी की 140% है: 40% की बढ़त।",
+    "hint": "बदलाव को पुरानी (शुरुआती) फ़ीस से भाग दें, नई से नहीं।"
+   }
+  },
+  {
+   "id": "Maths-16-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The price of rice falls from ₹50 per kg to ₹40 per kg. What is the percentage decrease?",
+    "options": [
+     "25%",
+     "10%",
+     "20%",
+     "15%"
+    ],
+    "why": "Fall = 50 − 40 = 10. Base = old price 50. 10 ÷ 50 × 100 = 20.",
+    "alternate": "New ÷ old = 40 ÷ 50 = 0.8 = 80%, so the price fell by 100 − 80 = 20%.",
+    "hint": "Divide the fall by the old price ₹50, not by ₹40."
+   },
+   "hi": {
+    "stem": "चावल की कीमत ₹50 प्रति kg से घटकर ₹40 प्रति kg हो जाती है। प्रतिशत कमी कितनी है?",
+    "options": [
+     "25%",
+     "10%",
+     "20%",
+     "15%"
+    ],
+    "why": "कमी = 50 − 40 = 10। आधार = पुरानी कीमत 50। 10 ÷ 50 × 100 = 20।",
+    "alternate": "नया ÷ पुराना = 40 ÷ 50 = 0.8 = 80%, तो कीमत 100 − 80 = 20% घटी।",
+    "hint": "कमी को पुरानी कीमत ₹50 से भाग दें, ₹40 से नहीं।"
+   }
+  },
+  {
+   "id": "Maths-16-5",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "A number is first increased by 20% and then the result is decreased by 20%. What is the net change in the number?",
+    "options": [
+     "4% decrease",
+     "No change",
+     "4% increase",
+     "2% decrease"
+    ],
+    "why": "Take the number as 100. After +20%: 120. After −20% of 120 (that is 24): 96. Net change = 96 − 100 = −4, a 4% decrease.",
+    "alternate": "Use the factors: 1.2 × 0.8 = 0.96, which is 4% less than 1.",
+    "hint": "The second 20% is taken on the increased value, not on the original."
+   },
+   "hi": {
+    "stem": "एक संख्या पहले 20% बढ़ाई जाती है और फिर नतीजे को 20% घटाया जाता है। संख्या में कुल बदलाव क्या है?",
+    "options": [
+     "4% कमी",
+     "कोई बदलाव नहीं",
+     "4% वृद्धि",
+     "2% कमी"
+    ],
+    "why": "संख्या 100 मानें। +20% के बाद: 120। 120 का 20% (यानी 24) घटाने के बाद: 96। कुल बदलाव = 96 − 100 = −4, यानी 4% कमी।",
+    "alternate": "गुणक से: 1.2 × 0.8 = 0.96, जो 1 से 4% कम है।",
+    "hint": "दूसरा 20% बढ़े हुए मान पर लगता है, मूल पर नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Price rises, salary hikes, population growth and changes in exam results are all reported as percentages. Percentage is the base of Profit and Loss, Interest, Discount and Data Interpretation, so SSC tests it directly and inside other chapters. The usual trap is dividing by the new value instead of the old one.",
+   "examples": [
+    {
+     "text": "200 → 250: rise 50, and 50 ÷ 200 × 100 = 25%.",
+     "note": "Divide by the starting value 200."
+    },
+    {
+     "text": "250 → 200: fall 50, and 50 ÷ 250 × 100 = 20%.",
+     "note": "The same change of 50 on a different base gives a different percentage."
+    },
+    {
+     "text": "Salary ₹20000 raised by 15%: 20000 × 115 ÷ 100 = ₹23000.",
+     "note": "A 15% rise means 115% of the old salary."
+    },
+    {
+     "text": "A population of 50000 falls by 8%: 50000 × 92 ÷ 100 = 46000.",
+     "note": "A fall of 8% leaves 92%."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "A rise of 20% followed by a fall of 20% does not bring you back.",
+     "note": "100 → 120 → 96: a net fall of 4%, because the second 20% is taken on 120."
+    },
+    {
+     "text": "Percentage points are not per cent.",
+     "note": "A rate going from 10% to 12% rises by 2 percentage points, which is a 20% increase in the rate."
+    }
+   ]
+  },
+  "hi": {
+   "why": "कीमतों में बढ़त, वेतन वृद्धि, जनसंख्या वृद्धि और परीक्षा परिणामों में बदलाव सब प्रतिशत में बताए जाते हैं। प्रतिशत लाभ-हानि, ब्याज, छूट और आँकड़ों की व्याख्या (DI) का आधार है, इसलिए SSC इसे सीधे भी और दूसरे अध्यायों के अंदर भी पूछता है। आम जाल है पुराने मान के बजाय नए मान से भाग देना।",
+   "examples": [
+    {
+     "text": "200 → 250: बढ़त 50, और 50 ÷ 200 × 100 = 25%।",
+     "note": "शुरुआती मान 200 से भाग दें।"
+    },
+    {
+     "text": "250 → 200: कमी 50, और 50 ÷ 250 × 100 = 20%।",
+     "note": "50 का वही बदलाव अलग आधार पर अलग प्रतिशत देता है।"
+    },
+    {
+     "text": "₹20000 वेतन में 15% बढ़त: 20000 × 115 ÷ 100 = ₹23000।",
+     "note": "15% बढ़त का अर्थ पुराने वेतन का 115%।"
+    },
+    {
+     "text": "50000 की जनसंख्या 8% घटती है: 50000 × 92 ÷ 100 = 46000।",
+     "note": "8% कमी के बाद 92% बचता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "20% बढ़त के बाद 20% कमी से आप वापस नहीं पहुँचते।",
+     "note": "100 → 120 → 96: कुल 4% कमी, क्योंकि दूसरा 20% 120 पर लगता है।"
+    },
+    {
+     "text": "प्रतिशत अंक (percentage points) और प्रतिशत अलग हैं।",
+     "note": "दर 10% से 12% होने पर वह 2 प्रतिशत अंक बढ़ती है, जो दर में 20% की बढ़त है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Same change of ₹50, different base",
+    "left": {
+     "title": "Rise: 500 → 550",
+     "items": [
+      "Change = 50",
+      "Base = old value = 500",
+      "50 ÷ 500 × 100 = 10%"
+     ]
+    },
+    "right": {
+     "title": "Fall: 550 → 500",
+     "items": [
+      "Change = 50",
+      "Base = old value = 550",
+      "50 ÷ 550 × 100 ≈ 9.09%"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "₹50 का वही बदलाव, अलग आधार",
+    "left": {
+     "title": "बढ़त: 500 → 550",
+     "items": [
+      "बदलाव = 50",
+      "आधार = पुराना मान = 500",
+      "50 ÷ 500 × 100 = 10%"
+     ]
+    },
+    "right": {
+     "title": "कमी: 550 → 500",
+     "items": [
+      "बदलाव = 50",
+      "आधार = पुराना मान = 550",
+      "50 ÷ 550 × 100 ≈ 9.09%"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A course fee rises from ₹500 to ₹550. What is the percentage increase?",
+    "steps": [
+     "Change = 550 − 500 = 50.",
+     "Base = the old fee, 500.",
+     "50 ÷ 500 × 100 = 10."
+    ],
+    "answer": "10%."
+   },
+   "hi": {
+    "problem": "एक कोर्स की फ़ीस ₹500 से ₹550 हो जाती है। प्रतिशत वृद्धि कितनी है?",
+    "steps": [
+     "बदलाव = 550 − 500 = 50।",
+     "आधार = पुरानी फ़ीस, 500।",
+     "50 ÷ 500 × 100 = 10।"
+    ],
+    "answer": "10%।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A phone’s price falls from ₹16000 to ₹12000. Find the percentage decrease.",
+    "steps": [
+     "Fall = 16000 − 12000 = 4000.",
+     "4000 ÷ 16000 × 100 = 25."
+    ],
+    "answer": "25% decrease."
+   },
+   "hi": {
+    "problem": "एक फ़ोन की कीमत ₹16000 से घटकर ₹12000 हो जाती है। प्रतिशत कमी ज्ञात करें।",
+    "steps": [
+     "कमी = 16000 − 12000 = 4000।",
+     "4000 ÷ 16000 × 100 = 25।"
+    ],
+    "answer": "25% कमी।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A town of 40000 people grows by 12%. Find the new population.",
+    "steps": [
+     "New = 112% of the old.",
+     "40000 × 112 ÷ 100 = 44800."
+    ],
+    "answer": "44800."
+   },
+   "hi": {
+    "problem": "40000 लोगों का एक कस्बा 12% बढ़ता है। नई जनसंख्या ज्ञात करें।",
+    "steps": [
+     "नई = पुरानी का 112%।",
+     "40000 × 112 ÷ 100 = 44800।"
+    ],
+    "answer": "44800।"
+   }
+  },
+  {
+   "en": {
+    "problem": "After a 20% rise, a ticket costs ₹360. What was the old price?",
+    "steps": [
+     "360 = 120% of the old price.",
+     "Old = 360 × 100 ÷ 120 = 300."
+    ],
+    "answer": "₹300 — not 360 − 72 = 288, which takes 20% of the new price."
+   },
+   "hi": {
+    "problem": "20% बढ़त के बाद एक टिकट ₹360 का है। पुरानी कीमत क्या थी?",
+    "steps": [
+     "360 = पुरानी कीमत का 120%।",
+     "पुरानी = 360 × 100 ÷ 120 = 300।"
+    ],
+    "answer": "₹300 — 360 − 72 = 288 नहीं, जिसमें 20% नई कीमत पर लिया गया।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A price rises by 10% and then by another 10%. What is the total percentage increase?",
+    "steps": [
+     "Start at 100.",
+     "After the first rise: 110.",
+     "After the second rise: 110 + 11 = 121.",
+     "Total rise = 121 − 100 = 21."
+    ],
+    "answer": "21%, not 20%."
+   },
+   "hi": {
+    "problem": "एक कीमत 10% बढ़ती है और फिर 10% और बढ़ती है। कुल प्रतिशत वृद्धि कितनी है?",
+    "steps": [
+     "100 से शुरू करें।",
+     "पहली बढ़त के बाद: 110।",
+     "दूसरी बढ़त के बाद: 110 + 11 = 121।",
+     "कुल बढ़त = 121 − 100 = 21।"
+    ],
+    "answer": "21%, 20% नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A’s salary is 25% more than B’s. By what percent is B’s salary less than A’s?",
+    "steps": [
+     "Let B = 100; then A = 125.",
+     "Difference = 25.",
+     "Now the base is A: 25 ÷ 125 × 100 = 20."
+    ],
+    "answer": "20%."
+   },
+   "hi": {
+    "problem": "A का वेतन B से 25% ज़्यादा है। B का वेतन A से कितने प्रतिशत कम है?",
+    "steps": [
+     "B = 100 मानें; तो A = 125।",
+     "अंतर = 25।",
+     "अब आधार A है: 25 ÷ 125 × 100 = 20।"
+    ],
+    "answer": "20%।"
+   }
+  }
+ ]
+}

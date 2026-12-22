@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-non-tax-revenue",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Non-tax revenue",
+  "idea": "Tax revenue → compulsory tax collections. Non-tax revenue → receipts including interest earned on loans.",
+  "example": [
+   "Clue: receipts including interest earned on loans. Match: Non-tax revenue. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "कर से इतर आय",
+  "idea": "कर राजस्व → अनिवार्य कर संग्रह। गैर-कर राजस्व → दिए गए ऋण पर प्राप्त ब्याज जैसी आय।",
+  "example": [
+   "संकेत: दिए गए ऋण पर प्राप्त ब्याज जैसी आय। सही जोड़ी: गैर-कर राजस्व। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_30_1",
+   "answer": 1,
+   "en": {
+    "stem": "Which revenue category includes corporation tax?",
+    "options": [
+     "Non-tax revenue",
+     "Tax revenue"
+    ],
+    "why": "Tax revenue fits the clue: compulsory tax collections. Compare Non-tax revenue: receipts including interest earned on loans.",
+    "alternate": "Swap the clue. If the question were about receipts including interest earned on loans, choose Non-tax revenue. Here look for compulsory tax collections.",
+    "hint": "Tax revenue → compulsory tax collections. Non-tax revenue → receipts including interest earned on loans."
+   },
+   "hi": {
+    "stem": "निगम कर किस राजस्व श्रेणी में आता है?",
+    "options": [
+     "गैर-कर राजस्व",
+     "कर राजस्व"
+    ],
+    "why": "कर राजस्व का संकेत है: अनिवार्य कर संग्रह। तुलना करें: गैर-कर राजस्व — दिए गए ऋण पर प्राप्त ब्याज जैसी आय।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘दिए गए ऋण पर प्राप्त ब्याज जैसी आय’ की, तो उत्तर होता गैर-कर राजस्व। यहाँ देखें: अनिवार्य कर संग्रह।",
+    "hint": "कर राजस्व → अनिवार्य कर संग्रह। गैर-कर राजस्व → दिए गए ऋण पर प्राप्त ब्याज जैसी आय।"
+   }
+  },
+  {
+   "id": "GA_30_2",
+   "answer": 0,
+   "en": {
+    "stem": "A government earns interest on its loan to a public enterprise. Which revenue category applies?",
+    "options": [
+     "Non-tax revenue",
+     "Tax revenue"
+    ],
+    "why": "Non-tax revenue fits the clue: receipts including interest earned on loans. Compare Tax revenue: compulsory tax collections.",
+    "alternate": "Swap the clue. If the question were about compulsory tax collections, choose Tax revenue. Here look for receipts including interest earned on loans.",
+    "hint": "Tax revenue → compulsory tax collections. Non-tax revenue → receipts including interest earned on loans."
+   },
+   "hi": {
+    "stem": "सरकार को सार्वजनिक उद्यम को दिए ऋण पर ब्याज मिलता है। यह किस तरह का राजस्व है?",
+    "options": [
+     "गैर-कर राजस्व",
+     "कर राजस्व"
+    ],
+    "why": "गैर-कर राजस्व का संकेत है: दिए गए ऋण पर प्राप्त ब्याज जैसी आय। तुलना करें: कर राजस्व — अनिवार्य कर संग्रह।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘अनिवार्य कर संग्रह’ की, तो उत्तर होता कर राजस्व। यहाँ देखें: दिए गए ऋण पर प्राप्त ब्याज जैसी आय।",
+    "hint": "कर राजस्व → अनिवार्य कर संग्रह। गैर-कर राजस्व → दिए गए ऋण पर प्राप्त ब्याज जैसी आय।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

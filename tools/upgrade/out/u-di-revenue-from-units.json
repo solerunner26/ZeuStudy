@@ -1,0 +1,534 @@
+{
+ "id": "u-di-revenue-from-units",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Revenue from units sold and price",
+  "idea": "Revenue (sales amount) is the money received from selling: revenue = number of units sold × price per unit. When a table gives several items, each with its own count and its own price, find the revenue of each item separately and then add.\n\nCounts and prices play different roles, so they must stay paired. You cannot add all the counts and multiply by an average price, because an expensive item sold in small numbers and a cheap item sold in large numbers would be weighted wrongly. That shortcut gives a close but wrong number.\n\nMethod: 1) For each item, pair its count with its own price. 2) Check the units: price per kg, per dozen or per piece; counts in hundreds or thousands. 3) Multiply count × price for each item. 4) Add the products.\n\nIllustration: notebooks – P sold 17 at ₹19, Q sold 15 at ₹22. P brings 17 × 19 = ₹323, Q brings 15 × 22 = ₹330. Total = ₹653.\n\nThe formula also works backwards: units = revenue ÷ price, and price = revenue ÷ units.",
+  "example": [
+   "Notebooks sold: P 17, Q 15. P sells at ₹19 per notebook and Q at ₹22. Find total sales in rupees.",
+   "P: 17 × 19 = 323.",
+   "Q: 15 × 22 = 330.",
+   "323 + 330 = 653.",
+   "₹653 – each count multiplied by its own price."
+  ]
+ },
+ "hi": {
+  "title": "बिकी इकाइयों और कीमत से बिक्री राशि (revenue)",
+  "idea": "बिक्री राशि (revenue) बेचने से मिला पैसा है: बिक्री राशि = बिकी इकाइयाँ × प्रति इकाई कीमत। अगर तालिका में कई वस्तुएँ हों, हर एक की अपनी संख्या और अपनी कीमत, तो हर वस्तु की बिक्री राशि अलग निकालें और फिर जोड़ें।\n\nसंख्या और कीमत की भूमिकाएँ अलग हैं, इसलिए उन्हें जोड़ी में ही रखना है। सारी संख्याएँ जोड़कर औसत कीमत से गुणा नहीं कर सकते, क्योंकि कम बिकी महँगी वस्तु और ज़्यादा बिकी सस्ती वस्तु का वज़न गलत हो जाता है। वह छोटा तरीका पास का पर गलत उत्तर देता है।\n\nतरीका: 1) हर वस्तु की संख्या को उसकी अपनी कीमत से जोड़ी बनाएँ। 2) इकाइयाँ जाँचें: कीमत प्रति kg, प्रति दर्जन या प्रति नग; संख्या सैकड़ों या हज़ारों में। 3) हर वस्तु के लिए संख्या × कीमत करें। 4) गुणनफल जोड़ें।\n\nउदाहरण: कॉपियाँ – P ने 17 बेचीं ₹19 पर, Q ने 15 बेचीं ₹22 पर। P से 17 × 19 = ₹323, Q से 15 × 22 = ₹330। कुल = ₹653।\n\nसूत्र उल्टा भी चलता है: इकाइयाँ = बिक्री राशि ÷ कीमत, और कीमत = बिक्री राशि ÷ इकाइयाँ।",
+  "example": [
+   "बिकी कॉपियाँ: P 17, Q 15। P की प्रति कॉपी कीमत ₹19 और Q की ₹22 है। कुल बिक्री रुपये में निकालें।",
+   "P: 17 × 19 = 323।",
+   "Q: 15 × 22 = 330।",
+   "323 + 330 = 653।",
+   "₹653 – हर संख्या उसकी अपनी कीमत से गुणा।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-09-1",
+   "answer": 0,
+   "en": {
+    "stem": "P sells at ₹13 per notebook and Q at ₹16. Find total sales in rupees.",
+    "options": [
+     "287",
+     "143",
+     "320",
+     "260"
+    ],
+    "why": "Data: P (notebooks) = 11, Q (notebooks) = 9.\nP brings ₹143 and Q brings ₹144.\n11 × 13 + 9 × 16 = 287",
+    "alternate": "Price every notebook at ₹13, then add ₹3 for each Q notebook.",
+    "hint": "Read the notebooks sold by P and Q from the bars, pair each with its own price from the question, multiply, then add."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹13 और Q की ₹16 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "287",
+     "143",
+     "320",
+     "260"
+    ],
+    "why": "आँकड़े: P (कॉपियाँ) = 11, Q (कॉपियाँ) = 9।\nP से ₹143 और Q से ₹144 मिले।\n11 × 13 + 9 × 16 = 287",
+    "alternate": "सभी कॉपियाँ ₹13 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "बार से P और Q की बिकी कॉपियाँ पढ़ें, हर एक को प्रश्न में दी उसकी अपनी कीमत से जोड़ें, गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     11,
+     9
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-09-2",
+   "answer": 1,
+   "en": {
+    "stem": "P sells at ₹14 per notebook and Q at ₹17. Find total sales in rupees.",
+    "options": [
+     "308",
+     "338",
+     "374",
+     "168"
+    ],
+    "why": "Data: P (notebooks) = 12, Q (notebooks) = 10.\nP brings ₹168 and Q brings ₹170.\n12 × 14 + 10 × 17 = 338",
+    "alternate": "Price every notebook at ₹14, then add ₹3 for each Q notebook.",
+    "hint": "Read the notebooks sold by P and Q from the bars, pair each with its own price from the question, multiply, then add."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹14 और Q की ₹17 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "308",
+     "338",
+     "374",
+     "168"
+    ],
+    "why": "आँकड़े: P (कॉपियाँ) = 12, Q (कॉपियाँ) = 10।\nP से ₹168 और Q से ₹170 मिले।\n12 × 14 + 10 × 17 = 338",
+    "alternate": "सभी कॉपियाँ ₹14 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "बार से P और Q की बिकी कॉपियाँ पढ़ें, हर एक को प्रश्न में दी उसकी अपनी कीमत से जोड़ें, गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     12,
+     10
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-09-3",
+   "answer": 2,
+   "en": {
+    "stem": "P sells at ₹15 per notebook and Q at ₹18. Find total sales in rupees.",
+    "options": [
+     "195",
+     "432",
+     "393",
+     "360"
+    ],
+    "why": "Data: P (notebooks) = 13, Q (notebooks) = 11.\nP brings ₹195 and Q brings ₹198.\n13 × 15 + 11 × 18 = 393",
+    "alternate": "Price every notebook at ₹15, then add ₹3 for each Q notebook.",
+    "hint": "Read the notebooks sold by P and Q from the bars, pair each with its own price from the question, multiply, then add."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹15 और Q की ₹18 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "195",
+     "432",
+     "393",
+     "360"
+    ],
+    "why": "आँकड़े: P (कॉपियाँ) = 13, Q (कॉपियाँ) = 11।\nP से ₹195 और Q से ₹198 मिले।\n13 × 15 + 11 × 18 = 393",
+    "alternate": "सभी कॉपियाँ ₹15 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "बार से P और Q की बिकी कॉपियाँ पढ़ें, हर एक को प्रश्न में दी उसकी अपनी कीमत से जोड़ें, गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     13,
+     11
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-24-1",
+   "answer": 1,
+   "en": {
+    "stem": "P sells at ₹16 per notebook and Q at ₹19. Find total sales in rupees.",
+    "options": [
+     "416",
+     "452",
+     "494",
+     "224"
+    ],
+    "why": "Data: P (notebooks) = 14, Q (notebooks) = 12.\nP brings ₹224 and Q brings ₹228.\n14 × 16 + 12 × 19 = 452",
+    "alternate": "Price every notebook at ₹16, then add ₹3 for each Q notebook.",
+    "hint": "Read the notebooks sold by P and Q from the bars, pair each with its own price from the question, multiply, then add."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹16 और Q की ₹19 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "416",
+     "452",
+     "494",
+     "224"
+    ],
+    "why": "आँकड़े: P (कॉपियाँ) = 14, Q (कॉपियाँ) = 12।\nP से ₹224 और Q से ₹228 मिले।\n14 × 16 + 12 × 19 = 452",
+    "alternate": "सभी कॉपियाँ ₹16 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "बार से P और Q की बिकी कॉपियाँ पढ़ें, हर एक को प्रश्न में दी उसकी अपनी कीमत से जोड़ें, गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     14,
+     12
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-24-2",
+   "answer": 2,
+   "en": {
+    "stem": "P sells at ₹17 per notebook and Q at ₹20. Find total sales in rupees.",
+    "options": [
+     "255",
+     "560",
+     "515",
+     "476"
+    ],
+    "why": "Data: P (notebooks) = 15, Q (notebooks) = 13.\nP brings ₹255 and Q brings ₹260.\n15 × 17 + 13 × 20 = 515",
+    "alternate": "Price every notebook at ₹17, then add ₹3 for each Q notebook.",
+    "hint": "Read the notebooks sold by P and Q from the bars, pair each with its own price from the question, multiply, then add."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹17 और Q की ₹20 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "255",
+     "560",
+     "515",
+     "476"
+    ],
+    "why": "आँकड़े: P (कॉपियाँ) = 15, Q (कॉपियाँ) = 13।\nP से ₹255 और Q से ₹260 मिले।\n15 × 17 + 13 × 20 = 515",
+    "alternate": "सभी कॉपियाँ ₹17 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "बार से P और Q की बिकी कॉपियाँ पढ़ें, हर एक को प्रश्न में दी उसकी अपनी कीमत से जोड़ें, गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     15,
+     13
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-24-3",
+   "answer": 3,
+   "en": {
+    "stem": "P sells at ₹18 per notebook and Q at ₹21. Find total sales in rupees.",
+    "options": [
+     "540",
+     "630",
+     "288",
+     "582"
+    ],
+    "why": "Data: P (notebooks) = 16, Q (notebooks) = 14.\nP brings ₹288 and Q brings ₹294.\n16 × 18 + 14 × 21 = 582",
+    "alternate": "Price every notebook at ₹18, then add ₹3 for each Q notebook.",
+    "hint": "Read the notebooks sold by P and Q from the bars, pair each with its own price from the question, multiply, then add."
+   },
+   "hi": {
+    "stem": "P की प्रति कॉपी कीमत ₹18 और Q की ₹21 है। कुल बिक्री रुपये में निकालें।",
+    "options": [
+     "540",
+     "630",
+     "288",
+     "582"
+    ],
+    "why": "आँकड़े: P (कॉपियाँ) = 16, Q (कॉपियाँ) = 14।\nP से ₹288 और Q से ₹294 मिले।\n16 × 18 + 14 × 21 = 582",
+    "alternate": "सभी कॉपियाँ ₹18 की मानें और हर Q कॉपी के लिए ₹3 जोड़ें।",
+    "hint": "बार से P और Q की बिकी कॉपियाँ पढ़ें, हर एक को प्रश्न में दी उसकी अपनी कीमत से जोड़ें, गुणा करें, फिर जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     16,
+     14
+    ],
+    "en": [
+     "P (notebooks)",
+     "Q (notebooks)"
+    ],
+    "hi": [
+     "P (कॉपियाँ)",
+     "Q (कॉपियाँ)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-24-4",
+   "answer": 2,
+   "level": 2,
+   "en": {
+    "stem": "A tea shop sold 18 kg of tea at ₹240 per kg and 12 kg at ₹320 per kg. Find the total revenue.",
+    "options": [
+     "₹8400",
+     "₹9600",
+     "₹8160",
+     "₹7200"
+    ],
+    "why": "18 × 240 = 4320 and 12 × 320 = 3840. Total = 4320 + 3840 = 8160.",
+    "alternate": "Price everything at ₹240: 30 × 240 = 7200. Add the extra ₹80 on each of the 12 kg: 12 × 80 = 960. 7200 + 960 = 8160.",
+    "hint": "The amounts sold are different, so the average price (₹280) gives the wrong total."
+   },
+   "hi": {
+    "stem": "एक चाय की दुकान ने 18 kg चाय ₹240 प्रति kg और 12 kg चाय ₹320 प्रति kg पर बेची। कुल बिक्री राशि निकालें।",
+    "options": [
+     "₹8400",
+     "₹9600",
+     "₹8160",
+     "₹7200"
+    ],
+    "why": "18 × 240 = 4320 और 12 × 320 = 3840। कुल = 4320 + 3840 = 8160।",
+    "alternate": "सब ₹240 पर मानें: 30 × 240 = 7200। 12 kg पर हर kg के अतिरिक्त ₹80 जोड़ें: 12 × 80 = 960। 7200 + 960 = 8160।",
+    "hint": "बिकी मात्राएँ अलग हैं, इसलिए औसत कीमत (₹280) गलत कुल देती है।"
+   }
+  },
+  {
+   "id": "DI-24-5",
+   "answer": 0,
+   "level": 3,
+   "en": {
+    "stem": "Notebooks sold (in hundreds): Type A 3.5, Type B 2. Type A sells at ₹24 each and Type B at ₹36 each. Find the total revenue in rupees.",
+    "options": [
+     "₹15600",
+     "₹156",
+     "₹16500",
+     "₹1560"
+    ],
+    "why": "A = 3.5 × 100 = 350 copies; B = 200 copies. 350 × 24 = 8400 and 200 × 36 = 7200. Total = 15600.",
+    "alternate": "Work in chart units and convert once: 3.5 × 24 + 2 × 36 = 84 + 72 = 156; 156 × 100 = 15600.",
+    "hint": "Two traps: the counts are in hundreds, and the two prices must not be averaged."
+   },
+   "hi": {
+    "stem": "बिकी कॉपियाँ (सैकड़ों में): प्रकार A 3.5, प्रकार B 2। प्रकार A ₹24 प्रति कॉपी और प्रकार B ₹36 प्रति कॉपी बिकती है। कुल बिक्री राशि रुपये में निकालें।",
+    "options": [
+     "₹15600",
+     "₹156",
+     "₹16500",
+     "₹1560"
+    ],
+    "why": "A = 3.5 × 100 = 350 कॉपियाँ; B = 200 कॉपियाँ। 350 × 24 = 8400 और 200 × 36 = 7200। कुल = 15600।",
+    "alternate": "चार्ट इकाई में हल करें और एक बार बदलें: 3.5 × 24 + 2 × 36 = 84 + 72 = 156; 156 × 100 = 15600।",
+    "hint": "दो जाल: संख्याएँ सैकड़ों में हैं, और दोनों कीमतों का औसत नहीं लेना है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC DI tables often give units sold and price per unit for several products or years and ask for total revenue or the difference between two revenues. Shop bills, electricity bills and business accounts use exactly this. The average-price shortcut gives an answer very close to the right one, and that close number is usually one of the options.",
+   "examples": [
+    {
+     "text": "P: 17 at ₹19; Q: 15 at ₹22",
+     "note": "323 + 330 = ₹653."
+    },
+    {
+     "text": "12 packs at ₹40 per pack",
+     "note": "12 × 40 = ₹480."
+    },
+    {
+     "text": "Units in hundreds: 4.5 at ₹20 each",
+     "note": "4.5 hundred = 450 units; 450 × 20 = ₹9000."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: total units × average price = 32 × 20.5 = 656.",
+     "note": "Close to 653 but wrong: it treats both items as if they sold the same number. Multiply each pair separately."
+    },
+    {
+     "text": "Price per dozen: 36 eggs at ₹72 per dozen.",
+     "note": "36 eggs = 3 dozen, so 3 × 72 = ₹216, not 36 × 72."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC DI तालिकाएँ अक्सर कई उत्पादों या वर्षों की बिकी इकाइयाँ और प्रति इकाई कीमत देती हैं और कुल बिक्री राशि या दो बिक्री राशियों का अंतर पूछती हैं। दुकान का बिल, बिजली का बिल और कारोबार का हिसाब ठीक यही है। औसत कीमत वाला छोटा तरीका सही उत्तर के बहुत पास का उत्तर देता है, और वह पास वाली संख्या अक्सर विकल्पों में होती है।",
+   "examples": [
+    {
+     "text": "P: 17, ₹19 पर; Q: 15, ₹22 पर",
+     "note": "323 + 330 = ₹653।"
+    },
+    {
+     "text": "12 पैकेट, ₹40 प्रति पैकेट",
+     "note": "12 × 40 = ₹480।"
+    },
+    {
+     "text": "इकाइयाँ सैकड़ों में: 4.5, हर एक ₹20",
+     "note": "4.5 सैकड़े = 450 इकाइयाँ; 450 × 20 = ₹9000।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: कुल इकाइयाँ × औसत कीमत = 32 × 20.5 = 656।",
+     "note": "653 के पास पर गलत: यह मान लेता है कि दोनों वस्तुएँ बराबर बिकीं। हर जोड़ी अलग गुणा करें।"
+    },
+    {
+     "text": "प्रति दर्जन कीमत: 36 अंडे, ₹72 प्रति दर्जन।",
+     "note": "36 अंडे = 3 दर्जन, इसलिए 3 × 72 = ₹216, 36 × 72 नहीं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Average price vs pair each count with its price",
+    "left": {
+     "title": "Wrong: total units × average price",
+     "items": [
+      "(17 + 15) × (19 + 22) ÷ 2",
+      "= 32 × 20.5 = 656"
+     ]
+    },
+    "right": {
+     "title": "Right: each count × its own price",
+     "items": [
+      "P: 17 × 19 = 323",
+      "Q: 15 × 22 = 330",
+      "Total = ₹653"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "औसत कीमत बनाम हर संख्या को उसकी कीमत से जोड़ना",
+    "left": {
+     "title": "गलत: कुल इकाइयाँ × औसत कीमत",
+     "items": [
+      "(17 + 15) × (19 + 22) ÷ 2",
+      "= 32 × 20.5 = 656"
+     ]
+    },
+    "right": {
+     "title": "सही: हर संख्या × उसकी अपनी कीमत",
+     "items": [
+      "P: 17 × 19 = 323",
+      "Q: 15 × 22 = 330",
+      "कुल = ₹653"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Notebooks sold: P 17, Q 15. P sells at ₹19 per notebook and Q at ₹22. Find total sales in rupees.",
+    "steps": [
+     "P: 17 × 19 = 323.",
+     "Q: 15 × 22 = 330.",
+     "323 + 330 = 653."
+    ],
+    "answer": "₹653 – each count multiplied by its own price."
+   },
+   "hi": {
+    "problem": "बिकी कॉपियाँ: P 17, Q 15। P की प्रति कॉपी कीमत ₹19 और Q की ₹22 है। कुल बिक्री रुपये में निकालें।",
+    "steps": [
+     "P: 17 × 19 = 323।",
+     "Q: 15 × 22 = 330।",
+     "323 + 330 = 653।"
+    ],
+    "answer": "₹653 – हर संख्या उसकी अपनी कीमत से गुणा।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A stall sold 40 pens at ₹12, 75 pencils at ₹5 and 30 erasers at ₹4. Find its revenue.",
+    "steps": [
+     "Pens: 40 × 12 = 480.",
+     "Pencils: 75 × 5 = 375.",
+     "Erasers: 30 × 4 = 120.",
+     "480 + 375 + 120 = 975."
+    ],
+    "answer": "₹975."
+   },
+   "hi": {
+    "problem": "एक स्टॉल ने 40 पेन ₹12 पर, 75 पेंसिल ₹5 पर और 30 रबर ₹4 पर बेचे। उसकी बिक्री राशि निकालें।",
+    "steps": [
+     "पेन: 40 × 12 = 480।",
+     "पेंसिल: 75 × 5 = 375।",
+     "रबर: 30 × 4 = 120।",
+     "480 + 375 + 120 = 975।"
+    ],
+    "answer": "₹975।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Shop A sold 120 shirts at ₹35 each; Shop B sold 150 shirts at ₹30 each. Which shop earned more, and by how much?",
+    "steps": [
+     "A: 120 × 35 = 4200.",
+     "B: 150 × 30 = 4500.",
+     "4500 − 4200 = 300."
+    ],
+    "answer": "Shop B, by ₹300 – the lower price was made up by more units."
+   },
+   "hi": {
+    "problem": "दुकान A ने 120 शर्ट ₹35 प्रति शर्ट पर बेचीं; दुकान B ने 150 शर्ट ₹30 प्रति शर्ट पर। किस दुकान ने ज़्यादा कमाया, और कितना?",
+    "steps": [
+     "A: 120 × 35 = 4200।",
+     "B: 150 × 30 = 4500।",
+     "4500 − 4200 = 300।"
+    ],
+    "answer": "दुकान B, ₹300 से – कम कीमत की भरपाई ज़्यादा इकाइयों ने की।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A shop sold two items for ₹5600 in all. Item Y: 40 units at ₹50. Item X sells at ₹45. How many units of X were sold?",
+    "steps": [
+     "Y revenue = 40 × 50 = 2000.",
+     "X revenue = 5600 − 2000 = 3600.",
+     "X units = 3600 ÷ 45 = 80."
+    ],
+    "answer": "80 units – units = revenue ÷ price."
+   },
+   "hi": {
+    "problem": "एक दुकान ने दो वस्तुएँ कुल ₹5600 में बेचीं। वस्तु Y: 40 इकाइयाँ ₹50 पर। वस्तु X की कीमत ₹45 है। X की कितनी इकाइयाँ बिकीं?",
+    "steps": [
+     "Y की बिक्री राशि = 40 × 50 = 2000।",
+     "X की बिक्री राशि = 5600 − 2000 = 3600।",
+     "X इकाइयाँ = 3600 ÷ 45 = 80।"
+    ],
+    "answer": "80 इकाइयाँ – इकाइयाँ = बिक्री राशि ÷ कीमत।"
+   }
+  }
+ ]
+}

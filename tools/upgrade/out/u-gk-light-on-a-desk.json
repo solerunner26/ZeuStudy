@@ -1,0 +1,413 @@
+{
+ "id": "u-gk-light-on-a-desk",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Measuring light: lumen, lux and candela",
+  "idea": "Think of a lamp above a study desk. Two different questions can be asked: how much light does the lamp give out in total, and how much of that light falls on each part of the desk? Physics uses a different unit for each.\n\nThe lumen (lm) measures luminous flux: the total visible light a source gives out every moment. A bulb box that says '800 lm' tells you the bulb's total light output. The lux (lx) measures illuminance: how much light falls on one square metre of a surface. 1 lux = 1 lumen per square metre. A third unit, the candela (cd), measures luminous intensity – how strong the light is in one direction. The candela is one of the 7 SI base units; lumen and lux are derived from it.\n\nMethod: 1) Ask 'is it the light coming out of the source?' → lumen. 2) 'Is it the light landing on a surface?' → lux. 3) 'Is it brightness in one direction?' → candela. 4) For a number question: lux = lumens ÷ area in square metres.\n\nIllustration: a lamp sends 600 lm evenly onto a desk of 2 square metres. Illuminance = 600 ÷ 2 = 300 lux. Move the same lamp twice as far away and the same light spreads over 4 times the area, so the desk gets only one-fourth of the lux (the inverse square law).\n\nMemory aid: lUmen = what comes oUt; luX = what hits the deSK (X marks the spot on the surface).",
+  "example": [
+   "A lamp gives 600 lm evenly on a desk of 2 m². Find the illuminance.",
+   "Illuminance = luminous flux ÷ area.",
+   "600 ÷ 2 = 300.",
+   "300 lux – light per square metre of the desk."
+  ]
+ },
+ "hi": {
+  "title": "प्रकाश का मापन: ल्यूमेन, लक्स और कैंडेला",
+  "idea": "पढ़ाई की मेज़ के ऊपर एक लैंप सोचिए। दो अलग प्रश्न पूछे जा सकते हैं: लैंप कुल कितना प्रकाश देता है, और उस प्रकाश का कितना हिस्सा मेज़ के हर भाग पर गिरता है? भौतिकी में इन दोनों के लिए अलग मात्रक हैं।\n\nल्यूमेन (lm) ज्योति फ्लक्स (luminous flux) मापता है: स्रोत हर पल कुल कितना दिखने वाला प्रकाश देता है। बल्ब के डिब्बे पर '800 lm' लिखा हो तो यह बल्ब का कुल प्रकाश बताता है। लक्स (lx) प्रदीप्ति (illuminance) मापता है: किसी सतह के एक वर्ग मीटर पर कितना प्रकाश गिरता है। 1 लक्स = 1 ल्यूमेन प्रति वर्ग मीटर। तीसरा मात्रक, कैंडेला (cd), ज्योति तीव्रता (luminous intensity) मापता है – एक दिशा में प्रकाश कितना तेज़ है। कैंडेला 7 मूल SI मात्रकों में से एक है; ल्यूमेन और लक्स इसी से बने (derived) हैं।\n\nतरीका: 1) पूछें 'क्या यह स्रोत से निकलता प्रकाश है?' → ल्यूमेन। 2) 'क्या यह सतह पर गिरता प्रकाश है?' → लक्स। 3) 'क्या यह एक दिशा में चमक है?' → कैंडेला। 4) संख्या वाले प्रश्न में: लक्स = ल्यूमेन ÷ वर्ग मीटर में क्षेत्रफल।\n\nउदाहरण: एक लैंप 600 lm प्रकाश 2 वर्ग मीटर की मेज़ पर बराबर फैलाता है। प्रदीप्ति = 600 ÷ 2 = 300 लक्स। उसी लैंप को दोगुनी दूरी पर ले जाएँ तो वही प्रकाश 4 गुना क्षेत्र पर फैलता है, इसलिए मेज़ को केवल एक-चौथाई लक्स मिलता है (व्युत्क्रम वर्ग नियम, inverse square law)।\n\nयाद रखने का तरीका: lUmen = जो बाहर (oUt) निकले; luX = जो मेज़ की सतह पर गिरे (X = सतह पर निशान)।",
+  "example": [
+   "एक लैंप 600 lm प्रकाश 2 m² की मेज़ पर बराबर देता है। प्रदीप्ति ज्ञात करें।",
+   "प्रदीप्ति = ज्योति फ्लक्स ÷ क्षेत्रफल।",
+   "600 ÷ 2 = 300।",
+   "300 लक्स – मेज़ के हर वर्ग मीटर पर प्रकाश।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_27_1",
+   "answer": 3,
+   "en": {
+    "stem": "Name the SI unit for a lamp's total luminous flux.",
+    "options": [
+     "pascal",
+     "lux",
+     "mole",
+     "lumen"
+    ],
+    "why": "The total light a lamp gives out is luminous flux, measured in lumens. Lux measures light falling on a surface; pascal is pressure and mole is amount of substance.",
+    "alternate": "'Total output of the lamp' = what comes oUt = lUmen.",
+    "hint": "lumen → total light given out by a source (luminous flux). lux → light falling on each square metre of a surface (illuminance) = lumen per square metre."
+   },
+   "hi": {
+    "stem": "दीपक के कुल ज्योति फ्लक्स का एसआई मात्रक बताइए।",
+    "options": [
+     "पास्कल",
+     "लक्स",
+     "मोल",
+     "ल्यूमेन"
+    ],
+    "why": "लैंप से निकला कुल प्रकाश ज्योति फ्लक्स है, जो ल्यूमेन में मापा जाता है। लक्स सतह पर गिरता प्रकाश मापता है; पास्कल दाब है और मोल पदार्थ की मात्रा।",
+    "alternate": "'लैंप का कुल प्रकाश' = जो बाहर (oUt) आए = lUmen।",
+    "hint": "ल्यूमेन → स्रोत से निकला कुल प्रकाश (ज्योति फ्लक्स)। लक्स → सतह के हर वर्ग मीटर पर गिरता प्रकाश (प्रदीप्ति) = ल्यूमेन प्रति वर्ग मीटर।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_27_2",
+   "answer": 2,
+   "en": {
+    "stem": "Which SI unit means one lumen per square metre?",
+    "options": [
+     "lumen",
+     "kilogram",
+     "lux",
+     "mole"
+    ],
+    "why": "One lumen spread over one square metre gives an illuminance of 1 lux. Lumen alone is total light; kilogram and mole are not light units.",
+    "alternate": "'Per square metre' means light on a surface – that is lux.",
+    "hint": "lumen → total light given out by a source (luminous flux). lux → light falling on each square metre of a surface (illuminance) = lumen per square metre."
+   },
+   "hi": {
+    "stem": "एक ल्यूमेन प्रति वर्ग मीटर का एसआई नाम क्या है?",
+    "options": [
+     "ल्यूमेन",
+     "किलोग्राम",
+     "लक्स",
+     "मोल"
+    ],
+    "why": "एक ल्यूमेन एक वर्ग मीटर पर फैले तो प्रदीप्ति 1 लक्स होती है। केवल ल्यूमेन कुल प्रकाश है; किलोग्राम और मोल प्रकाश के मात्रक नहीं हैं।",
+    "alternate": "'प्रति वर्ग मीटर' यानी सतह पर प्रकाश – वह लक्स है।",
+    "hint": "ल्यूमेन → स्रोत से निकला कुल प्रकाश (ज्योति फ्लक्स)। लक्स → सतह के हर वर्ग मीटर पर गिरता प्रकाश (प्रदीप्ति) = ल्यूमेन प्रति वर्ग मीटर।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_27_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Which of these is an SI base unit?",
+    "options": [
+     "lumen",
+     "lux",
+     "watt",
+     "candela"
+    ],
+    "why": "Candela, the unit of luminous intensity, is one of the 7 SI base units. Lumen and lux are derived from it, and watt (power) is also a derived unit.",
+    "alternate": "Recall the base units list: m, kg, s, A, K, mol, cd.",
+    "hint": "It measures light in one direction."
+   },
+   "hi": {
+    "stem": "इनमें से कौन मूल SI मात्रक है?",
+    "options": [
+     "ल्यूमेन",
+     "लक्स",
+     "वाट",
+     "कैंडेला"
+    ],
+    "why": "ज्योति तीव्रता का मात्रक कैंडेला 7 मूल SI मात्रकों में से एक है। ल्यूमेन और लक्स इससे बने हैं, और वाट (शक्ति) भी व्युत्पन्न (derived) मात्रक है।",
+    "alternate": "मूल मात्रकों की सूची याद करें: m, kg, s, A, K, mol, cd।",
+    "hint": "यह एक दिशा में प्रकाश मापता है।"
+   }
+  },
+  {
+   "id": "GK_27_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A light gives 1200 lm spread evenly over 3 m². What is the illuminance?",
+    "options": [
+     "3600 lux",
+     "400 lux",
+     "1200 lux",
+     "40 lux"
+    ],
+    "why": "Illuminance = lumens ÷ area = 1200 ÷ 3 = 400 lux. Multiplying gives 3600, which is wrong; 1200 ignores the area.",
+    "alternate": "Check: 400 lux × 3 m² = 1200 lm, which matches.",
+    "hint": "Lux is lumen per square metre – divide."
+   },
+   "hi": {
+    "stem": "एक बत्ती 1200 lm प्रकाश 3 m² पर बराबर फैलाती है। प्रदीप्ति कितनी है?",
+    "options": [
+     "3600 लक्स",
+     "400 लक्स",
+     "1200 लक्स",
+     "40 लक्स"
+    ],
+    "why": "प्रदीप्ति = ल्यूमेन ÷ क्षेत्रफल = 1200 ÷ 3 = 400 लक्स। गुणा करने पर 3600 आता है, जो गलत है; 1200 में क्षेत्रफल छूट गया।",
+    "alternate": "जाँच: 400 लक्स × 3 m² = 1200 lm, जो मेल खाता है।",
+    "hint": "लक्स = ल्यूमेन प्रति वर्ग मीटर – भाग दें।"
+   }
+  },
+  {
+   "id": "GK_27_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "A bulb box says '800 lm'. What does this number tell you?",
+    "options": [
+     "The electric power the bulb uses",
+     "The light falling on one square metre of a table",
+     "The colour of the light",
+     "The total light the bulb gives out"
+    ],
+    "why": "lm is lumen, the unit of luminous flux – the total light output of the bulb. Power would be in watts, light on a surface in lux, and colour is not measured in lumens.",
+    "alternate": "The box describes the bulb itself, so it is light coming out – lumen.",
+    "hint": "lm is the symbol of which unit?"
+   },
+   "hi": {
+    "stem": "बल्ब के डिब्बे पर '800 lm' लिखा है। यह संख्या क्या बताती है?",
+    "options": [
+     "बल्ब कितनी बिजली (शक्ति) लेता है",
+     "मेज़ के एक वर्ग मीटर पर गिरता प्रकाश",
+     "प्रकाश का रंग",
+     "बल्ब कुल कितना प्रकाश देता है"
+    ],
+    "why": "lm ल्यूमेन है, ज्योति फ्लक्स का मात्रक – बल्ब का कुल प्रकाश। शक्ति वाट में, सतह पर प्रकाश लक्स में होता, और रंग ल्यूमेन में नहीं मापा जाता।",
+    "alternate": "डिब्बा बल्ब के बारे में है, यानी बाहर निकलता प्रकाश – ल्यूमेन।",
+    "hint": "lm किस मात्रक का प्रतीक है?"
+   }
+  },
+  {
+   "id": "GK_27_6",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Which of these units is NOT related to light?",
+    "options": [
+     "candela",
+     "tesla",
+     "lux",
+     "lumen"
+    ],
+    "why": "Tesla is the unit of magnetic flux density. Candela, lux and lumen are all light (photometry) units.",
+    "alternate": "Group the three light units of this lesson; the odd one out remains.",
+    "hint": "One unit belongs to magnetism."
+   },
+   "hi": {
+    "stem": "इनमें से कौन-सा मात्रक प्रकाश से संबंधित नहीं है?",
+    "options": [
+     "कैंडेला",
+     "टेस्ला",
+     "लक्स",
+     "ल्यूमेन"
+    ],
+    "why": "टेस्ला चुंबकीय फ्लक्स घनत्व का मात्रक है। कैंडेला, लक्स और ल्यूमेन सब प्रकाश (photometry) के मात्रक हैं।",
+    "alternate": "इस पाठ के तीन प्रकाश मात्रकों को अलग करें; जो बचे वही उत्तर।",
+    "hint": "एक मात्रक चुंबकत्व का है।"
+   }
+  },
+  {
+   "id": "GK_27_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "A small lamp gives 200 lux on a book 1 m away. If the book is moved to 2 m from the lamp, the illuminance becomes:",
+    "options": [
+     "100 lux",
+     "400 lux",
+     "200 lux",
+     "50 lux"
+    ],
+    "why": "For a small (point) lamp, illuminance falls with the square of distance. Double the distance → 1 ÷ 4 of the lux: 200 ÷ 4 = 50 lux. Halving to 100 forgets the square.",
+    "alternate": "At 2 m the same light covers 4 times the area, so each square metre gets one-fourth.",
+    "hint": "Inverse square law: (1 ÷ 2) × (1 ÷ 2)."
+   },
+   "hi": {
+    "stem": "एक छोटा लैंप 1 m दूर रखी किताब पर 200 लक्स देता है। किताब को लैंप से 2 m दूर कर दें तो प्रदीप्ति होगी:",
+    "options": [
+     "100 लक्स",
+     "400 लक्स",
+     "200 लक्स",
+     "50 लक्स"
+    ],
+    "why": "छोटे (बिंदु) लैंप के लिए प्रदीप्ति दूरी के वर्ग के अनुसार घटती है। दूरी दोगुनी → लक्स 1 ÷ 4: 200 ÷ 4 = 50 लक्स। आधा करके 100 लेना वर्ग भूल जाना है।",
+    "alternate": "2 m पर वही प्रकाश 4 गुना क्षेत्र पर फैलता है, तो हर वर्ग मीटर को एक-चौथाई मिलता है।",
+    "hint": "व्युत्क्रम वर्ग नियम: (1 ÷ 2) × (1 ÷ 2)।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC General Science often asks 'SI unit of illuminance' or 'SI unit of luminous flux', and the options always include both lux and lumen to confuse you. In real life, LED bulbs are now sold by lumens (not watts), and offices, schools and factories plan lighting in lux so people can read and work safely.",
+   "examples": [
+    {
+     "text": "A bulb box: '800 lm'.",
+     "note": "Total light the bulb gives out → lumen."
+    },
+    {
+     "text": "A lux meter on a classroom desk.",
+     "note": "It measures light falling on the surface → lux."
+    },
+    {
+     "text": "1 lx = 1 lm/m²",
+     "note": "Lux is lumen spread over one square metre."
+    },
+    {
+     "text": "Candela (cd) – SI base unit",
+     "note": "It measures luminous intensity, the strength of light in one direction."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: watt is not a unit of brightness.",
+     "note": "Watt is power – electricity used. An LED of fewer watts can give more lumens than an old bulb."
+    },
+    {
+     "text": "Trap: the same lamp gives different lux at different places.",
+     "note": "Lumens of the lamp stay the same; lux falls as the surface moves farther away."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC सामान्य विज्ञान में अक्सर 'प्रदीप्ति का SI मात्रक' या 'ज्योति फ्लक्स का SI मात्रक' पूछा जाता है, और विकल्पों में लक्स और ल्यूमेन दोनों रखे जाते हैं ताकि आप उलझें। असल जीवन में LED बल्ब अब ल्यूमेन से बिकते हैं (वाट से नहीं), और दफ़्तर, स्कूल और कारखाने रोशनी की योजना लक्स में बनाते हैं ताकि लोग ठीक से पढ़ और काम कर सकें।",
+   "examples": [
+    {
+     "text": "बल्ब का डिब्बा: '800 lm'।",
+     "note": "बल्ब का कुल प्रकाश → ल्यूमेन।"
+    },
+    {
+     "text": "कक्षा की मेज़ पर रखा लक्स मीटर।",
+     "note": "यह सतह पर गिरता प्रकाश मापता है → लक्स।"
+    },
+    {
+     "text": "1 lx = 1 lm/m²",
+     "note": "लक्स यानी एक वर्ग मीटर पर फैला ल्यूमेन।"
+    },
+    {
+     "text": "कैंडेला (cd) – मूल SI मात्रक",
+     "note": "यह ज्योति तीव्रता मापता है, यानी एक दिशा में प्रकाश की ताकत।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: वाट चमक का मात्रक नहीं है।",
+     "note": "वाट शक्ति है – खर्च हुई बिजली। कम वाट का LED पुराने बल्ब से ज़्यादा ल्यूमेन दे सकता है।"
+    },
+    {
+     "text": "जाल: एक ही लैंप अलग जगहों पर अलग लक्स देता है।",
+     "note": "लैंप के ल्यूमेन वही रहते हैं; सतह दूर जाने पर लक्स घटता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "From the lamp to the desk",
+    "steps": [
+     "Lamp gives out total light → lumen (luminous flux)",
+     "Strength in one direction → candela (luminous intensity)",
+     "Light lands on the desk area",
+     "Light per square metre → lux (illuminance) = lm ÷ m²"
+    ]
+   },
+   "hi": {
+    "caption": "लैंप से मेज़ तक",
+    "steps": [
+     "लैंप कुल प्रकाश देता है → ल्यूमेन (ज्योति फ्लक्स)",
+     "एक दिशा में ताकत → कैंडेला (ज्योति तीव्रता)",
+     "प्रकाश मेज़ के क्षेत्र पर गिरता है",
+     "हर वर्ग मीटर पर प्रकाश → लक्स (प्रदीप्ति) = lm ÷ m²"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A lamp gives 600 lm evenly on a desk of 2 m². Find the illuminance.",
+    "steps": [
+     "Illuminance = luminous flux ÷ area.",
+     "600 ÷ 2 = 300."
+    ],
+    "answer": "300 lux – light per square metre of the desk."
+   },
+   "hi": {
+    "problem": "एक लैंप 600 lm प्रकाश 2 m² की मेज़ पर बराबर देता है। प्रदीप्ति ज्ञात करें।",
+    "steps": [
+     "प्रदीप्ति = ज्योति फ्लक्स ÷ क्षेत्रफल।",
+     "600 ÷ 2 = 300।"
+    ],
+    "answer": "300 लक्स – मेज़ के हर वर्ग मीटर पर प्रकाश।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which unit is printed on a bulb box to show how much light it gives?",
+    "steps": [
+     "The box describes the source, not a surface.",
+     "Total light from a source = luminous flux."
+    ],
+    "answer": "Lumen (lm)."
+   },
+   "hi": {
+    "problem": "बल्ब कितना प्रकाश देता है, यह बताने के लिए डिब्बे पर कौन-सा मात्रक छपता है?",
+    "steps": [
+     "डिब्बा स्रोत के बारे में है, किसी सतह के बारे में नहीं।",
+     "स्रोत का कुल प्रकाश = ज्योति फ्लक्स।"
+    ],
+    "answer": "ल्यूमेन (lm)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which of lumen, lux and candela is an SI base unit?",
+    "steps": [
+     "The 7 base units: metre, kilogram, second, ampere, kelvin, mole, candela.",
+     "Lumen and lux are built from candela."
+    ],
+    "answer": "Candela."
+   },
+   "hi": {
+    "problem": "ल्यूमेन, लक्स और कैंडेला में से कौन मूल SI मात्रक है?",
+    "steps": [
+     "7 मूल मात्रक: मीटर, किलोग्राम, सेकंड, ऐम्पियर, केल्विन, मोल, कैंडेला।",
+     "ल्यूमेन और लक्स कैंडेला से बने हैं।"
+    ],
+    "answer": "कैंडेला।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A small lamp gives 160 lux on a page 1 m below it. The page is moved to 2 m. New illuminance?",
+    "steps": [
+     "Distance becomes 2 times.",
+     "Inverse square law: lux becomes 1 ÷ (2 × 2) = one-fourth.",
+     "160 ÷ 4 = 40."
+    ],
+    "answer": "40 lux."
+   },
+   "hi": {
+    "problem": "एक छोटा लैंप अपने 1 m नीचे रखे पन्ने पर 160 लक्स देता है। पन्ना 2 m नीचे कर दिया गया। नई प्रदीप्ति?",
+    "steps": [
+     "दूरी 2 गुना हो गई।",
+     "व्युत्क्रम वर्ग नियम: लक्स 1 ÷ (2 × 2) = एक-चौथाई हो जाता है।",
+     "160 ÷ 4 = 40।"
+    ],
+    "answer": "40 लक्स।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A room needs 250 lux on a floor of 8 m². How many lumens must reach the floor?",
+    "steps": [
+     "lux = lumen ÷ area, so lumen = lux × area.",
+     "250 × 8 = 2000."
+    ],
+    "answer": "2000 lm."
+   },
+   "hi": {
+    "problem": "एक कमरे के 8 m² फ़र्श पर 250 लक्स चाहिए। फ़र्श तक कितने ल्यूमेन पहुँचने चाहिए?",
+    "steps": [
+     "लक्स = ल्यूमेन ÷ क्षेत्रफल, इसलिए ल्यूमेन = लक्स × क्षेत्रफल।",
+     "250 × 8 = 2000।"
+    ],
+    "answer": "2000 lm।"
+   }
+  }
+ ]
+}

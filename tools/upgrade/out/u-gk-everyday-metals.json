@@ -1,0 +1,449 @@
+{
+ "id": "u-gk-everyday-metals",
+ "subject": "gk",
+ "chapter": "chemistry",
+ "en": {
+  "title": "Everyday metals: iron (Fe) and copper (Cu)",
+  "idea": "Iron and copper are the two metals we use most at home: iron (as steel) in buildings, tools and vehicles, and copper in electric wires and utensils. Their chemical symbols do not come from their English names but from Latin: iron = Fe (Ferrum) and copper = Cu (Cuprum).\n\nSeveral other common metals also have Latin symbols. Learn them as one group: sodium Na (Natrium), potassium K (Kalium), silver Ag (Argentum), gold Au (Aurum), lead Pb (Plumbum), tin Sn (Stannum) and mercury Hg (Hydrargyrum). If a symbol does not match the English name, it is almost always one of these.\n\nHow to find the metal in a formula: 1) Split the formula at every capital letter: FeO = Fe + O, CuSO4 = Cu + S + O4. 2) Name each symbol. 3) The metal is usually written first. So FeO is iron oxide and CuSO4 is copper sulphate (blue vitriol).\n\nBoth metals change in moist air. Iron rusts: with both oxygen and water present it forms reddish-brown hydrated iron oxide. Painting, oiling or coating iron with zinc (galvanisation) stops rust. Copper slowly gets a green coating of basic copper carbonate. Metals are also mixed into alloys: steel = iron + carbon, brass = copper + zinc, bronze = copper + tin.\n\nMemory aid: 'Ferrum Fe - iron Fence; Cuprum Cu - copper Cup'.",
+  "example": [
+   "Which metal is in Fe2O3?",
+   "Split at capitals: Fe2 + O3.",
+   "O is oxygen, a non-metal.",
+   "Fe is from Latin Ferrum.",
+   "Iron – Fe2O3 is iron oxide, the main part of rust."
+  ]
+ },
+ "hi": {
+  "title": "रोज़मर्रा की धातुएँ: लोहा (Fe) और ताँबा (Cu)",
+  "idea": "लोहा और ताँबा घर में सबसे ज़्यादा इस्तेमाल होने वाली दो धातुएँ हैं: लोहा (स्टील के रूप में) इमारतों, औज़ारों और वाहनों में, और ताँबा बिजली के तारों और बर्तनों में। इनके रासायनिक प्रतीक अंग्रेज़ी नाम से नहीं, लैटिन से आए हैं: लोहा = Fe (Ferrum) और ताँबा = Cu (Cuprum)।\n\nकई और आम धातुओं के प्रतीक भी लैटिन से हैं। इन्हें एक समूह में याद करें: सोडियम Na (Natrium), पोटैशियम K (Kalium), चाँदी Ag (Argentum), सोना Au (Aurum), सीसा Pb (Plumbum), टिन Sn (Stannum) और पारा Hg (Hydrargyrum)। अगर प्रतीक अंग्रेज़ी नाम से मेल न खाए, तो लगभग हमेशा इन्हीं में से कोई होगा।\n\nसूत्र में धातु कैसे पहचानें: 1) हर बड़े अक्षर (capital letter) पर सूत्र तोड़ें: FeO = Fe + O, CuSO4 = Cu + S + O4। 2) हर प्रतीक का नाम लें। 3) धातु आमतौर पर पहले लिखी जाती है। तो FeO आयरन ऑक्साइड है और CuSO4 कॉपर सल्फ़ेट (नीला थोथा)।\n\nदोनों धातुएँ नम हवा में बदलती हैं। लोहे में जंग (rust) लगता है: ऑक्सीजन और पानी दोनों हों तो लाल-भूरा जलयुक्त आयरन ऑक्साइड बनता है। पेंट, तेल या ज़िंक की परत (यशदलेपन, galvanisation) जंग रोकते हैं। ताँबे पर धीरे-धीरे क्षारीय कॉपर कार्बोनेट की हरी परत जम जाती है। धातुओं को मिलाकर मिश्रधातु (alloy) भी बनती है: स्टील = लोहा + कार्बन, पीतल (brass) = ताँबा + ज़िंक, काँसा (bronze) = ताँबा + टिन।\n\nयाद रखने का तरीका: 'Ferrum Fe - लोहे की Fence; Cuprum Cu - ताँबे का Cup'।",
+  "example": [
+   "Fe2O3 में कौन-सी धातु है?",
+   "बड़े अक्षरों पर तोड़ें: Fe2 + O3।",
+   "O ऑक्सीजन है, अधातु।",
+   "Fe लैटिन Ferrum से है।",
+   "लोहा – Fe2O3 आयरन ऑक्साइड है, जंग का मुख्य भाग।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_19_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which metal appears in the formula FeO?",
+    "options": [
+     "Iron",
+     "Gold",
+     "Potassium",
+     "Copper"
+    ],
+    "why": "Fe comes from Ferrum, the Latin name of iron, so FeO is iron oxide.",
+    "alternate": "Gold is Au, potassium is K and copper is Cu, so none of them can be Fe.",
+    "hint": "Ferrum = Fe."
+   },
+   "hi": {
+    "stem": "FeO सूत्र में कौन सी धातु है?",
+    "options": [
+     "लोहा",
+     "सोना",
+     "पोटैशियम",
+     "ताँबा"
+    ],
+    "why": "Fe लोहे के लैटिन नाम Ferrum से आया है, इसलिए FeO आयरन ऑक्साइड है।",
+    "alternate": "सोना Au, पोटैशियम K और ताँबा Cu है, इसलिए इनमें से कोई Fe नहीं हो सकता।",
+    "hint": "Ferrum = Fe।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_19_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which metal appears in the formula CuO?",
+    "options": [
+     "Iron",
+     "Sodium",
+     "Gold",
+     "Copper"
+    ],
+    "why": "Cu comes from Cuprum, the Latin name of copper, so CuO is copper oxide.",
+    "alternate": "Iron is Fe, sodium is Na and gold is Au; only copper is Cu.",
+    "hint": "Cuprum = Cu."
+   },
+   "hi": {
+    "stem": "CuO सूत्र में कौन सी धातु है?",
+    "options": [
+     "लोहा",
+     "सोडियम",
+     "सोना",
+     "ताँबा"
+    ],
+    "why": "Cu ताँबे के लैटिन नाम Cuprum से आया है, इसलिए CuO कॉपर ऑक्साइड है।",
+    "alternate": "लोहा Fe, सोडियम Na और सोना Au है; Cu सिर्फ़ ताँबा है।",
+    "hint": "Cuprum = Cu।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_19_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "What is the chemical symbol of silver?",
+    "options": [
+     "Ag",
+     "Si",
+     "Au",
+     "S"
+    ],
+    "why": "Silver is Argentum in Latin, so its symbol is Ag.",
+    "alternate": "Si is silicon, S is sulphur and Au is gold; that leaves Ag.",
+    "hint": "Latin: Argentum."
+   },
+   "hi": {
+    "stem": "चाँदी का रासायनिक प्रतीक क्या है?",
+    "options": [
+     "Ag",
+     "Si",
+     "Au",
+     "S"
+    ],
+    "why": "लैटिन में चाँदी Argentum है, इसलिए प्रतीक Ag है।",
+    "alternate": "Si सिलिकॉन, S सल्फ़र और Au सोना है; बचा Ag।",
+    "hint": "लैटिन: Argentum।"
+   }
+  },
+  {
+   "id": "GK_19_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Brass is an alloy of:",
+    "options": [
+     "Copper and tin",
+     "Iron and carbon",
+     "Copper and zinc",
+     "Iron and chromium"
+    ],
+    "why": "Brass = copper + zinc. Copper + tin is bronze, and iron + carbon is steel.",
+    "alternate": "Brass is yellow and copper-based, so remove the iron mixtures; between zinc and tin, tin belongs to bronze.",
+    "hint": "Bronze has tin; brass has the other one."
+   },
+   "hi": {
+    "stem": "पीतल (brass) किसकी मिश्रधातु है?",
+    "options": [
+     "ताँबा और टिन",
+     "लोहा और कार्बन",
+     "ताँबा और ज़िंक",
+     "लोहा और क्रोमियम"
+    ],
+    "why": "पीतल = ताँबा + ज़िंक। ताँबा + टिन काँसा है, और लोहा + कार्बन स्टील।",
+    "alternate": "पीतल पीला और ताँबे पर आधारित है, इसलिए लोहे वाले मिश्रण हटाएँ; ज़िंक और टिन में से टिन काँसे का है।",
+    "hint": "काँसे में टिन है; पीतल में दूसरा।"
+   }
+  },
+  {
+   "id": "GK_19_5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Galvanisation protects iron from rusting by coating it with:",
+    "options": [
+     "Zinc",
+     "Tin",
+     "Copper",
+     "Lead"
+    ],
+    "why": "Galvanising means coating iron or steel with zinc, which keeps air and water off the iron.",
+    "alternate": "The Hindi name says it: यशद means zinc.",
+    "hint": "Tin coating has a different name (tinning)."
+   },
+   "hi": {
+    "stem": "यशदलेपन (galvanisation) में लोहे को जंग से बचाने के लिए किसकी परत चढ़ाते हैं?",
+    "options": [
+     "ज़िंक",
+     "टिन",
+     "ताँबा",
+     "सीसा"
+    ],
+    "why": "Galvanisation का अर्थ है लोहे या स्टील पर ज़िंक की परत, जो हवा और पानी को लोहे से दूर रखती है।",
+    "alternate": "हिंदी नाम ही बताता है: यशद का अर्थ ज़िंक है।",
+    "hint": "टिन की परत का अलग नाम है (कलई)।"
+   }
+  },
+  {
+   "id": "GK_19_6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "The symbol Pb stands for which metal?",
+    "options": [
+     "Platinum",
+     "Palladium",
+     "Lead",
+     "Phosphorus"
+    ],
+    "why": "Pb comes from Plumbum, the Latin name of lead (the word \"plumber\" comes from it too).",
+    "alternate": "Platinum is Pt, palladium is Pd and phosphorus is P, which is not even a metal.",
+    "hint": "Latin: Plumbum."
+   },
+   "hi": {
+    "stem": "प्रतीक Pb किस धातु का है?",
+    "options": [
+     "प्लैटिनम",
+     "पैलेडियम",
+     "सीसा",
+     "फ़ॉस्फ़ोरस"
+    ],
+    "why": "Pb सीसे के लैटिन नाम Plumbum से आया है (अंग्रेज़ी शब्द \"plumber\" भी इसी से बना)।",
+    "alternate": "प्लैटिनम Pt, पैलेडियम Pd और फ़ॉस्फ़ोरस P है, जो धातु भी नहीं है।",
+    "hint": "लैटिन: Plumbum।"
+   }
+  },
+  {
+   "id": "GK_19_7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "For an iron nail to rust, which of these must be present?",
+    "options": [
+     "Both air (oxygen) and water",
+     "Water only",
+     "Air (oxygen) only",
+     "Sunlight only"
+    ],
+    "why": "Rust is hydrated iron oxide: it needs oxygen from air and water together. Take away either one and rusting stops.",
+    "alternate": "A nail in boiled water under oil (no air) does not rust, and a nail in dry air does not rust either.",
+    "hint": "Rust contains both oxygen and water."
+   },
+   "hi": {
+    "stem": "लोहे की कील में जंग लगने के लिए क्या होना ज़रूरी है?",
+    "options": [
+     "हवा (ऑक्सीजन) और पानी दोनों",
+     "सिर्फ़ पानी",
+     "सिर्फ़ हवा (ऑक्सीजन)",
+     "सिर्फ़ धूप"
+    ],
+    "why": "जंग जलयुक्त आयरन ऑक्साइड है: इसके लिए हवा की ऑक्सीजन और पानी दोनों साथ चाहिए। किसी एक को हटा दें तो जंग रुक जाता है।",
+    "alternate": "तेल के नीचे उबले पानी में (हवा नहीं) कील में जंग नहीं लगता, और सूखी हवा में भी नहीं।",
+    "hint": "जंग में ऑक्सीजन और पानी दोनों हैं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Iron and copper are everywhere: bridges, railway lines, pressure cookers and every electric wire in your house. Knowing their symbols lets you read any formula, and knowing about rusting and alloys explains why gates are painted and why wires are made of copper. SSC regularly asks Latin symbols (Fe, Cu, Ag, Au, Pb), the composition of brass and bronze, and the conditions for rusting.",
+   "examples": [
+    {
+     "text": "FeO contains iron.",
+     "note": "Fe = Ferrum, the Latin name of iron; O is oxygen."
+    },
+    {
+     "text": "CuSO4 is copper sulphate.",
+     "note": "Cu = Cuprum, the Latin name of copper."
+    },
+    {
+     "text": "Ag = silver, Au = gold",
+     "note": "From Argentum and Aurum; Au does not stand for silver."
+    },
+    {
+     "text": "Brass = copper + zinc",
+     "note": "Bronze is copper + tin; both alloys contain copper."
+    },
+    {
+     "text": "A painted iron gate does not rust easily.",
+     "note": "Paint keeps both air and water off the iron."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "I is iodine and C is carbon.",
+     "note": "Do not guess I for iron or C for copper; iron is Fe and copper is Cu."
+    },
+    {
+     "text": "Galvanisation uses zinc, not tin.",
+     "note": "Coating iron with tin is called tinning; galvanising is coating with zinc."
+    }
+   ]
+  },
+  "hi": {
+   "why": "लोहा और ताँबा हर जगह हैं: पुल, रेल की पटरियाँ, प्रेशर कुकर और घर का हर बिजली का तार। इनके प्रतीक जानकर आप कोई भी सूत्र पढ़ सकते हैं, और जंग व मिश्रधातु की समझ बताती है कि गेट पर पेंट क्यों करते हैं और तार ताँबे के क्यों होते हैं। SSC नियमित रूप से लैटिन प्रतीक (Fe, Cu, Ag, Au, Pb), पीतल और काँसे की बनावट, और जंग लगने की शर्तें पूछता है।",
+   "examples": [
+    {
+     "text": "FeO में लोहा है।",
+     "note": "Fe = Ferrum, लोहे का लैटिन नाम; O ऑक्सीजन है।"
+    },
+    {
+     "text": "CuSO4 कॉपर सल्फ़ेट है।",
+     "note": "Cu = Cuprum, ताँबे का लैटिन नाम।"
+    },
+    {
+     "text": "Ag = चाँदी, Au = सोना",
+     "note": "Argentum और Aurum से; Au चाँदी नहीं है।"
+    },
+    {
+     "text": "पीतल (brass) = ताँबा + ज़िंक",
+     "note": "काँसा (bronze) ताँबा + टिन है; दोनों में ताँबा है।"
+    },
+    {
+     "text": "पेंट किया लोहे का गेट जल्दी जंग नहीं खाता।",
+     "note": "पेंट हवा और पानी दोनों को लोहे से दूर रखता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "I आयोडीन है और C कार्बन।",
+     "note": "लोहे के लिए I या ताँबे के लिए C न सोचें; लोहा Fe और ताँबा Cu है।"
+    },
+    {
+     "text": "यशदलेपन (galvanisation) में ज़िंक लगता है, टिन नहीं।",
+     "note": "लोहे पर टिन की परत को कलई (tinning) कहते हैं; galvanisation ज़िंक की परत है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two everyday metals side by side",
+    "left": {
+     "title": "Iron – Fe",
+     "items": [
+      "Latin: Ferrum",
+      "Rusts in air + water",
+      "Steel = iron + carbon",
+      "Formula: FeO"
+     ]
+    },
+    "right": {
+     "title": "Copper – Cu",
+     "items": [
+      "Latin: Cuprum",
+      "Green coating in moist air",
+      "Brass = copper + zinc",
+      "Formula: CuO"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "दो रोज़मर्रा की धातुएँ आमने-सामने",
+    "left": {
+     "title": "लोहा – Fe",
+     "items": [
+      "लैटिन: Ferrum",
+      "हवा + पानी में जंग",
+      "स्टील = लोहा + कार्बन",
+      "सूत्र: FeO"
+     ]
+    },
+    "right": {
+     "title": "ताँबा – Cu",
+     "items": [
+      "लैटिन: Cuprum",
+      "नम हवा में हरी परत",
+      "पीतल = ताँबा + ज़िंक",
+      "सूत्र: CuO"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which metal is in Fe2O3?",
+    "steps": [
+     "Split at capitals: Fe2 + O3.",
+     "O is oxygen, a non-metal.",
+     "Fe is from Latin Ferrum."
+    ],
+    "answer": "Iron – Fe2O3 is iron oxide, the main part of rust."
+   },
+   "hi": {
+    "problem": "Fe2O3 में कौन-सी धातु है?",
+    "steps": [
+     "बड़े अक्षरों पर तोड़ें: Fe2 + O3।",
+     "O ऑक्सीजन है, अधातु।",
+     "Fe लैटिन Ferrum से है।"
+    ],
+    "answer": "लोहा – Fe2O3 आयरन ऑक्साइड है, जंग का मुख्य भाग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Write the symbol of silver.",
+    "steps": [
+     "The English name does not help: S is sulphur, Si is silicon.",
+     "Latin name of silver: Argentum."
+    ],
+    "answer": "Ag – from Argentum."
+   },
+   "hi": {
+    "problem": "चाँदी का प्रतीक लिखिए।",
+    "steps": [
+     "अंग्रेज़ी नाम मदद नहीं करता: S सल्फ़र है, Si सिलिकॉन।",
+     "चाँदी का लैटिन नाम: Argentum।"
+    ],
+    "answer": "Ag – Argentum से।"
+   }
+  },
+  {
+   "en": {
+    "problem": "An iron nail is kept in a sealed tube of dry air. Will it rust?",
+    "steps": [
+     "Rusting needs oxygen and water together.",
+     "Dry air has oxygen but no water."
+    ],
+    "answer": "No – without water the nail does not rust."
+   },
+   "hi": {
+    "problem": "लोहे की कील सूखी हवा की बंद नली में रखी है। क्या जंग लगेगा?",
+    "steps": [
+     "जंग के लिए ऑक्सीजन और पानी दोनों चाहिए।",
+     "सूखी हवा में ऑक्सीजन है पर पानी नहीं।"
+    ],
+    "answer": "नहीं – पानी के बिना कील में जंग नहीं लगता।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which alloy is made of copper and tin?",
+    "steps": [
+     "Both brass and bronze contain copper.",
+     "Brass adds zinc; bronze adds tin."
+    ],
+    "answer": "Bronze."
+   },
+   "hi": {
+    "problem": "ताँबा और टिन से कौन-सी मिश्रधातु बनती है?",
+    "steps": [
+     "पीतल और काँसा दोनों में ताँबा है।",
+     "पीतल में ज़िंक, काँसे में टिन मिलता है।"
+    ],
+    "answer": "काँसा (bronze)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Match: Pb, Sn, Hg with their metals.",
+    "steps": [
+     "Pb = Plumbum = lead.",
+     "Sn = Stannum = tin.",
+     "Hg = Hydrargyrum = mercury, the liquid metal."
+    ],
+    "answer": "Pb lead, Sn tin, Hg mercury – all from Latin names."
+   },
+   "hi": {
+    "problem": "मिलान करें: Pb, Sn, Hg को उनकी धातुओं से।",
+    "steps": [
+     "Pb = Plumbum = सीसा।",
+     "Sn = Stannum = टिन।",
+     "Hg = Hydrargyrum = पारा, द्रव धातु।"
+    ],
+    "answer": "Pb सीसा, Sn टिन, Hg पारा – सब लैटिन नामों से।"
+   }
+  }
+ ]
+}

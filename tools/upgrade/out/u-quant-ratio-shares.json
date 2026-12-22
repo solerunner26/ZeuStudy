@@ -1,0 +1,482 @@
+{
+ "id": "u-quant-ratio-shares",
+ "subject": "quant",
+ "chapter": "ratio",
+ "en": {
+  "title": "Dividing an amount in a ratio",
+  "idea": "A ratio compares quantities using equal parts. If Ria and Aman share money in the ratio 2 : 3, it means: for every 2 equal parts Ria gets, Aman gets 3 of the same parts. The numbers 2 and 3 count parts, not rupees. Together there are 2 + 3 = 5 parts.\n\nSo to divide an amount, first find the value of one part: one part = total ÷ (sum of the ratio terms). Then each person gets their own term × one part. In formula form, a person's share = total × own term ÷ sum of terms. The shares always add back to the total, which gives a quick check.\n\nMethod: 1) Add the ratio terms to get the number of parts. 2) Divide the total by it to get one part. 3) Multiply one part by each person's term. 4) Check that the shares add to the total. A ratio can be simplified like a fraction (2 : 4 = 1 : 2) without changing the shares. If one share or the difference of shares is given instead of the total, use it to find one part first.\n\nIllustration: ₹96 in the ratio 3 : 5. Parts = 3 + 5 = 8. One part = 96 ÷ 8 = 12. Ria = 3 × 12 = ₹36, Aman = 5 × 12 = ₹60. Check: 36 + 60 = 96.",
+  "example": [
+   "Ria and Aman divide ₹66 in the ratio 2 : 4. How much does Aman get?",
+   "Parts = 2 + 4 = 6.",
+   "One part = 66 ÷ 6 = 11.",
+   "Aman = 4 × 11 = 44.",
+   "₹44 (Ria gets ₹22; 22 + 44 = 66)."
+  ]
+ },
+ "hi": {
+  "title": "अनुपात में बँटवारा (Ratio)",
+  "idea": "अनुपात (ratio) बराबर हिस्सों से मात्राओं की तुलना करता है। अगर रिया और अमन पैसे 2 : 3 के अनुपात में बाँटते हैं, तो अर्थ है: रिया को जितने 2 बराबर हिस्से मिलें, अमन को वैसे ही 3 हिस्से मिलें। 2 और 3 हिस्से गिनते हैं, रुपये नहीं। कुल 2 + 3 = 5 हिस्से हैं।\n\nइसलिए कोई रकम बाँटने के लिए पहले एक हिस्से का मान निकालें: एक हिस्सा = कुल ÷ (अनुपात के पदों का योग)। फिर हर व्यक्ति को अपना पद × एक हिस्सा मिलता है। सूत्र के रूप में, किसी का हिस्सा = कुल × अपना पद ÷ पदों का योग। सभी हिस्से जोड़ने पर फिर कुल रकम बनती है, यही तुरंत जाँच है।\n\nतरीका: 1) अनुपात के पद जोड़कर हिस्सों की संख्या निकालें। 2) कुल रकम को इससे भाग देकर एक हिस्सा निकालें। 3) एक हिस्से को हर व्यक्ति के पद से गुणा करें। 4) जाँचें कि हिस्सों का योग कुल के बराबर है। अनुपात को भिन्न की तरह सरल कर सकते हैं (2 : 4 = 1 : 2), हिस्से नहीं बदलते। अगर कुल के बजाय किसी एक का हिस्सा या हिस्सों का अंतर दिया हो, तो पहले उससे एक हिस्सा निकालें।\n\nउदाहरण: ₹96 को 3 : 5 में बाँटें। हिस्से = 3 + 5 = 8। एक हिस्सा = 96 ÷ 8 = 12। रिया = 3 × 12 = ₹36, अमन = 5 × 12 = ₹60। जाँच: 36 + 60 = 96।",
+  "example": [
+   "रिया और अमन ₹66 को 2 : 4 के अनुपात में बाँटते हैं। अमन को कितना मिलेगा?",
+   "हिस्से = 2 + 4 = 6।",
+   "एक हिस्सा = 66 ÷ 6 = 11।",
+   "अमन = 4 × 11 = 44।",
+   "₹44 (रिया को ₹22; 22 + 44 = 66)।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-04-1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Ria and Aman divide ₹66 in the ratio 2:4. How many rupees does Aman get?",
+    "options": [
+     "44",
+     "22",
+     "11",
+     "66"
+    ],
+    "why": "Parts = 2 + 4 = 6. One part = 66 ÷ 6 = 11. Aman gets 4 × 11 = 44.",
+    "alternate": "Aman’s fraction is 4/6 of the total: 66 × 4 ÷ 6 = 44. Ria gets 22, and the two add to 66.",
+    "hint": "The ratio numbers count equal parts. Add them first to find how many parts there are."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹66 को 2:4 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "44",
+     "22",
+     "11",
+     "66"
+    ],
+    "why": "हिस्से = 2 + 4 = 6। एक हिस्सा = 66 ÷ 6 = 11। अमन को 4 × 11 = 44।",
+    "alternate": "अमन का भाग कुल का 4/6 है: 66 × 4 ÷ 6 = 44। रिया को 22, और दोनों का योग 66।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से गिनती हैं। पहले उन्हें जोड़कर देखें कि कुल कितने हिस्से हैं।"
+   }
+  },
+  {
+   "id": "Maths-04-2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Ria and Aman divide ₹96 in the ratio 3:5. How many rupees does Aman get?",
+    "options": [
+     "96",
+     "60",
+     "12",
+     "36"
+    ],
+    "why": "Parts = 3 + 5 = 8. One part = 96 ÷ 8 = 12. Aman gets 5 × 12 = 60.",
+    "alternate": "Aman’s fraction is 5/8 of the total: 96 × 5 ÷ 8 = 60. Ria gets 36, and the two add to 96.",
+    "hint": "The ratio numbers count equal parts. Add them first to find how many parts there are."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹96 को 3:5 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "96",
+     "60",
+     "12",
+     "36"
+    ],
+    "why": "हिस्से = 3 + 5 = 8। एक हिस्सा = 96 ÷ 8 = 12। अमन को 5 × 12 = 60।",
+    "alternate": "अमन का भाग कुल का 5/8 है: 96 × 5 ÷ 8 = 60। रिया को 36, और दोनों का योग 96।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से गिनती हैं। पहले उन्हें जोड़कर देखें कि कुल कितने हिस्से हैं।"
+   }
+  },
+  {
+   "id": "Maths-04-3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "Ria and Aman divide ₹130 in the ratio 4:6. How many rupees does Aman get?",
+    "options": [
+     "52",
+     "13",
+     "78",
+     "130"
+    ],
+    "why": "Parts = 4 + 6 = 10. One part = 130 ÷ 10 = 13. Aman gets 6 × 13 = 78.",
+    "alternate": "Aman’s fraction is 6/10 of the total: 130 × 6 ÷ 10 = 78. Ria gets 52, and the two add to 130.",
+    "hint": "The ratio numbers count equal parts. Add them first to find how many parts there are."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹130 को 4:6 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "52",
+     "13",
+     "78",
+     "130"
+    ],
+    "why": "हिस्से = 4 + 6 = 10। एक हिस्सा = 130 ÷ 10 = 13। अमन को 6 × 13 = 78।",
+    "alternate": "अमन का भाग कुल का 6/10 है: 130 × 6 ÷ 10 = 78। रिया को 52, और दोनों का योग 130।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से गिनती हैं। पहले उन्हें जोड़कर देखें कि कुल कितने हिस्से हैं।"
+   }
+  },
+  {
+   "id": "Maths-19-1",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Ria and Aman divide ₹168 in the ratio 5:7. How many rupees does Aman get?",
+    "options": [
+     "168",
+     "98",
+     "14",
+     "70"
+    ],
+    "why": "Parts = 5 + 7 = 12. One part = 168 ÷ 12 = 14. Aman gets 7 × 14 = 98.",
+    "alternate": "Aman’s fraction is 7/12 of the total: 168 × 7 ÷ 12 = 98. Ria gets 70, and the two add to 168.",
+    "hint": "The ratio numbers count equal parts. Add them first to find how many parts there are."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹168 को 5:7 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "168",
+     "98",
+     "14",
+     "70"
+    ],
+    "why": "हिस्से = 5 + 7 = 12। एक हिस्सा = 168 ÷ 12 = 14। अमन को 7 × 14 = 98।",
+    "alternate": "अमन का भाग कुल का 7/12 है: 168 × 7 ÷ 12 = 98। रिया को 70, और दोनों का योग 168।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से गिनती हैं। पहले उन्हें जोड़कर देखें कि कुल कितने हिस्से हैं।"
+   }
+  },
+  {
+   "id": "Maths-19-2",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Ria and Aman divide ₹210 in the ratio 6:8. How many rupees does Aman get?",
+    "options": [
+     "90",
+     "15",
+     "120",
+     "210"
+    ],
+    "why": "Parts = 6 + 8 = 14. One part = 210 ÷ 14 = 15. Aman gets 8 × 15 = 120.",
+    "alternate": "Aman’s fraction is 8/14 of the total: 210 × 8 ÷ 14 = 120. Ria gets 90, and the two add to 210.",
+    "hint": "The ratio numbers count equal parts. Add them first to find how many parts there are."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹210 को 6:8 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "90",
+     "15",
+     "120",
+     "210"
+    ],
+    "why": "हिस्से = 6 + 8 = 14। एक हिस्सा = 210 ÷ 14 = 15। अमन को 8 × 15 = 120।",
+    "alternate": "अमन का भाग कुल का 8/14 है: 210 × 8 ÷ 14 = 120। रिया को 90, और दोनों का योग 210।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से गिनती हैं। पहले उन्हें जोड़कर देखें कि कुल कितने हिस्से हैं।"
+   }
+  },
+  {
+   "id": "Maths-19-3",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Ria and Aman divide ₹256 in the ratio 7:9. How many rupees does Aman get?",
+    "options": [
+     "256",
+     "16",
+     "112",
+     "144"
+    ],
+    "why": "Parts = 7 + 9 = 16. One part = 256 ÷ 16 = 16. Aman gets 9 × 16 = 144.",
+    "alternate": "Aman’s fraction is 9/16 of the total: 256 × 9 ÷ 16 = 144. Ria gets 112, and the two add to 256.",
+    "hint": "The ratio numbers count equal parts. Add them first to find how many parts there are."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹256 को 7:9 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "256",
+     "16",
+     "112",
+     "144"
+    ],
+    "why": "हिस्से = 7 + 9 = 16। एक हिस्सा = 256 ÷ 16 = 16। अमन को 9 × 16 = 144।",
+    "alternate": "अमन का भाग कुल का 9/16 है: 256 × 9 ÷ 16 = 144। रिया को 112, और दोनों का योग 256।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से गिनती हैं। पहले उन्हें जोड़कर देखें कि कुल कितने हिस्से हैं।"
+   }
+  },
+  {
+   "id": "Maths-19-4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "₹2700 is divided among X, Y and Z in the ratio 2 : 3 : 4. How much does Z get?",
+    "options": [
+     "900",
+     "1200",
+     "1080",
+     "675"
+    ],
+    "why": "Parts = 2 + 3 + 4 = 9. One part = 2700 ÷ 9 = 300. Z = 4 × 300 = 1200.",
+    "alternate": "Z’s fraction is 4/9: 2700 × 4 ÷ 9 = 1200. Check: 600 + 900 + 1200 = 2700.",
+    "hint": "With three people, add all three terms to get the number of parts."
+   },
+   "hi": {
+    "stem": "₹2700 को X, Y और Z में 2 : 3 : 4 के अनुपात में बाँटा गया। Z को कितना मिलेगा?",
+    "options": [
+     "900",
+     "1200",
+     "1080",
+     "675"
+    ],
+    "why": "हिस्से = 2 + 3 + 4 = 9। एक हिस्सा = 2700 ÷ 9 = 300। Z = 4 × 300 = 1200।",
+    "alternate": "Z का भाग 4/9 है: 2700 × 4 ÷ 9 = 1200। जाँच: 600 + 900 + 1200 = 2700।",
+    "hint": "तीन लोगों में तीनों पद जोड़कर हिस्सों की संख्या निकालें।"
+   }
+  },
+  {
+   "id": "Maths-19-5",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Two numbers are in the ratio 5 : 7. If 6 is added to each, the ratio becomes 3 : 4. Find the smaller number.",
+    "options": [
+     "35",
+     "42",
+     "24",
+     "30"
+    ],
+    "why": "Let the numbers be 5x and 7x. (5x + 6) : (7x + 6) = 3 : 4, so 4(5x + 6) = 3(7x + 6): 20x + 24 = 21x + 18, x = 6. Smaller = 5 × 6 = 30.",
+    "alternate": "Check: 30 and 42; adding 6 gives 36 and 48, and 36 : 48 = 3 : 4.",
+    "hint": "Write the numbers as 5x and 7x, add 6 to each, and cross-multiply."
+   },
+   "hi": {
+    "stem": "दो संख्याएँ 5 : 7 के अनुपात में हैं। दोनों में 6 जोड़ने पर अनुपात 3 : 4 हो जाता है। छोटी संख्या ज्ञात करें।",
+    "options": [
+     "35",
+     "42",
+     "24",
+     "30"
+    ],
+    "why": "संख्याएँ 5x और 7x मानें। (5x + 6) : (7x + 6) = 3 : 4, तो 4(5x + 6) = 3(7x + 6): 20x + 24 = 21x + 18, x = 6। छोटी = 5 × 6 = 30।",
+    "alternate": "जाँच: 30 और 42; 6 जोड़ने पर 36 और 48, और 36 : 48 = 3 : 4।",
+    "hint": "संख्याओं को 5x और 7x लिखें, दोनों में 6 जोड़ें, और तिरछा गुणा करें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Partners share profit in a ratio, recipes and mixtures use ratios, and maps use scales. SSC asks ratio questions in every Quant section, and ratio thinking runs through partnership, ages, mixtures and time and work. The first step is always the same: count the parts and find the value of one part.",
+   "examples": [
+    {
+     "text": "₹500 in 2 : 3: one part = 100; shares 200 and 300.",
+     "note": "5 parts in all, and 500 ÷ 5 = 100."
+    },
+    {
+     "text": "₹840 in 1 : 2 : 4: one part = 120; shares 120, 240 and 480.",
+     "note": "Three people: 1 + 2 + 4 = 7 parts."
+    },
+    {
+     "text": "A’s share is ₹45 in the ratio 3 : 7: one part = 15, so B gets ₹105 and the total is ₹150.",
+     "note": "Work from the known share to one part."
+    },
+    {
+     "text": "In the ratio 5 : 8 the shares differ by ₹60: one part = 20, total = 13 × 20 = ₹260.",
+     "note": "The difference is 8 − 5 = 3 parts."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Wrong: divide the total by one ratio term.",
+     "note": "In 2 : 3 of ₹500, the bigger share is not 500 ÷ 3; divide by the sum of the terms, 5."
+    },
+    {
+     "text": "The order of the ratio matters.",
+     "note": "“A to B is 2 : 3” gives A 2 parts and B 3 parts; swapping them swaps the shares."
+    }
+   ]
+  },
+  "hi": {
+   "why": "साझेदार लाभ अनुपात में बाँटते हैं, खाने की विधियाँ और मिश्रण अनुपात से बनते हैं, और नक्शों में पैमाना होता है। SSC हर Quant भाग में अनुपात के प्रश्न पूछता है, और साझेदारी, आयु, मिश्रण और समय-काम में भी अनुपात की सोच चलती है। पहला कदम हमेशा एक ही है: हिस्से गिनें और एक हिस्से का मान निकालें।",
+   "examples": [
+    {
+     "text": "₹500 को 2 : 3 में: एक हिस्सा = 100; हिस्से 200 और 300।",
+     "note": "कुल 5 हिस्से, और 500 ÷ 5 = 100।"
+    },
+    {
+     "text": "₹840 को 1 : 2 : 4 में: एक हिस्सा = 120; हिस्से 120, 240 और 480।",
+     "note": "तीन लोग: 1 + 2 + 4 = 7 हिस्से।"
+    },
+    {
+     "text": "3 : 7 के अनुपात में A का हिस्सा ₹45 है: एक हिस्सा = 15, तो B को ₹105 और कुल ₹150।",
+     "note": "ज्ञात हिस्से से एक हिस्से का मान निकालें।"
+    },
+    {
+     "text": "5 : 8 के अनुपात में हिस्सों का अंतर ₹60 है: एक हिस्सा = 20, कुल = 13 × 20 = ₹260।",
+     "note": "अंतर 8 − 5 = 3 हिस्से है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "गलत: कुल को अनुपात के एक पद से भाग देना।",
+     "note": "₹500 को 2 : 3 में बाँटने पर बड़ा हिस्सा 500 ÷ 3 नहीं है; पदों के योग 5 से भाग दें।"
+    },
+    {
+     "text": "अनुपात का क्रम मायने रखता है।",
+     "note": "“A और B का अनुपात 2 : 3” का अर्थ A को 2 हिस्से और B को 3 हिस्से; उलटने से हिस्से भी उलट जाते हैं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "₹96 divided in the ratio 3 : 5",
+    "parts": [
+     {
+      "text": "₹96",
+      "tag": "total amount"
+     },
+     {
+      "text": "÷ (3 + 5)",
+      "tag": "number of equal parts"
+     },
+     {
+      "text": "= ₹12",
+      "tag": "value of one part"
+     },
+     {
+      "text": "3 × 12 = ₹36",
+      "tag": "Ria’s share"
+     },
+     {
+      "text": "5 × 12 = ₹60",
+      "tag": "Aman’s share"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "₹96 को 3 : 5 में बाँटना",
+    "parts": [
+     {
+      "text": "₹96",
+      "tag": "कुल रकम"
+     },
+     {
+      "text": "÷ (3 + 5)",
+      "tag": "बराबर हिस्सों की संख्या"
+     },
+     {
+      "text": "= ₹12",
+      "tag": "एक हिस्से का मान"
+     },
+     {
+      "text": "3 × 12 = ₹36",
+      "tag": "रिया का हिस्सा"
+     },
+     {
+      "text": "5 × 12 = ₹60",
+      "tag": "अमन का हिस्सा"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Ria and Aman divide ₹66 in the ratio 2 : 4. How much does Aman get?",
+    "steps": [
+     "Parts = 2 + 4 = 6.",
+     "One part = 66 ÷ 6 = 11.",
+     "Aman = 4 × 11 = 44."
+    ],
+    "answer": "₹44 (Ria gets ₹22; 22 + 44 = 66)."
+   },
+   "hi": {
+    "problem": "रिया और अमन ₹66 को 2 : 4 के अनुपात में बाँटते हैं। अमन को कितना मिलेगा?",
+    "steps": [
+     "हिस्से = 2 + 4 = 6।",
+     "एक हिस्सा = 66 ÷ 6 = 11।",
+     "अमन = 4 × 11 = 44।"
+    ],
+    "answer": "₹44 (रिया को ₹22; 22 + 44 = 66)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Divide ₹1800 among A, B and C in the ratio 2 : 3 : 4.",
+    "steps": [
+     "Parts = 2 + 3 + 4 = 9.",
+     "One part = 1800 ÷ 9 = 200.",
+     "A = 2 × 200 = 400, B = 3 × 200 = 600, C = 4 × 200 = 800."
+    ],
+    "answer": "₹400, ₹600 and ₹800."
+   },
+   "hi": {
+    "problem": "₹1800 को A, B और C में 2 : 3 : 4 के अनुपात में बाँटें।",
+    "steps": [
+     "हिस्से = 2 + 3 + 4 = 9।",
+     "एक हिस्सा = 1800 ÷ 9 = 200।",
+     "A = 2 × 200 = 400, B = 3 × 200 = 600, C = 4 × 200 = 800।"
+    ],
+    "answer": "₹400, ₹600 और ₹800।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A profit is shared in the ratio 5 : 3. The smaller share is ₹4500. Find the total profit.",
+    "steps": [
+     "3 parts = 4500, so 1 part = 1500.",
+     "Total = (5 + 3) × 1500 = 8 × 1500 = 12000."
+    ],
+    "answer": "₹12000."
+   },
+   "hi": {
+    "problem": "एक लाभ 5 : 3 के अनुपात में बाँटा गया। छोटा हिस्सा ₹4500 है। कुल लाभ ज्ञात करें।",
+    "steps": [
+     "3 हिस्से = 4500, तो 1 हिस्सा = 1500।",
+     "कुल = (5 + 3) × 1500 = 8 × 1500 = 12000।"
+    ],
+    "answer": "₹12000।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Two numbers are in the ratio 7 : 4 and their difference is 39. Find the larger number.",
+    "steps": [
+     "Difference = 7 − 4 = 3 parts = 39.",
+     "1 part = 39 ÷ 3 = 13.",
+     "Larger = 7 × 13 = 91."
+    ],
+    "answer": "91 (the smaller is 52; 91 − 52 = 39)."
+   },
+   "hi": {
+    "problem": "दो संख्याएँ 7 : 4 के अनुपात में हैं और उनका अंतर 39 है। बड़ी संख्या ज्ञात करें।",
+    "steps": [
+     "अंतर = 7 − 4 = 3 हिस्से = 39।",
+     "1 हिस्सा = 39 ÷ 3 = 13।",
+     "बड़ी = 7 × 13 = 91।"
+    ],
+    "answer": "91 (छोटी 52 है; 91 − 52 = 39)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "₹1200 is divided between A and B in the ratio 1/2 : 1/3. Find A’s share.",
+    "steps": [
+     "Multiply both terms by 6 (the LCM of 2 and 3): 3 : 2.",
+     "Parts = 5, one part = 1200 ÷ 5 = 240.",
+     "A = 3 × 240 = 720."
+    ],
+    "answer": "₹720."
+   },
+   "hi": {
+    "problem": "₹1200 को A और B में 1/2 : 1/3 के अनुपात में बाँटा गया। A का हिस्सा ज्ञात करें।",
+    "steps": [
+     "दोनों पदों को 6 (2 और 3 का LCM) से गुणा करें: 3 : 2।",
+     "हिस्से = 5, एक हिस्सा = 1200 ÷ 5 = 240।",
+     "A = 3 × 240 = 720।"
+    ],
+    "answer": "₹720।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "id": "u-ga-independent-institutions",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Finance Commission and Election Commission",
+  "idea": "Some decisions are too important to leave to the party in power: how tax money is shared between the Union and the states, and how elections are run. So the Constitution creates independent bodies to act as referees.\n\nThe Finance Commission (Article 280) is constituted by the President every five years, or earlier if needed. It has a chairman and four other members. It recommends how the net proceeds of shared taxes are divided between the Union and the states (vertical sharing) and how the states' share is divided among the states (horizontal sharing); the principles for grants-in-aid to states from the Consolidated Fund of India; and measures to help states support their panchayats and municipalities. Its recommendations are advisory. The President lays them before Parliament with a note on action taken. The first Finance Commission (1951) was chaired by K. C. Neogy.\n\nThe Election Commission of India (Article 324) has the superintendence, direction and control of preparing electoral rolls and conducting elections to Parliament, the state legislatures, and the offices of President and Vice-President. It consists of the Chief Election Commissioner and other Election Commissioners; the Chief Election Commissioner can be removed only like a Supreme Court judge. Elections to panchayats and municipalities are not its job: they are run by State Election Commissions.\n\nMethod: 1) Money shared between Union and states, grants to states → Finance Commission. 2) Elections to Parliament, state assemblies, President, Vice-President → Election Commission of India. 3) Panchayat or municipal elections → State Election Commission. Illustration: a state asks for a bigger share of central taxes — it argues its case before the Finance Commission.",
+  "example": [
+   "A state government says its share of central taxes is too small. Which body's recommendations decide this share?",
+   "The issue is sharing tax money between the Union and states.",
+   "That is the core job under Article 280.",
+   "The Finance Commission."
+  ]
+ },
+ "hi": {
+  "title": "वित्त आयोग और निर्वाचन आयोग",
+  "idea": "कुछ फ़ैसले इतने अहम हैं कि उन्हें सत्ताधारी दल पर नहीं छोड़ा जा सकता: कर का पैसा संघ और राज्यों में कैसे बँटे, और चुनाव कैसे हों। इसलिए संविधान निर्णायक (referee) की तरह काम करने वाली स्वतंत्र संस्थाएँ बनाता है।\n\nवित्त आयोग (Finance Commission, अनुच्छेद 280) का गठन राष्ट्रपति हर पाँच वर्ष में, या ज़रूरत हो तो पहले, करते हैं। इसमें एक अध्यक्ष और चार अन्य सदस्य होते हैं। यह सिफ़ारिश करता है कि साझा करों की शुद्ध आय संघ और राज्यों में कैसे बँटे (ऊर्ध्वाधर बँटवारा) और राज्यों का हिस्सा राज्यों के बीच कैसे बँटे (क्षैतिज बँटवारा); भारत की संचित निधि से राज्यों को सहायता अनुदान के सिद्धांत; और राज्यों को अपनी पंचायतों और नगरपालिकाओं की मदद करने के उपाय। इसकी सिफ़ारिशें सलाहकारी हैं। राष्ट्रपति इन्हें की गई कार्रवाई के विवरण के साथ संसद में रखवाते हैं। पहले वित्त आयोग (1951) के अध्यक्ष के. सी. नियोगी थे।\n\nभारत निर्वाचन आयोग (Election Commission, अनुच्छेद 324) के पास संसद, राज्य विधानमंडलों, और राष्ट्रपति तथा उपराष्ट्रपति के पदों के चुनावों के लिए मतदाता सूची बनाने और चुनाव कराने का अधीक्षण, निदेशन और नियंत्रण है। इसमें मुख्य निर्वाचन आयुक्त और अन्य निर्वाचन आयुक्त होते हैं; मुख्य निर्वाचन आयुक्त को केवल सर्वोच्च न्यायालय के न्यायाधीश की तरह हटाया जा सकता है। पंचायतों और नगरपालिकाओं के चुनाव इसका काम नहीं: उन्हें राज्य निर्वाचन आयोग कराते हैं।\n\nतरीका: 1) संघ और राज्यों में पैसे का बँटवारा, राज्यों को अनुदान → वित्त आयोग। 2) संसद, राज्य विधानसभा, राष्ट्रपति, उपराष्ट्रपति के चुनाव → भारत निर्वाचन आयोग। 3) पंचायत या नगरपालिका चुनाव → राज्य निर्वाचन आयोग। उदाहरण: कोई राज्य केंद्रीय करों में बड़ा हिस्सा माँगता है — वह अपनी बात वित्त आयोग के सामने रखता है।",
+  "example": [
+   "एक राज्य सरकार कहती है कि केंद्रीय करों में उसका हिस्सा बहुत कम है। यह हिस्सा किस संस्था की सिफ़ारिश से तय होता है?",
+   "मुद्दा संघ और राज्यों में कर के पैसे का बँटवारा है।",
+   "यही अनुच्छेद 280 का मुख्य काम है।",
+   "वित्त आयोग।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "Fair sharing of money keeps the federation working, and free and fair elections are the base of democracy; both need a referee the ruling party cannot control. Finance Commission awards and election schedules are regular news. SSC asks the Articles (280 and 324), the five-year cycle, which elections the Election Commission conducts, and the first Finance Commission chairman.",
+   "examples": [
+    {
+     "text": "Finance Commission — Article 280",
+     "note": "Recommends sharing of tax proceeds between the Union and states."
+    },
+    {
+     "text": "Election Commission — Article 324",
+     "note": "Superintends elections to Parliament and state legislatures."
+    },
+    {
+     "text": "Presidential and Vice-Presidential elections",
+     "note": "Also conducted by the Election Commission of India."
+    },
+    {
+     "text": "First Finance Commission, 1951",
+     "note": "Chaired by K. C. Neogy."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Panchayat and municipal elections are not conducted by the Election Commission of India.",
+     "note": "State Election Commissions conduct them; this is a common trap."
+    },
+    {
+     "text": "The Finance Commission's recommendations are not binding.",
+     "note": "They are advisory, though in practice governments usually accept the tax-sharing award."
+    }
+   ]
+  },
+  "hi": {
+   "why": "पैसे का न्यायपूर्ण बँटवारा संघीय ढाँचे को चलाता है, और स्वतंत्र व निष्पक्ष चुनाव लोकतंत्र की नींव हैं; दोनों को ऐसा निर्णायक चाहिए जिसे सत्ताधारी दल नियंत्रित न कर सके। वित्त आयोग की सिफ़ारिशें और चुनाव कार्यक्रम नियमित खबरें हैं। SSC अनुच्छेद (280 और 324), पाँच वर्ष का चक्र, निर्वाचन आयोग कौन-से चुनाव कराता है, और पहले वित्त आयोग के अध्यक्ष पूछता है।",
+   "examples": [
+    {
+     "text": "वित्त आयोग — अनुच्छेद 280",
+     "note": "संघ और राज्यों में कर आय के बँटवारे की सिफ़ारिश करता है।"
+    },
+    {
+     "text": "निर्वाचन आयोग — अनुच्छेद 324",
+     "note": "संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण करता है।"
+    },
+    {
+     "text": "राष्ट्रपति और उपराष्ट्रपति के चुनाव",
+     "note": "ये भी भारत निर्वाचन आयोग कराता है।"
+    },
+    {
+     "text": "पहला वित्त आयोग, 1951",
+     "note": "अध्यक्ष के. सी. नियोगी।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "पंचायत और नगरपालिका चुनाव भारत निर्वाचन आयोग नहीं कराता।",
+     "note": "इन्हें राज्य निर्वाचन आयोग कराते हैं; यह आम जाल है।"
+    },
+    {
+     "text": "वित्त आयोग की सिफ़ारिशें बाध्यकारी नहीं हैं।",
+     "note": "ये सलाहकारी हैं, हालाँकि व्यवहार में सरकारें आमतौर पर कर-बँटवारे की सिफ़ारिश मानती हैं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two referees of the Constitution",
+    "left": {
+     "title": "Finance Commission",
+     "items": [
+      "Article 280",
+      "Constituted every 5 years",
+      "Chairman + 4 members",
+      "Shares tax money; advisory"
+     ]
+    },
+    "right": {
+     "title": "Election Commission of India",
+     "items": [
+      "Article 324",
+      "Parliament and state legislatures",
+      "President and Vice-President",
+      "Not panchayats or municipalities"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "संविधान के दो निर्णायक",
+    "left": {
+     "title": "वित्त आयोग",
+     "items": [
+      "अनुच्छेद 280",
+      "हर 5 वर्ष में गठन",
+      "अध्यक्ष + 4 सदस्य",
+      "कर का बँटवारा; सलाहकारी"
+     ]
+    },
+    "right": {
+     "title": "भारत निर्वाचन आयोग",
+     "items": [
+      "अनुच्छेद 324",
+      "संसद और राज्य विधानमंडल",
+      "राष्ट्रपति और उपराष्ट्रपति",
+      "पंचायतें या नगरपालिकाएँ नहीं"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A state government says its share of central taxes is too small. Which body's recommendations decide this share?",
+    "steps": [
+     "The issue is sharing tax money between the Union and states.",
+     "That is the core job under Article 280."
+    ],
+    "answer": "The Finance Commission."
+   },
+   "hi": {
+    "problem": "एक राज्य सरकार कहती है कि केंद्रीय करों में उसका हिस्सा बहुत कम है। यह हिस्सा किस संस्था की सिफ़ारिश से तय होता है?",
+    "steps": [
+     "मुद्दा संघ और राज्यों में कर के पैसे का बँटवारा है।",
+     "यही अनुच्छेद 280 का मुख्य काम है।"
+    ],
+    "answer": "वित्त आयोग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Who announces the schedule for a Lok Sabha general election?",
+    "steps": [
+     "Elections to Parliament are under Article 324.",
+     "Superintendence, direction and control lie with the Election Commission."
+    ],
+    "answer": "The Election Commission of India."
+   },
+   "hi": {
+    "problem": "लोक सभा के आम चुनाव का कार्यक्रम कौन घोषित करता है?",
+    "steps": [
+     "संसद के चुनाव अनुच्छेद 324 के अंतर्गत हैं।",
+     "अधीक्षण, निदेशन और नियंत्रण निर्वाचन आयोग के पास है।"
+    ],
+    "answer": "भारत निर्वाचन आयोग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Elections are due for gram panchayats in a state. Who conducts them?",
+    "steps": [
+     "Article 324 covers Parliament, state legislatures, President and Vice-President.",
+     "Panchayats are not in that list.",
+     "Local body elections are run by the state body set up for them."
+    ],
+    "answer": "The State Election Commission."
+   },
+   "hi": {
+    "problem": "किसी राज्य में ग्राम पंचायतों के चुनाव होने हैं। इन्हें कौन कराएगा?",
+    "steps": [
+     "अनुच्छेद 324 में संसद, राज्य विधानमंडल, राष्ट्रपति और उपराष्ट्रपति आते हैं।",
+     "पंचायतें उस सूची में नहीं हैं।",
+     "स्थानीय निकाय चुनाव उनके लिए बनी राज्य संस्था कराती है।"
+    ],
+    "answer": "राज्य निर्वाचन आयोग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Who conducts the election of the Vice-President of India?",
+    "steps": [
+     "Article 324 expressly includes elections to the offices of President and Vice-President."
+    ],
+    "answer": "The Election Commission of India."
+   },
+   "hi": {
+    "problem": "भारत के उपराष्ट्रपति का चुनाव कौन कराता है?",
+    "steps": [
+     "अनुच्छेद 324 में राष्ट्रपति और उपराष्ट्रपति के पदों के चुनाव स्पष्ट रूप से शामिल हैं।"
+    ],
+    "answer": "भारत निर्वाचन आयोग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Is the Union government legally bound to accept every recommendation of the Finance Commission?",
+    "steps": [
+     "The Commission makes recommendations to the President.",
+     "They are laid before Parliament with a note on action taken.",
+     "Nothing in the Constitution makes them binding."
+    ],
+    "answer": "No – the recommendations are advisory."
+   },
+   "hi": {
+    "problem": "क्या संघ सरकार वित्त आयोग की हर सिफ़ारिश मानने के लिए कानूनी रूप से बाध्य है?",
+    "steps": [
+     "आयोग राष्ट्रपति को सिफ़ारिशें देता है।",
+     "उन्हें की गई कार्रवाई के विवरण के साथ संसद में रखा जाता है।",
+     "संविधान में कुछ भी उन्हें बाध्यकारी नहीं बनाता।"
+    ],
+    "answer": "नहीं – सिफ़ारिशें सलाहकारी हैं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_11_1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Who recommends sharing divisible tax proceeds between Union and states?",
+    "options": [
+     "Election Commission",
+     "Finance Commission",
+     "Speaker",
+     "State List"
+    ],
+    "why": "Finance Commission fits the clue: recommendations on distribution of tax proceeds. Compare Election Commission: supervising elections to Parliament and state legislatures.",
+    "alternate": "Swap the clue. If the question were about supervising elections to Parliament and state legislatures, choose Election Commission. Here look for recommendations on distribution of tax proceeds.",
+    "hint": "Finance Commission → recommendations on distribution of tax proceeds. Election Commission → supervising elections to Parliament and state legislatures."
+   },
+   "hi": {
+    "stem": "संघ और राज्यों में विभाज्य कर आय बाँटने की सिफारिश कौन करता है?",
+    "options": [
+     "निर्वाचन आयोग",
+     "वित्त आयोग",
+     "लोक सभा अध्यक्ष",
+     "राज्य सूची"
+    ],
+    "why": "वित्त आयोग का संकेत है: कर आय के बँटवारे की सिफारिश। तुलना करें: निर्वाचन आयोग — संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण’ की, तो उत्तर होता निर्वाचन आयोग। यहाँ देखें: कर आय के बँटवारे की सिफारिश।",
+    "hint": "वित्त आयोग → कर आय के बँटवारे की सिफारिश। निर्वाचन आयोग → संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण।"
+   }
+  },
+  {
+   "id": "GA_11_2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Who supervises a general election to the Lok Sabha?",
+    "options": [
+     "Election Commission",
+     "Finance Commission",
+     "Speaker",
+     "Contingency Fund"
+    ],
+    "why": "Election Commission fits the clue: supervising elections to Parliament and state legislatures. Compare Finance Commission: recommendations on distribution of tax proceeds.",
+    "alternate": "Swap the clue. If the question were about recommendations on distribution of tax proceeds, choose Finance Commission. Here look for supervising elections to Parliament and state legislatures.",
+    "hint": "Finance Commission → recommendations on distribution of tax proceeds. Election Commission → supervising elections to Parliament and state legislatures."
+   },
+   "hi": {
+    "stem": "लोक सभा के आम चुनाव का अधीक्षण कौन करता है?",
+    "options": [
+     "निर्वाचन आयोग",
+     "वित्त आयोग",
+     "लोक सभा अध्यक्ष",
+     "आकस्मिकता निधि"
+    ],
+    "why": "निर्वाचन आयोग का संकेत है: संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण। तुलना करें: वित्त आयोग — कर आय के बँटवारे की सिफारिश।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘कर आय के बँटवारे की सिफारिश’ की, तो उत्तर होता वित्त आयोग। यहाँ देखें: संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण।",
+    "hint": "वित्त आयोग → कर आय के बँटवारे की सिफारिश। निर्वाचन आयोग → संसद और राज्य विधानमंडलों के चुनावों का अधीक्षण।"
+   }
+  },
+  {
+   "id": "GA_11_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "The Finance Commission is constituted under which Article of the Constitution?",
+    "options": [
+     "Article 280",
+     "Article 324",
+     "Article 148",
+     "Article 112"
+    ],
+    "why": "Article 280 provides for the Finance Commission. Article 324 is the Election Commission, 148 the CAG, 112 the Annual Financial Statement.",
+    "alternate": "Pair the referees: 280 money, 324 elections.",
+    "hint": "Not the elections Article."
+   },
+   "hi": {
+    "stem": "वित्त आयोग का गठन संविधान के किस अनुच्छेद के अंतर्गत होता है?",
+    "options": [
+     "अनुच्छेद 280",
+     "अनुच्छेद 324",
+     "अनुच्छेद 148",
+     "अनुच्छेद 112"
+    ],
+    "why": "अनुच्छेद 280 वित्त आयोग का है। अनुच्छेद 324 निर्वाचन आयोग, 148 CAG और 112 वार्षिक वित्तीय विवरण का है।",
+    "alternate": "निर्णायकों की जोड़ी: 280 पैसा, 324 चुनाव।",
+    "hint": "चुनाव वाला अनुच्छेद नहीं।"
+   }
+  },
+  {
+   "id": "GA_11_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The Finance Commission is normally constituted every:",
+    "options": [
+     "4 years",
+     "6 years",
+     "5 years",
+     "10 years"
+    ],
+    "why": "Article 280 requires the President to constitute it every fifth year, or earlier if needed, so each Commission covers a five-year period.",
+    "alternate": "It matches the usual five-year term of a Lok Sabha.",
+    "hint": "Same as a normal Lok Sabha term."
+   },
+   "hi": {
+    "stem": "वित्त आयोग का गठन सामान्यतः हर कितने वर्ष में होता है?",
+    "options": [
+     "4 वर्ष",
+     "6 वर्ष",
+     "5 वर्ष",
+     "10 वर्ष"
+    ],
+    "why": "अनुच्छेद 280 के अनुसार राष्ट्रपति हर पाँचवें वर्ष, या ज़रूरत हो तो पहले, इसका गठन करते हैं, इसलिए हर आयोग पाँच वर्ष की अवधि देखता है।",
+    "alternate": "यह लोक सभा के सामान्य पाँच वर्ष के कार्यकाल जैसा है।",
+    "hint": "सामान्य लोक सभा कार्यकाल जितना।"
+   }
+  },
+  {
+   "id": "GA_11_5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Elections to municipalities are conducted by the:",
+    "options": [
+     "State Election Commission",
+     "Election Commission of India",
+     "Finance Commission",
+     "District Collector"
+    ],
+    "why": "Elections to panchayats and municipalities are conducted by the State Election Commission. The Election Commission of India handles Parliament, state legislatures, President and Vice-President.",
+    "alternate": "Local bodies → state-level election body.",
+    "hint": "Local elections have their own state-level body."
+   },
+   "hi": {
+    "stem": "नगरपालिकाओं के चुनाव कौन कराता है?",
+    "options": [
+     "राज्य निर्वाचन आयोग",
+     "भारत निर्वाचन आयोग",
+     "वित्त आयोग",
+     "ज़िला कलेक्टर"
+    ],
+    "why": "पंचायतों और नगरपालिकाओं के चुनाव राज्य निर्वाचन आयोग कराता है। भारत निर्वाचन आयोग संसद, राज्य विधानमंडल, राष्ट्रपति और उपराष्ट्रपति के चुनाव देखता है।",
+    "alternate": "स्थानीय निकाय → राज्य स्तर की चुनाव संस्था।",
+    "hint": "स्थानीय चुनावों की अपनी राज्य स्तरीय संस्था है।"
+   }
+  },
+  {
+   "id": "GA_11_6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Which election is NOT conducted by the Election Commission of India?",
+    "options": [
+     "Election of the President",
+     "Election to a State Legislative Assembly",
+     "Election to a gram panchayat",
+     "Election of the Vice-President"
+    ],
+    "why": "Gram panchayat elections are conducted by the State Election Commission. Article 324 gives the Election Commission of India the elections of the President, Vice-President, Parliament and state legislatures.",
+    "alternate": "Three options are national or state-legislature level; the odd one out is local.",
+    "hint": "Which one is a local body?"
+   },
+   "hi": {
+    "stem": "कौन-सा चुनाव भारत निर्वाचन आयोग नहीं कराता?",
+    "options": [
+     "राष्ट्रपति का चुनाव",
+     "राज्य विधानसभा का चुनाव",
+     "ग्राम पंचायत का चुनाव",
+     "उपराष्ट्रपति का चुनाव"
+    ],
+    "why": "ग्राम पंचायत के चुनाव राज्य निर्वाचन आयोग कराता है। अनुच्छेद 324 भारत निर्वाचन आयोग को राष्ट्रपति, उपराष्ट्रपति, संसद और राज्य विधानमंडलों के चुनाव देता है।",
+    "alternate": "तीन विकल्प राष्ट्रीय या राज्य विधानमंडल स्तर के हैं; अलग वाला स्थानीय है।",
+    "hint": "इनमें स्थानीय निकाय कौन-सा है?"
+   }
+  },
+  {
+   "id": "GA_11_7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Who was the chairman of the First Finance Commission of India?",
+    "options": [
+     "K. C. Neogy",
+     "N. K. P. Salve",
+     "Y. V. Reddy",
+     "Vijay Kelkar"
+    ],
+    "why": "K. C. Neogy chaired the First Finance Commission, set up in 1951. The others chaired later Commissions: Salve the Eighth, Kelkar the Thirteenth, Reddy the Fourteenth.",
+    "alternate": "The first Commission came soon after the Constitution, so look for the earliest public figure among the names.",
+    "hint": "It was set up in 1951."
+   },
+   "hi": {
+    "stem": "भारत के पहले वित्त आयोग के अध्यक्ष कौन थे?",
+    "options": [
+     "के. सी. नियोगी",
+     "एन. के. पी. साल्वे",
+     "वाई. वी. रेड्डी",
+     "विजय केलकर"
+    ],
+    "why": "के. सी. नियोगी ने 1951 में बने पहले वित्त आयोग की अध्यक्षता की। बाकी बाद के आयोगों के अध्यक्ष थे: साल्वे आठवें, केलकर तेरहवें, रेड्डी चौदहवें।",
+    "alternate": "पहला आयोग संविधान के तुरंत बाद बना, इसलिए नामों में सबसे पुराने सार्वजनिक व्यक्ति को खोजें।",
+    "hint": "इसका गठन 1951 में हुआ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

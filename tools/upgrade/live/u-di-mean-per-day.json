@@ -1,0 +1,311 @@
+{
+ "id": "u-di-mean-per-day",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Mean per day",
+  "idea": "Redistribute the total equally across all recorded days. Include every observation once.",
+  "example": [
+   "Fri · meals: 32",
+   "Sat · meals: 29",
+   "Sun · meals: 56",
+   "Find the mean number of meals served per day.",
+   "Add the three meal counts and divide by the number of days.",
+   "(32 + 29 + 56) ÷ 3 = 39"
+  ]
+ },
+ "hi": {
+  "title": "प्रतिदिन औसत",
+  "idea": "कुल मात्रा को दर्ज दिनों में बराबर बाँटें। हर मान एक बार शामिल करें।",
+  "example": [
+   "शुक्र · भोजन: 32",
+   "शनि · भोजन: 29",
+   "रवि · भोजन: 56",
+   "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+   "तीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।",
+   "(32 + 29 + 56) ÷ 3 = 39"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-03-1",
+   "answer": 2,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "38",
+     "17",
+     "27",
+     "26"
+    ],
+    "why": "Add the three meal counts and divide by the number of days.\n(26 + 17 + 38) ÷ 3 = 27",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Redistribute the total equally across all recorded days. Include every observation once."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "38",
+     "17",
+     "27",
+     "26"
+    ],
+    "why": "तीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(26 + 17 + 38) ÷ 3 = 27",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "कुल मात्रा को दर्ज दिनों में बराबर बाँटें। हर मान एक बार शामिल करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     26,
+     17,
+     38
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   }
+  },
+  {
+   "id": "DI-03-2",
+   "answer": 3,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "27",
+     "19",
+     "41",
+     "29"
+    ],
+    "why": "Add the three meal counts and divide by the number of days.\n(27 + 19 + 41) ÷ 3 = 29",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Redistribute the total equally across all recorded days. Include every observation once."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "27",
+     "19",
+     "41",
+     "29"
+    ],
+    "why": "तीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(27 + 19 + 41) ÷ 3 = 29",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "कुल मात्रा को दर्ज दिनों में बराबर बाँटें। हर मान एक बार शामिल करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     27,
+     19,
+     41
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   }
+  },
+  {
+   "id": "DI-03-3",
+   "answer": 0,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "31",
+     "44",
+     "21",
+     "28"
+    ],
+    "why": "Add the three meal counts and divide by the number of days.\n(28 + 21 + 44) ÷ 3 = 31",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Redistribute the total equally across all recorded days. Include every observation once."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "31",
+     "44",
+     "21",
+     "28"
+    ],
+    "why": "तीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(28 + 21 + 44) ÷ 3 = 31",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "कुल मात्रा को दर्ज दिनों में बराबर बाँटें। हर मान एक बार शामिल करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     28,
+     21,
+     44
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   }
+  },
+  {
+   "id": "DI-18-1",
+   "answer": 3,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "29",
+     "23",
+     "47",
+     "33"
+    ],
+    "why": "Add the three meal counts and divide by the number of days.\n(29 + 23 + 47) ÷ 3 = 33",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Redistribute the total equally across all recorded days. Include every observation once."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "29",
+     "23",
+     "47",
+     "33"
+    ],
+    "why": "तीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(29 + 23 + 47) ÷ 3 = 33",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "कुल मात्रा को दर्ज दिनों में बराबर बाँटें। हर मान एक बार शामिल करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     29,
+     23,
+     47
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   }
+  },
+  {
+   "id": "DI-18-2",
+   "answer": 0,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "35",
+     "50",
+     "25",
+     "30"
+    ],
+    "why": "Add the three meal counts and divide by the number of days.\n(30 + 25 + 50) ÷ 3 = 35",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Redistribute the total equally across all recorded days. Include every observation once."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "35",
+     "50",
+     "25",
+     "30"
+    ],
+    "why": "तीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(30 + 25 + 50) ÷ 3 = 35",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "कुल मात्रा को दर्ज दिनों में बराबर बाँटें। हर मान एक बार शामिल करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     30,
+     25,
+     50
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   }
+  },
+  {
+   "id": "DI-18-3",
+   "answer": 1,
+   "en": {
+    "stem": "Find the mean number of meals served per day.",
+    "options": [
+     "31",
+     "37",
+     "27",
+     "53"
+    ],
+    "why": "Add the three meal counts and divide by the number of days.\n(31 + 27 + 53) ÷ 3 = 37",
+    "alternate": "The mean must lie between the lowest and highest counts.",
+    "hint": "Redistribute the total equally across all recorded days. Include every observation once."
+   },
+   "hi": {
+    "stem": "प्रतिदिन परोसे गए भोजन की औसत संख्या निकालें।",
+    "options": [
+     "31",
+     "37",
+     "27",
+     "53"
+    ],
+    "why": "तीनों दिनों की संख्या जोड़ें और दिनों की संख्या से भाग दें।\n(31 + 27 + 53) ÷ 3 = 37",
+    "alternate": "औसत सबसे कम और सबसे अधिक संख्या के बीच होगा।",
+    "hint": "कुल मात्रा को दर्ज दिनों में बराबर बाँटें। हर मान एक बार शामिल करें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     31,
+     27,
+     53
+    ],
+    "en": [
+     "Fri (meals)",
+     "Sat (meals)",
+     "Sun (meals)"
+    ],
+    "hi": [
+     "शुक्र (भोजन)",
+     "शनि (भोजन)",
+     "रवि (भोजन)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

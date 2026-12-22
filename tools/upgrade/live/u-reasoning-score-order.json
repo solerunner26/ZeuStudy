@@ -1,0 +1,193 @@
+{
+ "id": "u-reasoning-score-order",
+ "subject": "reasoning",
+ "chapter": "ranking",
+ "en": {
+  "title": "Score order",
+  "idea": "Join overlapping comparisons into one chain. The sign > means scored more than.",
+  "example": [
+   "P > Q, R > P → R > P > Q"
+  ]
+ },
+ "hi": {
+  "title": "अंकों का क्रम",
+  "idea": "साझा नाम की मदद से तुलनाएँ जोड़ें। > का अर्थ है बाएँ वाले के अधिक अंक हैं।",
+  "example": [
+   "P > Q, R > P → R > P > Q"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-08-1",
+   "answer": 2,
+   "en": {
+    "stem": "Scores: Farah > Aman, Dev > Meera, Meera > Farah. Who ranks highest?",
+    "options": [
+     "Aman",
+     "Farah",
+     "Dev",
+     "Meera"
+    ],
+    "why": "Dev > Meera > Farah > Aman",
+    "alternate": "Cross off everyone known to be below someone else to find the leader, then repeat.",
+    "hint": "Join overlapping comparisons into one chain. The sign > means scored more than."
+   },
+   "hi": {
+    "stem": "अंक: फ़राह > अमन, देव > मीरा, मीरा > फ़राह। अधिक से कम के क्रम में पहला स्थान किसका है?",
+    "options": [
+     "अमन",
+     "फ़राह",
+     "देव",
+     "मीरा"
+    ],
+    "why": "देव > मीरा > फ़राह > अमन",
+    "alternate": "जिससे कोई और आगे है उसका नाम हटाएँ। पहले स्थान का नाम मिलने पर बाकी के साथ यही करें।",
+    "hint": "साझा नाम की मदद से तुलनाएँ जोड़ें। > का अर्थ है बाएँ वाले के अधिक अंक हैं।"
+   }
+  },
+  {
+   "id": "reasoning-08-2",
+   "answer": 3,
+   "en": {
+    "stem": "Scores: Aman > Anu, Meera > Farah, Farah > Aman. Who ranks highest?",
+    "options": [
+     "Farah",
+     "Anu",
+     "Aman",
+     "Meera"
+    ],
+    "why": "Meera > Farah > Aman > Anu",
+    "alternate": "Cross off everyone known to be below someone else to find the leader, then repeat.",
+    "hint": "Join overlapping comparisons into one chain. The sign > means scored more than."
+   },
+   "hi": {
+    "stem": "अंक: अमन > अनु, मीरा > फ़राह, फ़राह > अमन। अधिक से कम के क्रम में पहला स्थान किसका है?",
+    "options": [
+     "फ़राह",
+     "अनु",
+     "अमन",
+     "मीरा"
+    ],
+    "why": "मीरा > फ़राह > अमन > अनु",
+    "alternate": "जिससे कोई और आगे है उसका नाम हटाएँ। पहले स्थान का नाम मिलने पर बाकी के साथ यही करें।",
+    "hint": "साझा नाम की मदद से तुलनाएँ जोड़ें। > का अर्थ है बाएँ वाले के अधिक अंक हैं।"
+   }
+  },
+  {
+   "id": "reasoning-18-1",
+   "answer": 3,
+   "en": {
+    "stem": "Scores: Anu > Dev, Farah > Aman, Aman > Anu. Who ranks third highest?",
+    "options": [
+     "Aman",
+     "Farah",
+     "Dev",
+     "Anu"
+    ],
+    "why": "Farah > Aman > Anu > Dev",
+    "alternate": "Cross off everyone known to be below someone else to find the leader, then repeat.",
+    "hint": "Join overlapping comparisons into one chain. The sign > means scored more than."
+   },
+   "hi": {
+    "stem": "अंक: अनु > देव, फ़राह > अमन, अमन > अनु। अधिक से कम के क्रम में तीसरा स्थान किसका है?",
+    "options": [
+     "अमन",
+     "फ़राह",
+     "देव",
+     "अनु"
+    ],
+    "why": "फ़राह > अमन > अनु > देव",
+    "alternate": "जिससे कोई और आगे है उसका नाम हटाएँ। पहले स्थान का नाम मिलने पर बाकी के साथ यही करें।",
+    "hint": "साझा नाम की मदद से तुलनाएँ जोड़ें। > का अर्थ है बाएँ वाले के अधिक अंक हैं।"
+   }
+  },
+  {
+   "id": "reasoning-18-2",
+   "answer": 1,
+   "en": {
+    "stem": "Scores: Dev > Meera, Aman > Anu, Anu > Dev. Who ranks third highest?",
+    "options": [
+     "Meera",
+     "Dev",
+     "Aman",
+     "Anu"
+    ],
+    "why": "Aman > Anu > Dev > Meera",
+    "alternate": "Cross off everyone known to be below someone else to find the leader, then repeat.",
+    "hint": "Join overlapping comparisons into one chain. The sign > means scored more than."
+   },
+   "hi": {
+    "stem": "अंक: देव > मीरा, अमन > अनु, अनु > देव। अधिक से कम के क्रम में तीसरा स्थान किसका है?",
+    "options": [
+     "मीरा",
+     "देव",
+     "अमन",
+     "अनु"
+    ],
+    "why": "अमन > अनु > देव > मीरा",
+    "alternate": "जिससे कोई और आगे है उसका नाम हटाएँ। पहले स्थान का नाम मिलने पर बाकी के साथ यही करें।",
+    "hint": "साझा नाम की मदद से तुलनाएँ जोड़ें। > का अर्थ है बाएँ वाले के अधिक अंक हैं।"
+   }
+  },
+  {
+   "id": "reasoning-28-1",
+   "answer": 2,
+   "en": {
+    "stem": "Scores: Meera > Farah, Anu > Dev, Dev > Meera. Who ranks second highest?",
+    "options": [
+     "Farah",
+     "Anu",
+     "Dev",
+     "Meera"
+    ],
+    "why": "Anu > Dev > Meera > Farah",
+    "alternate": "Cross off everyone known to be below someone else to find the leader, then repeat.",
+    "hint": "Join overlapping comparisons into one chain. The sign > means scored more than."
+   },
+   "hi": {
+    "stem": "अंक: मीरा > फ़राह, अनु > देव, देव > मीरा। अधिक से कम के क्रम में दूसरा स्थान किसका है?",
+    "options": [
+     "फ़राह",
+     "अनु",
+     "देव",
+     "मीरा"
+    ],
+    "why": "अनु > देव > मीरा > फ़राह",
+    "alternate": "जिससे कोई और आगे है उसका नाम हटाएँ। पहले स्थान का नाम मिलने पर बाकी के साथ यही करें।",
+    "hint": "साझा नाम की मदद से तुलनाएँ जोड़ें। > का अर्थ है बाएँ वाले के अधिक अंक हैं।"
+   }
+  },
+  {
+   "id": "reasoning-28-2",
+   "answer": 1,
+   "en": {
+    "stem": "Scores: Farah > Aman, Dev > Meera, Meera > Farah. Who ranks second highest?",
+    "options": [
+     "Aman",
+     "Meera",
+     "Farah",
+     "Dev"
+    ],
+    "why": "Dev > Meera > Farah > Aman",
+    "alternate": "Cross off everyone known to be below someone else to find the leader, then repeat.",
+    "hint": "Join overlapping comparisons into one chain. The sign > means scored more than."
+   },
+   "hi": {
+    "stem": "अंक: फ़राह > अमन, देव > मीरा, मीरा > फ़राह। अधिक से कम के क्रम में दूसरा स्थान किसका है?",
+    "options": [
+     "अमन",
+     "मीरा",
+     "फ़राह",
+     "देव"
+    ],
+    "why": "देव > मीरा > फ़राह > अमन",
+    "alternate": "जिससे कोई और आगे है उसका नाम हटाएँ। पहले स्थान का नाम मिलने पर बाकी के साथ यही करें।",
+    "hint": "साझा नाम की मदद से तुलनाएँ जोड़ें। > का अर्थ है बाएँ वाले के अधिक अंक हैं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

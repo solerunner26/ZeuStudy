@@ -157,3 +157,8 @@ The owner makes content with any AI tool using `studio/CONTENT-PROMPT.md` (attac
 - 30 upgraded English lessons in tools/upgrade/out (check with tools/upgrade/check.mjs). NOT live: owner loads them in Content → Upgrades, sends TEST copies to phone, approves.
 - Owner phone is signed out: needs a New invite code from the portal.
 - Next: other subjects (di, ga, gk, quant, reasoning) to v2; Colab Analogy days are old format.
+
+## 2026-12-22 — All 130 lessons upgraded to v2 and published
+- 130 lessons (English 30, GK 30, GA 30, Quant 15, DI 15, Reasoning 10) rewritten concept-first (tools/upgrade/out), checked, published via Content → Upgrades. Live content manifest v6; live D1 shows every live unit has a concept.
+- No app/server code changed, so no new app release (1.3.0 stays current).
+- Pending: Colab Analogy days (licensed PDF — keep out of git) need the v2 rewrite before sending; owner to check DICGC limit and Hindi transliterations (आनैमलाई, कोटली/पाटली दून).

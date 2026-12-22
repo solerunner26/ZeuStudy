@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-audit-and-law",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Audit and law",
+  "idea": "CAG → public audit and reports on government accounts. Attorney General → legal advice to the Union government.",
+  "example": [
+   "Clue: legal advice to the Union government. Match: Attorney General. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "लेखा और विधि",
+  "idea": "नियंत्रक एवं महालेखापरीक्षक → सरकारी खातों की लेखापरीक्षा और रिपोर्ट। महान्यायवादी → संघ सरकार को विधिक सलाह।",
+  "example": [
+   "संकेत: संघ सरकार को विधिक सलाह। सही जोड़ी: महान्यायवादी। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_12_1",
+   "answer": 0,
+   "en": {
+    "stem": "Whose Union audit reports go to the President for laying before Parliament?",
+    "options": [
+     "CAG",
+     "Finance Commission",
+     "Union List",
+     "Attorney General"
+    ],
+    "why": "CAG fits the clue: public audit and reports on government accounts. Compare Attorney General: legal advice to the Union government.",
+    "alternate": "Swap the clue. If the question were about legal advice to the Union government, choose Attorney General. Here look for public audit and reports on government accounts.",
+    "hint": "CAG → public audit and reports on government accounts. Attorney General → legal advice to the Union government."
+   },
+   "hi": {
+    "stem": "संघ की किस अधिकारी की लेखापरीक्षा रिपोर्ट राष्ट्रपति के माध्यम से संसद में रखी जाती है?",
+    "options": [
+     "नियंत्रक एवं महालेखापरीक्षक",
+     "वित्त आयोग",
+     "संघ सूची",
+     "महान्यायवादी"
+    ],
+    "why": "नियंत्रक एवं महालेखापरीक्षक का संकेत है: सरकारी खातों की लेखापरीक्षा और रिपोर्ट। तुलना करें: महान्यायवादी — संघ सरकार को विधिक सलाह।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘संघ सरकार को विधिक सलाह’ की, तो उत्तर होता महान्यायवादी। यहाँ देखें: सरकारी खातों की लेखापरीक्षा और रिपोर्ट।",
+    "hint": "नियंत्रक एवं महालेखापरीक्षक → सरकारी खातों की लेखापरीक्षा और रिपोर्ट। महान्यायवादी → संघ सरकार को विधिक सलाह।"
+   }
+  },
+  {
+   "id": "GA_12_2",
+   "answer": 2,
+   "en": {
+    "stem": "Which constitutional law officer advises the Government of India?",
+    "options": [
+     "CAG",
+     "Part IVA",
+     "Attorney General",
+     "Finance Commission"
+    ],
+    "why": "Attorney General fits the clue: legal advice to the Union government. Compare CAG: public audit and reports on government accounts.",
+    "alternate": "Swap the clue. If the question were about public audit and reports on government accounts, choose CAG. Here look for legal advice to the Union government.",
+    "hint": "CAG → public audit and reports on government accounts. Attorney General → legal advice to the Union government."
+   },
+   "hi": {
+    "stem": "भारत सरकार को कौन सा संवैधानिक विधि अधिकारी सलाह देता है?",
+    "options": [
+     "नियंत्रक एवं महालेखापरीक्षक",
+     "भाग IVA",
+     "महान्यायवादी",
+     "वित्त आयोग"
+    ],
+    "why": "महान्यायवादी का संकेत है: संघ सरकार को विधिक सलाह। तुलना करें: नियंत्रक एवं महालेखापरीक्षक — सरकारी खातों की लेखापरीक्षा और रिपोर्ट।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सरकारी खातों की लेखापरीक्षा और रिपोर्ट’ की, तो उत्तर होता नियंत्रक एवं महालेखापरीक्षक। यहाँ देखें: संघ सरकार को विधिक सलाह।",
+    "hint": "नियंत्रक एवं महालेखापरीक्षक → सरकारी खातों की लेखापरीक्षा और रिपोर्ट। महान्यायवादी → संघ सरकार को विधिक सलाह।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

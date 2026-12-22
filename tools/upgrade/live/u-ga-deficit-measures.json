@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-deficit-measures",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Deficit measures",
+  "idea": "Revenue deficit → revenue expenditure minus revenue receipts. Fiscal deficit → total spending less receipts excluding borrowings.",
+  "example": [
+   "Clue: total spending less receipts excluding borrowings. Match: Fiscal deficit. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "घाटे के माप",
+  "idea": "राजस्व घाटा → राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना। राजकोषीय घाटा → कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना।",
+  "example": [
+   "संकेत: कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना। सही जोड़ी: राजकोषीय घाटा। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_28_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which gap is calculated using just the revenue account of a budget?",
+    "options": [
+     "Revenue deficit",
+     "Fiscal deficit"
+    ],
+    "why": "Revenue deficit fits the clue: revenue expenditure minus revenue receipts. Compare Fiscal deficit: total spending less receipts excluding borrowings.",
+    "alternate": "Swap the clue. If the question were about total spending less receipts excluding borrowings, choose Fiscal deficit. Here look for revenue expenditure minus revenue receipts.",
+    "hint": "Revenue deficit → revenue expenditure minus revenue receipts. Fiscal deficit → total spending less receipts excluding borrowings."
+   },
+   "hi": {
+    "stem": "केवल राजस्व खाते की मदों का अंतर कौन सा घाटा है?",
+    "options": [
+     "राजस्व घाटा",
+     "राजकोषीय घाटा"
+    ],
+    "why": "राजस्व घाटा का संकेत है: राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना। तुलना करें: राजकोषीय घाटा — कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना’ की, तो उत्तर होता राजकोषीय घाटा। यहाँ देखें: राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना।",
+    "hint": "राजस्व घाटा → राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना। राजकोषीय घाटा → कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना।"
+   }
+  },
+  {
+   "id": "GA_28_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which deficit captures the government's overall borrowing requirement?",
+    "options": [
+     "Fiscal deficit",
+     "Revenue deficit"
+    ],
+    "why": "Fiscal deficit fits the clue: total spending less receipts excluding borrowings. Compare Revenue deficit: revenue expenditure minus revenue receipts.",
+    "alternate": "Swap the clue. If the question were about revenue expenditure minus revenue receipts, choose Revenue deficit. Here look for total spending less receipts excluding borrowings.",
+    "hint": "Revenue deficit → revenue expenditure minus revenue receipts. Fiscal deficit → total spending less receipts excluding borrowings."
+   },
+   "hi": {
+    "stem": "सरकार की कुल उधार आवश्यकता किस घाटे से पता चलती है?",
+    "options": [
+     "राजकोषीय घाटा",
+     "राजस्व घाटा"
+    ],
+    "why": "राजकोषीय घाटा का संकेत है: कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना। तुलना करें: राजस्व घाटा — राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना’ की, तो उत्तर होता राजस्व घाटा। यहाँ देखें: कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना।",
+    "hint": "राजस्व घाटा → राजस्व व्यय में से राजस्व प्राप्तियाँ घटाना। राजकोषीय घाटा → कुल खर्च से ऋण को छोड़कर प्राप्तियाँ घटाना।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

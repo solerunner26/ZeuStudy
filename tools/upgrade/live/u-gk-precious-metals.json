@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-precious-metals",
+ "subject": "gk",
+ "chapter": "chemistry",
+ "en": {
+  "title": "Precious metals",
+  "idea": "Gold → symbol Au in the periodic table. Silver → symbol Ag in the periodic table.",
+  "example": [
+   "Clue: symbol Ag in the periodic table. Match: Silver. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "बहुमूल्य धातुएँ",
+  "idea": "सोना → आवर्त सारणी में Au प्रतीक। चाँदी → आवर्त सारणी में Ag प्रतीक।",
+  "example": [
+   "संकेत: आवर्त सारणी में Ag प्रतीक। सही जोड़ी: चाँदी। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_18_1",
+   "answer": 1,
+   "en": {
+    "stem": "A metal sample is marked Au. Identify the element.",
+    "options": [
+     "Sodium",
+     "Gold",
+     "Silver",
+     "Tin"
+    ],
+    "why": "Gold fits the clue: symbol Au in the periodic table. Compare Silver: symbol Ag in the periodic table.",
+    "alternate": "Swap the clue. If the question were about symbol Ag in the periodic table, choose Silver. Here look for symbol Au in the periodic table.",
+    "hint": "Gold → symbol Au in the periodic table. Silver → symbol Ag in the periodic table."
+   },
+   "hi": {
+    "stem": "धातु के नमूने पर Au लिखा है। तत्व पहचानें।",
+    "options": [
+     "सोडियम",
+     "सोना",
+     "चाँदी",
+     "टिन"
+    ],
+    "why": "सोना का संकेत है: आवर्त सारणी में Au प्रतीक। तुलना करें: चाँदी — आवर्त सारणी में Ag प्रतीक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘आवर्त सारणी में Ag प्रतीक’ की, तो उत्तर होता चाँदी। यहाँ देखें: आवर्त सारणी में Au प्रतीक।",
+    "hint": "सोना → आवर्त सारणी में Au प्रतीक। चाँदी → आवर्त सारणी में Ag प्रतीक।"
+   }
+  },
+  {
+   "id": "GK_18_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which element is represented by Ag in AgCl?",
+    "options": [
+     "Tin",
+     "Iron",
+     "Gold",
+     "Silver"
+    ],
+    "why": "Silver fits the clue: symbol Ag in the periodic table. Compare Gold: symbol Au in the periodic table.",
+    "alternate": "Swap the clue. If the question were about symbol Au in the periodic table, choose Gold. Here look for symbol Ag in the periodic table.",
+    "hint": "Gold → symbol Au in the periodic table. Silver → symbol Ag in the periodic table."
+   },
+   "hi": {
+    "stem": "AgCl में Ag किस तत्व को दिखाता है?",
+    "options": [
+     "टिन",
+     "लोहा",
+     "सोना",
+     "चाँदी"
+    ],
+    "why": "चाँदी का संकेत है: आवर्त सारणी में Ag प्रतीक। तुलना करें: सोना — आवर्त सारणी में Au प्रतीक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘आवर्त सारणी में Au प्रतीक’ की, तो उत्तर होता सोना। यहाँ देखें: आवर्त सारणी में Ag प्रतीक।",
+    "hint": "सोना → आवर्त सारणी में Au प्रतीक। चाँदी → आवर्त सारणी में Ag प्रतीक।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

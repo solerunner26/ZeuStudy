@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-budget-balances",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Budget balances",
+  "idea": "Budget surplus → receipts exceed expenditure on a comparable basis. Balanced budget → receipts equal expenditure on the same basis.",
+  "example": [
+   "Clue: receipts equal expenditure on the same basis. Match: Balanced budget. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "बजट संतुलन",
+  "idea": "बजट अधिशेष → समान आधार पर प्राप्तियाँ खर्च से अधिक। संतुलित बजट → समान आधार पर आय और खर्च बराबर।",
+  "example": [
+   "संकेत: समान आधार पर आय और खर्च बराबर। सही जोड़ी: संतुलित बजट। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_27_1",
+   "answer": 0,
+   "en": {
+    "stem": "A simple budget takes in more than it spends, ignoring borrowing. Name this balance.",
+    "options": [
+     "Budget surplus",
+     "Balanced budget"
+    ],
+    "why": "Budget surplus fits the clue: receipts exceed expenditure on a comparable basis. Compare Balanced budget: receipts equal expenditure on the same basis.",
+    "alternate": "Swap the clue. If the question were about receipts equal expenditure on the same basis, choose Balanced budget. Here look for receipts exceed expenditure on a comparable basis.",
+    "hint": "Budget surplus → receipts exceed expenditure on a comparable basis. Balanced budget → receipts equal expenditure on the same basis."
+   },
+   "hi": {
+    "stem": "ऋण को छोड़कर साधारण बजट में प्राप्तियाँ खर्च से अधिक हैं। स्थिति पहचानें।",
+    "options": [
+     "बजट अधिशेष",
+     "संतुलित बजट"
+    ],
+    "why": "बजट अधिशेष का संकेत है: समान आधार पर प्राप्तियाँ खर्च से अधिक। तुलना करें: संतुलित बजट — समान आधार पर आय और खर्च बराबर।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘समान आधार पर आय और खर्च बराबर’ की, तो उत्तर होता संतुलित बजट। यहाँ देखें: समान आधार पर प्राप्तियाँ खर्च से अधिक।",
+    "hint": "बजट अधिशेष → समान आधार पर प्राप्तियाँ खर्च से अधिक। संतुलित बजट → समान आधार पर आय और खर्च बराबर।"
+   }
+  },
+  {
+   "id": "GA_27_2",
+   "answer": 1,
+   "en": {
+    "stem": "A simple budget has equal income and expenditure. What is its position?",
+    "options": [
+     "Budget surplus",
+     "Balanced budget"
+    ],
+    "why": "Balanced budget fits the clue: receipts equal expenditure on the same basis. Compare Budget surplus: receipts exceed expenditure on a comparable basis.",
+    "alternate": "Swap the clue. If the question were about receipts exceed expenditure on a comparable basis, choose Budget surplus. Here look for receipts equal expenditure on the same basis.",
+    "hint": "Budget surplus → receipts exceed expenditure on a comparable basis. Balanced budget → receipts equal expenditure on the same basis."
+   },
+   "hi": {
+    "stem": "साधारण बजट में आय और खर्च बराबर हैं। स्थिति क्या है?",
+    "options": [
+     "बजट अधिशेष",
+     "संतुलित बजट"
+    ],
+    "why": "संतुलित बजट का संकेत है: समान आधार पर आय और खर्च बराबर। तुलना करें: बजट अधिशेष — समान आधार पर प्राप्तियाँ खर्च से अधिक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘समान आधार पर प्राप्तियाँ खर्च से अधिक’ की, तो उत्तर होता बजट अधिशेष। यहाँ देखें: समान आधार पर आय और खर्च बराबर।",
+    "hint": "बजट अधिशेष → समान आधार पर प्राप्तियाँ खर्च से अधिक। संतुलित बजट → समान आधार पर आय और खर्च बराबर।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

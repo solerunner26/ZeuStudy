@@ -1,0 +1,502 @@
+{
+ "id": "u-quant-simple-probability",
+ "subject": "quant",
+ "chapter": "probability",
+ "en": {
+  "title": "Probability: favourable ÷ total",
+  "idea": "Probability measures how likely an event is, on a scale from 0 (impossible) to 1 (certain). It can be written as a fraction, a decimal or a percentage: 1/4 = 0.25 = 25%.\n\nWhen every outcome is equally likely, probability = number of favourable outcomes ÷ total number of possible outcomes. A favourable outcome is one that makes the event happen. In a bag of 3 red and 7 blue tokens there are 10 tokens, each equally likely to be drawn, and 3 of them are red, so P(red) = 3/10. The denominator counts everything that could happen, not just the other colour.\n\nMethod: 1) Count all the equally likely outcomes (the total). 2) Count the favourable ones. 3) Divide favourable by total and simplify; multiply by 100 for a percentage. 4) A useful check: P(not A) = 1 − P(A). So P(not red) = 1 − 3/10 = 7/10, and every probability lies between 0 and 1.\n\nIllustration: a fair die has 6 faces. P(even number) = 3/6 = 1/2, since 2, 4 and 6 are even. With two coins the outcomes are HH, HT, TH and TT (4 equally likely ones), so P(exactly one head) = 2/4 = 1/2.",
+  "example": [
+   "A bag has 17 red and 83 blue tokens, all equally likely to be drawn. What is the probability of red as a percentage?",
+   "Total = 17 + 83 = 100.",
+   "Favourable (red) = 17.",
+   "17 ÷ 100 × 100 = 17.",
+   "17%."
+  ]
+ },
+ "hi": {
+  "title": "प्रायिकता (Probability): अनुकूल ÷ कुल",
+  "idea": "प्रायिकता बताती है कि कोई घटना कितनी संभव है, 0 (असंभव) से 1 (निश्चित) के पैमाने पर। इसे भिन्न, दशमलव या प्रतिशत में लिख सकते हैं: 1/4 = 0.25 = 25%।\n\nजब हर परिणाम (outcome) बराबर संभव हो, तो प्रायिकता = अनुकूल परिणामों की संख्या ÷ सभी संभव परिणामों की संख्या। अनुकूल परिणाम वह है जिससे घटना होती है। 3 लाल और 7 नीले टोकन वाले थैले में 10 टोकन हैं, हर एक के निकलने की संभावना बराबर है, और उनमें 3 लाल हैं, इसलिए P(लाल) = 3/10। हर (denominator) में वह सब गिना जाता है जो हो सकता है, केवल दूसरा रंग नहीं।\n\nतरीका: 1) सभी बराबर संभव परिणाम गिनें (कुल)। 2) अनुकूल परिणाम गिनें। 3) अनुकूल को कुल से भाग देकर सरल करें; प्रतिशत के लिए 100 से गुणा करें। 4) उपयोगी जाँच: P(A नहीं) = 1 − P(A)। तो P(लाल नहीं) = 1 − 3/10 = 7/10, और हर प्रायिकता 0 और 1 के बीच होती है।\n\nउदाहरण: एक निष्पक्ष पासे के 6 फलक होते हैं। P(सम संख्या) = 3/6 = 1/2, क्योंकि 2, 4 और 6 सम हैं। दो सिक्कों के परिणाम HH, HT, TH और TT हैं (4 बराबर संभव), तो P(ठीक एक चित) = 2/4 = 1/2।",
+  "example": [
+   "एक थैले में 17 लाल और 83 नीले टोकन हैं, सबके निकलने की संभावना बराबर है। लाल निकलने की प्रायिकता प्रतिशत में क्या है?",
+   "कुल = 17 + 83 = 100।",
+   "अनुकूल (लाल) = 17।",
+   "17 ÷ 100 × 100 = 17।",
+   "17%।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-14-1",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "A bag has 17 red and 83 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "83",
+     "50",
+     "17",
+     "22"
+    ],
+    "why": "Total tokens = 17 + 83 = 100. Favourable (red) = 17. P(red) = 17/100 = 17 × 100 ÷ 100 = 17%.",
+    "alternate": "P(blue) = 83/100 = 83%, and P(red) = 100% − 83% = 17%.",
+    "hint": "Put all the tokens (red + blue) in the denominator, not just the blue ones."
+   },
+   "hi": {
+    "stem": "थैले में 17 लाल और 83 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "83",
+     "50",
+     "17",
+     "22"
+    ],
+    "why": "कुल टोकन = 17 + 83 = 100। अनुकूल (लाल) = 17। P(लाल) = 17/100 = 17 × 100 ÷ 100 = 17%।",
+    "alternate": "P(नीला) = 83/100 = 83%, और P(लाल) = 100% − 83% = 17%।",
+    "hint": "हर में सभी टोकन (लाल + नीले) रखें, केवल नीले नहीं।"
+   }
+  },
+  {
+   "id": "Maths-14-2",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "A bag has 19 red and 81 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "24",
+     "50",
+     "81",
+     "19"
+    ],
+    "why": "Total tokens = 19 + 81 = 100. Favourable (red) = 19. P(red) = 19/100 = 19 × 100 ÷ 100 = 19%.",
+    "alternate": "P(blue) = 81/100 = 81%, and P(red) = 100% − 81% = 19%.",
+    "hint": "Put all the tokens (red + blue) in the denominator, not just the blue ones."
+   },
+   "hi": {
+    "stem": "थैले में 19 लाल और 81 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "24",
+     "50",
+     "81",
+     "19"
+    ],
+    "why": "कुल टोकन = 19 + 81 = 100। अनुकूल (लाल) = 19। P(लाल) = 19/100 = 19 × 100 ÷ 100 = 19%।",
+    "alternate": "P(नीला) = 81/100 = 81%, और P(लाल) = 100% − 81% = 19%।",
+    "hint": "हर में सभी टोकन (लाल + नीले) रखें, केवल नीले नहीं।"
+   }
+  },
+  {
+   "id": "Maths-14-3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A bag has 21 red and 79 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "21",
+     "79",
+     "50",
+     "26"
+    ],
+    "why": "Total tokens = 21 + 79 = 100. Favourable (red) = 21. P(red) = 21/100 = 21 × 100 ÷ 100 = 21%.",
+    "alternate": "P(blue) = 79/100 = 79%, and P(red) = 100% − 79% = 21%.",
+    "hint": "Put all the tokens (red + blue) in the denominator, not just the blue ones."
+   },
+   "hi": {
+    "stem": "थैले में 21 लाल और 79 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "21",
+     "79",
+     "50",
+     "26"
+    ],
+    "why": "कुल टोकन = 21 + 79 = 100। अनुकूल (लाल) = 21। P(लाल) = 21/100 = 21 × 100 ÷ 100 = 21%।",
+    "alternate": "P(नीला) = 79/100 = 79%, और P(लाल) = 100% − 79% = 21%।",
+    "hint": "हर में सभी टोकन (लाल + नीले) रखें, केवल नीले नहीं।"
+   }
+  },
+  {
+   "id": "Maths-29-1",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "A bag has 23 red and 77 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "28",
+     "50",
+     "77",
+     "23"
+    ],
+    "why": "Total tokens = 23 + 77 = 100. Favourable (red) = 23. P(red) = 23/100 = 23 × 100 ÷ 100 = 23%.",
+    "alternate": "P(blue) = 77/100 = 77%, and P(red) = 100% − 77% = 23%.",
+    "hint": "Put all the tokens (red + blue) in the denominator, not just the blue ones."
+   },
+   "hi": {
+    "stem": "थैले में 23 लाल और 77 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "28",
+     "50",
+     "77",
+     "23"
+    ],
+    "why": "कुल टोकन = 23 + 77 = 100। अनुकूल (लाल) = 23। P(लाल) = 23/100 = 23 × 100 ÷ 100 = 23%।",
+    "alternate": "P(नीला) = 77/100 = 77%, और P(लाल) = 100% − 77% = 23%।",
+    "hint": "हर में सभी टोकन (लाल + नीले) रखें, केवल नीले नहीं।"
+   }
+  },
+  {
+   "id": "Maths-29-2",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A bag has 25 red and 75 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "25",
+     "75",
+     "50",
+     "30"
+    ],
+    "why": "Total tokens = 25 + 75 = 100. Favourable (red) = 25. P(red) = 25/100 = 25 × 100 ÷ 100 = 25%.",
+    "alternate": "P(blue) = 75/100 = 75%, and P(red) = 100% − 75% = 25%.",
+    "hint": "Put all the tokens (red + blue) in the denominator, not just the blue ones."
+   },
+   "hi": {
+    "stem": "थैले में 25 लाल और 75 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "25",
+     "75",
+     "50",
+     "30"
+    ],
+    "why": "कुल टोकन = 25 + 75 = 100। अनुकूल (लाल) = 25। P(लाल) = 25/100 = 25 × 100 ÷ 100 = 25%।",
+    "alternate": "P(नीला) = 75/100 = 75%, और P(लाल) = 100% − 75% = 25%।",
+    "hint": "हर में सभी टोकन (लाल + नीले) रखें, केवल नीले नहीं।"
+   }
+  },
+  {
+   "id": "Maths-29-3",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A bag has 27 red and 73 blue tokens. All are equally likely to be drawn. What is the probability of red as a percentage?",
+    "options": [
+     "32",
+     "27",
+     "50",
+     "73"
+    ],
+    "why": "Total tokens = 27 + 73 = 100. Favourable (red) = 27. P(red) = 27/100 = 27 × 100 ÷ 100 = 27%.",
+    "alternate": "P(blue) = 73/100 = 73%, and P(red) = 100% − 73% = 27%.",
+    "hint": "Put all the tokens (red + blue) in the denominator, not just the blue ones."
+   },
+   "hi": {
+    "stem": "थैले में 27 लाल और 73 नीले टोकन हैं। हर टोकन निकलने की संभावना समान है। लाल टोकन निकलने की संभावना कितने प्रतिशत है?",
+    "options": [
+     "32",
+     "27",
+     "50",
+     "73"
+    ],
+    "why": "कुल टोकन = 27 + 73 = 100। अनुकूल (लाल) = 27। P(लाल) = 27/100 = 27 × 100 ÷ 100 = 27%।",
+    "alternate": "P(नीला) = 73/100 = 73%, और P(लाल) = 100% − 73% = 27%।",
+    "hint": "हर में सभी टोकन (लाल + नीले) रखें, केवल नीले नहीं।"
+   }
+  },
+  {
+   "id": "Maths-29-4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A bag contains 6 red, 4 green and 5 yellow balls. One ball is drawn at random. What is the probability that it is green?",
+    "options": [
+     "4/15",
+     "4/11",
+     "1/3",
+     "2/5"
+    ],
+    "why": "Total = 6 + 4 + 5 = 15. Favourable (green) = 4. P = 4/15.",
+    "alternate": "P(not green) = 11/15, so P(green) = 1 − 11/15 = 4/15.",
+    "hint": "The denominator is all the balls, including the green ones."
+   },
+   "hi": {
+    "stem": "एक थैले में 6 लाल, 4 हरी और 5 पीली गेंदें हैं। एक गेंद यादृच्छिक रूप से निकाली गई। उसके हरी होने की प्रायिकता क्या है?",
+    "options": [
+     "4/15",
+     "4/11",
+     "1/3",
+     "2/5"
+    ],
+    "why": "कुल = 6 + 4 + 5 = 15। अनुकूल (हरी) = 4। P = 4/15।",
+    "alternate": "P(हरी नहीं) = 11/15, तो P(हरी) = 1 − 11/15 = 4/15।",
+    "hint": "हर में सभी गेंदें आती हैं, हरी गेंदें भी।"
+   }
+  },
+  {
+   "id": "Maths-29-5",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Two dice are thrown together. What is the probability that the sum of the numbers is 9?",
+    "options": [
+     "1/11",
+     "1/12",
+     "1/9",
+     "1/6"
+    ],
+    "why": "Total outcomes = 6 × 6 = 36. Sum 9: (3, 6), (4, 5), (5, 4), (6, 3), so 4. P = 4/36 = 1/9.",
+    "alternate": "Fix the first die: only 3, 4, 5 or 6 can be completed to 9 by the second die, each in exactly one way, giving 4 of 36.",
+    "hint": "Count ordered pairs: (4, 5) and (5, 4) are different outcomes. There are 36 in all, not 11."
+   },
+   "hi": {
+    "stem": "दो पासे एक साथ फेंके गए। संख्याओं का योग 9 आने की प्रायिकता क्या है?",
+    "options": [
+     "1/11",
+     "1/12",
+     "1/9",
+     "1/6"
+    ],
+    "why": "कुल परिणाम = 6 × 6 = 36। योग 9: (3, 6), (4, 5), (5, 4), (6, 3), यानी 4। P = 4/36 = 1/9।",
+    "alternate": "पहला पासा तय करें: केवल 3, 4, 5 या 6 के बाद दूसरा पासा योग 9 बना सकता है, हर बार ठीक एक तरह से, यानी 36 में से 4।",
+    "hint": "क्रमित जोड़े गिनें: (4, 5) और (5, 4) अलग परिणाम हैं। कुल 36 हैं, 11 नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Probability is used in weather forecasts, insurance, games, quality checks in factories and medicine trials. SSC papers, especially CGL, ask questions on coins, dice, cards and balls drawn from a bag. Most of them need only careful counting: all possible outcomes in the denominator, favourable outcomes on top.",
+   "examples": [
+    {
+     "text": "A coin: P(head) = 1/2.",
+     "note": "There are 2 equally likely outcomes and 1 is favourable."
+    },
+    {
+     "text": "A die: P(number greater than 4) = 2/6 = 1/3.",
+     "note": "The favourable outcomes are 5 and 6."
+    },
+    {
+     "text": "A bag of 5 red, 3 green and 2 white balls: P(green) = 3/10.",
+     "note": "Total = 5 + 3 + 2 = 10; count every colour."
+    },
+    {
+     "text": "A deck of 52 cards: P(king) = 4/52 = 1/13.",
+     "note": "There are 4 kings among the 52 cards."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Wrong denominator: red ÷ blue.",
+     "note": "With 3 red and 7 blue tokens, P(red) is 3/10, not 3/7; the total includes the red tokens too."
+    },
+    {
+     "text": "The outcomes must be equally likely.",
+     "note": "“Pass or fail” is two outcomes but not 1/2 each; the formula works only for equally likely outcomes, such as a fair coin or die."
+    },
+    {
+     "text": "Two dice have 36 outcomes, not 11 sums.",
+     "note": "The sums 2 to 12 are not equally likely; count the 6 × 6 = 36 ordered pairs."
+    }
+   ]
+  },
+  "hi": {
+   "why": "प्रायिकता का उपयोग मौसम के पूर्वानुमान, बीमा, खेलों, कारखानों की गुणवत्ता जाँच और दवाओं के परीक्षण में होता है। SSC पेपर, खासकर CGL, सिक्कों, पासों, ताश के पत्तों और थैले से निकाली गेंदों पर प्रश्न पूछते हैं। इनमें से ज़्यादातर में केवल ध्यान से गिनना होता है: सभी संभव परिणाम नीचे (हर में), अनुकूल परिणाम ऊपर।",
+   "examples": [
+    {
+     "text": "एक सिक्का: P(चित) = 1/2।",
+     "note": "2 बराबर संभव परिणाम हैं और 1 अनुकूल है।"
+    },
+    {
+     "text": "एक पासा: P(4 से बड़ी संख्या) = 2/6 = 1/3।",
+     "note": "अनुकूल परिणाम 5 और 6 हैं।"
+    },
+    {
+     "text": "5 लाल, 3 हरी और 2 सफ़ेद गेंदों वाला थैला: P(हरी) = 3/10।",
+     "note": "कुल = 5 + 3 + 2 = 10; हर रंग गिनें।"
+    },
+    {
+     "text": "52 पत्तों की गड्डी: P(बादशाह) = 4/52 = 1/13।",
+     "note": "52 पत्तों में 4 बादशाह (king) हैं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "गलत हर: लाल ÷ नीले।",
+     "note": "3 लाल और 7 नीले टोकन हों तो P(लाल) 3/10 है, 3/7 नहीं; कुल में लाल टोकन भी गिने जाते हैं।"
+    },
+    {
+     "text": "परिणाम बराबर संभव होने चाहिए।",
+     "note": "“पास या फ़ेल” दो परिणाम हैं पर हर एक 1/2 नहीं; सूत्र केवल बराबर संभव परिणामों पर चलता है, जैसे निष्पक्ष सिक्का या पासा।"
+    },
+    {
+     "text": "दो पासों के 36 परिणाम हैं, 11 योग नहीं।",
+     "note": "2 से 12 तक के योग बराबर संभव नहीं हैं; 6 × 6 = 36 क्रमित जोड़े गिनें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Probability with equally likely outcomes",
+    "parts": [
+     {
+      "text": "P(event)",
+      "tag": "the probability"
+     },
+     {
+      "text": "= favourable",
+      "tag": "outcomes you want"
+     },
+     {
+      "text": "÷ total",
+      "tag": "all equally likely outcomes"
+     },
+     {
+      "text": "0 ≤ P ≤ 1",
+      "tag": "from impossible to certain"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "बराबर संभव परिणामों के साथ प्रायिकता",
+    "parts": [
+     {
+      "text": "P(घटना)",
+      "tag": "प्रायिकता"
+     },
+     {
+      "text": "= अनुकूल",
+      "tag": "जो परिणाम आप चाहते हैं"
+     },
+     {
+      "text": "÷ कुल",
+      "tag": "सभी बराबर संभव परिणाम"
+     },
+     {
+      "text": "0 ≤ P ≤ 1",
+      "tag": "असंभव से निश्चित तक"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A bag has 17 red and 83 blue tokens, all equally likely to be drawn. What is the probability of red as a percentage?",
+    "steps": [
+     "Total = 17 + 83 = 100.",
+     "Favourable (red) = 17.",
+     "17 ÷ 100 × 100 = 17."
+    ],
+    "answer": "17%."
+   },
+   "hi": {
+    "problem": "एक थैले में 17 लाल और 83 नीले टोकन हैं, सबके निकलने की संभावना बराबर है। लाल निकलने की प्रायिकता प्रतिशत में क्या है?",
+    "steps": [
+     "कुल = 17 + 83 = 100।",
+     "अनुकूल (लाल) = 17।",
+     "17 ÷ 100 × 100 = 17।"
+    ],
+    "answer": "17%।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A fair die is thrown once. Find the probability of getting a prime number.",
+    "steps": [
+     "Outcomes: 1, 2, 3, 4, 5, 6 (6 in all).",
+     "Primes: 2, 3 and 5, so 3 favourable.",
+     "P = 3/6 = 1/2."
+    ],
+    "answer": "1/2."
+   },
+   "hi": {
+    "problem": "एक निष्पक्ष पासा एक बार फेंका गया। अभाज्य संख्या आने की प्रायिकता ज्ञात करें।",
+    "steps": [
+     "परिणाम: 1, 2, 3, 4, 5, 6 (कुल 6)।",
+     "अभाज्य: 2, 3 और 5, यानी 3 अनुकूल।",
+     "P = 3/6 = 1/2।"
+    ],
+    "answer": "1/2।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A box has 4 white, 5 black and 6 red balls. One ball is drawn at random. Find the probability that it is not red.",
+    "steps": [
+     "Total = 4 + 5 + 6 = 15.",
+     "P(red) = 6/15 = 2/5.",
+     "P(not red) = 1 − 2/5 = 3/5."
+    ],
+    "answer": "3/5 (the 9 white and black balls out of 15)."
+   },
+   "hi": {
+    "problem": "एक डिब्बे में 4 सफ़ेद, 5 काली और 6 लाल गेंदें हैं। एक गेंद यादृच्छिक रूप से निकाली गई। उसके लाल न होने की प्रायिकता ज्ञात करें।",
+    "steps": [
+     "कुल = 4 + 5 + 6 = 15।",
+     "P(लाल) = 6/15 = 2/5।",
+     "P(लाल नहीं) = 1 − 2/5 = 3/5।"
+    ],
+    "answer": "3/5 (15 में से 9 सफ़ेद और काली गेंदें)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A card is drawn from a well-shuffled deck of 52 cards. Find the probability that it is a red king.",
+    "steps": [
+     "Red kings: the king of hearts and the king of diamonds, so 2.",
+     "P = 2/52 = 1/26."
+    ],
+    "answer": "1/26."
+   },
+   "hi": {
+    "problem": "अच्छी तरह फेंटी गई 52 पत्तों की गड्डी से एक पत्ता निकाला गया। उसके लाल बादशाह होने की प्रायिकता ज्ञात करें।",
+    "steps": [
+     "लाल बादशाह: पान का बादशाह और ईंट का बादशाह, यानी 2।",
+     "P = 2/52 = 1/26।"
+    ],
+    "answer": "1/26।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Two coins are tossed together. Find the probability of getting at least one head.",
+    "steps": [
+     "Outcomes: HH, HT, TH, TT, so 4 in all.",
+     "At least one head: HH, HT, TH, so 3.",
+     "P = 3/4."
+    ],
+    "answer": "3/4 — or 1 − P(no head) = 1 − 1/4."
+   },
+   "hi": {
+    "problem": "दो सिक्के एक साथ उछाले गए। कम से कम एक चित आने की प्रायिकता ज्ञात करें।",
+    "steps": [
+     "परिणाम: HH, HT, TH, TT, यानी कुल 4।",
+     "कम से कम एक चित: HH, HT, TH, यानी 3।",
+     "P = 3/4।"
+    ],
+    "answer": "3/4 — या 1 − P(कोई चित नहीं) = 1 − 1/4।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Two dice are thrown. Find the probability that the sum is 8.",
+    "steps": [
+     "Total outcomes = 6 × 6 = 36.",
+     "Sum 8: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2), so 5.",
+     "P = 5/36."
+    ],
+    "answer": "5/36."
+   },
+   "hi": {
+    "problem": "दो पासे फेंके गए। योग 8 आने की प्रायिकता ज्ञात करें।",
+    "steps": [
+     "कुल परिणाम = 6 × 6 = 36।",
+     "योग 8: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2), यानी 5।",
+     "P = 5/36।"
+    ],
+    "answer": "5/36।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,311 @@
+{
+ "id": "u-di-net-flow",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Net flow",
+  "idea": "An opening stock is the starting level. Add inflow, then deduct outflow. Do not treat every row as an addition.",
+  "example": [
+   "Start · kg: 108",
+   "In · kg: 29",
+   "Out · kg: 27",
+   "What stock remains in kilograms at the end?",
+   "Combine the starting stock and arrivals before subtracting departures.",
+   "108 + 29 − 27 = 110"
+  ]
+ },
+ "hi": {
+  "title": "शुद्ध प्रवाह",
+  "idea": "शुरुआती भंडार आधार है। आने वाली मात्रा जोड़ें और जाने वाली घटाएँ। हर पंक्ति को न जोड़ें।",
+  "example": [
+   "आरंभ · किग्रा: 108",
+   "आया · किग्रा: 29",
+   "गया · किग्रा: 27",
+   "अंत में कितने किलोग्राम भंडार बचा?",
+   "पहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।",
+   "108 + 29 − 27 = 110"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-14-1",
+   "answer": 3,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "122",
+     "101",
+     "63",
+     "80"
+    ],
+    "why": "Combine the starting stock and arrivals before subtracting departures.\n84 + 17 − 21 = 80",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "An opening stock is the starting level. Add inflow, then deduct outflow. Do not treat every row as an addition."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "122",
+     "101",
+     "63",
+     "80"
+    ],
+    "why": "पहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n84 + 17 − 21 = 80",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "शुरुआती भंडार आधार है। आने वाली मात्रा जोड़ें और जाने वाली घटाएँ। हर पंक्ति को न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     84,
+     17,
+     21
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   }
+  },
+  {
+   "id": "DI-14-2",
+   "answer": 0,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "85",
+     "66",
+     "107",
+     "129"
+    ],
+    "why": "Combine the starting stock and arrivals before subtracting departures.\n88 + 19 − 22 = 85",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "An opening stock is the starting level. Add inflow, then deduct outflow. Do not treat every row as an addition."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "85",
+     "66",
+     "107",
+     "129"
+    ],
+    "why": "पहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n88 + 19 − 22 = 85",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "शुरुआती भंडार आधार है। आने वाली मात्रा जोड़ें और जाने वाली घटाएँ। हर पंक्ति को न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     88,
+     19,
+     22
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   }
+  },
+  {
+   "id": "DI-14-3",
+   "answer": 1,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "136",
+     "90",
+     "113",
+     "69"
+    ],
+    "why": "Combine the starting stock and arrivals before subtracting departures.\n92 + 21 − 23 = 90",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "An opening stock is the starting level. Add inflow, then deduct outflow. Do not treat every row as an addition."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "136",
+     "90",
+     "113",
+     "69"
+    ],
+    "why": "पहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n92 + 21 − 23 = 90",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "शुरुआती भंडार आधार है। आने वाली मात्रा जोड़ें और जाने वाली घटाएँ। हर पंक्ति को न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     92,
+     21,
+     23
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   }
+  },
+  {
+   "id": "DI-29-1",
+   "answer": 0,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "95",
+     "72",
+     "119",
+     "143"
+    ],
+    "why": "Combine the starting stock and arrivals before subtracting departures.\n96 + 23 − 24 = 95",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "An opening stock is the starting level. Add inflow, then deduct outflow. Do not treat every row as an addition."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "95",
+     "72",
+     "119",
+     "143"
+    ],
+    "why": "पहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n96 + 23 − 24 = 95",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "शुरुआती भंडार आधार है। आने वाली मात्रा जोड़ें और जाने वाली घटाएँ। हर पंक्ति को न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     96,
+     23,
+     24
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   }
+  },
+  {
+   "id": "DI-29-2",
+   "answer": 1,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "150",
+     "100",
+     "125",
+     "75"
+    ],
+    "why": "Combine the starting stock and arrivals before subtracting departures.\n100 + 25 − 25 = 100",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "An opening stock is the starting level. Add inflow, then deduct outflow. Do not treat every row as an addition."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "150",
+     "100",
+     "125",
+     "75"
+    ],
+    "why": "पहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n100 + 25 − 25 = 100",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "शुरुआती भंडार आधार है। आने वाली मात्रा जोड़ें और जाने वाली घटाएँ। हर पंक्ति को न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     100,
+     25,
+     25
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   }
+  },
+  {
+   "id": "DI-29-3",
+   "answer": 2,
+   "en": {
+    "stem": "What stock remains in kilograms at the end?",
+    "options": [
+     "78",
+     "131",
+     "105",
+     "157"
+    ],
+    "why": "Combine the starting stock and arrivals before subtracting departures.\n104 + 27 − 26 = 105",
+    "alternate": "Compare inflow with outflow to predict whether the closing stock rises or falls.",
+    "hint": "An opening stock is the starting level. Add inflow, then deduct outflow. Do not treat every row as an addition."
+   },
+   "hi": {
+    "stem": "अंत में कितने किलोग्राम भंडार बचा?",
+    "options": [
+     "78",
+     "131",
+     "105",
+     "157"
+    ],
+    "why": "पहले शुरुआती भंडार में आई मात्रा जोड़ें और फिर गई मात्रा घटाएँ।\n104 + 27 − 26 = 105",
+    "alternate": "आवक और जावक की तुलना से पहले ही देखें कि भंडार बढ़ेगा या घटेगा।",
+    "hint": "शुरुआती भंडार आधार है। आने वाली मात्रा जोड़ें और जाने वाली घटाएँ। हर पंक्ति को न जोड़ें।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     104,
+     27,
+     26
+    ],
+    "en": [
+     "Start (kg)",
+     "In (kg)",
+     "Out (kg)"
+    ],
+    "hi": [
+     "आरंभ (किग्रा)",
+     "आया (किग्रा)",
+     "गया (किग्रा)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

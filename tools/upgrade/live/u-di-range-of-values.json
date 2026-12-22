@@ -1,0 +1,311 @@
+{
+ "id": "u-di-range-of-values",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Range of values",
+  "idea": "The range describes how far apart the extremes are. It ignores values in the middle.",
+  "example": [
+   "East · calls: 37",
+   "North · calls: 21",
+   "West · calls: 65",
+   "How many calls separate the busiest and quietest desks?",
+   "Subtract the lowest count from the highest.",
+   "65 − 21 = 44"
+  ]
+ },
+ "hi": {
+  "title": "मानों का परिसर",
+  "idea": "परिसर सबसे बड़े और सबसे छोटे मान की दूरी दिखाता है। बीच का मान इसमें नहीं आता।",
+  "example": [
+   "पूर्व · कॉल: 37",
+   "उत्तर · कॉल: 21",
+   "पश्चिम · कॉल: 65",
+   "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+   "सबसे अधिक संख्या से सबसे कम संख्या घटाएँ।",
+   "65 − 21 = 44"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-02-1",
+   "answer": 3,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "16",
+     "10",
+     "40",
+     "26"
+    ],
+    "why": "Subtract the lowest count from the highest.\n41 − 15 = 26",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "The range describes how far apart the extremes are. It ignores values in the middle."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "16",
+     "10",
+     "40",
+     "26"
+    ],
+    "why": "सबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n41 − 15 = 26",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "परिसर सबसे बड़े और सबसे छोटे मान की दूरी दिखाता है। बीच का मान इसमें नहीं आता।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     25,
+     15,
+     41
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   }
+  },
+  {
+   "id": "DI-02-2",
+   "answer": 0,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "29",
+     "43",
+     "11",
+     "18"
+    ],
+    "why": "Subtract the lowest count from the highest.\n45 − 16 = 29",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "The range describes how far apart the extremes are. It ignores values in the middle."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "29",
+     "43",
+     "11",
+     "18"
+    ],
+    "why": "सबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n45 − 16 = 29",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "परिसर सबसे बड़े और सबसे छोटे मान की दूरी दिखाता है। बीच का मान इसमें नहीं आता।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     27,
+     16,
+     45
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   }
+  },
+  {
+   "id": "DI-02-3",
+   "answer": 1,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "20",
+     "32",
+     "12",
+     "46"
+    ],
+    "why": "Subtract the lowest count from the highest.\n49 − 17 = 32",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "The range describes how far apart the extremes are. It ignores values in the middle."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "20",
+     "32",
+     "12",
+     "46"
+    ],
+    "why": "सबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n49 − 17 = 32",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "परिसर सबसे बड़े और सबसे छोटे मान की दूरी दिखाता है। बीच का मान इसमें नहीं आता।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     29,
+     17,
+     49
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   }
+  },
+  {
+   "id": "DI-17-1",
+   "answer": 0,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "35",
+     "49",
+     "13",
+     "22"
+    ],
+    "why": "Subtract the lowest count from the highest.\n53 − 18 = 35",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "The range describes how far apart the extremes are. It ignores values in the middle."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "35",
+     "49",
+     "13",
+     "22"
+    ],
+    "why": "सबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n53 − 18 = 35",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "परिसर सबसे बड़े और सबसे छोटे मान की दूरी दिखाता है। बीच का मान इसमें नहीं आता।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     31,
+     18,
+     53
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   }
+  },
+  {
+   "id": "DI-17-2",
+   "answer": 1,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "24",
+     "38",
+     "14",
+     "52"
+    ],
+    "why": "Subtract the lowest count from the highest.\n57 − 19 = 38",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "The range describes how far apart the extremes are. It ignores values in the middle."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "24",
+     "38",
+     "14",
+     "52"
+    ],
+    "why": "सबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n57 − 19 = 38",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "परिसर सबसे बड़े और सबसे छोटे मान की दूरी दिखाता है। बीच का मान इसमें नहीं आता।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     33,
+     19,
+     57
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   }
+  },
+  {
+   "id": "DI-17-3",
+   "answer": 2,
+   "en": {
+    "stem": "How many calls separate the busiest and quietest desks?",
+    "options": [
+     "55",
+     "15",
+     "41",
+     "26"
+    ],
+    "why": "Subtract the lowest count from the highest.\n61 − 20 = 41",
+    "alternate": "Sort by value first. The first and last row in the original list need not be the extremes.",
+    "hint": "The range describes how far apart the extremes are. It ignores values in the middle."
+   },
+   "hi": {
+    "stem": "सबसे अधिक और सबसे कम व्यस्त डेस्क की कॉल में कितना अंतर है?",
+    "options": [
+     "55",
+     "15",
+     "41",
+     "26"
+    ],
+    "why": "सबसे अधिक संख्या से सबसे कम संख्या घटाएँ।\n61 − 20 = 41",
+    "alternate": "पहले मान क्रम में रखें। मूल सूची की पहली और अंतिम पंक्ति ही चरम मान हों, यह ज़रूरी नहीं।",
+    "hint": "परिसर सबसे बड़े और सबसे छोटे मान की दूरी दिखाता है। बीच का मान इसमें नहीं आता।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     35,
+     20,
+     61
+    ],
+    "en": [
+     "East (calls)",
+     "North (calls)",
+     "West (calls)"
+    ],
+    "hi": [
+     "पूर्व (कॉल)",
+     "उत्तर (कॉल)",
+     "पश्चिम (कॉल)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

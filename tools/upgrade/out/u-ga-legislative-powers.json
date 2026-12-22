@@ -1,0 +1,447 @@
+{
+ "id": "u-ga-legislative-powers",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Union, State and Concurrent Lists",
+  "idea": "India is a federation: both the Union (central) government and the state governments make laws. To avoid confusion about who may make laws on what, the Constitution divides subjects into three lists in the Seventh Schedule (Article 246).\n\nUnion List (List I): subjects that need one rule for the whole country, such as defence, foreign affairs, railways, banking, currency and atomic energy. Only Parliament makes laws on them. State List (List II): subjects best handled locally, such as police, public order, public health and sanitation, agriculture and local government. Normally only the state legislature makes laws on them. Concurrent List (List III): subjects on which both may make laws, such as education, forests, marriage and divorce, and criminal law.\n\nIf a Union law and a state law on a Concurrent subject clash, the Union law normally prevails (Article 254). A subject that is in none of the three lists is called residuary, and Parliament can make laws on it (Article 248).\n\nMethod: 1) Ask: does the subject need one rule for all India (Union), local handling (State), or can both act (Concurrent)? 2) Recall the standard examples above. 3) For a clash on a Concurrent subject, the Union law wins. Illustration: the army → defence → Union List; a town's police station → State List; a law on school education → Concurrent List.",
+  "example": [
+   "In which list is 'defence of India'?",
+   "Defence needs one policy for the whole country.",
+   "Such subjects are in List I.",
+   "Union List – only Parliament legislates on defence."
+  ]
+ },
+ "hi": {
+  "title": "संघ, राज्य और समवर्ती सूची (Seventh Schedule)",
+  "idea": "भारत एक संघ (federation) है: केंद्र (Union) सरकार और राज्य सरकारें दोनों क़ानून बनाती हैं। कौन किस विषय पर क़ानून बनाएगा, इस उलझन से बचने के लिए संविधान ने विषयों को सातवीं अनुसूची (Seventh Schedule, अनुच्छेद 246) में तीन सूचियों में बाँटा है।\n\nसंघ सूची (Union List, सूची I): ऐसे विषय जिन पर पूरे देश के लिए एक नियम चाहिए, जैसे रक्षा, विदेश मामले, रेलवे, बैंकिंग, मुद्रा और परमाणु ऊर्जा। इन पर केवल संसद क़ानून बनाती है। राज्य सूची (State List, सूची II): स्थानीय स्तर पर बेहतर संभलने वाले विषय, जैसे पुलिस, लोक व्यवस्था (public order), सार्वजनिक स्वास्थ्य और स्वच्छता, कृषि और स्थानीय शासन। सामान्यतः इन पर केवल राज्य विधानमंडल क़ानून बनाता है। समवर्ती सूची (Concurrent List, सूची III): जिन विषयों पर दोनों क़ानून बना सकते हैं, जैसे शिक्षा, वन, विवाह और तलाक़, और आपराधिक क़ानून।\n\nअगर समवर्ती विषय पर केंद्र और राज्य के क़ानून टकराएँ, तो सामान्यतः केंद्र का क़ानून मान्य होता है (अनुच्छेद 254)। जो विषय तीनों में से किसी सूची में नहीं है, उसे अवशिष्ट (residuary) विषय कहते हैं, और उस पर संसद क़ानून बना सकती है (अनुच्छेद 248)।\n\nतरीका: 1) पूछें: क्या पूरे भारत के लिए एक नियम चाहिए (संघ), स्थानीय संभाल चाहिए (राज्य), या दोनों बना सकते हैं (समवर्ती)? 2) ऊपर के मानक उदाहरण याद करें। 3) समवर्ती विषय पर टकराव हो तो केंद्र का क़ानून जीतता है। उदाहरण: सेना → रक्षा → संघ सूची; क़स्बे का पुलिस थाना → राज्य सूची; स्कूली शिक्षा का क़ानून → समवर्ती सूची।",
+  "example": [
+   "'भारत की रक्षा' किस सूची में है?",
+   "रक्षा के लिए पूरे देश की एक नीति चाहिए।",
+   "ऐसे विषय सूची I में हैं।",
+   "संघ सूची – रक्षा पर केवल संसद क़ानून बनाती है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_09_1",
+   "answer": 1,
+   "en": {
+    "stem": "Which list expressly places defence of India with the Union?",
+    "options": [
+     "Vice-President",
+     "Union List",
+     "Part IXA",
+     "State List"
+    ],
+    "why": "Defence of India is in the Union List, because the whole country needs one defence policy and only Parliament legislates on it.",
+    "alternate": "Ask: could each state have its own army? No – so it must be a Union subject.",
+    "hint": "Which list holds national subjects?"
+   },
+   "hi": {
+    "stem": "भारत की रक्षा किस सूची का स्पष्ट विषय है?",
+    "options": [
+     "उपराष्ट्रपति",
+     "संघ सूची",
+     "भाग IXA",
+     "राज्य सूची"
+    ],
+    "why": "भारत की रक्षा संघ सूची में है, क्योंकि पूरे देश को एक रक्षा नीति चाहिए और इस पर केवल संसद क़ानून बनाती है।",
+    "alternate": "पूछें: क्या हर राज्य की अपनी सेना हो सकती है? नहीं – इसलिए यह संघ का विषय है।",
+    "hint": "राष्ट्रीय विषय किस सूची में हैं?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_09_2",
+   "answer": 0,
+   "en": {
+    "stem": "Locate public order in the Seventh Schedule.",
+    "options": [
+     "State List",
+     "Election Commission",
+     "Consolidated Fund",
+     "Union List"
+    ],
+    "why": "Public order, like police, is in the State List: keeping peace locally is the state's job.",
+    "alternate": "Remember the pair 'police and public order' – both are State subjects.",
+    "hint": "Who runs the police in your area?"
+   },
+   "hi": {
+    "stem": "सातवीं अनुसूची में लोक व्यवस्था कहाँ मिलेगी?",
+    "options": [
+     "राज्य सूची",
+     "निर्वाचन आयोग",
+     "संचित निधि",
+     "संघ सूची"
+    ],
+    "why": "पुलिस की तरह लोक व्यवस्था भी राज्य सूची में है: स्थानीय शांति बनाए रखना राज्य का काम है।",
+    "alternate": "जोड़ी याद रखें 'पुलिस और लोक व्यवस्था' – दोनों राज्य के विषय हैं।",
+    "hint": "आपके क्षेत्र में पुलिस कौन चलाता है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_09_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Which subject is in the Concurrent List?",
+    "options": [
+     "Defence",
+     "Education",
+     "Police",
+     "Foreign affairs"
+    ],
+    "why": "Education is in the Concurrent List, so both Parliament and states may make laws on it.",
+    "alternate": "Defence and foreign affairs are Union subjects; police is a State subject.",
+    "hint": "Which subject do both the Centre and states make laws on?"
+   },
+   "hi": {
+    "stem": "कौन सा विषय समवर्ती सूची में है?",
+    "options": [
+     "रक्षा",
+     "शिक्षा",
+     "पुलिस",
+     "विदेश मामले"
+    ],
+    "why": "शिक्षा समवर्ती सूची में है, इसलिए संसद और राज्य दोनों इस पर क़ानून बना सकते हैं।",
+    "alternate": "रक्षा और विदेश मामले संघ के विषय हैं; पुलिस राज्य का विषय है।",
+    "hint": "किस विषय पर केंद्र और राज्य दोनों क़ानून बनाते हैं?"
+   }
+  },
+  {
+   "id": "GA_09_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "In India, residuary powers of legislation belong to:",
+    "options": [
+     "State legislatures",
+     "Parliament and states equally",
+     "The President alone",
+     "Parliament"
+    ],
+    "why": "Article 248 gives Parliament the power to make laws on any subject not in the State or Concurrent List.",
+    "alternate": "India's federation leans towards the Centre, so leftover powers go to Parliament.",
+    "hint": "Think of Article 248."
+   },
+   "hi": {
+    "stem": "भारत में क़ानून बनाने की अवशिष्ट शक्ति किसके पास है?",
+    "options": [
+     "राज्य विधानमंडल",
+     "संसद और राज्यों के पास बराबर",
+     "केवल राष्ट्रपति",
+     "संसद"
+    ],
+    "why": "अनुच्छेद 248 संसद को उन विषयों पर क़ानून बनाने की शक्ति देता है जो राज्य या समवर्ती सूची में नहीं हैं।",
+    "alternate": "भारत का संघ केंद्र की ओर झुका है, इसलिए बची हुई शक्तियाँ संसद को मिलती हैं।",
+    "hint": "अनुच्छेद 248 याद करें।"
+   }
+  },
+  {
+   "id": "GA_09_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The Union, State and Concurrent Lists are given in which Schedule of the Constitution?",
+    "options": [
+     "Eighth Schedule",
+     "Seventh Schedule",
+     "Tenth Schedule",
+     "Ninth Schedule"
+    ],
+    "why": "The Seventh Schedule contains the three lists, read with Article 246.",
+    "alternate": "The Eighth Schedule lists languages and the Tenth deals with anti-defection.",
+    "hint": "It comes just before the Schedule that lists languages."
+   },
+   "hi": {
+    "stem": "संघ, राज्य और समवर्ती सूची संविधान की किस अनुसूची में हैं?",
+    "options": [
+     "आठवीं अनुसूची",
+     "सातवीं अनुसूची",
+     "दसवीं अनुसूची",
+     "नौवीं अनुसूची"
+    ],
+    "why": "सातवीं अनुसूची में तीनों सूचियाँ हैं, जिन्हें अनुच्छेद 246 के साथ पढ़ा जाता है।",
+    "alternate": "आठवीं अनुसूची में भाषाएँ हैं और दसवीं दल-बदल विरोधी है।",
+    "hint": "यह भाषाओं वाली अनुसूची से ठीक पहले है।"
+   }
+  },
+  {
+   "id": "GA_09_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "If a state law on a Concurrent List subject conflicts with a Union law, then normally:",
+    "options": [
+     "The state law prevails in that state",
+     "Both laws become void",
+     "The law passed later prevails",
+     "The Union law prevails"
+    ],
+    "why": "Article 254: the Union law prevails, and the state law is void to the extent of the clash.",
+    "alternate": "The only way out for the state is to reserve its law for the President's assent; without that, the Union law wins.",
+    "hint": "Remember Article 254 and the word 'normally'."
+   },
+   "hi": {
+    "stem": "अगर समवर्ती सूची के किसी विषय पर राज्य का क़ानून केंद्र के क़ानून से टकराए, तो सामान्यतः:",
+    "options": [
+     "उस राज्य में राज्य का क़ानून मान्य होगा",
+     "दोनों क़ानून शून्य हो जाएँगे",
+     "बाद में बना क़ानून मान्य होगा",
+     "केंद्र का क़ानून मान्य होगा"
+    ],
+    "why": "अनुच्छेद 254: केंद्र का क़ानून मान्य होता है, और टकराव की सीमा तक राज्य का क़ानून शून्य होता है।",
+    "alternate": "राज्य के पास एक ही रास्ता है: अपना क़ानून राष्ट्रपति की स्वीकृति के लिए रखे; उसके बिना केंद्र का क़ानून जीतता है।",
+    "hint": "अनुच्छेद 254 और 'सामान्यतः' शब्द याद रखें।"
+   }
+  },
+  {
+   "id": "GA_09_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Education was moved from the State List to the Concurrent List by which amendment?",
+    "options": [
+     "44th Amendment",
+     "42nd Amendment",
+     "73rd Amendment",
+     "86th Amendment"
+    ],
+    "why": "The 42nd Amendment (1976) moved education, forests and a few other subjects to the Concurrent List.",
+    "alternate": "The 86th Amendment made education a Fundamental Right (Article 21A) but did not change the lists; the 73rd is about Panchayats.",
+    "hint": "The big amendment of 1976."
+   },
+   "hi": {
+    "stem": "शिक्षा को राज्य सूची से समवर्ती सूची में किस संशोधन ने डाला?",
+    "options": [
+     "44वाँ संशोधन",
+     "42वाँ संशोधन",
+     "73वाँ संशोधन",
+     "86वाँ संशोधन"
+    ],
+    "why": "42वें संशोधन (1976) ने शिक्षा, वन और कुछ अन्य विषयों को समवर्ती सूची में डाला।",
+    "alternate": "86वें संशोधन ने शिक्षा को मौलिक अधिकार (अनुच्छेद 21A) बनाया पर सूचियाँ नहीं बदलीं; 73वाँ पंचायतों के बारे में है।",
+    "hint": "1976 का बड़ा संशोधन।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "The division of law-making power is the backbone of Indian federalism and explains many news debates between the Centre and the states. SSC regularly asks which list a subject belongs to, where the lists are found, who holds residuary powers and what happens when laws clash.",
+   "examples": [
+    {
+     "text": "Defence, foreign affairs, banking, railways",
+     "note": "Union List – one rule is needed for the whole country."
+    },
+    {
+     "text": "Police, public order, agriculture, public health",
+     "note": "State List – best handled by each state."
+    },
+    {
+     "text": "Education, forests, marriage and divorce, criminal law",
+     "note": "Concurrent List – both Parliament and states may make laws."
+    },
+    {
+     "text": "A subject not found in any list",
+     "note": "Residuary power – Parliament makes the law (Article 248)."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "A state law on a Concurrent subject can prevail in that state.",
+     "note": "If it was reserved for the President and received his assent (Article 254), unless Parliament later changes it."
+    },
+    {
+     "text": "Parliament can sometimes make laws on State List subjects.",
+     "note": "For example after a Rajya Sabha resolution in the national interest (Article 249) or during a National Emergency (Article 250)."
+    },
+    {
+     "text": "Education and forests were not always Concurrent.",
+     "note": "The 42nd Amendment (1976) moved them from the State List to the Concurrent List."
+    }
+   ]
+  },
+  "hi": {
+   "why": "क़ानून बनाने की शक्ति का यह बँटवारा भारतीय संघवाद की रीढ़ है और केंद्र-राज्य की कई बहसों को समझाता है। SSC अक्सर पूछता है कि कोई विषय किस सूची में है, सूचियाँ कहाँ दी गई हैं, अवशिष्ट शक्ति किसके पास है और क़ानून टकराएँ तो क्या होता है।",
+   "examples": [
+    {
+     "text": "रक्षा, विदेश मामले, बैंकिंग, रेलवे",
+     "note": "संघ सूची – पूरे देश के लिए एक नियम चाहिए।"
+    },
+    {
+     "text": "पुलिस, लोक व्यवस्था, कृषि, सार्वजनिक स्वास्थ्य",
+     "note": "राज्य सूची – हर राज्य इन्हें बेहतर संभालता है।"
+    },
+    {
+     "text": "शिक्षा, वन, विवाह और तलाक़, आपराधिक क़ानून",
+     "note": "समवर्ती सूची – संसद और राज्य दोनों क़ानून बना सकते हैं।"
+    },
+    {
+     "text": "ऐसा विषय जो किसी सूची में नहीं",
+     "note": "अवशिष्ट शक्ति – क़ानून संसद बनाती है (अनुच्छेद 248)।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "समवर्ती विषय पर राज्य का क़ानून उस राज्य में मान्य हो सकता है।",
+     "note": "अगर उसे राष्ट्रपति के विचार के लिए रखा गया और उनकी स्वीकृति मिली (अनुच्छेद 254), जब तक संसद उसे बाद में न बदले।"
+    },
+    {
+     "text": "संसद कभी-कभी राज्य सूची के विषयों पर भी क़ानून बना सकती है।",
+     "note": "जैसे राष्ट्रीय हित में राज्य सभा के संकल्प के बाद (अनुच्छेद 249) या राष्ट्रीय आपातकाल के दौरान (अनुच्छेद 250)।"
+    },
+    {
+     "text": "शिक्षा और वन हमेशा समवर्ती सूची में नहीं थे।",
+     "note": "42वें संशोधन (1976) ने इन्हें राज्य सूची से समवर्ती सूची में डाला।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Seventh Schedule: who makes laws on what",
+    "parts": [
+     {
+      "text": "List I – Union",
+      "tag": "defence, railways, banking"
+     },
+     {
+      "text": "List II – State",
+      "tag": "police, public order, agriculture"
+     },
+     {
+      "text": "List III – Concurrent",
+      "tag": "education, forests, marriage"
+     },
+     {
+      "text": "Residuary",
+      "tag": "Parliament (Article 248)"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "सातवीं अनुसूची: किस विषय पर कौन क़ानून बनाता है",
+    "parts": [
+     {
+      "text": "सूची I – संघ",
+      "tag": "रक्षा, रेलवे, बैंकिंग"
+     },
+     {
+      "text": "सूची II – राज्य",
+      "tag": "पुलिस, लोक व्यवस्था, कृषि"
+     },
+     {
+      "text": "सूची III – समवर्ती",
+      "tag": "शिक्षा, वन, विवाह"
+     },
+     {
+      "text": "अवशिष्ट",
+      "tag": "संसद (अनुच्छेद 248)"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "In which list is 'defence of India'?",
+    "steps": [
+     "Defence needs one policy for the whole country.",
+     "Such subjects are in List I."
+    ],
+    "answer": "Union List – only Parliament legislates on defence."
+   },
+   "hi": {
+    "problem": "'भारत की रक्षा' किस सूची में है?",
+    "steps": [
+     "रक्षा के लिए पूरे देश की एक नीति चाहिए।",
+     "ऐसे विषय सूची I में हैं।"
+    ],
+    "answer": "संघ सूची – रक्षा पर केवल संसद क़ानून बनाती है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A state wants to reorganise its police force. Who makes the law?",
+    "steps": [
+     "Police is a State List subject.",
+     "State List subjects are normally for the state legislature."
+    ],
+    "answer": "The state legislature."
+   },
+   "hi": {
+    "problem": "एक राज्य अपने पुलिस बल को नए ढंग से संगठित करना चाहता है। क़ानून कौन बनाएगा?",
+    "steps": [
+     "पुलिस राज्य सूची का विषय है।",
+     "राज्य सूची के विषय सामान्यतः राज्य विधानमंडल के लिए हैं।"
+    ],
+    "answer": "राज्य विधानमंडल।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Parliament and a state both pass laws on forests, and they conflict. Which applies?",
+    "steps": [
+     "Forests are in the Concurrent List.",
+     "Article 254: on a clash, the Union law normally prevails.",
+     "The state law wins only if it was reserved and got the President's assent."
+    ],
+    "answer": "The Union law, normally."
+   },
+   "hi": {
+    "problem": "संसद और एक राज्य दोनों वनों पर क़ानून बनाते हैं और वे टकराते हैं। कौन सा लागू होगा?",
+    "steps": [
+     "वन समवर्ती सूची में हैं।",
+     "अनुच्छेद 254: टकराव पर सामान्यतः केंद्र का क़ानून मान्य होता है।",
+     "राज्य का क़ानून तभी जीतेगा जब वह राष्ट्रपति के विचार के लिए रखा गया हो और स्वीकृति मिली हो।"
+    ],
+    "answer": "सामान्यतः केंद्र का क़ानून।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A subject is not mentioned in any of the three lists. Who can make a law on it?",
+    "steps": [
+     "A subject outside all lists is residuary.",
+     "Article 248 gives residuary power to Parliament."
+    ],
+    "answer": "Parliament."
+   },
+   "hi": {
+    "problem": "कोई विषय तीनों सूचियों में से किसी में नहीं है। उस पर क़ानून कौन बना सकता है?",
+    "steps": [
+     "सभी सूचियों से बाहर का विषय अवशिष्ट है।",
+     "अनुच्छेद 248 अवशिष्ट शक्ति संसद को देता है।"
+    ],
+    "answer": "संसद।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Match: agriculture, banking, education with the Union, State and Concurrent Lists.",
+    "steps": [
+     "Banking needs one national rule → Union.",
+     "Agriculture differs from state to state → State.",
+     "Education is shared since 1976 → Concurrent."
+    ],
+    "answer": "Banking – Union; agriculture – State; education – Concurrent."
+   },
+   "hi": {
+    "problem": "मिलान करें: कृषि, बैंकिंग, शिक्षा को संघ, राज्य और समवर्ती सूची से।",
+    "steps": [
+     "बैंकिंग के लिए एक राष्ट्रीय नियम चाहिए → संघ।",
+     "कृषि हर राज्य में अलग है → राज्य।",
+     "शिक्षा 1976 से साझा है → समवर्ती।"
+    ],
+    "answer": "बैंकिंग – संघ; कृषि – राज्य; शिक्षा – समवर्ती।"
+   }
+  }
+ ]
+}

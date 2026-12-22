@@ -1,0 +1,441 @@
+{
+ "id": "u-gk-monuments-of-agra",
+ "subject": "gk",
+ "chapter": "history_culture",
+ "en": {
+  "title": "Mughal monuments of Agra: Taj Mahal, Agra Fort and Fatehpur Sikri",
+  "idea": "Agra, on the Yamuna river in Uttar Pradesh, was a capital of the Mughal empire. Its monuments are easiest to remember by asking two questions: which emperor built it, and what stone did he like? Akbar mostly built in red sandstone; his grandson Shah Jahan loved white marble.\n\nAgra Fort was rebuilt by Akbar from 1565 in red sandstone. It is a walled royal city with palaces and halls such as the Diwan-i-Am (hall of public audience) and Diwan-i-Khas (hall of private audience). Later rulers added marble buildings inside, like Shah Jahan's Moti Masjid. Near the end of his life Shah Jahan was kept prisoner in this fort by his son Aurangzeb, and he could see the Taj Mahal from it.\n\nThe Taj Mahal is a tomb (mausoleum) that Shah Jahan built in memory of his wife Mumtaz Mahal. It is made of white marble with inlaid stone patterns, and stands on the bank of the Yamuna. Both the Taj Mahal and Agra Fort became UNESCO World Heritage Sites in 1983. Akbar's red sandstone city Fatehpur Sikri, with the giant Buland Darwaza gate, is nearby and is also a World Heritage Site.\n\nMethod: 1) Tomb, white marble, Mumtaz → Taj Mahal. 2) Fort, palaces, audience halls, red sandstone → Agra Fort. 3) Akbar's new city, Buland Darwaza → Fatehpur Sikri. 4) 'Baby Taj' → tomb of Itimad-ud-Daulah, built by Nur Jahan.\n\nMemory aid: Akbar = Agra Fort = red; Shah Jahan = Shining white = Taj.",
+  "example": [
+   "Clue: 'a walled red sandstone complex with Diwan-i-Am and Diwan-i-Khas in Agra'. Which monument?",
+   "Walled + audience halls → a fort-palace, not a tomb.",
+   "Red sandstone walls → the fort Akbar rebuilt (later rulers added halls and marble buildings inside).",
+   "Agra Fort."
+  ]
+ },
+ "hi": {
+  "title": "आगरा के मुगल स्मारक: ताजमहल, आगरा किला और फ़तेहपुर सीकरी",
+  "idea": "आगरा, उत्तर प्रदेश में यमुना नदी के किनारे, मुगल साम्राज्य की राजधानी रहा। इसके स्मारक दो प्रश्नों से सबसे आसानी से याद होते हैं: किस बादशाह ने बनवाया, और उसे कौन-सा पत्थर पसंद था? अकबर ने ज़्यादातर लाल बलुआ पत्थर (red sandstone) से बनवाया; उसके पोते शाहजहाँ को सफ़ेद संगमरमर पसंद था।\n\nआगरा किले को अकबर ने 1565 से लाल बलुआ पत्थर से फिर से बनवाया। यह दीवारों से घिरा शाही नगर है, जिसमें महल और दीवान-ए-आम (आम दरबार) व दीवान-ए-ख़ास (ख़ास दरबार) जैसे भवन हैं। बाद के शासकों ने इसके अंदर संगमरमर की इमारतें जोड़ीं, जैसे शाहजहाँ की मोती मस्जिद। जीवन के अंतिम वर्षों में शाहजहाँ को उसके बेटे औरंगज़ेब ने इसी किले में कैद रखा, जहाँ से वह ताजमहल देख सकता था।\n\nताजमहल एक मकबरा (mausoleum) है जिसे शाहजहाँ ने अपनी पत्नी मुमताज़ महल की याद में बनवाया। यह सफ़ेद संगमरमर से बना है, जिसमें पत्थरों की जड़ाई (inlay) है, और यमुना के किनारे खड़ा है। ताजमहल और आगरा किला दोनों 1983 में UNESCO विश्व धरोहर स्थल बने। पास ही अकबर का लाल पत्थर का नगर फ़तेहपुर सीकरी है, जिसमें विशाल बुलंद दरवाज़ा है; यह भी विश्व धरोहर स्थल है।\n\nतरीका: 1) मकबरा, सफ़ेद संगमरमर, मुमताज़ → ताजमहल। 2) किला, महल, दरबार, लाल बलुआ पत्थर → आगरा किला। 3) अकबर का नया नगर, बुलंद दरवाज़ा → फ़तेहपुर सीकरी। 4) 'बेबी ताज' → एतमाद-उद-दौला का मकबरा, नूरजहाँ ने बनवाया।\n\nयाद रखने का तरीका: अकबर = आगरा किला = लाल; शाहजहाँ = चमकता सफ़ेद = ताज।",
+  "example": [
+   "संकेत: 'आगरा में दीवान-ए-आम और दीवान-ए-ख़ास वाला लाल बलुआ पत्थर का घिरा परिसर'। कौन-सा स्मारक?",
+   "दीवारें + दरबार → किला-महल, मकबरा नहीं।",
+   "लाल बलुआ पत्थर की दीवारें → अकबर का फिर से बनवाया किला (बाद के शासकों ने अंदर दरबार और संगमरमर की इमारतें जोड़ीं)।",
+   "आगरा किला।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_07_1",
+   "answer": 3,
+   "en": {
+    "stem": "Identify the Mughal monument commissioned in memory of Mumtaz Mahal.",
+    "options": [
+     "Sanchi",
+     "Bodh Gaya",
+     "Agra Fort",
+     "Taj Mahal"
+    ],
+    "why": "The Taj Mahal is the white marble tomb that Shah Jahan built in memory of his wife Mumtaz Mahal. Agra Fort is a fort-palace, and Sanchi and Bodh Gaya are Buddhist sites, not Mughal.",
+    "alternate": "'In memory of' someone → a tomb. Among Mughal options, the tomb is the Taj.",
+    "hint": "Taj Mahal → white marble tomb built by Shah Jahan for Mumtaz Mahal. Agra Fort → red sandstone fort-palace rebuilt by Akbar."
+   },
+   "hi": {
+    "stem": "मुमताज़ महल की स्मृति में बनवाया गया मुगल स्मारक पहचानें।",
+    "options": [
+     "साँची",
+     "बोधगया",
+     "आगरा किला",
+     "ताजमहल"
+    ],
+    "why": "ताजमहल वह सफ़ेद संगमरमर का मकबरा है जो शाहजहाँ ने अपनी पत्नी मुमताज़ महल की याद में बनवाया। आगरा किला एक किला-महल है, और साँची व बोधगया बौद्ध स्थल हैं, मुगल नहीं।",
+    "alternate": "किसी की 'याद में' → मकबरा। मुगल विकल्पों में मकबरा ताज है।",
+    "hint": "ताजमहल → शाहजहाँ द्वारा मुमताज़ महल के लिए बनवाया सफ़ेद संगमरमर का मकबरा। आगरा किला → अकबर द्वारा फिर से बनवाया लाल बलुआ पत्थर का किला-महल।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_07_2",
+   "answer": 2,
+   "en": {
+    "stem": "Which Agra World Heritage fortress encloses palaces and audience halls?",
+    "options": [
+     "Bodh Gaya",
+     "Mahabalipuram",
+     "Agra Fort",
+     "Taj Mahal"
+    ],
+    "why": "Agra Fort, rebuilt by Akbar in red sandstone, is a walled complex of palaces and audience halls and is a World Heritage Site. The Taj is a tomb; Bodh Gaya and Mahabalipuram are not in Agra.",
+    "alternate": "'Fortress' + 'palaces and halls' → the fort, not the tomb.",
+    "hint": "Taj Mahal → white marble tomb built by Shah Jahan for Mumtaz Mahal. Agra Fort → red sandstone fort-palace rebuilt by Akbar."
+   },
+   "hi": {
+    "stem": "आगरा का कौन सा विश्व धरोहर किला महलों और दरबारों को घेरे है?",
+    "options": [
+     "बोधगया",
+     "महाबलीपुरम",
+     "आगरा किला",
+     "ताजमहल"
+    ],
+    "why": "आगरा किला, जिसे अकबर ने लाल बलुआ पत्थर से फिर बनवाया, महलों और दरबारों का घिरा परिसर है और विश्व धरोहर स्थल है। ताज मकबरा है; बोधगया और महाबलीपुरम आगरा में नहीं हैं।",
+    "alternate": "'किला' + 'महल और दरबार' → किला, मकबरा नहीं।",
+    "hint": "ताजमहल → शाहजहाँ द्वारा मुमताज़ महल के लिए बनवाया सफ़ेद संगमरमर का मकबरा। आगरा किला → अकबर द्वारा फिर से बनवाया लाल बलुआ पत्थर का किला-महल।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_07_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Which Mughal emperor built the Taj Mahal?",
+    "options": [
+     "Akbar",
+     "Shah Jahan",
+     "Jahangir",
+     "Aurangzeb"
+    ],
+    "why": "Shah Jahan built the Taj Mahal in memory of his wife Mumtaz Mahal. Akbar built Agra Fort and Fatehpur Sikri; Aurangzeb was Shah Jahan's son.",
+    "alternate": "White marble = Shah Jahan's favourite material.",
+    "hint": "Husband of Mumtaz Mahal."
+   },
+   "hi": {
+    "stem": "ताजमहल किस मुगल बादशाह ने बनवाया?",
+    "options": [
+     "अकबर",
+     "शाहजहाँ",
+     "जहाँगीर",
+     "औरंगज़ेब"
+    ],
+    "why": "शाहजहाँ ने अपनी पत्नी मुमताज़ महल की याद में ताजमहल बनवाया। अकबर ने आगरा किला और फ़तेहपुर सीकरी बनवाए; औरंगज़ेब शाहजहाँ का बेटा था।",
+    "alternate": "सफ़ेद संगमरमर = शाहजहाँ की पसंद।",
+    "hint": "मुमताज़ महल के पति।"
+   }
+  },
+  {
+   "id": "GK_07_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The Buland Darwaza is located at:",
+    "options": [
+     "Agra Fort",
+     "Sikandra",
+     "Taj Mahal complex",
+     "Fatehpur Sikri"
+    ],
+    "why": "The Buland Darwaza is the giant gateway of Fatehpur Sikri, Akbar's red sandstone city near Agra. Sikandra has Akbar's tomb, not this gate.",
+    "alternate": "'Buland' means lofty – Akbar's grand gate for his new city.",
+    "hint": "Akbar's new capital city."
+   },
+   "hi": {
+    "stem": "बुलंद दरवाज़ा कहाँ स्थित है?",
+    "options": [
+     "आगरा किला",
+     "सिकंदरा",
+     "ताजमहल परिसर",
+     "फ़तेहपुर सीकरी"
+    ],
+    "why": "बुलंद दरवाज़ा फ़तेहपुर सीकरी का विशाल प्रवेश द्वार है, जो आगरा के पास अकबर का लाल पत्थर का नगर है। सिकंदरा में अकबर का मकबरा है, यह दरवाज़ा नहीं।",
+    "alternate": "'बुलंद' यानी ऊँचा – अकबर के नए नगर का भव्य दरवाज़ा।",
+    "hint": "अकबर की नई राजधानी।"
+   }
+  },
+  {
+   "id": "GK_07_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "In which fort was Shah Jahan imprisoned by Aurangzeb?",
+    "options": [
+     "Red Fort, Delhi",
+     "Agra Fort",
+     "Gwalior Fort",
+     "Fatehpur Sikri"
+    ],
+    "why": "Shah Jahan spent his last years confined in Agra Fort, from where he could see the Taj Mahal. The Red Fort in Delhi was built by Shah Jahan himself.",
+    "alternate": "Link the story: prisoner looking at the Taj → the fort beside it in Agra.",
+    "hint": "The fort from which the Taj is visible."
+   },
+   "hi": {
+    "stem": "औरंगज़ेब ने शाहजहाँ को किस किले में कैद रखा?",
+    "options": [
+     "लाल किला, दिल्ली",
+     "आगरा किला",
+     "ग्वालियर किला",
+     "फ़तेहपुर सीकरी"
+    ],
+    "why": "शाहजहाँ ने अपने अंतिम वर्ष आगरा किले में कैद रहकर बिताए, जहाँ से वह ताजमहल देख सकता था। दिल्ली का लाल किला खुद शाहजहाँ ने बनवाया था।",
+    "alternate": "कहानी जोड़ें: ताज को देखता कैदी → आगरा में उसके पास वाला किला।",
+    "hint": "वह किला जहाँ से ताज दिखता है।"
+   }
+  },
+  {
+   "id": "GK_07_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "The tomb known as 'Baby Taj' in Agra was built for:",
+    "options": [
+     "Mumtaz Mahal",
+     "Akbar",
+     "Humayun",
+     "Itimad-ud-Daulah"
+    ],
+    "why": "Baby Taj is the tomb of Itimad-ud-Daulah, father of Nur Jahan, who built it. Mumtaz Mahal's tomb is the Taj itself, Akbar's tomb is at Sikandra and Humayun's tomb is in Delhi.",
+    "alternate": "'Baby' = smaller and earlier marble tomb, made by Nur Jahan for her father.",
+    "hint": "Think of Nur Jahan's father."
+   },
+   "hi": {
+    "stem": "आगरा में 'बेबी ताज' कहलाने वाला मकबरा किसके लिए बनवाया गया?",
+    "options": [
+     "मुमताज़ महल",
+     "अकबर",
+     "हुमायूँ",
+     "एतमाद-उद-दौला"
+    ],
+    "why": "बेबी ताज एतमाद-उद-दौला का मकबरा है, जो नूरजहाँ के पिता थे; इसे नूरजहाँ ने बनवाया। मुमताज़ महल का मकबरा खुद ताज है, अकबर का मकबरा सिकंदरा में और हुमायूँ का मकबरा दिल्ली में है।",
+    "alternate": "'बेबी' = छोटा और पहले बना संगमरमर का मकबरा, नूरजहाँ ने पिता के लिए बनवाया।",
+    "hint": "नूरजहाँ के पिता को सोचें।"
+   }
+  },
+  {
+   "id": "GK_07_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Which pair is wrongly matched?",
+    "options": [
+     "Taj Mahal – white marble",
+     "Fatehpur Sikri – built by Shah Jahan",
+     "Agra Fort – rebuilt by Akbar",
+     "Itimad-ud-Daulah's tomb – Nur Jahan"
+    ],
+    "why": "Fatehpur Sikri was built by Akbar, not Shah Jahan. The other three pairs are correct.",
+    "alternate": "Red sandstone city → Akbar. A Shah Jahan label on a red city is the trap.",
+    "hint": "Who liked red sandstone?"
+   },
+   "hi": {
+    "stem": "कौन-सी जोड़ी गलत है?",
+    "options": [
+     "ताजमहल – सफ़ेद संगमरमर",
+     "फ़तेहपुर सीकरी – शाहजहाँ ने बनवाया",
+     "आगरा किला – अकबर ने फिर बनवाया",
+     "एतमाद-उद-दौला का मकबरा – नूरजहाँ"
+    ],
+    "why": "फ़तेहपुर सीकरी अकबर ने बनवाया, शाहजहाँ ने नहीं। बाकी तीनों जोड़ियाँ सही हैं।",
+    "alternate": "लाल पत्थर का नगर → अकबर। लाल नगर पर शाहजहाँ का नाम ही जाल है।",
+    "hint": "लाल बलुआ पत्थर किसे पसंद था?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Monuments, their builders and their UNESCO status are asked in almost every SSC history and static GK section. Agra alone has three World Heritage Sites, so it is a favourite. Knowing who built what also connects to Mughal history questions about Akbar, Jahangir, Shah Jahan and Aurangzeb.",
+   "examples": [
+    {
+     "text": "Taj Mahal – Shah Jahan – white marble tomb",
+     "note": "Built in memory of Mumtaz Mahal."
+    },
+    {
+     "text": "Agra Fort – Akbar – red sandstone",
+     "note": "A fortified royal city with palaces and audience halls."
+    },
+    {
+     "text": "Buland Darwaza – Fatehpur Sikri",
+     "note": "The huge gate of Akbar's red sandstone city near Agra."
+    },
+    {
+     "text": "Itimad-ud-Daulah's tomb – 'Baby Taj'",
+     "note": "Built by Nur Jahan for her father; white marble with inlay, before the Taj."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: Moti Masjid inside Agra Fort is white marble.",
+     "note": "The fort is red, but Shah Jahan added marble buildings inside it. 'Red' describes the fort as Akbar built it."
+    },
+    {
+     "text": "Trap: Red Fort and Agra Fort are different forts.",
+     "note": "The Red Fort in Delhi was built by Shah Jahan; Agra Fort was rebuilt by Akbar."
+    }
+   ]
+  },
+  "hi": {
+   "why": "स्मारक, उनके निर्माता और उनकी UNESCO स्थिति लगभग हर SSC इतिहास और स्थिर GK भाग में पूछे जाते हैं। अकेले आगरा में तीन विश्व धरोहर स्थल हैं, इसलिए यह पसंदीदा विषय है। किसने क्या बनवाया, यह जानना अकबर, जहाँगीर, शाहजहाँ और औरंगज़ेब वाले मुगल इतिहास के प्रश्नों से भी जुड़ता है।",
+   "examples": [
+    {
+     "text": "ताजमहल – शाहजहाँ – सफ़ेद संगमरमर का मकबरा",
+     "note": "मुमताज़ महल की याद में बनवाया।"
+    },
+    {
+     "text": "आगरा किला – अकबर – लाल बलुआ पत्थर",
+     "note": "महलों और दरबारों वाला किलेबंद शाही नगर।"
+    },
+    {
+     "text": "बुलंद दरवाज़ा – फ़तेहपुर सीकरी",
+     "note": "आगरा के पास अकबर के लाल पत्थर के नगर का विशाल दरवाज़ा।"
+    },
+    {
+     "text": "एतमाद-उद-दौला का मकबरा – 'बेबी ताज'",
+     "note": "नूरजहाँ ने अपने पिता के लिए बनवाया; जड़ाई वाला सफ़ेद संगमरमर, ताज से पहले।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: आगरा किले के अंदर की मोती मस्जिद सफ़ेद संगमरमर की है।",
+     "note": "किला लाल है, पर शाहजहाँ ने इसके अंदर संगमरमर की इमारतें जोड़ीं। 'लाल' अकबर के बनवाए किले के लिए है।"
+    },
+    {
+     "text": "जाल: लाल किला और आगरा किला अलग किले हैं।",
+     "note": "दिल्ली का लाल किला शाहजहाँ ने बनवाया; आगरा किला अकबर ने फिर से बनवाया।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two Agra monuments, two emperors",
+    "left": {
+     "title": "Taj Mahal",
+     "items": [
+      "Built by Shah Jahan",
+      "Tomb of Mumtaz Mahal",
+      "White marble with inlay",
+      "UNESCO site, 1983"
+     ]
+    },
+    "right": {
+     "title": "Agra Fort",
+     "items": [
+      "Rebuilt by Akbar from 1565",
+      "Walled city of palaces and halls",
+      "Red sandstone",
+      "UNESCO site, 1983"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "आगरा के दो स्मारक, दो बादशाह",
+    "left": {
+     "title": "ताजमहल",
+     "items": [
+      "शाहजहाँ ने बनवाया",
+      "मुमताज़ महल का मकबरा",
+      "जड़ाई वाला सफ़ेद संगमरमर",
+      "UNESCO स्थल, 1983"
+     ]
+    },
+    "right": {
+     "title": "आगरा किला",
+     "items": [
+      "अकबर ने 1565 से फिर बनवाया",
+      "महलों और दरबारों का घिरा नगर",
+      "लाल बलुआ पत्थर",
+      "UNESCO स्थल, 1983"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Clue: 'a walled red sandstone complex with Diwan-i-Am and Diwan-i-Khas in Agra'. Which monument?",
+    "steps": [
+     "Walled + audience halls → a fort-palace, not a tomb.",
+     "Red sandstone walls → the fort Akbar rebuilt (later rulers added halls and marble buildings inside)."
+    ],
+    "answer": "Agra Fort."
+   },
+   "hi": {
+    "problem": "संकेत: 'आगरा में दीवान-ए-आम और दीवान-ए-ख़ास वाला लाल बलुआ पत्थर का घिरा परिसर'। कौन-सा स्मारक?",
+    "steps": [
+     "दीवारें + दरबार → किला-महल, मकबरा नहीं।",
+     "लाल बलुआ पत्थर की दीवारें → अकबर का फिर से बनवाया किला (बाद के शासकों ने अंदर दरबार और संगमरमर की इमारतें जोड़ीं)।"
+    ],
+    "answer": "आगरा किला।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Who built the Taj Mahal, and for whom?",
+    "steps": [
+     "White marble tomb → Shah Jahan's style.",
+     "It is the tomb of his wife."
+    ],
+    "answer": "Shah Jahan, in memory of Mumtaz Mahal."
+   },
+   "hi": {
+    "problem": "ताजमहल किसने और किसके लिए बनवाया?",
+    "steps": [
+     "सफ़ेद संगमरमर का मकबरा → शाहजहाँ की शैली।",
+     "यह उसकी पत्नी का मकबरा है।"
+    ],
+    "answer": "शाहजहाँ ने, मुमताज़ महल की याद में।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Where did Shah Jahan spend his last years as a prisoner?",
+    "steps": [
+     "His son Aurangzeb took the throne and confined him.",
+     "He was kept in the fort from where the Taj is visible."
+    ],
+    "answer": "Agra Fort."
+   },
+   "hi": {
+    "problem": "शाहजहाँ ने अपने अंतिम वर्ष कैदी के रूप में कहाँ बिताए?",
+    "steps": [
+     "उसके बेटे औरंगज़ेब ने गद्दी ली और उसे कैद किया।",
+     "उसे उस किले में रखा गया जहाँ से ताज दिखता है।"
+    ],
+    "answer": "आगरा किला।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Name the three UNESCO World Heritage Sites in and around Agra.",
+    "steps": [
+     "Shah Jahan's tomb: Taj Mahal.",
+     "Akbar's fort: Agra Fort.",
+     "Akbar's new city: Fatehpur Sikri."
+    ],
+    "answer": "Taj Mahal, Agra Fort and Fatehpur Sikri."
+   },
+   "hi": {
+    "problem": "आगरा और उसके आसपास के तीन UNESCO विश्व धरोहर स्थल बताइए।",
+    "steps": [
+     "शाहजहाँ का मकबरा: ताजमहल।",
+     "अकबर का किला: आगरा किला।",
+     "अकबर का नया नगर: फ़तेहपुर सीकरी।"
+    ],
+    "answer": "ताजमहल, आगरा किला और फ़तेहपुर सीकरी।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which pair is wrong: Taj Mahal–Shah Jahan, Agra Fort–Akbar, Fatehpur Sikri–Shah Jahan, Baby Taj–Nur Jahan?",
+    "steps": [
+     "Taj – Shah Jahan: right.",
+     "Agra Fort – Akbar: right.",
+     "Baby Taj – Nur Jahan: right.",
+     "Fatehpur Sikri was built by Akbar."
+    ],
+    "answer": "Fatehpur Sikri–Shah Jahan is wrong."
+   },
+   "hi": {
+    "problem": "कौन-सी जोड़ी गलत है: ताजमहल–शाहजहाँ, आगरा किला–अकबर, फ़तेहपुर सीकरी–शाहजहाँ, बेबी ताज–नूरजहाँ?",
+    "steps": [
+     "ताज – शाहजहाँ: सही।",
+     "आगरा किला – अकबर: सही।",
+     "बेबी ताज – नूरजहाँ: सही।",
+     "फ़तेहपुर सीकरी अकबर ने बनवाया।"
+    ],
+    "answer": "फ़तेहपुर सीकरी–शाहजहाँ गलत है।"
+   }
+  }
+ ]
+}

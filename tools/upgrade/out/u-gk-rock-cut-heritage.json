@@ -1,0 +1,435 @@
+{
+ "id": "u-gk-rock-cut-heritage",
+ "subject": "gk",
+ "chapter": "history_culture",
+ "en": {
+  "title": "Rock-cut caves: Ajanta and Ellora",
+  "idea": "Rock-cut architecture means carving a building out of a living hill of rock, instead of putting stones together. Craftsmen cut into the hillside with chisels, removing rock to leave behind halls, pillars, shrines and statues – all in one piece with the mountain. India's two most famous rock-cut sites are Ajanta and Ellora, both in Maharashtra near Aurangabad (now Chhatrapati Sambhajinagar), and both UNESCO World Heritage Sites since 1983.\n\nAjanta is entirely Buddhist. Its caves were made in two phases, from about the 2nd century BCE to the 5th–6th century CE. Ajanta is famous above all for its wall paintings (murals), which show the life of the Buddha and the Jataka tales (stories of the Buddha's earlier lives); the Padmapani Bodhisattva painting is the best known. The caves were forgotten for centuries and came to wide notice in 1819, when a British officer saw them during a hunt.\n\nEllora is the site of three religions. Its caves are numbered 1 to 34: caves 1–12 are Buddhist, 13–29 Hindu and 30–34 Jain. Its masterpiece, the Kailasa temple (Cave 16), is a whole temple carved from top to bottom out of a single rock, made under the Rashtrakuta king Krishna I in the 8th century.\n\nMethod: 1) Paintings, Jataka, only Buddhist → Ajanta. 2) Three religions, Kailasa, monolithic temple → Ellora. 3) Shiva's three-faced Trimurti on an island near Mumbai → Elephanta (a third rock-cut site).\n\nMemory aid: Ajanta = Art (paintings); Ellora = Every religion.",
+  "example": [
+   "Clue: 'a cave site with Buddhist, Hindu and Jain monuments together'. Which one?",
+   "Three religions in one place.",
+   "Ajanta is only Buddhist, so it is not Ajanta.",
+   "Ellora – Every religion."
+  ]
+ },
+ "hi": {
+  "title": "शैलकृत गुफाएँ: अजंता और एलोरा",
+  "idea": "शैलकृत (rock-cut) स्थापत्य यानी पत्थर जोड़ने के बजाय चट्टान की पहाड़ी को काटकर इमारत बनाना। कारीगर छेनी से पहाड़ी में काटते जाते थे और चट्टान हटाकर हॉल, खंभे, मंदिर और मूर्तियाँ छोड़ते थे – सब पहाड़ के साथ एक ही टुकड़े में। भारत के दो सबसे प्रसिद्ध शैलकृत स्थल अजंता और एलोरा हैं, दोनों महाराष्ट्र में औरंगाबाद (अब छत्रपति संभाजीनगर) के पास, और दोनों 1983 से UNESCO विश्व धरोहर स्थल।\n\nअजंता पूरी तरह बौद्ध है। इसकी गुफाएँ दो चरणों में बनीं, लगभग दूसरी सदी ईसा पूर्व (2nd century BCE) से 5वीं–6ठी सदी ईसवी तक। अजंता सबसे ज़्यादा अपने भित्ति चित्रों (murals) के लिए प्रसिद्ध है, जिनमें बुद्ध का जीवन और जातक कथाएँ (बुद्ध के पिछले जन्मों की कहानियाँ) हैं; पद्मपाणि बोधिसत्व का चित्र सबसे प्रसिद्ध है। ये गुफाएँ सदियों तक भुला दी गई थीं और 1819 में व्यापक रूप से सामने आईं, जब एक ब्रिटिश अफ़सर ने शिकार के दौरान इन्हें देखा।\n\nएलोरा तीन धर्मों का स्थल है। इसकी गुफाओं की संख्या 1 से 34 है: गुफा 1–12 बौद्ध, 13–29 हिंदू और 30–34 जैन। इसकी सबसे बड़ी कृति, कैलास मंदिर (गुफा 16), एक ही चट्टान को ऊपर से नीचे काटकर बना पूरा मंदिर है, जो 8वीं सदी में राष्ट्रकूट राजा कृष्ण प्रथम के समय बना।\n\nतरीका: 1) चित्र, जातक, केवल बौद्ध → अजंता। 2) तीन धर्म, कैलास, एक चट्टान का मंदिर → एलोरा। 3) मुंबई के पास द्वीप पर शिव की तीन मुख वाली त्रिमूर्ति → एलिफ़ेंटा (तीसरा शैलकृत स्थल)।\n\nयाद रखने का तरीका: अजंता = Art (चित्रकला); एलोरा = Every religion (हर धर्म)।",
+  "example": [
+   "संकेत: 'एक गुफा स्थल जहाँ बौद्ध, हिंदू और जैन स्मारक साथ हैं'। कौन-सा?",
+   "एक जगह तीन धर्म।",
+   "अजंता केवल बौद्ध है, तो यह अजंता नहीं।",
+   "एलोरा – हर धर्म।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_08_1",
+   "answer": 1,
+   "en": {
+    "stem": "Which cave group near Ellora is famous for its painted Buddhist narratives?",
+    "options": [
+     "Sanchi",
+     "Ajanta",
+     "Ellora",
+     "Konark"
+    ],
+    "why": "Ajanta, near Ellora in Maharashtra, is famous for its Buddhist wall paintings that tell stories of the Buddha. Ellora mixes three religions, Sanchi is a stupa in Madhya Pradesh and Konark is a temple in Odisha.",
+    "alternate": "'Painted' → Art → Ajanta.",
+    "hint": "Ajanta → Buddhist caves in Maharashtra, famous for wall paintings (Jataka tales). Ellora → Buddhist, Hindu and Jain caves at one site, with the Kailasa temple."
+   },
+   "hi": {
+    "stem": "एलोरा के निकट किस स्थल की बौद्ध गुफाएँ अपनी कथात्मक चित्रकला के लिए प्रसिद्ध हैं?",
+    "options": [
+     "साँची",
+     "अजंता",
+     "एलोरा",
+     "कोणार्क"
+    ],
+    "why": "अजंता, महाराष्ट्र में एलोरा के पास, बुद्ध की कहानियाँ कहने वाले बौद्ध भित्ति चित्रों के लिए प्रसिद्ध है। एलोरा में तीन धर्म हैं, साँची मध्य प्रदेश का स्तूप है और कोणार्क ओडिशा का मंदिर।",
+    "alternate": "'चित्रित' → Art → अजंता।",
+    "hint": "अजंता → महाराष्ट्र की बौद्ध गुफाएँ, भित्ति चित्रों (जातक कथाएँ) के लिए प्रसिद्ध। एलोरा → एक ही स्थल पर बौद्ध, हिंदू और जैन गुफाएँ, कैलास मंदिर के साथ।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_08_2",
+   "answer": 3,
+   "en": {
+    "stem": "A cave itinerary includes the Kailasa temple and Jain caves. Which site is it?",
+    "options": [
+     "Bodh Gaya",
+     "Ajanta",
+     "Agra Fort",
+     "Ellora"
+    ],
+    "why": "The Kailasa temple and the Jain caves are both at Ellora, the site that has Buddhist, Hindu and Jain caves together. Ajanta is only Buddhist.",
+    "alternate": "Jain caves rule out Ajanta at once; Kailasa confirms Ellora.",
+    "hint": "Ajanta → Buddhist caves in Maharashtra, famous for wall paintings (Jataka tales). Ellora → Buddhist, Hindu and Jain caves at one site, with the Kailasa temple."
+   },
+   "hi": {
+    "stem": "गुफा यात्रा में कैलास मंदिर और जैन गुफाएँ हैं। स्थल पहचानें।",
+    "options": [
+     "बोधगया",
+     "अजंता",
+     "आगरा किला",
+     "एलोरा"
+    ],
+    "why": "कैलास मंदिर और जैन गुफाएँ दोनों एलोरा में हैं, जहाँ बौद्ध, हिंदू और जैन गुफाएँ साथ हैं। अजंता केवल बौद्ध है।",
+    "alternate": "जैन गुफाएँ अजंता को तुरंत हटा देती हैं; कैलास एलोरा पक्का करता है।",
+    "hint": "अजंता → महाराष्ट्र की बौद्ध गुफाएँ, भित्ति चित्रों (जातक कथाएँ) के लिए प्रसिद्ध। एलोरा → एक ही स्थल पर बौद्ध, हिंदू और जैन गुफाएँ, कैलास मंदिर के साथ।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_08_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "The Ajanta caves are located in which state?",
+    "options": [
+     "Maharashtra",
+     "Madhya Pradesh",
+     "Karnataka",
+     "Odisha"
+    ],
+    "why": "Ajanta, like Ellora, is in Maharashtra, near Aurangabad (Chhatrapati Sambhajinagar). Madhya Pradesh has Sanchi and Khajuraho, Karnataka has Hampi and Odisha has Konark.",
+    "alternate": "Ajanta and Ellora are neighbours – same state.",
+    "hint": "Same state as Ellora."
+   },
+   "hi": {
+    "stem": "अजंता गुफाएँ किस राज्य में हैं?",
+    "options": [
+     "महाराष्ट्र",
+     "मध्य प्रदेश",
+     "कर्नाटक",
+     "ओडिशा"
+    ],
+    "why": "अजंता, एलोरा की तरह, महाराष्ट्र में औरंगाबाद (छत्रपति संभाजीनगर) के पास है। मध्य प्रदेश में साँची और खजुराहो, कर्नाटक में हम्पी और ओडिशा में कोणार्क है।",
+    "alternate": "अजंता और एलोरा पड़ोसी हैं – एक ही राज्य।",
+    "hint": "एलोरा वाला राज्य।"
+   }
+  },
+  {
+   "id": "GK_08_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The Kailasa temple at Ellora was built under which dynasty?",
+    "options": [
+     "Chola",
+     "Pallava",
+     "Rashtrakuta",
+     "Chalukya"
+    ],
+    "why": "The Kailasa temple (Cave 16) was carved under the Rashtrakuta king Krishna I in the 8th century. The Pallavas built Mahabalipuram and the Cholas built the Brihadeeswara temple at Thanjavur.",
+    "alternate": "Link 'Kailasa – Krishna I – Rashtrakuta' as one chain.",
+    "hint": "King Krishna I's dynasty."
+   },
+   "hi": {
+    "stem": "एलोरा का कैलास मंदिर किस वंश के समय बना?",
+    "options": [
+     "चोल",
+     "पल्लव",
+     "राष्ट्रकूट",
+     "चालुक्य"
+    ],
+    "why": "कैलास मंदिर (गुफा 16) 8वीं सदी में राष्ट्रकूट राजा कृष्ण प्रथम के समय काटा गया। पल्लवों ने महाबलीपुरम और चोलों ने तंजावुर का बृहदेश्वर मंदिर बनवाया।",
+    "alternate": "'कैलास – कृष्ण प्रथम – राष्ट्रकूट' को एक कड़ी की तरह याद करें।",
+    "hint": "राजा कृष्ण प्रथम का वंश।"
+   }
+  },
+  {
+   "id": "GK_08_5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "The paintings of Ajanta mainly depict:",
+    "options": [
+     "the life of the Buddha and Jataka tales",
+     "scenes from the Ramayana",
+     "Mughal court life",
+     "the lives of Jain tirthankaras"
+    ],
+    "why": "Ajanta is a Buddhist site, so its murals show the Buddha's life and the Jataka tales of his earlier births. It has no Hindu, Mughal or Jain themes.",
+    "alternate": "Mughals came many centuries after Ajanta – remove that first.",
+    "hint": "Which religion is Ajanta?"
+   },
+   "hi": {
+    "stem": "अजंता के चित्र मुख्य रूप से क्या दर्शाते हैं?",
+    "options": [
+     "बुद्ध का जीवन और जातक कथाएँ",
+     "रामायण के दृश्य",
+     "मुगल दरबार का जीवन",
+     "जैन तीर्थंकरों का जीवन"
+    ],
+    "why": "अजंता बौद्ध स्थल है, इसलिए इसके भित्ति चित्रों में बुद्ध का जीवन और उनके पिछले जन्मों की जातक कथाएँ हैं। इसमें हिंदू, मुगल या जैन विषय नहीं हैं।",
+    "alternate": "मुगल अजंता के कई सदियों बाद आए – पहले उसे हटाएँ।",
+    "hint": "अजंता किस धर्म का है?"
+   }
+  },
+  {
+   "id": "GK_08_6",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Which rock-cut cave site lies on an island near Mumbai?",
+    "options": [
+     "Ellora",
+     "Ajanta",
+     "Elephanta",
+     "Badami"
+    ],
+    "why": "The Elephanta Caves are on an island in Mumbai harbour and are famous for the three-faced Shiva (Trimurti). Ajanta and Ellora are inland near Aurangabad, and Badami is in Karnataka.",
+    "alternate": "Island + Mumbai → Elephanta; the other two Maharashtra sites are far from the sea.",
+    "hint": "Famous for the Trimurti of Shiva."
+   },
+   "hi": {
+    "stem": "कौन-सा शैलकृत गुफा स्थल मुंबई के पास एक द्वीप पर है?",
+    "options": [
+     "एलोरा",
+     "अजंता",
+     "एलिफ़ेंटा",
+     "बादामी"
+    ],
+    "why": "एलिफ़ेंटा गुफाएँ मुंबई बंदरगाह के एक द्वीप पर हैं और तीन मुख वाले शिव (त्रिमूर्ति) के लिए प्रसिद्ध हैं। अजंता और एलोरा औरंगाबाद के पास अंदर की ओर हैं, और बादामी कर्नाटक में है।",
+    "alternate": "द्वीप + मुंबई → एलिफ़ेंटा; महाराष्ट्र के बाकी दो स्थल समुद्र से दूर हैं।",
+    "hint": "शिव की त्रिमूर्ति के लिए प्रसिद्ध।"
+   }
+  },
+  {
+   "id": "GK_08_7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Which statement is correct?",
+    "options": [
+     "The Kailasa temple was carved from a single rock, working from the top down.",
+     "Ellora has only Buddhist caves.",
+     "Ajanta has Hindu and Jain caves.",
+     "The Kailasa temple is made of bricks."
+    ],
+    "why": "The Kailasa temple at Ellora is monolithic, cut down from the top of one rock. Ellora has three religions, Ajanta is only Buddhist, and the temple is not of bricks.",
+    "alternate": "Rock-cut means nothing is added – so bricks are impossible; then check the religion statements.",
+    "hint": "Recall 'Art' and 'Every religion'."
+   },
+   "hi": {
+    "stem": "कौन-सा कथन सही है?",
+    "options": [
+     "कैलास मंदिर एक ही चट्टान को ऊपर से नीचे काटकर बनाया गया।",
+     "एलोरा में केवल बौद्ध गुफाएँ हैं।",
+     "अजंता में हिंदू और जैन गुफाएँ हैं।",
+     "कैलास मंदिर ईंटों से बना है।"
+    ],
+    "why": "एलोरा का कैलास मंदिर एकाश्म है, एक चट्टान को ऊपर से नीचे काटकर बना। एलोरा में तीन धर्म हैं, अजंता केवल बौद्ध है, और मंदिर ईंटों का नहीं है।",
+    "alternate": "शैलकृत यानी कुछ जोड़ा नहीं जाता – तो ईंटें असंभव; फिर धर्म वाले कथन जाँचें।",
+    "hint": "'Art' और 'Every religion' याद करें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Ajanta and Ellora appear in SSC art-and-culture questions every year: which religion, which state, which dynasty made the Kailasa temple, and what the paintings show. They are also the best example of India's skill in rock-cut art, and both are major tourist and heritage sites.",
+   "examples": [
+    {
+     "text": "Ajanta murals – Jataka tales",
+     "note": "Buddhist paintings of the Buddha's earlier lives → Ajanta."
+    },
+    {
+     "text": "Ellora caves 1–12, 13–29, 30–34",
+     "note": "Buddhist, Hindu and Jain, in that order."
+    },
+    {
+     "text": "Kailasa temple (Cave 16), Ellora",
+     "note": "Carved top-down from one rock under the Rashtrakuta king Krishna I."
+    },
+    {
+     "text": "Elephanta Caves, Mumbai harbour",
+     "note": "Rock-cut Shiva caves with the three-faced Trimurti."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: Ajanta also has sculpture, and Ellora has some paintings.",
+     "note": "Exams use the most famous feature: paintings → Ajanta; three religions and the Kailasa temple → Ellora."
+    },
+    {
+     "text": "Trap: the Kailasa temple is not built of blocks.",
+     "note": "It is monolithic – cut out of a single rock, starting from the top."
+    }
+   ]
+  },
+  "hi": {
+   "why": "अजंता और एलोरा हर साल SSC कला-संस्कृति प्रश्नों में आते हैं: कौन-सा धर्म, कौन-सा राज्य, कैलास मंदिर किस वंश ने बनवाया, और चित्रों में क्या है। ये भारत की शैलकृत कला की सबसे अच्छी मिसाल हैं, और दोनों बड़े पर्यटन व धरोहर स्थल हैं।",
+   "examples": [
+    {
+     "text": "अजंता के भित्ति चित्र – जातक कथाएँ",
+     "note": "बुद्ध के पिछले जन्मों के बौद्ध चित्र → अजंता।"
+    },
+    {
+     "text": "एलोरा गुफाएँ 1–12, 13–29, 30–34",
+     "note": "क्रम से बौद्ध, हिंदू और जैन।"
+    },
+    {
+     "text": "कैलास मंदिर (गुफा 16), एलोरा",
+     "note": "राष्ट्रकूट राजा कृष्ण प्रथम के समय एक चट्टान को ऊपर से नीचे काटकर बना।"
+    },
+    {
+     "text": "एलिफ़ेंटा गुफाएँ, मुंबई बंदरगाह",
+     "note": "तीन मुख वाली त्रिमूर्ति वाली शिव की शैलकृत गुफाएँ।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: अजंता में मूर्तियाँ भी हैं, और एलोरा में कुछ चित्र भी।",
+     "note": "परीक्षा सबसे प्रसिद्ध पहचान लेती है: चित्र → अजंता; तीन धर्म और कैलास मंदिर → एलोरा।"
+    },
+    {
+     "text": "जाल: कैलास मंदिर पत्थर जोड़कर नहीं बना।",
+     "note": "यह एकाश्म (monolithic) है – एक ही चट्टान से, ऊपर से शुरू करके काटा गया।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Ajanta = Art, Ellora = Every religion",
+    "left": {
+     "title": "Ajanta",
+     "items": [
+      "Only Buddhist",
+      "Famous wall paintings, Jataka tales",
+      "About 2nd century BCE to 6th century CE",
+      "UNESCO site, 1983"
+     ]
+    },
+    "right": {
+     "title": "Ellora",
+     "items": [
+      "Buddhist, Hindu and Jain",
+      "Kailasa temple (Cave 16), monolithic",
+      "Kailasa under Rashtrakuta Krishna I",
+      "UNESCO site, 1983"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "अजंता = चित्रकला, एलोरा = हर धर्म",
+    "left": {
+     "title": "अजंता",
+     "items": [
+      "केवल बौद्ध",
+      "प्रसिद्ध भित्ति चित्र, जातक कथाएँ",
+      "लगभग दूसरी (2nd) सदी ई.पू. से 6ठी सदी ई. तक",
+      "UNESCO स्थल, 1983"
+     ]
+    },
+    "right": {
+     "title": "एलोरा",
+     "items": [
+      "बौद्ध, हिंदू और जैन",
+      "कैलास मंदिर (गुफा 16), एकाश्म",
+      "कैलास राष्ट्रकूट कृष्ण प्रथम के समय",
+      "UNESCO स्थल, 1983"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Clue: 'a cave site with Buddhist, Hindu and Jain monuments together'. Which one?",
+    "steps": [
+     "Three religions in one place.",
+     "Ajanta is only Buddhist, so it is not Ajanta."
+    ],
+    "answer": "Ellora – Every religion."
+   },
+   "hi": {
+    "problem": "संकेत: 'एक गुफा स्थल जहाँ बौद्ध, हिंदू और जैन स्मारक साथ हैं'। कौन-सा?",
+    "steps": [
+     "एक जगह तीन धर्म।",
+     "अजंता केवल बौद्ध है, तो यह अजंता नहीं।"
+    ],
+    "answer": "एलोरा – हर धर्म।"
+   }
+  },
+  {
+   "en": {
+    "problem": "What do the Ajanta paintings mainly show?",
+    "steps": [
+     "Ajanta is a Buddhist site.",
+     "Its murals tell Buddhist stories."
+    ],
+    "answer": "The life of the Buddha and the Jataka tales."
+   },
+   "hi": {
+    "problem": "अजंता के चित्र मुख्य रूप से क्या दिखाते हैं?",
+    "steps": [
+     "अजंता बौद्ध स्थल है।",
+     "इसके भित्ति चित्र बौद्ध कहानियाँ कहते हैं।"
+    ],
+    "answer": "बुद्ध का जीवन और जातक कथाएँ।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which dynasty made the Kailasa temple at Ellora?",
+    "steps": [
+     "Kailasa = Cave 16 at Ellora, 8th century.",
+     "It was made under King Krishna I."
+    ],
+    "answer": "The Rashtrakutas."
+   },
+   "hi": {
+    "problem": "एलोरा का कैलास मंदिर किस वंश ने बनवाया?",
+    "steps": [
+     "कैलास = एलोरा की गुफा 16, 8वीं सदी।",
+     "यह राजा कृष्ण प्रथम के समय बना।"
+    ],
+    "answer": "राष्ट्रकूट।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Ellora Cave 32 belongs to which religion?",
+    "steps": [
+     "Ellora order: 1–12 Buddhist, 13–29 Hindu, 30–34 Jain.",
+     "32 lies between 30 and 34."
+    ],
+    "answer": "Jain."
+   },
+   "hi": {
+    "problem": "एलोरा की गुफा 32 किस धर्म की है?",
+    "steps": [
+     "एलोरा का क्रम: 1–12 बौद्ध, 13–29 हिंदू, 30–34 जैन।",
+     "32, 30 और 34 के बीच है।"
+    ],
+    "answer": "जैन।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Statement: 'Ajanta has Jain caves, and the Kailasa temple is built of stone blocks.' True or false?",
+    "steps": [
+     "Ajanta is only Buddhist – first part wrong.",
+     "Kailasa is cut from one rock – second part wrong."
+    ],
+    "answer": "False – both parts are wrong."
+   },
+   "hi": {
+    "problem": "कथन: 'अजंता में जैन गुफाएँ हैं, और कैलास मंदिर पत्थर के टुकड़े जोड़कर बना है।' सही या गलत?",
+    "steps": [
+     "अजंता केवल बौद्ध है – पहला भाग गलत।",
+     "कैलास एक चट्टान से कटा है – दूसरा भाग गलत।"
+    ],
+    "answer": "गलत – दोनों भाग गलत हैं।"
+   }
+  }
+ ]
+}

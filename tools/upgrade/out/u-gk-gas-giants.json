@@ -1,0 +1,437 @@
+{
+ "id": "u-gk-gas-giants",
+ "subject": "gk",
+ "chapter": "space",
+ "en": {
+  "title": "Gas giants: Jupiter and Saturn",
+  "idea": "Our Solar System has eight planets. In order from the Sun they are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune (memory line: 'My Very Educated Mother Just Served Us Noodles'). The first four are small rocky planets. The next two, Jupiter and Saturn, are gas giants: huge planets made mostly of hydrogen and helium, with no solid surface to stand on.\n\nJupiter, the 5th planet, is the largest planet, about 11 times as wide as the Earth. It spins faster than any other planet, so its day lasts less than 10 hours. Its Great Red Spot is a giant storm bigger than the Earth. Jupiter has many moons; the four largest were discovered by Galileo in 1610, and one of them, Ganymede, is the largest moon in the Solar System.\n\nSaturn, the 6th planet, is the second largest. It is famous for its bright, wide rings made of pieces of ice and rock. Saturn is so light for its size that its average density is less than that of water. Its largest moon, Titan, is the only moon with a thick atmosphere.\n\nMethod: 1) Biggest, Great Red Spot, fastest spin, Ganymede → Jupiter. 2) Bright rings, less dense than water, Titan → Saturn. 3) For position, count from the Sun with the memory line: Jupiter 5th, Saturn 6th.\n\nMemory aid: 'Jupiter is the King (biggest), Saturn wears the Crown (rings)'.",
+  "example": [
+   "Which planet has the Great Red Spot?",
+   "The Great Red Spot is a giant storm.",
+   "It is on the largest planet.",
+   "Jupiter."
+  ]
+ },
+ "hi": {
+  "title": "गैसीय दानव: बृहस्पति और शनि",
+  "idea": "हमारे सौरमंडल में आठ ग्रह हैं। सूर्य से क्रम में: बुध, शुक्र, पृथ्वी, मंगल, बृहस्पति, शनि, अरुण (Uranus) और वरुण (Neptune) (याद की पंक्ति: 'My Very Educated Mother Just Served Us Noodles')। पहले चार छोटे चट्टानी ग्रह हैं। अगले दो, बृहस्पति और शनि, गैसीय दानव (gas giants) हैं: मुख्यतः हाइड्रोजन और हीलियम से बने विशाल ग्रह, जिन पर खड़े होने के लिए ठोस सतह नहीं है।\n\nबृहस्पति (Jupiter), 5th ग्रह, सबसे बड़ा ग्रह है, पृथ्वी से लगभग 11 गुना चौड़ा। यह किसी भी ग्रह से तेज़ घूमता है, इसलिए इसका दिन 10 घंटे से कम का है। इसका विशाल लाल धब्बा (Great Red Spot) पृथ्वी से भी बड़ा एक तूफ़ान है। बृहस्पति के कई उपग्रह हैं; सबसे बड़े चार गैलीलियो ने 1610 में खोजे, और उनमें से एक, गैनिमीड (Ganymede), सौरमंडल का सबसे बड़ा उपग्रह है।\n\nशनि (Saturn), 6th ग्रह, दूसरा सबसे बड़ा है। यह बर्फ़ और चट्टान के टुकड़ों से बने चमकीले, चौड़े वलयों (rings) के लिए प्रसिद्ध है। शनि अपने आकार के हिसाब से इतना हल्का है कि इसका औसत घनत्व पानी से भी कम है। इसका सबसे बड़ा उपग्रह टाइटन (Titan) घने वायुमंडल वाला अकेला उपग्रह है।\n\nतरीका: 1) सबसे बड़ा, लाल धब्बा, सबसे तेज़ घूर्णन, गैनिमीड → बृहस्पति। 2) चमकीले वलय, पानी से कम घना, टाइटन → शनि। 3) स्थान के लिए याद की पंक्ति से सूर्य से गिनें: बृहस्पति 5th, शनि 6th।\n\nयाद रखने का तरीका: 'बृहस्पति राजा है (सबसे बड़ा), शनि ने मुकुट पहना है (वलय)'।",
+  "example": [
+   "विशाल लाल धब्बा किस ग्रह पर है?",
+   "विशाल लाल धब्बा एक विशाल तूफ़ान है।",
+   "यह सबसे बड़े ग्रह पर है।",
+   "बृहस्पति।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_14_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which planet contains the Great Red Spot storm?",
+    "options": [
+     "Saturn",
+     "Mars",
+     "Jupiter",
+     "Mercury"
+    ],
+    "why": "The Great Red Spot is a giant storm on Jupiter, larger than the Earth.",
+    "alternate": "Mars is red but is a small rocky planet, Saturn is known for rings and Mercury has almost no atmosphere for storms.",
+    "hint": "The biggest storm on the biggest planet."
+   },
+   "hi": {
+    "stem": "विशाल लाल धब्बा नामक तूफ़ान किस ग्रह पर है?",
+    "options": [
+     "शनि",
+     "मंगल",
+     "बृहस्पति",
+     "बुध"
+    ],
+    "why": "विशाल लाल धब्बा बृहस्पति पर पृथ्वी से बड़ा एक विशाल तूफ़ान है।",
+    "alternate": "मंगल लाल है पर छोटा चट्टानी ग्रह है, शनि वलयों के लिए प्रसिद्ध है और बुध पर तूफ़ानों के लिए लगभग वायुमंडल ही नहीं।",
+    "hint": "सबसे बड़े ग्रह पर सबसे बड़ा तूफ़ान।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_14_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which gas giant orbits between Jupiter and Uranus?",
+    "options": [
+     "Saturn",
+     "Mars",
+     "Jupiter",
+     "Venus"
+    ],
+    "why": "In order from the Sun, Jupiter is 5th, Saturn 6th and Uranus 7th, so Saturn lies between them.",
+    "alternate": "Mars and Venus are inner rocky planets, and Jupiter cannot be between itself and Uranus.",
+    "hint": "Just Served Us: Jupiter, Saturn, Uranus."
+   },
+   "hi": {
+    "stem": "बृहस्पति और अरुण के बीच कौन सा गैसीय ग्रह है?",
+    "options": [
+     "शनि",
+     "मंगल",
+     "बृहस्पति",
+     "शुक्र"
+    ],
+    "why": "सूर्य से क्रम में बृहस्पति 5th, शनि 6th और अरुण 7th है, इसलिए शनि इनके बीच है।",
+    "alternate": "मंगल और शुक्र भीतरी चट्टानी ग्रह हैं, और बृहस्पति खुद अपने और अरुण के बीच नहीं हो सकता।",
+    "hint": "Just Served Us: Jupiter, Saturn, Uranus।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_14_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Which is the largest planet of the Solar System?",
+    "options": [
+     "Saturn",
+     "Jupiter",
+     "Earth",
+     "Neptune"
+    ],
+    "why": "Jupiter is the largest planet, about 11 times as wide as the Earth. Saturn is second.",
+    "alternate": "Saturn looks big because of its rings, but the planet itself is smaller than Jupiter.",
+    "hint": "The King of planets."
+   },
+   "hi": {
+    "stem": "सौरमंडल का सबसे बड़ा ग्रह कौन-सा है?",
+    "options": [
+     "शनि",
+     "बृहस्पति",
+     "पृथ्वी",
+     "वरुण"
+    ],
+    "why": "बृहस्पति सबसे बड़ा ग्रह है, पृथ्वी से लगभग 11 गुना चौड़ा। शनि दूसरे स्थान पर है।",
+    "alternate": "शनि वलयों के कारण बड़ा दिखता है, पर ग्रह खुद बृहस्पति से छोटा है।",
+    "hint": "ग्रहों का राजा।"
+   }
+  },
+  {
+   "id": "GK_14_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Which is the largest moon in the Solar System?",
+    "options": [
+     "Titan",
+     "The Moon",
+     "Europa",
+     "Ganymede"
+    ],
+    "why": "Ganymede, a moon of Jupiter, is the largest moon. Titan of Saturn is the second largest.",
+    "alternate": "The largest planet has the largest moon: Ganymede belongs to Jupiter.",
+    "hint": "It orbits Jupiter."
+   },
+   "hi": {
+    "stem": "सौरमंडल का सबसे बड़ा उपग्रह कौन-सा है?",
+    "options": [
+     "टाइटन",
+     "चंद्रमा",
+     "यूरोपा",
+     "गैनिमीड"
+    ],
+    "why": "बृहस्पति का उपग्रह गैनिमीड सबसे बड़ा है। शनि का टाइटन दूसरा सबसे बड़ा है।",
+    "alternate": "सबसे बड़े ग्रह का सबसे बड़ा उपग्रह: गैनिमीड बृहस्पति का है।",
+    "hint": "यह बृहस्पति की परिक्रमा करता है।"
+   }
+  },
+  {
+   "id": "GK_14_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Which planet has an average density less than that of water?",
+    "options": [
+     "Jupiter",
+     "Saturn",
+     "Earth",
+     "Mars"
+    ],
+    "why": "Saturn is made mostly of light gases and is so large that its average density is below that of water.",
+    "alternate": "Earth and Mars are rocky and dense, so they are out; of the two gas giants, it is Saturn.",
+    "hint": "It would float in a giant tub."
+   },
+   "hi": {
+    "stem": "किस ग्रह का औसत घनत्व पानी से कम है?",
+    "options": [
+     "बृहस्पति",
+     "शनि",
+     "पृथ्वी",
+     "मंगल"
+    ],
+    "why": "शनि मुख्यतः हल्की गैसों से बना और इतना बड़ा है कि उसका औसत घनत्व पानी से कम है।",
+    "alternate": "पृथ्वी और मंगल चट्टानी और घने हैं, इसलिए बाहर; दो गैसीय दानवों में से यह शनि है।",
+    "hint": "यह विशाल टब में तैरेगा।"
+   }
+  },
+  {
+   "id": "GK_14_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Titan, the only moon with a thick atmosphere, orbits which planet?",
+    "options": [
+     "Jupiter",
+     "Uranus",
+     "Mars",
+     "Saturn"
+    ],
+    "why": "Titan is Saturn's largest moon and the second largest moon in the Solar System.",
+    "alternate": "Jupiter's best-known big moon is Ganymede; Mars has only two tiny moons.",
+    "hint": "Not Jupiter: the other gas giant."
+   },
+   "hi": {
+    "stem": "टाइटन, घने वायुमंडल वाला अकेला उपग्रह, किस ग्रह की परिक्रमा करता है?",
+    "options": [
+     "बृहस्पति",
+     "अरुण",
+     "मंगल",
+     "शनि"
+    ],
+    "why": "टाइटन शनि का सबसे बड़ा उपग्रह और सौरमंडल का दूसरा सबसे बड़ा उपग्रह है।",
+    "alternate": "बृहस्पति का जाना-माना बड़ा उपग्रह गैनिमीड है; मंगल के सिर्फ़ दो छोटे उपग्रह हैं।",
+    "hint": "बृहस्पति नहीं: दूसरा गैसीय दानव।"
+   }
+  },
+  {
+   "id": "GK_14_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Jupiter and Saturn are made mainly of:",
+    "options": [
+     "Iron and nickel",
+     "Hydrogen and helium",
+     "Rock and silicates",
+     "Liquid water"
+    ],
+    "why": "As gas giants, they are made mostly of hydrogen and helium, the same main gases as the Sun.",
+    "alternate": "Iron, nickel, rock and silicates make up rocky planets like the Earth; the name \"gas giant\" points to gases.",
+    "hint": "The two lightest elements."
+   },
+   "hi": {
+    "stem": "बृहस्पति और शनि मुख्यतः किससे बने हैं?",
+    "options": [
+     "लोहा और निकल",
+     "हाइड्रोजन और हीलियम",
+     "चट्टान और सिलिकेट",
+     "द्रव जल"
+    ],
+    "why": "गैसीय दानव होने के कारण ये मुख्यतः हाइड्रोजन और हीलियम से बने हैं, वही मुख्य गैसें जो सूर्य में हैं।",
+    "alternate": "लोहा, निकल, चट्टान और सिलिकेट पृथ्वी जैसे चट्टानी ग्रह बनाते हैं; \"गैसीय दानव\" नाम ही गैसों की ओर इशारा करता है।",
+    "hint": "दो सबसे हल्के तत्व।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Jupiter and Saturn are the giants of the Solar System and among the brightest objects in the night sky. Space missions study them to understand how planets form. SSC asks the largest planet, the planet with prominent rings, the Great Red Spot, the largest moon, the planet less dense than water, and the order of planets from the Sun.",
+   "examples": [
+    {
+     "text": "Jupiter – largest planet",
+     "note": "About 11 times as wide as the Earth."
+    },
+    {
+     "text": "Great Red Spot → Jupiter",
+     "note": "A giant storm on Jupiter, bigger than the Earth."
+    },
+    {
+     "text": "Bright wide rings → Saturn",
+     "note": "Made of countless pieces of ice and rock."
+    },
+    {
+     "text": "Ganymede (Jupiter) and Titan (Saturn)",
+     "note": "Ganymede is the largest moon; Titan is the only moon with a thick atmosphere."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Saturn is not the only planet with rings.",
+     "note": "Jupiter, Uranus and Neptune also have rings, but they are faint; Saturn's are the brightest and widest."
+    },
+    {
+     "text": "The largest moon is not our Moon or Titan.",
+     "note": "Ganymede of Jupiter is the largest; Titan of Saturn comes second."
+    }
+   ]
+  },
+  "hi": {
+   "why": "बृहस्पति और शनि सौरमंडल के दानव हैं और रात के आकाश की सबसे चमकीली चीज़ों में हैं। ग्रह कैसे बनते हैं, यह समझने के लिए अंतरिक्ष मिशन इनका अध्ययन करते हैं। SSC पूछता है कि सबसे बड़ा ग्रह कौन है, प्रमुख वलयों वाला ग्रह, विशाल लाल धब्बा, सबसे बड़ा उपग्रह, पानी से कम घना ग्रह, और सूर्य से ग्रहों का क्रम।",
+   "examples": [
+    {
+     "text": "बृहस्पति – सबसे बड़ा ग्रह",
+     "note": "पृथ्वी से लगभग 11 गुना चौड़ा।"
+    },
+    {
+     "text": "विशाल लाल धब्बा → बृहस्पति",
+     "note": "बृहस्पति पर पृथ्वी से बड़ा एक विशाल तूफ़ान।"
+    },
+    {
+     "text": "चमकीले चौड़े वलय → शनि",
+     "note": "बर्फ़ और चट्टान के अनगिनत टुकड़ों से बने।"
+    },
+    {
+     "text": "गैनिमीड (बृहस्पति) और टाइटन (शनि)",
+     "note": "गैनिमीड सबसे बड़ा उपग्रह है; टाइटन घने वायुमंडल वाला अकेला उपग्रह।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "सिर्फ़ शनि के ही वलय नहीं हैं।",
+     "note": "बृहस्पति, अरुण और वरुण के भी वलय हैं, पर धुंधले; शनि के सबसे चमकीले और चौड़े हैं।"
+    },
+    {
+     "text": "सबसे बड़ा उपग्रह हमारा चंद्रमा या टाइटन नहीं है।",
+     "note": "बृहस्पति का गैनिमीड सबसे बड़ा है; शनि का टाइटन दूसरे स्थान पर।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "The two gas giants",
+    "left": {
+     "title": "Jupiter – 5th planet",
+     "items": [
+      "Largest planet",
+      "Great Red Spot storm",
+      "Fastest spin: day under 10 hours",
+      "Moon Ganymede – largest moon"
+     ]
+    },
+    "right": {
+     "title": "Saturn – 6th planet",
+     "items": [
+      "Second largest planet",
+      "Bright, wide rings",
+      "Less dense than water",
+      "Moon Titan – thick atmosphere"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "दो गैसीय दानव",
+    "left": {
+     "title": "बृहस्पति – 5th ग्रह",
+     "items": [
+      "सबसे बड़ा ग्रह",
+      "विशाल लाल धब्बा तूफ़ान",
+      "सबसे तेज़ घूर्णन: दिन 10 घंटे से कम",
+      "उपग्रह गैनिमीड – सबसे बड़ा उपग्रह"
+     ]
+    },
+    "right": {
+     "title": "शनि – 6th ग्रह",
+     "items": [
+      "दूसरा सबसे बड़ा ग्रह",
+      "चमकीले, चौड़े वलय",
+      "पानी से कम घना",
+      "उपग्रह टाइटन – घना वायुमंडल"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which planet has the Great Red Spot?",
+    "steps": [
+     "The Great Red Spot is a giant storm.",
+     "It is on the largest planet."
+    ],
+    "answer": "Jupiter."
+   },
+   "hi": {
+    "problem": "विशाल लाल धब्बा किस ग्रह पर है?",
+    "steps": [
+     "विशाल लाल धब्बा एक विशाल तूफ़ान है।",
+     "यह सबसे बड़े ग्रह पर है।"
+    ],
+    "answer": "बृहस्पति।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which planet orbits between Jupiter and Uranus?",
+    "steps": [
+     "Order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+     "Jupiter is 5th and Uranus is 7th."
+    ],
+    "answer": "Saturn, the 6th planet."
+   },
+   "hi": {
+    "problem": "बृहस्पति और अरुण के बीच कौन-सा ग्रह परिक्रमा करता है?",
+    "steps": [
+     "क्रम: बुध, शुक्र, पृथ्वी, मंगल, बृहस्पति, शनि, अरुण, वरुण।",
+     "बृहस्पति 5th और अरुण 7th है।"
+    ],
+    "answer": "शनि, 6th ग्रह।"
+   }
+  },
+  {
+   "en": {
+    "problem": "If you had a big enough tub of water, which planet would float in it?",
+    "steps": [
+     "A body floats if its density is less than water.",
+     "Saturn's average density is less than that of water."
+    ],
+    "answer": "Saturn."
+   },
+   "hi": {
+    "problem": "अगर पानी का बहुत बड़ा टब हो, तो कौन-सा ग्रह उसमें तैरेगा?",
+    "steps": [
+     "जिसका घनत्व पानी से कम हो, वह तैरता है।",
+     "शनि का औसत घनत्व पानी से कम है।"
+    ],
+    "answer": "शनि।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Name the largest moon in the Solar System and its planet.",
+    "steps": [
+     "The two biggest moons are Ganymede and Titan.",
+     "Ganymede is larger; it orbits Jupiter."
+    ],
+    "answer": "Ganymede, a moon of Jupiter."
+   },
+   "hi": {
+    "problem": "सौरमंडल का सबसे बड़ा उपग्रह और उसका ग्रह बताइए।",
+    "steps": [
+     "दो सबसे बड़े उपग्रह गैनिमीड और टाइटन हैं।",
+     "गैनिमीड बड़ा है; यह बृहस्पति की परिक्रमा करता है।"
+    ],
+    "answer": "गैनिमीड, बृहस्पति का उपग्रह।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Why are Jupiter and Saturn called gas giants?",
+    "steps": [
+     "They are the two largest planets.",
+     "They are made mostly of hydrogen and helium.",
+     "They have no solid rocky surface like the Earth."
+    ],
+    "answer": "Because they are huge and made mainly of gas (hydrogen and helium)."
+   },
+   "hi": {
+    "problem": "बृहस्पति और शनि को गैसीय दानव क्यों कहते हैं?",
+    "steps": [
+     "ये दो सबसे बड़े ग्रह हैं।",
+     "ये मुख्यतः हाइड्रोजन और हीलियम से बने हैं।",
+     "इनकी पृथ्वी जैसी ठोस चट्टानी सतह नहीं है।"
+    ],
+    "answer": "क्योंकि ये विशाल हैं और मुख्यतः गैस (हाइड्रोजन और हीलियम) से बने हैं।"
+   }
+  }
+ ]
+}

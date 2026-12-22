@@ -1,0 +1,445 @@
+{
+ "id": "u-gk-mechanical-load",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Force and pressure: newton and pascal",
+  "idea": "A force is a push or a pull. Pushing a cart, lifting a bag, the pull of gravity – all are forces. The SI unit of force is the newton (N), named after Isaac Newton. One newton is the force that makes a 1 kg mass speed up by 1 metre per second every second: F = m × a, so 1 N = 1 kg·m/s². On Earth, a 1 kg bag is pulled down with a force of about 9.8 N.\n\nPressure tells how that force is spread. The same force on a small area presses harder than on a large area. Pressure = force ÷ area (P = F ÷ A). Its SI unit is the pascal (Pa), named after Blaise Pascal: 1 Pa = 1 newton per square metre. A pascal is very small, so we often use kilopascal (kPa) or bar (1 bar = 100000 Pa).\n\nMethod: 1) Only a push/pull, weight or 'mass × acceleration'? → newton. 2) Force 'per area', or air/water/tyre pressure? → pascal. 3) For numbers: F = m × a; P = F ÷ A. Smaller area → bigger pressure.\n\nIllustration: you push a 200 N box. Standing on its 0.5 m² base it presses with 200 ÷ 0.5 = 400 Pa. Turn it onto a 0.1 m² side and the same 200 N gives 2000 Pa. That is why a sharp knife cuts (tiny edge area) and why camels and snowshoes have wide feet (large area, less pressure, less sinking).\n\nMemory aid: Newton = the push; Pascal = the Push per Area.",
+  "example": [
+   "A force of 100 N acts on an area of 0.5 m². Find the pressure.",
+   "P = F ÷ A.",
+   "100 ÷ 0.5 = 200.",
+   "200 Pa – pressure is in pascal."
+  ]
+ },
+ "hi": {
+  "title": "बल और दाब: न्यूटन और पास्कल",
+  "idea": "बल (force) एक धक्का या खिंचाव है। गाड़ी को धकेलना, थैला उठाना, गुरुत्व का खिंचाव – सब बल हैं। बल का SI मात्रक न्यूटन (N) है, आइज़ैक न्यूटन के नाम पर। एक न्यूटन वह बल है जो 1 kg द्रव्यमान की चाल हर सेकंड 1 मीटर प्रति सेकंड बढ़ा दे: F = m × a, इसलिए 1 N = 1 kg·m/s²। पृथ्वी पर 1 kg का थैला लगभग 9.8 N बल से नीचे खिंचता है।\n\nदाब (pressure) बताता है कि बल कैसे फैला है। एक ही बल छोटे क्षेत्रफल पर बड़े क्षेत्रफल से ज़्यादा दबाता है। दाब = बल ÷ क्षेत्रफल (P = F ÷ A)। इसका SI मात्रक पास्कल (Pa) है, ब्लेज़ पास्कल के नाम पर: 1 Pa = 1 न्यूटन प्रति वर्ग मीटर। पास्कल बहुत छोटा है, इसलिए अक्सर किलोपास्कल (kPa) या बार (1 bar = 100000 Pa) लेते हैं।\n\nतरीका: 1) केवल धक्का/खिंचाव, भार या 'द्रव्यमान × त्वरण'? → न्यूटन। 2) 'प्रति क्षेत्रफल' बल, या हवा/पानी/टायर का दाब? → पास्कल। 3) संख्या में: F = m × a; P = F ÷ A। क्षेत्रफल छोटा → दाब बड़ा।\n\nउदाहरण: आप 200 N का एक डिब्बा रखते हैं। 0.5 m² के तले पर यह 200 ÷ 0.5 = 400 Pa से दबाता है। इसे 0.1 m² वाली बगल पर खड़ा करें तो वही 200 N, 2000 Pa देता है। इसीलिए धारदार चाकू काटता है (धार का क्षेत्रफल बहुत छोटा) और ऊँट व बर्फ़ के जूतों के पैर चौड़े होते हैं (बड़ा क्षेत्रफल, कम दाब, कम धँसना)।\n\nयाद रखने का तरीका: Newton = धक्का; Pascal = Push per Area (प्रति क्षेत्रफल धक्का)।",
+  "example": [
+   "100 N का बल 0.5 m² क्षेत्रफल पर लगता है। दाब ज्ञात करें।",
+   "P = F ÷ A।",
+   "100 ÷ 0.5 = 200।",
+   "200 Pa – दाब पास्कल में होता है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_23_1",
+   "answer": 2,
+   "en": {
+    "stem": "Which named SI unit measures the push on a cart?",
+    "options": [
+     "pascal",
+     "volt",
+     "newton",
+     "weber"
+    ],
+    "why": "A push on a cart is a force, and the SI unit of force is the newton. Pascal is pressure, volt is electric potential and weber is magnetic flux.",
+    "alternate": "No area is mentioned, so it is plain force – newton.",
+    "hint": "newton (N) → force, a push or pull on a body (F = m × a). pascal (Pa) → pressure, force on each square metre (P = F ÷ A); 1 Pa = 1 N/m²."
+   },
+   "hi": {
+    "stem": "गाड़ी को दिए धक्के का बल किस एसआई मात्रक में मापेंगे?",
+    "options": [
+     "पास्कल",
+     "वोल्ट",
+     "न्यूटन",
+     "वेबर"
+    ],
+    "why": "गाड़ी पर धक्का एक बल है, और बल का SI मात्रक न्यूटन है। पास्कल दाब है, वोल्ट विद्युत विभव और वेबर चुंबकीय फ्लक्स।",
+    "alternate": "क्षेत्रफल की बात नहीं है, तो यह सिर्फ़ बल है – न्यूटन।",
+    "hint": "न्यूटन (N) → बल, किसी वस्तु पर धक्का या खिंचाव (F = m × a)। पास्कल (Pa) → दाब, हर वर्ग मीटर पर बल (P = F ÷ A); 1 Pa = 1 N/m²।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_23_2",
+   "answer": 2,
+   "en": {
+    "stem": "Name the SI unit equivalent to a newton per square metre.",
+    "options": [
+     "tesla",
+     "becquerel",
+     "pascal",
+     "newton"
+    ],
+    "why": "Newton per square metre is force per area, which is pressure; its named SI unit is the pascal. Newton alone is force; tesla and becquerel belong to magnetism and radioactivity.",
+    "alternate": "P = F ÷ A, so N ÷ m² = Pa.",
+    "hint": "newton (N) → force, a push or pull on a body (F = m × a). pascal (Pa) → pressure, force on each square metre (P = F ÷ A); 1 Pa = 1 N/m²."
+   },
+   "hi": {
+    "stem": "एक न्यूटन प्रति वर्ग मीटर किस एसआई मात्रक के बराबर है?",
+    "options": [
+     "टेस्ला",
+     "बेकरेल",
+     "पास्कल",
+     "न्यूटन"
+    ],
+    "why": "न्यूटन प्रति वर्ग मीटर यानी प्रति क्षेत्रफल बल, जो दाब है; इसका नामित SI मात्रक पास्कल है। अकेला न्यूटन बल है; टेस्ला और बेकरेल चुंबकत्व और रेडियोधर्मिता के हैं।",
+    "alternate": "P = F ÷ A, इसलिए N ÷ m² = Pa।",
+    "hint": "न्यूटन (N) → बल, किसी वस्तु पर धक्का या खिंचाव (F = m × a)। पास्कल (Pa) → दाब, हर वर्ग मीटर पर बल (P = F ÷ A); 1 Pa = 1 N/m²।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_23_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "The newton, expressed in SI base units, is:",
+    "options": [
+     "kg·m/s",
+     "kg·m/s²",
+     "kg·m²/s²",
+     "kg/(m·s²)"
+    ],
+    "why": "F = m × a, so 1 N = 1 kg × 1 m/s² = 1 kg·m/s². kg·m/s is momentum, kg·m²/s² is the joule (energy) and kg/(m·s²) is the pascal.",
+    "alternate": "Write mass unit × acceleration unit.",
+    "hint": "Use F = m × a."
+   },
+   "hi": {
+    "stem": "न्यूटन को मूल SI मात्रकों में लिखें तो वह है:",
+    "options": [
+     "kg·m/s",
+     "kg·m/s²",
+     "kg·m²/s²",
+     "kg/(m·s²)"
+    ],
+    "why": "F = m × a, इसलिए 1 N = 1 kg × 1 m/s² = 1 kg·m/s²। kg·m/s संवेग है, kg·m²/s² जूल (ऊर्जा) और kg/(m·s²) पास्कल है।",
+    "alternate": "द्रव्यमान का मात्रक × त्वरण का मात्रक लिखें।",
+    "hint": "F = m × a लगाएँ।"
+   }
+  },
+  {
+   "id": "GK_23_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "A force of 300 N acts evenly on an area of 1.5 m². The pressure is:",
+    "options": [
+     "450 Pa",
+     "301.5 Pa",
+     "0.005 Pa",
+     "200 Pa"
+    ],
+    "why": "P = F ÷ A = 300 ÷ 1.5 = 200 Pa. 450 comes from multiplying, 301.5 from adding and 0.005 from dividing area by force.",
+    "alternate": "Check: 200 Pa × 1.5 m² = 300 N.",
+    "hint": "Pressure = force ÷ area."
+   },
+   "hi": {
+    "stem": "300 N का बल 1.5 m² क्षेत्रफल पर बराबर लगता है। दाब है:",
+    "options": [
+     "450 Pa",
+     "301.5 Pa",
+     "0.005 Pa",
+     "200 Pa"
+    ],
+    "why": "P = F ÷ A = 300 ÷ 1.5 = 200 Pa। 450 गुणा करने से, 301.5 जोड़ने से और 0.005 क्षेत्रफल को बल से भाग देने से आता है।",
+    "alternate": "जाँच: 200 Pa × 1.5 m² = 300 N।",
+    "hint": "दाब = बल ÷ क्षेत्रफल।"
+   }
+  },
+  {
+   "id": "GK_23_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Why is a knife sharpened before cutting vegetables?",
+    "options": [
+     "Sharpening increases the force of the hand",
+     "A thinner edge has less area, so the same force gives more pressure",
+     "A larger edge area gives more pressure",
+     "Sharpening makes the knife lighter"
+    ],
+    "why": "Pressure = force ÷ area. Sharpening makes the edge area tiny, so the same hand force gives a large pressure that cuts. It does not change the force, and a larger area would reduce pressure.",
+    "alternate": "Compare with a needle: tiny tip, easy entry.",
+    "hint": "Which changes – force or area?"
+   },
+   "hi": {
+    "stem": "सब्ज़ी काटने से पहले चाकू पर धार क्यों लगाई जाती है?",
+    "options": [
+     "धार लगाने से हाथ का बल बढ़ जाता है",
+     "पतली धार का क्षेत्रफल कम होता है, इसलिए वही बल ज़्यादा दाब देता है",
+     "धार का क्षेत्रफल बड़ा होने से दाब बढ़ता है",
+     "धार लगाने से चाकू हल्का हो जाता है"
+    ],
+    "why": "दाब = बल ÷ क्षेत्रफल। धार लगाने से धार का क्षेत्रफल बहुत छोटा हो जाता है, तो हाथ का वही बल बड़ा दाब देता है जो काटता है। इससे बल नहीं बदलता, और बड़ा क्षेत्रफल दाब घटाता।",
+    "alternate": "सुई से तुलना करें: छोटी नोक, आसानी से अंदर।",
+    "hint": "क्या बदलता है – बल या क्षेत्रफल?"
+   }
+  },
+  {
+   "id": "GK_23_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "A 5 kg body is accelerated at 4 m/s². The force on it is:",
+    "options": [
+     "1.25 N",
+     "9 N",
+     "0.8 N",
+     "20 N"
+    ],
+    "why": "F = m × a = 5 × 4 = 20 N. 1.25 and 0.8 come from dividing, 9 from adding.",
+    "alternate": "1 N moves 1 kg at 1 m/s²; here mass is 5 times and acceleration 4 times, so 5 × 4.",
+    "hint": "Newton's second law."
+   },
+   "hi": {
+    "stem": "5 kg की वस्तु को 4 m/s² का त्वरण दिया जाता है। उस पर बल है:",
+    "options": [
+     "1.25 N",
+     "9 N",
+     "0.8 N",
+     "20 N"
+    ],
+    "why": "F = m × a = 5 × 4 = 20 N। 1.25 और 0.8 भाग देने से, 9 जोड़ने से आते हैं।",
+    "alternate": "1 N, 1 kg को 1 m/s² देता है; यहाँ द्रव्यमान 5 गुना और त्वरण 4 गुना है, तो 5 × 4।",
+    "hint": "न्यूटन का दूसरा नियम।"
+   }
+  },
+  {
+   "id": "GK_23_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "1 bar is equal to:",
+    "options": [
+     "101325 Pa",
+     "100000 Pa",
+     "1000 Pa",
+     "10 Pa"
+    ],
+    "why": "1 bar is defined as 100000 Pa. 101325 Pa is one standard atmosphere, which is close to but not the same as 1 bar.",
+    "alternate": "Remember 'bar' as a round number: 1 followed by 5 zeros pascals.",
+    "hint": "Do not mix up bar and atmosphere."
+   },
+   "hi": {
+    "stem": "1 bar बराबर है:",
+    "options": [
+     "101325 Pa",
+     "100000 Pa",
+     "1000 Pa",
+     "10 Pa"
+    ],
+    "why": "1 bar को 100000 Pa माना गया है। 101325 Pa एक मानक वायुमंडल है, जो 1 bar के पास है पर बराबर नहीं।",
+    "alternate": "'bar' को गोल संख्या की तरह याद रखें: 1 के बाद 5 शून्य पास्कल।",
+    "hint": "bar और वायुमंडल को न मिलाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC General Science asks the units of force and pressure, the relation 1 Pa = 1 N/m², and 'why' questions such as why knives are sharpened or why heavy trucks have many wide tyres. The same idea explains nails, needles, dam walls, tyre pressure and atmospheric pressure in weather reports.",
+   "examples": [
+    {
+     "text": "Pushing a cart with 50 N",
+     "note": "A push is a force → newton."
+    },
+    {
+     "text": "Weight of a 1 kg bag ≈ 9.8 N",
+     "note": "Weight is the force of gravity, so it is in newtons, not kilograms."
+    },
+    {
+     "text": "1 Pa = 1 N/m²",
+     "note": "Pressure is force per square metre."
+    },
+    {
+     "text": "A sharp knife cuts better than a blunt one.",
+     "note": "Same force on a smaller area → greater pressure."
+    },
+    {
+     "text": "Camels have broad, flat feet.",
+     "note": "Larger area → less pressure → they do not sink in sand."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: kilogram is mass, not force.",
+     "note": "In daily speech '50 kg weight' is common, but in physics weight is a force in newtons."
+    },
+    {
+     "text": "Trap: 1 bar and 1 atmosphere are close but not equal.",
+     "note": "1 bar = 100000 Pa, while standard atmospheric pressure is 101325 Pa."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC सामान्य विज्ञान में बल और दाब के मात्रक, संबंध 1 Pa = 1 N/m² और 'क्यों' वाले प्रश्न पूछे जाते हैं, जैसे चाकू पर धार क्यों लगाई जाती है या भारी ट्रकों में कई चौड़े टायर क्यों होते हैं। यही विचार कील, सुई, बाँध की दीवार, टायर का दाब और मौसम समाचार के वायुदाब को समझाता है।",
+   "examples": [
+    {
+     "text": "गाड़ी को 50 N से धकेलना",
+     "note": "धक्का एक बल है → न्यूटन।"
+    },
+    {
+     "text": "1 kg थैले का भार ≈ 9.8 N",
+     "note": "भार गुरुत्व का बल है, इसलिए न्यूटन में होता है, किलोग्राम में नहीं।"
+    },
+    {
+     "text": "1 Pa = 1 N/m²",
+     "note": "दाब यानी प्रति वर्ग मीटर बल।"
+    },
+    {
+     "text": "धारदार चाकू भोथरे चाकू से बेहतर काटता है।",
+     "note": "छोटे क्षेत्रफल पर वही बल → ज़्यादा दाब।"
+    },
+    {
+     "text": "ऊँट के पैर चौड़े और सपाट होते हैं।",
+     "note": "बड़ा क्षेत्रफल → कम दाब → रेत में नहीं धँसते।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: किलोग्राम द्रव्यमान है, बल नहीं।",
+     "note": "रोज़ की भाषा में '50 kg भार' चलता है, पर भौतिकी में भार न्यूटन में मापा जाने वाला बल है।"
+    },
+    {
+     "text": "जाल: 1 bar और 1 वायुमंडल पास-पास हैं, बराबर नहीं।",
+     "note": "1 bar = 100000 Pa, जबकि मानक वायुमंडलीय दाब 101325 Pa है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Same force, different pressure",
+    "left": {
+     "title": "Newton (force)",
+     "items": [
+      "A push or pull",
+      "F = m × a",
+      "1 N = 1 kg·m/s²",
+      "Example: weight of a bag"
+     ]
+    },
+    "right": {
+     "title": "Pascal (pressure)",
+     "items": [
+      "Force spread over an area",
+      "P = F ÷ A",
+      "1 Pa = 1 N/m²",
+      "Example: sharp knife, tyre, air"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "बल वही, दाब अलग",
+    "left": {
+     "title": "न्यूटन (बल)",
+     "items": [
+      "धक्का या खिंचाव",
+      "F = m × a",
+      "1 N = 1 kg·m/s²",
+      "उदाहरण: थैले का भार"
+     ]
+    },
+    "right": {
+     "title": "पास्कल (दाब)",
+     "items": [
+      "क्षेत्रफल पर फैला बल",
+      "P = F ÷ A",
+      "1 Pa = 1 N/m²",
+      "उदाहरण: धारदार चाकू, टायर, हवा"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A force of 100 N acts on an area of 0.5 m². Find the pressure.",
+    "steps": [
+     "P = F ÷ A.",
+     "100 ÷ 0.5 = 200."
+    ],
+    "answer": "200 Pa – pressure is in pascal."
+   },
+   "hi": {
+    "problem": "100 N का बल 0.5 m² क्षेत्रफल पर लगता है। दाब ज्ञात करें।",
+    "steps": [
+     "P = F ÷ A।",
+     "100 ÷ 0.5 = 200।"
+    ],
+    "answer": "200 Pa – दाब पास्कल में होता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A 2 kg trolley speeds up at 3 m/s². What force acts on it?",
+    "steps": [
+     "F = m × a.",
+     "2 × 3 = 6."
+    ],
+    "answer": "6 N."
+   },
+   "hi": {
+    "problem": "2 kg की ट्रॉली 3 m/s² के त्वरण से तेज़ होती है। उस पर कितना बल है?",
+    "steps": [
+     "F = m × a।",
+     "2 × 3 = 6।"
+    ],
+    "answer": "6 N।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Why are the tips of nails and needles made pointed?",
+    "steps": [
+     "Pressure = force ÷ area.",
+     "A pointed tip has a very small area.",
+     "So a small force gives a very large pressure."
+    ],
+    "answer": "To create high pressure so they enter the material easily."
+   },
+   "hi": {
+    "problem": "कील और सुई की नोक नुकीली क्यों बनाई जाती है?",
+    "steps": [
+     "दाब = बल ÷ क्षेत्रफल।",
+     "नुकीली नोक का क्षेत्रफल बहुत छोटा होता है।",
+     "इसलिए छोटा बल भी बहुत बड़ा दाब देता है।"
+    ],
+    "answer": "ज़्यादा दाब बनाने के लिए, ताकि वे आसानी से अंदर घुसें।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Express the newton in SI base units.",
+    "steps": [
+     "F = m × a.",
+     "Mass in kg, acceleration in m/s²."
+    ],
+    "answer": "1 N = 1 kg·m/s²."
+   },
+   "hi": {
+    "problem": "न्यूटन को मूल SI मात्रकों में लिखिए।",
+    "steps": [
+     "F = m × a।",
+     "द्रव्यमान kg में, त्वरण m/s² में।"
+    ],
+    "answer": "1 N = 1 kg·m/s²।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The same 600 N person stands on two feet (total 0.04 m²), then on one foot (0.02 m²). Compare the pressure.",
+    "steps": [
+     "Two feet: 600 ÷ 0.04 = 15000 Pa.",
+     "One foot: 600 ÷ 0.02 = 30000 Pa."
+    ],
+    "answer": "Pressure doubles on one foot – half the area, same force."
+   },
+   "hi": {
+    "problem": "600 N का वही व्यक्ति दोनों पैरों (कुल 0.04 m²) पर, फिर एक पैर (0.02 m²) पर खड़ा होता है। दाब की तुलना करें।",
+    "steps": [
+     "दोनों पैर: 600 ÷ 0.04 = 15000 Pa।",
+     "एक पैर: 600 ÷ 0.02 = 30000 Pa।"
+    ],
+    "answer": "एक पैर पर दाब दोगुना – क्षेत्रफल आधा, बल वही।"
+   }
+  }
+ ]
+}

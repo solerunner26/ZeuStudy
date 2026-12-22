@@ -1,0 +1,331 @@
+{
+ "id": "u-di-pooled-success-rate",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Pooled success rate",
+  "idea": "When group sizes differ, combine the counts first. A plain average of two percentages can mislead.",
+  "example": [
+   "A · tested: 108",
+   "A · passed: 27",
+   "B · tested: 68",
+   "B · passed: 34",
+   "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+   "Find half of all tested, then remove the passes already recorded.",
+   "(108 + 68) ÷ 2 − (27 + 34) = 27"
+  ]
+ },
+ "hi": {
+  "title": "संयुक्त सफलता दर",
+  "idea": "समूह अलग आकार के हों तो पहले संख्याएँ जोड़ें। प्रतिशतों का साधारण औसत भ्रामक हो सकता है।",
+  "example": [
+   "A · परीक्षार्थी: 108",
+   "A · उत्तीर्ण: 27",
+   "B · परीक्षार्थी: 68",
+   "B · उत्तीर्ण: 34",
+   "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+   "कुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।",
+   "(108 + 68) ÷ 2 − (27 + 34) = 27"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-08-1",
+   "answer": 1,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "22",
+     "21",
+     "43",
+     "20"
+    ],
+    "why": "Find half of all tested, then remove the passes already recorded.\n(84 + 44) ÷ 2 − (21 + 22) = 21",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "When group sizes differ, combine the counts first. A plain average of two percentages can mislead."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "22",
+     "21",
+     "43",
+     "20"
+    ],
+    "why": "कुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(84 + 44) ÷ 2 − (21 + 22) = 21",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "समूह अलग आकार के हों तो पहले संख्याएँ जोड़ें। प्रतिशतों का साधारण औसत भ्रामक हो सकता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     84,
+     21,
+     44,
+     22
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   }
+  },
+  {
+   "id": "DI-08-2",
+   "answer": 2,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "23",
+     "46",
+     "22",
+     "24"
+    ],
+    "why": "Find half of all tested, then remove the passes already recorded.\n(88 + 48) ÷ 2 − (22 + 24) = 22",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "When group sizes differ, combine the counts first. A plain average of two percentages can mislead."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "23",
+     "46",
+     "22",
+     "24"
+    ],
+    "why": "कुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(88 + 48) ÷ 2 − (22 + 24) = 22",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "समूह अलग आकार के हों तो पहले संख्याएँ जोड़ें। प्रतिशतों का साधारण औसत भ्रामक हो सकता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     88,
+     22,
+     48,
+     24
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   }
+  },
+  {
+   "id": "DI-08-3",
+   "answer": 3,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "26",
+     "49",
+     "24",
+     "23"
+    ],
+    "why": "Find half of all tested, then remove the passes already recorded.\n(92 + 52) ÷ 2 − (23 + 26) = 23",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "When group sizes differ, combine the counts first. A plain average of two percentages can mislead."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "26",
+     "49",
+     "24",
+     "23"
+    ],
+    "why": "कुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(92 + 52) ÷ 2 − (23 + 26) = 23",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "समूह अलग आकार के हों तो पहले संख्याएँ जोड़ें। प्रतिशतों का साधारण औसत भ्रामक हो सकता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     92,
+     23,
+     52,
+     26
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   }
+  },
+  {
+   "id": "DI-23-1",
+   "answer": 2,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "25",
+     "52",
+     "24",
+     "28"
+    ],
+    "why": "Find half of all tested, then remove the passes already recorded.\n(96 + 56) ÷ 2 − (24 + 28) = 24",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "When group sizes differ, combine the counts first. A plain average of two percentages can mislead."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "25",
+     "52",
+     "24",
+     "28"
+    ],
+    "why": "कुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(96 + 56) ÷ 2 − (24 + 28) = 24",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "समूह अलग आकार के हों तो पहले संख्याएँ जोड़ें। प्रतिशतों का साधारण औसत भ्रामक हो सकता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     96,
+     24,
+     56,
+     28
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   }
+  },
+  {
+   "id": "DI-23-2",
+   "answer": 3,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "30",
+     "55",
+     "26",
+     "25"
+    ],
+    "why": "Find half of all tested, then remove the passes already recorded.\n(100 + 60) ÷ 2 − (25 + 30) = 25",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "When group sizes differ, combine the counts first. A plain average of two percentages can mislead."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "30",
+     "55",
+     "26",
+     "25"
+    ],
+    "why": "कुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(100 + 60) ÷ 2 − (25 + 30) = 25",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "समूह अलग आकार के हों तो पहले संख्याएँ जोड़ें। प्रतिशतों का साधारण औसत भ्रामक हो सकता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     100,
+     25,
+     60,
+     30
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   }
+  },
+  {
+   "id": "DI-23-3",
+   "answer": 0,
+   "en": {
+    "stem": "How many more passes would the two batches together need for a 50% overall pass rate, with the same total tested?",
+    "options": [
+     "26",
+     "27",
+     "58",
+     "32"
+    ],
+    "why": "Find half of all tested, then remove the passes already recorded.\n(104 + 64) ÷ 2 − (26 + 32) = 26",
+    "alternate": "Batch B already meets the target share. The shortfall comes from A.",
+    "hint": "When group sizes differ, combine the counts first. A plain average of two percentages can mislead."
+   },
+   "hi": {
+    "stem": "कुल परीक्षार्थी समान रहें तो दोनों बैच मिलाकर 50% सफलता के लिए कितने और विद्यार्थियों को उत्तीर्ण होना होगा?",
+    "options": [
+     "26",
+     "27",
+     "58",
+     "32"
+    ],
+    "why": "कुल परीक्षार्थियों का आधा लें और पहले से उत्तीर्ण संख्या घटाएँ।\n(104 + 64) ÷ 2 − (26 + 32) = 26",
+    "alternate": "बैच B का अनुपात पहले से लक्ष्य के बराबर है। कमी A से आती है।",
+    "hint": "समूह अलग आकार के हों तो पहले संख्याएँ जोड़ें। प्रतिशतों का साधारण औसत भ्रामक हो सकता है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     104,
+     26,
+     64,
+     32
+    ],
+    "en": [
+     "A (tested)",
+     "A (passed)",
+     "B (tested)",
+     "B (passed)"
+    ],
+    "hi": [
+     "A (परीक्षार्थी)",
+     "A (उत्तीर्ण)",
+     "B (परीक्षार्थी)",
+     "B (उत्तीर्ण)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,466 @@
+{
+ "id": "u-gk-himalayan-belts",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "The three Himalayan ranges: Himadri, Himachal, Shiwalik",
+  "idea": "The Himalayas are young fold mountains along India's northern border. Seen from north to south, they are not one wall but three parallel ranges, each lower than the one behind it, with valleys between them.\n\n1) Himadri, the Great or Inner Himalaya, is the northernmost and highest range. Its average height is about 6000 m and it holds the loftiest peaks such as Mount Everest and Kanchenjunga. It is snow-bound all year and glaciers flow from it. Its core is made of granite.\n\n2) Himachal, the Lesser Himalaya, lies south of the Himadri. Its height is mostly between 3700 and 4500 m and its average width is about 50 km. Its main ranges are the Pir Panjal (the longest), the Dhaula Dhar and the Mahabharat. The valleys of Kashmir, Kangra and Kullu are here, and so are the famous hill stations such as Shimla, Mussoorie, Nainital and Darjeeling.\n\n3) Shiwalik, the Outer Himalaya, is the southernmost range beside the plains. It is the lowest, about 900 to 1100 m high and 10 to 50 km wide, and is made of loose (unconsolidated) sediments brought down by rivers. Between the Himachal and the Shiwalik lie long flat valleys called duns, such as Dehra Dun, Kotli Dun and Patli Dun.\n\nMethod: 1) Highest, snowy, big peaks → Himadri. 2) Hill stations, Pir Panjal, Kashmir valley → Himachal. 3) Lowest, outermost, river sediments, duns at its edge → Shiwalik. Memory aid, north to south: 'Himadri – Himachal – Shiwalik' = 'Highest – Hill stations – Shortest'.",
+  "example": [
+   "In which Himalayan range is Kanchenjunga?",
+   "Kanchenjunga is one of the highest peaks in the world.",
+   "All the loftiest peaks are in the highest range.",
+   "Himadri (Great Himalaya)."
+  ]
+ },
+ "hi": {
+  "title": "हिमालय की तीन श्रेणियाँ: हिमाद्रि, हिमाचल, शिवालिक",
+  "idea": "हिमालय भारत की उत्तरी सीमा पर नवीन मोड़दार पर्वत (young fold mountains) हैं। उत्तर से दक्षिण देखें तो ये एक दीवार नहीं, बल्कि तीन समानांतर श्रेणियाँ हैं, हर एक अपने पीछे वाली से नीची, और इनके बीच घाटियाँ हैं।\n\n1) हिमाद्रि, यानी महान या आंतरिक हिमालय (Great/Inner Himalaya), सबसे उत्तरी और सबसे ऊँची श्रेणी है। इसकी औसत ऊँचाई लगभग 6000 m है और इसमें माउंट एवरेस्ट और कंचनजंगा जैसी सबसे ऊँची चोटियाँ हैं। यह साल भर बर्फ़ से ढकी रहती है और इससे हिमनद (glaciers) निकलते हैं। इसका केंद्र ग्रेनाइट से बना है।\n\n2) हिमाचल, यानी लघु हिमालय (Lesser Himalaya), हिमाद्रि के दक्षिण में है। इसकी ऊँचाई ज़्यादातर 3700 से 4500 m के बीच और औसत चौड़ाई लगभग 50 km है। इसकी मुख्य श्रेणियाँ पीर पंजाल (सबसे लंबी), धौलाधार और महाभारत हैं। कश्मीर, कांगड़ा और कुल्लू की घाटियाँ यहीं हैं, और शिमला, मसूरी, नैनीताल और दार्जिलिंग जैसे प्रसिद्ध पर्वतीय नगर (hill stations) भी।\n\n3) शिवालिक, यानी बाह्य हिमालय (Outer Himalaya), मैदान के पास सबसे दक्षिणी श्रेणी है। यह सबसे नीची है, लगभग 900 से 1100 m ऊँची और 10 से 50 km चौड़ी, और नदियों द्वारा लाए गए ढीले (असंगठित) अवसादों से बनी है। हिमाचल और शिवालिक के बीच लंबी समतल घाटियाँ हैं जिन्हें दून कहते हैं, जैसे देहरादून, कोटली दून और पाटली दून।\n\nतरीका: 1) सबसे ऊँची, बर्फ़ीली, बड़ी चोटियाँ → हिमाद्रि। 2) पर्वतीय नगर, पीर पंजाल, कश्मीर घाटी → हिमाचल। 3) सबसे नीची, सबसे बाहरी, नदी के अवसाद, किनारे पर दून → शिवालिक। याद रखने का तरीका, उत्तर से दक्षिण: 'हिमाद्रि – हिमाचल – शिवालिक' = 'Highest – Hill stations – Shortest'।",
+  "example": [
+   "कंचनजंगा हिमालय की किस श्रेणी में है?",
+   "कंचनजंगा दुनिया की सबसे ऊँची चोटियों में से एक है।",
+   "सबसे ऊँची चोटियाँ सबसे ऊँची श्रेणी में हैं।",
+   "हिमाद्रि (महान हिमालय)।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_01_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which belt is also called the Great Himalaya?",
+    "options": [
+     "Shiwalik",
+     "Andaman and Nicobar",
+     "Bhangar",
+     "Himadri"
+    ],
+    "why": "The Himadri is the Great or Inner Himalaya, the highest and northernmost range.",
+    "alternate": "The Shiwalik is the Outer Himalaya, bhangar is a soil and the Andaman and Nicobar are islands.",
+    "hint": "Great = highest."
+   },
+   "hi": {
+    "stem": "महान हिमालय किस श्रेणी का दूसरा नाम है?",
+    "options": [
+     "शिवालिक",
+     "अंडमान और निकोबार",
+     "बांगर",
+     "हिमाद्रि"
+    ],
+    "why": "हिमाद्रि ही महान या आंतरिक हिमालय है, सबसे ऊँची और सबसे उत्तरी श्रेणी।",
+    "alternate": "शिवालिक बाह्य हिमालय है, बांगर एक मिट्टी है और अंडमान-निकोबार द्वीप हैं।",
+    "hint": "महान = सबसे ऊँची।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_01_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which range forms the outermost Himalayan belt beside the plains?",
+    "options": [
+     "Andaman and Nicobar",
+     "Shiwalik",
+     "Himadri",
+     "Western Ghats"
+    ],
+    "why": "The Shiwalik is the Outer Himalaya, the southernmost range lying next to the plains.",
+    "alternate": "The Himadri is the innermost range, the Western Ghats are in the peninsula and the Andaman and Nicobar are islands.",
+    "hint": "Outer = closest to the plains."
+   },
+   "hi": {
+    "stem": "मैदानों के पास हिमालय की सबसे बाहरी श्रेणी कौन सी है?",
+    "options": [
+     "अंडमान और निकोबार",
+     "शिवालिक",
+     "हिमाद्रि",
+     "पश्चिमी घाट"
+    ],
+    "why": "शिवालिक बाह्य हिमालय है, मैदानों के पास सबसे दक्षिणी श्रेणी।",
+    "alternate": "हिमाद्रि सबसे भीतरी श्रेणी है, पश्चिमी घाट प्रायद्वीप में हैं और अंडमान-निकोबार द्वीप हैं।",
+    "hint": "बाहरी = मैदान के सबसे पास।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_01_3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "Mount Everest lies in which Himalayan range?",
+    "options": [
+     "Shiwalik",
+     "Himachal",
+     "Himadri",
+     "Aravalli"
+    ],
+    "why": "The Himadri (Great Himalaya) holds the loftiest peaks, including Everest and Kanchenjunga.",
+    "alternate": "The highest peak must be in the highest range; the Aravalli is not even part of the Himalayas.",
+    "hint": "Highest peak, highest range."
+   },
+   "hi": {
+    "stem": "माउंट एवरेस्ट हिमालय की किस श्रेणी में है?",
+    "options": [
+     "शिवालिक",
+     "हिमाचल",
+     "हिमाद्रि",
+     "अरावली"
+    ],
+    "why": "हिमाद्रि (महान हिमालय) में एवरेस्ट और कंचनजंगा समेत सबसे ऊँची चोटियाँ हैं।",
+    "alternate": "सबसे ऊँची चोटी सबसे ऊँची श्रेणी में होगी; अरावली तो हिमालय का भाग ही नहीं।",
+    "hint": "सबसे ऊँची चोटी, सबसे ऊँची श्रेणी।"
+   }
+  },
+  {
+   "id": "GK_01_4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Hill stations such as Shimla, Mussoorie and Nainital are located in the:",
+    "options": [
+     "Himachal (Lesser Himalaya)",
+     "Himadri",
+     "Shiwalik",
+     "Eastern Ghats"
+    ],
+    "why": "The Lesser Himalaya (Himachal) is known for its hill stations; the Himadri is too high and snowy for towns of this kind.",
+    "alternate": "Do not be misled by Uttarakhand: the range called Himachal crosses several states.",
+    "hint": "Hill stations = the middle range."
+   },
+   "hi": {
+    "stem": "शिमला, मसूरी और नैनीताल जैसे पर्वतीय नगर कहाँ स्थित हैं?",
+    "options": [
+     "हिमाचल (लघु हिमालय)",
+     "हिमाद्रि",
+     "शिवालिक",
+     "पूर्वी घाट"
+    ],
+    "why": "लघु हिमालय (हिमाचल) अपने पर्वतीय नगरों के लिए प्रसिद्ध है; हिमाद्रि ऐसे नगरों के लिए बहुत ऊँची और बर्फ़ीली है।",
+    "alternate": "उत्तराखंड से भ्रमित न हों: हिमाचल नाम की श्रेणी कई राज्यों से गुज़रती है।",
+    "hint": "पर्वतीय नगर = बीच की श्रेणी।"
+   }
+  },
+  {
+   "id": "GK_01_5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Dehra Dun, Kotli Dun and Patli Dun are long valleys lying between:",
+    "options": [
+     "Himadri and Himachal",
+     "Shiwalik and the Deccan plateau",
+     "Himachal and Shiwalik",
+     "Western and Eastern Ghats"
+    ],
+    "why": "The longitudinal valleys between the Lesser Himalaya and the Shiwalik are called duns.",
+    "alternate": "Dehra Dun is close to the plains, so it must lie near the outermost range, the Shiwalik.",
+    "hint": "Duns are next to the Shiwalik."
+   },
+   "hi": {
+    "stem": "देहरादून, कोटली दून और पाटली दून किनके बीच की लंबी घाटियाँ हैं?",
+    "options": [
+     "हिमाद्रि और हिमाचल",
+     "शिवालिक और दक्कन पठार",
+     "हिमाचल और शिवालिक",
+     "पश्चिमी और पूर्वी घाट"
+    ],
+    "why": "लघु हिमालय और शिवालिक के बीच की अनुदैर्ध्य घाटियों को दून कहते हैं।",
+    "alternate": "देहरादून मैदान के पास है, तो वह सबसे बाहरी श्रेणी शिवालिक के पास होगा।",
+    "hint": "दून शिवालिक के पास हैं।"
+   }
+  },
+  {
+   "id": "GK_01_8",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The Pir Panjal and Dhaula Dhar ranges belong to which Himalayan belt?",
+    "options": [
+     "Himadri",
+     "Shiwalik",
+     "Himachal",
+     "Trans-Himalaya"
+    ],
+    "why": "The Pir Panjal, Dhaula Dhar and Mahabharat ranges are parts of the Himachal (Lesser Himalaya).",
+    "alternate": "Kashmir valley lies between the Pir Panjal and the Great Himalaya, so the Pir Panjal must be south of the Himadri but higher than the low Shiwalik.",
+    "hint": "Lesser Himalaya = Himachal."
+   },
+   "hi": {
+    "stem": "पीर पंजाल और धौलाधार श्रेणियाँ हिमालय की किस पट्टी की हैं?",
+    "options": [
+     "हिमाद्रि",
+     "शिवालिक",
+     "हिमाचल",
+     "ट्रांस-हिमालय"
+    ],
+    "why": "पीर पंजाल, धौलाधार और महाभारत श्रेणियाँ हिमाचल (लघु हिमालय) के भाग हैं।",
+    "alternate": "कश्मीर घाटी पीर पंजाल और महान हिमालय के बीच है, तो पीर पंजाल हिमाद्रि के दक्षिण में है पर नीची शिवालिक से ऊँची।",
+    "hint": "लघु हिमालय = हिमाचल।"
+   }
+  },
+  {
+   "id": "GK_01_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Arrange the Himalayan ranges from north to south.",
+    "options": [
+     "Shiwalik, Himachal, Himadri",
+     "Himadri, Himachal, Shiwalik",
+     "Himachal, Himadri, Shiwalik",
+     "Himadri, Shiwalik, Himachal"
+    ],
+    "why": "The Himadri is innermost and furthest north, the Himachal is in the middle and the Shiwalik is outermost, beside the plains.",
+    "alternate": "Heights fall as you move south towards the plains: about 6000 m, then 3700–4500 m, then 900–1100 m.",
+    "hint": "Highest first, lowest last."
+   },
+   "hi": {
+    "stem": "हिमालय की श्रेणियों को उत्तर से दक्षिण क्रम में रखें।",
+    "options": [
+     "शिवालिक, हिमाचल, हिमाद्रि",
+     "हिमाद्रि, हिमाचल, शिवालिक",
+     "हिमाचल, हिमाद्रि, शिवालिक",
+     "हिमाद्रि, शिवालिक, हिमाचल"
+    ],
+    "why": "हिमाद्रि सबसे भीतरी और उत्तर में, हिमाचल बीच में और शिवालिक सबसे बाहरी, मैदान के पास।",
+    "alternate": "मैदान की ओर दक्षिण जाते हुए ऊँचाई घटती है: लगभग 6000 m, फिर 3700–4500 m, फिर 900–1100 m।",
+    "hint": "सबसे ऊँची पहले, सबसे नीची आख़िर में।"
+   }
+  },
+  {
+   "id": "GK_01_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Which statement about the Himalayan ranges is correct?",
+    "options": [
+     "The Himadri is the lowest range",
+     "The Pir Panjal is part of the Shiwalik",
+     "The Shiwalik is perennially snow-bound",
+     "The Shiwalik is made of unconsolidated sediments brought down by rivers"
+    ],
+    "why": "The Shiwalik, the outermost range, is built from loose sediments carried down by rivers from the ranges further north.",
+    "alternate": "The Himadri is highest, the Pir Panjal belongs to the Himachal and only the Himadri is snow-bound all year.",
+    "hint": "Check each fact against its range."
+   },
+   "hi": {
+    "stem": "हिमालय की श्रेणियों के बारे में कौन-सा कथन सही है?",
+    "options": [
+     "हिमाद्रि सबसे नीची श्रेणी है",
+     "पीर पंजाल शिवालिक का भाग है",
+     "शिवालिक साल भर बर्फ़ से ढकी रहती है",
+     "शिवालिक नदियों द्वारा लाए असंगठित अवसादों से बनी है"
+    ],
+    "why": "सबसे बाहरी श्रेणी शिवालिक उत्तर की श्रेणियों से नदियों द्वारा लाए ढीले अवसादों से बनी है।",
+    "alternate": "हिमाद्रि सबसे ऊँची है, पीर पंजाल हिमाचल की है और साल भर बर्फ़ सिर्फ़ हिमाद्रि पर रहती है।",
+    "hint": "हर तथ्य को उसकी श्रेणी से जाँचें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "The Himalayas give India its great rivers, block cold winds from Central Asia and hold its hill stations and passes. Knowing the three ranges helps you place any peak, valley or town on the map. SSC asks the other name of each range, which range holds Everest or Shimla, where the duns lie, and the north-to-south order.",
+   "examples": [
+    {
+     "text": "Mount Everest → Himadri",
+     "note": "The highest peaks are all in the Great Himalaya."
+    },
+    {
+     "text": "Shimla, Mussoorie, Nainital → Himachal",
+     "note": "The Lesser Himalaya is known for its hill stations."
+    },
+    {
+     "text": "Pir Panjal range → Himachal",
+     "note": "It is the longest and most important range of the Lesser Himalaya."
+    },
+    {
+     "text": "Dehra Dun → between Himachal and Shiwalik",
+     "note": "Duns are long valleys lying between these two ranges."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "\"Himachal\" the range is not only Himachal Pradesh.",
+     "note": "The Lesser Himalaya runs across many states; Nainital (Uttarakhand) and Darjeeling (West Bengal) are in it too."
+    },
+    {
+     "text": "The Shiwalik is lowest even though it is called a range.",
+     "note": "Students think \"outer\" means \"biggest\"; it is the lowest and youngest belt, made of loose sediments."
+    }
+   ]
+  },
+  "hi": {
+   "why": "हिमालय भारत को बड़ी नदियाँ देता है, मध्य एशिया की ठंडी हवाओं को रोकता है और पर्वतीय नगर व दर्रे रखता है। तीनों श्रेणियाँ जानकर आप किसी भी चोटी, घाटी या शहर को नक्शे पर रख सकते हैं। SSC पूछता है कि हर श्रेणी का दूसरा नाम क्या है, एवरेस्ट या शिमला किस श्रेणी में हैं, दून कहाँ हैं, और उत्तर से दक्षिण क्रम।",
+   "examples": [
+    {
+     "text": "माउंट एवरेस्ट → हिमाद्रि",
+     "note": "सबसे ऊँची चोटियाँ सब महान हिमालय में हैं।"
+    },
+    {
+     "text": "शिमला, मसूरी, नैनीताल → हिमाचल",
+     "note": "लघु हिमालय अपने पर्वतीय नगरों के लिए प्रसिद्ध है।"
+    },
+    {
+     "text": "पीर पंजाल श्रेणी → हिमाचल",
+     "note": "यह लघु हिमालय की सबसे लंबी और महत्वपूर्ण श्रेणी है।"
+    },
+    {
+     "text": "देहरादून → हिमाचल और शिवालिक के बीच",
+     "note": "दून इन दो श्रेणियों के बीच की लंबी घाटियाँ हैं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "श्रेणी \"हिमाचल\" सिर्फ़ हिमाचल प्रदेश नहीं है।",
+     "note": "लघु हिमालय कई राज्यों में फैला है; नैनीताल (उत्तराखंड) और दार्जिलिंग (पश्चिम बंगाल) भी इसी में हैं।"
+    },
+    {
+     "text": "शिवालिक श्रेणी कहलाकर भी सबसे नीची है।",
+     "note": "छात्र सोचते हैं \"बाहरी\" का अर्थ \"सबसे बड़ी\" है; यह सबसे नीची और नई पट्टी है, ढीले अवसादों से बनी।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "The Himalayas from north to south",
+    "parts": [
+     {
+      "text": "Himadri",
+      "tag": "Great Himalaya – about 6000 m, Everest"
+     },
+     {
+      "text": "Himachal",
+      "tag": "Lesser Himalaya – hill stations"
+     },
+     {
+      "text": "Duns",
+      "tag": "flat valleys, e.g. Dehra Dun"
+     },
+     {
+      "text": "Shiwalik",
+      "tag": "Outer Himalaya – lowest, river sediments"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "उत्तर से दक्षिण हिमालय",
+    "parts": [
+     {
+      "text": "हिमाद्रि",
+      "tag": "महान हिमालय – लगभग 6000 m, एवरेस्ट"
+     },
+     {
+      "text": "हिमाचल",
+      "tag": "लघु हिमालय – पर्वतीय नगर"
+     },
+     {
+      "text": "दून",
+      "tag": "समतल घाटियाँ, जैसे देहरादून"
+     },
+     {
+      "text": "शिवालिक",
+      "tag": "बाह्य हिमालय – सबसे नीची, नदी के अवसाद"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "In which Himalayan range is Kanchenjunga?",
+    "steps": [
+     "Kanchenjunga is one of the highest peaks in the world.",
+     "All the loftiest peaks are in the highest range."
+    ],
+    "answer": "Himadri (Great Himalaya)."
+   },
+   "hi": {
+    "problem": "कंचनजंगा हिमालय की किस श्रेणी में है?",
+    "steps": [
+     "कंचनजंगा दुनिया की सबसे ऊँची चोटियों में से एक है।",
+     "सबसे ऊँची चोटियाँ सबसे ऊँची श्रेणी में हैं।"
+    ],
+    "answer": "हिमाद्रि (महान हिमालय)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Shimla and Darjeeling are in which range?",
+    "steps": [
+     "Both are famous hill stations.",
+     "Hill stations are the mark of the Lesser Himalaya."
+    ],
+    "answer": "Himachal (Lesser Himalaya)."
+   },
+   "hi": {
+    "problem": "शिमला और दार्जिलिंग किस श्रेणी में हैं?",
+    "steps": [
+     "दोनों प्रसिद्ध पर्वतीय नगर हैं।",
+     "पर्वतीय नगर लघु हिमालय की पहचान हैं।"
+    ],
+    "answer": "हिमाचल (लघु हिमालय)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "What is Dehra Dun, geographically?",
+    "steps": [
+     "\"Dun\" is the name for a long flat valley in the Himalayas.",
+     "Duns lie between the Lesser Himalaya and the Shiwalik."
+    ],
+    "answer": "A longitudinal valley (dun) between the Himachal and the Shiwalik."
+   },
+   "hi": {
+    "problem": "भौगोलिक रूप से देहरादून क्या है?",
+    "steps": [
+     "\"दून\" हिमालय की लंबी समतल घाटी का नाम है।",
+     "दून लघु हिमालय और शिवालिक के बीच होते हैं।"
+    ],
+    "answer": "हिमाचल और शिवालिक के बीच एक अनुदैर्ध्य घाटी (दून)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Why is the Shiwalik the lowest range?",
+    "steps": [
+     "It is the outermost range, next to the plains.",
+     "It is made of loose sediments brought down by rivers from the higher ranges."
+    ],
+    "answer": "It is the youngest, outer belt of river sediments, about 900 to 1100 m high."
+   },
+   "hi": {
+    "problem": "शिवालिक सबसे नीची श्रेणी क्यों है?",
+    "steps": [
+     "यह सबसे बाहरी श्रेणी है, मैदान के पास।",
+     "यह ऊँची श्रेणियों से नदियों द्वारा लाए ढीले अवसादों से बनी है।"
+    ],
+    "answer": "यह नदी के अवसादों की सबसे नई, बाहरी पट्टी है, लगभग 900 से 1100 m ऊँची।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Arrange from south to north: Himadri, Shiwalik, Himachal.",
+    "steps": [
+     "The range beside the plains (south) is the Shiwalik.",
+     "Next comes the Lesser Himalaya.",
+     "The highest, innermost range is furthest north."
+    ],
+    "answer": "Shiwalik → Himachal → Himadri."
+   },
+   "hi": {
+    "problem": "दक्षिण से उत्तर क्रम में रखें: हिमाद्रि, शिवालिक, हिमाचल।",
+    "steps": [
+     "मैदान के पास (दक्षिण) शिवालिक है।",
+     "उसके बाद लघु हिमालय।",
+     "सबसे ऊँची, भीतरी श्रेणी सबसे उत्तर में।"
+    ],
+    "answer": "शिवालिक → हिमाचल → हिमाद्रि।"
+   }
+  }
+ ]
+}

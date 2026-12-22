@@ -1,0 +1,406 @@
+{
+ "id": "u-ga-government-receipts",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Revenue receipts and capital receipts",
+  "idea": "Money comes into the government in many ways, and each receipt is sorted by one test: did getting this money create a liability or reduce an asset?\n\nRevenue receipts create no liability and reduce no asset. They are of two kinds. Tax revenue: income tax, corporation tax, GST, customs duty and other taxes. Non-tax revenue: interest the government receives on loans it has given, dividends and profits from public sector companies, fees, fines, and charges for services. This money belongs to the government for good.\n\nCapital receipts either create a liability or reduce an asset. Borrowing (market loans, treasury bills, small savings, loans from abroad) creates a liability, because it must be repaid. Recovery of loans the government had given reduces an asset (the loan it was owed). Disinvestment, selling government shares in public sector companies, also reduces an asset. Recovery of loans and disinvestment are called non-debt capital receipts.\n\nMethod: 1) Will the government have to repay this money? Yes → capital receipt. 2) Did the government give up something it owned, such as shares or a loan owed to it? Yes → capital receipt. 3) Neither → revenue receipt; then ask whether it is a tax or not. Trap: when a state repays a loan to the Union, the principal is a capital receipt but the interest on it is a revenue receipt.\n\nIllustration: GST collected is a revenue receipt. Money raised by selling government bonds is a capital receipt, because it is a debt.",
+  "example": [
+   "The government collects GST. Classify the receipt.",
+   "Must it be repaid? No.",
+   "Was any asset given up? No.",
+   "It is a tax.",
+   "Revenue receipt (tax revenue)."
+  ]
+ },
+ "hi": {
+  "title": "राजस्व प्राप्तियाँ और पूँजीगत प्राप्तियाँ",
+  "idea": "सरकार के पास पैसा कई तरीकों से आता है, और हर प्राप्ति एक जाँच से बँटती है: क्या यह पैसा पाने से कोई दायित्व बना या कोई संपत्ति घटी?\n\nराजस्व प्राप्तियाँ (revenue receipts) न दायित्व बनाती हैं, न संपत्ति घटाती हैं। ये दो तरह की हैं। कर राजस्व: आयकर, निगम कर, GST, सीमा शुल्क और अन्य कर। गैर-कर राजस्व: सरकार द्वारा दिए ऋणों पर मिलने वाला ब्याज, सरकारी कंपनियों से लाभांश और लाभ, शुल्क, जुर्माने और सेवाओं के प्रभार। यह पैसा हमेशा के लिए सरकार का होता है।\n\nपूँजीगत प्राप्तियाँ (capital receipts) या तो दायित्व बनाती हैं या संपत्ति घटाती हैं। उधार (बाज़ार ऋण, ट्रेज़री बिल, लघु बचत, विदेश से ऋण) दायित्व बनाता है, क्योंकि उसे लौटाना होगा। सरकार द्वारा दिए ऋणों की वसूली एक संपत्ति (सरकार को देय ऋण) घटाती है। विनिवेश, यानी सरकारी कंपनियों में सरकार के शेयर बेचना, भी संपत्ति घटाता है। ऋण की वसूली और विनिवेश को गैर-ऋण पूँजीगत प्राप्तियाँ कहते हैं।\n\nतरीका: 1) क्या सरकार को यह पैसा लौटाना होगा? हाँ → पूँजीगत प्राप्ति। 2) क्या सरकार ने अपनी कोई चीज़ छोड़ी, जैसे शेयर या उसे देय ऋण? हाँ → पूँजीगत प्राप्ति। 3) दोनों नहीं → राजस्व प्राप्ति; फिर पूछें कि यह कर है या नहीं। जाल: जब कोई राज्य संघ को ऋण लौटाता है, तो मूलधन पूँजीगत प्राप्ति है पर उस पर ब्याज राजस्व प्राप्ति।\n\nउदाहरण: वसूला गया GST राजस्व प्राप्ति है। सरकारी बॉन्ड बेचकर जुटाया पैसा पूँजीगत प्राप्ति है, क्योंकि वह कर्ज़ है।",
+  "example": [
+   "सरकार GST वसूलती है। प्राप्ति वर्गीकृत करें।",
+   "क्या इसे लौटाना है? नहीं।",
+   "क्या कोई संपत्ति छोड़ी? नहीं।",
+   "यह एक कर है।",
+   "राजस्व प्राप्ति (कर राजस्व)।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "Knowing where government money comes from shows how healthy its finances are: earning through taxes is very different from borrowing or selling family silver. These categories are the building blocks of the fiscal deficit. SSC asks you to classify items like income tax, GST, borrowing, disinvestment, dividends and loan recovery.",
+   "examples": [
+    {
+     "text": "Income tax and GST",
+     "note": "No liability, no asset given up: revenue receipts (tax)."
+    },
+    {
+     "text": "Dividend from a public sector company",
+     "note": "Income on what the government owns: revenue receipt (non-tax)."
+    },
+    {
+     "text": "Market borrowing through government securities",
+     "note": "Must be repaid, a liability: capital receipt."
+    },
+    {
+     "text": "Disinvestment",
+     "note": "Selling government shares reduces an asset: capital receipt."
+    },
+    {
+     "text": "Recovery of a loan given to a state",
+     "note": "The asset (loan owed) falls: capital receipt."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Interest received vs principal recovered",
+     "note": "Interest received is a revenue receipt; recovered principal is a capital receipt."
+    },
+    {
+     "text": "Dividends vs disinvestment",
+     "note": "Dividends from a PSU are revenue; selling the PSU's shares is capital."
+    }
+   ]
+  },
+  "hi": {
+   "why": "सरकार का पैसा कहाँ से आता है, यह जानने से उसकी वित्तीय सेहत पता चलती है: करों से कमाना, उधार लेने या पुरखों की संपत्ति बेचने से बहुत अलग है। ये श्रेणियाँ राजकोषीय घाटे की नींव हैं। SSC आयकर, GST, उधार, विनिवेश, लाभांश और ऋण वसूली जैसी मदों को वर्गीकृत करने को कहता है।",
+   "examples": [
+    {
+     "text": "आयकर और GST",
+     "note": "न दायित्व, न संपत्ति छोड़ी: राजस्व प्राप्ति (कर)।"
+    },
+    {
+     "text": "सरकारी कंपनी से लाभांश",
+     "note": "सरकार की अपनी संपत्ति पर आय: राजस्व प्राप्ति (गैर-कर)।"
+    },
+    {
+     "text": "सरकारी प्रतिभूतियों से बाज़ार उधार",
+     "note": "लौटाना होगा, दायित्व: पूँजीगत प्राप्ति।"
+    },
+    {
+     "text": "विनिवेश",
+     "note": "सरकारी शेयर बेचने से संपत्ति घटती है: पूँजीगत प्राप्ति।"
+    },
+    {
+     "text": "राज्य को दिए ऋण की वसूली",
+     "note": "संपत्ति (देय ऋण) घटती है: पूँजीगत प्राप्ति।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "मिला ब्याज बनाम वसूला मूलधन",
+     "note": "मिला ब्याज राजस्व प्राप्ति है; वसूला मूलधन पूँजीगत प्राप्ति।"
+    },
+    {
+     "text": "लाभांश बनाम विनिवेश",
+     "note": "सरकारी कंपनी से लाभांश राजस्व है; उसके शेयर बेचना पूँजीगत।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two kinds of government receipts",
+    "left": {
+     "title": "Revenue receipts",
+     "items": [
+      "No liability, no asset reduced",
+      "Taxes: income tax, GST, customs",
+      "Non-tax: interest received, dividends, fees, fines"
+     ]
+    },
+    "right": {
+     "title": "Capital receipts",
+     "items": [
+      "Creates a liability or reduces an asset",
+      "Borrowings (a debt to repay)",
+      "Recovery of loans, disinvestment"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "सरकारी प्राप्तियों के दो प्रकार",
+    "left": {
+     "title": "राजस्व प्राप्तियाँ",
+     "items": [
+      "न दायित्व, न संपत्ति में कमी",
+      "कर: आयकर, GST, सीमा शुल्क",
+      "गैर-कर: मिला ब्याज, लाभांश, शुल्क, जुर्माने"
+     ]
+    },
+    "right": {
+     "title": "पूँजीगत प्राप्तियाँ",
+     "items": [
+      "दायित्व बनाती या संपत्ति घटाती हैं",
+      "उधार (चुकाना होगा)",
+      "ऋण की वसूली, विनिवेश"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "The government collects GST. Classify the receipt.",
+    "steps": [
+     "Must it be repaid? No.",
+     "Was any asset given up? No.",
+     "It is a tax."
+    ],
+    "answer": "Revenue receipt (tax revenue)."
+   },
+   "hi": {
+    "problem": "सरकार GST वसूलती है। प्राप्ति वर्गीकृत करें।",
+    "steps": [
+     "क्या इसे लौटाना है? नहीं।",
+     "क्या कोई संपत्ति छोड़ी? नहीं।",
+     "यह एक कर है।"
+    ],
+    "answer": "राजस्व प्राप्ति (कर राजस्व)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The government raises money by selling bonds to investors. Classify.",
+    "steps": [
+     "Bonds must be repaid with interest.",
+     "A liability is created."
+    ],
+    "answer": "Capital receipt (borrowing)."
+   },
+   "hi": {
+    "problem": "सरकार निवेशकों को बॉन्ड बेचकर पैसा जुटाती है। वर्गीकृत करें।",
+    "steps": [
+     "बॉन्ड ब्याज सहित लौटाने होते हैं।",
+     "एक दायित्व बनता है।"
+    ],
+    "answer": "पूँजीगत प्राप्ति (उधार)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The government sells part of its shares in a public sector company. Classify.",
+    "steps": [
+     "No repayment is due.",
+     "But the government gives up an asset – the shares."
+    ],
+    "answer": "Capital receipt (disinvestment)."
+   },
+   "hi": {
+    "problem": "सरकार एक सरकारी कंपनी में अपने कुछ शेयर बेचती है। वर्गीकृत करें।",
+    "steps": [
+     "कुछ लौटाना नहीं है।",
+     "पर सरकार एक संपत्ति – शेयर – छोड़ती है।"
+    ],
+    "answer": "पूँजीगत प्राप्ति (विनिवेश)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A public sector company pays a dividend to the government. Classify.",
+    "steps": [
+     "No repayment, and the government still owns its shares.",
+     "It is income, but not a tax."
+    ],
+    "answer": "Revenue receipt (non-tax revenue)."
+   },
+   "hi": {
+    "problem": "एक सरकारी कंपनी सरकार को लाभांश देती है। वर्गीकृत करें।",
+    "steps": [
+     "कुछ लौटाना नहीं, और सरकार के शेयर उसी के पास हैं।",
+     "यह आय है, पर कर नहीं।"
+    ],
+    "answer": "राजस्व प्राप्ति (गैर-कर राजस्व)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A state repays the Union ₹100 crore of a loan along with ₹8 crore of interest. Classify both parts for the Union.",
+    "steps": [
+     "The ₹100 crore principal reduces the loan the Union was owed: an asset falls.",
+     "The ₹8 crore interest is income on that asset: nothing is given up."
+    ],
+    "answer": "₹100 crore capital receipt; ₹8 crore revenue receipt."
+   },
+   "hi": {
+    "problem": "एक राज्य संघ को ऋण के ₹100 करोड़ के साथ ₹8 करोड़ ब्याज लौटाता है। संघ के लिए दोनों हिस्से वर्गीकृत करें।",
+    "steps": [
+     "₹100 करोड़ मूलधन से संघ को देय ऋण घटता है: संपत्ति घटती है।",
+     "₹8 करोड़ ब्याज उस संपत्ति पर आय है: कुछ नहीं छोड़ा गया।"
+    ],
+    "answer": "₹100 करोड़ पूँजीगत प्राप्ति; ₹8 करोड़ राजस्व प्राप्ति।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_24_1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Income tax enters which broad government receipt category?",
+    "options": [
+     "Capital receipt",
+     "Revenue receipt"
+    ],
+    "why": "Revenue receipt fits the clue: no new liability or reduction in assets. Compare Capital receipt: a liability is created or an asset falls.",
+    "alternate": "Swap the clue. If the question were about a liability is created or an asset falls, choose Capital receipt. Here look for no new liability or reduction in assets.",
+    "hint": "Revenue receipt → no new liability or reduction in assets. Capital receipt → a liability is created or an asset falls."
+   },
+   "hi": {
+    "stem": "आयकर किस व्यापक सरकारी प्राप्ति श्रेणी में आता है?",
+    "options": [
+     "पूँजीगत प्राप्ति",
+     "राजस्व प्राप्ति"
+    ],
+    "why": "राजस्व प्राप्ति का संकेत है: नया दायित्व नहीं बनता और संपत्ति नहीं घटती। तुलना करें: पूँजीगत प्राप्ति — दायित्व बढ़ता है या संपत्ति घटती है।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘दायित्व बढ़ता है या संपत्ति घटती है’ की, तो उत्तर होता पूँजीगत प्राप्ति। यहाँ देखें: नया दायित्व नहीं बनता और संपत्ति नहीं घटती।",
+    "hint": "राजस्व प्राप्ति → नया दायित्व नहीं बनता और संपत्ति नहीं घटती। पूँजीगत प्राप्ति → दायित्व बढ़ता है या संपत्ति घटती है।"
+   }
+  },
+  {
+   "id": "GA_24_2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A government borrows funds through securities. Classify the receipt.",
+    "options": [
+     "Capital receipt",
+     "Revenue receipt"
+    ],
+    "why": "Capital receipt fits the clue: a liability is created or an asset falls. Compare Revenue receipt: no new liability or reduction in assets.",
+    "alternate": "Swap the clue. If the question were about no new liability or reduction in assets, choose Revenue receipt. Here look for a liability is created or an asset falls.",
+    "hint": "Revenue receipt → no new liability or reduction in assets. Capital receipt → a liability is created or an asset falls."
+   },
+   "hi": {
+    "stem": "सरकार प्रतिभूतियों से ऋण लेती है। प्राप्ति वर्गीकृत करें।",
+    "options": [
+     "पूँजीगत प्राप्ति",
+     "राजस्व प्राप्ति"
+    ],
+    "why": "पूँजीगत प्राप्ति का संकेत है: दायित्व बढ़ता है या संपत्ति घटती है। तुलना करें: राजस्व प्राप्ति — नया दायित्व नहीं बनता और संपत्ति नहीं घटती।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘नया दायित्व नहीं बनता और संपत्ति नहीं घटती’ की, तो उत्तर होता राजस्व प्राप्ति। यहाँ देखें: दायित्व बढ़ता है या संपत्ति घटती है।",
+    "hint": "राजस्व प्राप्ति → नया दायित्व नहीं बनता और संपत्ति नहीं घटती। पूँजीगत प्राप्ति → दायित्व बढ़ता है या संपत्ति घटती है।"
+   }
+  },
+  {
+   "id": "GA_24_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "GST collected by the government is a:",
+    "options": [
+     "Capital receipt",
+     "Revenue receipt",
+     "Capital expenditure",
+     "Borrowing"
+    ],
+    "why": "GST is a tax: it creates no liability and reduces no asset, so it is a revenue receipt. It is money coming in, so it is not expenditure, and it need not be repaid, so it is not borrowing.",
+    "alternate": "All taxes are revenue receipts.",
+    "hint": "Does the government ever have to pay GST back?"
+   },
+   "hi": {
+    "stem": "सरकार द्वारा वसूला गया GST है:",
+    "options": [
+     "पूँजीगत प्राप्ति",
+     "राजस्व प्राप्ति",
+     "पूँजीगत व्यय",
+     "उधार"
+    ],
+    "why": "GST एक कर है: इससे न दायित्व बनता है, न संपत्ति घटती है, इसलिए यह राजस्व प्राप्ति है। यह आने वाला पैसा है, इसलिए व्यय नहीं, और लौटाना नहीं है, इसलिए उधार नहीं।",
+    "alternate": "सभी कर राजस्व प्राप्तियाँ हैं।",
+    "hint": "क्या सरकार को कभी GST लौटाना पड़ता है?"
+   }
+  },
+  {
+   "id": "GA_24_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Money from selling government shares in a public sector company (disinvestment) is a:",
+    "options": [
+     "Revenue receipt",
+     "Tax revenue",
+     "Revenue expenditure",
+     "Capital receipt"
+    ],
+    "why": "Disinvestment reduces an asset – the shares the government owned – so it is a capital receipt. It is not a tax and not spending.",
+    "alternate": "After selling, the government owns less: that marks a capital receipt.",
+    "hint": "What does the government give up?"
+   },
+   "hi": {
+    "stem": "किसी सरकारी कंपनी में सरकार के शेयर बेचकर मिला पैसा (विनिवेश) है:",
+    "options": [
+     "राजस्व प्राप्ति",
+     "कर राजस्व",
+     "राजस्व व्यय",
+     "पूँजीगत प्राप्ति"
+    ],
+    "why": "विनिवेश एक संपत्ति – सरकार के शेयर – घटाता है, इसलिए यह पूँजीगत प्राप्ति है। यह न कर है, न खर्च।",
+    "alternate": "बेचने के बाद सरकार के पास कम है: यही पूँजीगत प्राप्ति की पहचान है।",
+    "hint": "सरकार क्या छोड़ती है?"
+   }
+  },
+  {
+   "id": "GA_24_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Which of these is a non-tax revenue receipt?",
+    "options": [
+     "Customs duty",
+     "Dividends from public sector companies",
+     "Market borrowings",
+     "Recovery of loans"
+    ],
+    "why": "Dividends from PSUs are income that is not a tax, so they are non-tax revenue. Customs duty is tax revenue; borrowings and loan recovery are capital receipts.",
+    "alternate": "Two filters: first remove capital receipts, then remove taxes.",
+    "hint": "Revenue, but not a tax."
+   },
+   "hi": {
+    "stem": "इनमें से कौन-सी गैर-कर राजस्व प्राप्ति है?",
+    "options": [
+     "सीमा शुल्क",
+     "सरकारी कंपनियों से लाभांश",
+     "बाज़ार उधार",
+     "ऋण की वसूली"
+    ],
+    "why": "सरकारी कंपनियों से लाभांश ऐसी आय है जो कर नहीं, इसलिए गैर-कर राजस्व है। सीमा शुल्क कर राजस्व है; उधार और ऋण वसूली पूँजीगत प्राप्तियाँ हैं।",
+    "alternate": "दो छलनी: पहले पूँजीगत प्राप्तियाँ हटाएँ, फिर कर हटाएँ।",
+    "hint": "राजस्व, पर कर नहीं।"
+   }
+  },
+  {
+   "id": "GA_24_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "A state repays the Union ₹200 crore of a loan along with ₹15 crore of interest. For the Union:",
+    "options": [
+     "Both, ₹215 crore in all, are revenue receipts",
+     "₹200 crore is a revenue receipt and ₹15 crore is a capital receipt",
+     "Both, ₹215 crore in all, are capital receipts",
+     "₹200 crore is a capital receipt and ₹15 crore is a revenue receipt"
+    ],
+    "why": "Recovered principal reduces an asset (the loan owed), so ₹200 crore is a capital receipt. Interest is income on that asset, so ₹15 crore is a revenue receipt.",
+    "alternate": "Split the payment: the part that shrinks the loan is capital, the part that is earnings is revenue.",
+    "hint": "Treat principal and interest separately."
+   },
+   "hi": {
+    "stem": "एक राज्य संघ को ऋण के ₹200 करोड़ के साथ ₹15 करोड़ ब्याज लौटाता है। संघ के लिए:",
+    "options": [
+     "दोनों, कुल ₹215 करोड़, राजस्व प्राप्तियाँ हैं",
+     "₹200 करोड़ राजस्व प्राप्ति और ₹15 करोड़ पूँजीगत प्राप्ति है",
+     "दोनों, कुल ₹215 करोड़, पूँजीगत प्राप्तियाँ हैं",
+     "₹200 करोड़ पूँजीगत प्राप्ति और ₹15 करोड़ राजस्व प्राप्ति है"
+    ],
+    "why": "वसूला मूलधन एक संपत्ति (देय ऋण) घटाता है, इसलिए ₹200 करोड़ पूँजीगत प्राप्ति है। ब्याज उस संपत्ति पर आय है, इसलिए ₹15 करोड़ राजस्व प्राप्ति है।",
+    "alternate": "भुगतान बाँटें: जो हिस्सा ऋण घटाता है वह पूँजीगत, जो कमाई है वह राजस्व।",
+    "hint": "मूलधन और ब्याज को अलग देखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

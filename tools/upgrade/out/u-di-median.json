@@ -1,0 +1,604 @@
+{
+ "id": "u-di-median",
+ "subject": "di",
+ "chapter": "di_stats",
+ "en": {
+  "title": "Median: the middle value",
+  "idea": "The median is the middle value when all the values are arranged in order, from smallest to largest. Half the values are at or below it and half are at or above it. It shows the 'middle' of the data.\n\nThe order matters. A table lists rows in any order (A, B, C, D, E), so the middle row of the table is usually not the median. Always sort the values first.\n\nMethod: 1) Write all the values. 2) Sort them in ascending order. 3) Count them: n. 4) If n is odd, the median is the value in position (n + 1) ÷ 2. 5) If n is even, there are two middle values; the median is their average.\n\nIllustration: delivery times A 32, B 16, C 23, D 20, E 17. Sorted: 16, 17, 20, 23, 32. n = 5, position (5 + 1) ÷ 2 = 3, so the median is 20. The middle row of the table (C = 23) is not the answer.\n\nThe median is not pulled by one extreme value. If 32 became 320, the median would still be 20, while the mean would jump. That is why incomes and house prices are often described by the median.",
+  "example": [
+   "Delivery times (min): A 32, B 16, C 23, D 20, E 17. Find the median delivery time.",
+   "Sort: 16, 17, 20, 23, 32.",
+   "n = 5, middle position = (5 + 1) ÷ 2 = 3.",
+   "The 3rd value is 20.",
+   "20 minutes – the middle after sorting, not row C."
+  ]
+ },
+ "hi": {
+  "title": "माध्यिका (median): बीच का मान",
+  "idea": "माध्यिका (median) वह बीच का मान है जो सभी मानों को छोटे से बड़े क्रम में रखने पर बीच में आता है। आधे मान उसके बराबर या नीचे और आधे उसके बराबर या ऊपर होते हैं। यह आँकड़ों का 'बीच' दिखाती है।\n\nक्रम ज़रूरी है। तालिका पंक्तियाँ किसी भी क्रम में देती है (A, B, C, D, E), इसलिए तालिका की बीच वाली पंक्ति आमतौर पर माध्यिका नहीं होती। हमेशा पहले मान क्रम में लगाएँ।\n\nतरीका: 1) सभी मान लिखें। 2) बढ़ते क्रम में लगाएँ। 3) गिनें: n। 4) n विषम हो तो माध्यिका (n + 1) ÷ 2 वें स्थान का मान है। 5) n सम हो तो बीच में दो मान होते हैं; माध्यिका उनका औसत है।\n\nउदाहरण: डिलीवरी समय A 32, B 16, C 23, D 20, E 17। क्रम में: 16, 17, 20, 23, 32। n = 5, स्थान (5 + 1) ÷ 2 = 3, इसलिए माध्यिका 20 है। तालिका की बीच की पंक्ति (C = 23) उत्तर नहीं है।\n\nएक बहुत बड़ा या छोटा मान माध्यिका को नहीं खींचता। अगर 32 की जगह 320 हो जाए तो माध्यिका फिर भी 20 रहेगी, जबकि माध्य (mean) उछल जाएगा। इसीलिए आय और मकान की कीमतें अक्सर माध्यिका से बताई जाती हैं।",
+  "example": [
+   "डिलीवरी समय (मिनट): A 32, B 16, C 23, D 20, E 17। डिलीवरी समय की माध्यिका निकालें।",
+   "क्रम: 16, 17, 20, 23, 32।",
+   "n = 5, बीच का स्थान = (5 + 1) ÷ 2 = 3।",
+   "तीसरा (3) मान 20 है।",
+   "20 मिनट – क्रम के बाद बीच का मान, पंक्ति C नहीं।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-13-1",
+   "answer": 0,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "14",
+     "10",
+     "17",
+     "11"
+    ],
+    "why": "Data: A (min) = 26, B (min) = 10, C (min) = 17, D (min) = 14, E (min) = 11.\nAscending order is 10, 11, 14, 17, 26. Select the middle value.\n14 = 14",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "Write the five times in ascending order first. The median is the 3rd value in that sorted list, not the middle row of the chart."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "14",
+     "10",
+     "17",
+     "11"
+    ],
+    "why": "आँकड़े: A (मिनट) = 26, B (मिनट) = 10, C (मिनट) = 17, D (मिनट) = 14, E (मिनट) = 11।\nबढ़ता क्रम 10, 11, 14, 17, 26 है। बीच का मान चुनें।\n14 = 14",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "पहले पाँचों समय बढ़ते क्रम में लिखें। माध्यिका उस क्रम का तीसरा (3) मान है, चार्ट की बीच वाली पंक्ति नहीं।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     26,
+     10,
+     17,
+     14,
+     11
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-13-2",
+   "answer": 1,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "12",
+     "15",
+     "18",
+     "11"
+    ],
+    "why": "Data: A (min) = 27, B (min) = 11, C (min) = 18, D (min) = 15, E (min) = 12.\nAscending order is 11, 12, 15, 18, 27. Select the middle value.\n15 = 15",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "Write the five times in ascending order first. The median is the 3rd value in that sorted list, not the middle row of the chart."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "12",
+     "15",
+     "18",
+     "11"
+    ],
+    "why": "आँकड़े: A (मिनट) = 27, B (मिनट) = 11, C (मिनट) = 18, D (मिनट) = 15, E (मिनट) = 12।\nबढ़ता क्रम 11, 12, 15, 18, 27 है। बीच का मान चुनें।\n15 = 15",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "पहले पाँचों समय बढ़ते क्रम में लिखें। माध्यिका उस क्रम का तीसरा (3) मान है, चार्ट की बीच वाली पंक्ति नहीं।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     27,
+     11,
+     18,
+     15,
+     12
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-13-3",
+   "answer": 2,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "12",
+     "19",
+     "16",
+     "13"
+    ],
+    "why": "Data: A (min) = 28, B (min) = 12, C (min) = 19, D (min) = 16, E (min) = 13.\nAscending order is 12, 13, 16, 19, 28. Select the middle value.\n16 = 16",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "Write the five times in ascending order first. The median is the 3rd value in that sorted list, not the middle row of the chart."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "12",
+     "19",
+     "16",
+     "13"
+    ],
+    "why": "आँकड़े: A (मिनट) = 28, B (मिनट) = 12, C (मिनट) = 19, D (मिनट) = 16, E (मिनट) = 13।\nबढ़ता क्रम 12, 13, 16, 19, 28 है। बीच का मान चुनें।\n16 = 16",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "पहले पाँचों समय बढ़ते क्रम में लिखें। माध्यिका उस क्रम का तीसरा (3) मान है, चार्ट की बीच वाली पंक्ति नहीं।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     28,
+     12,
+     19,
+     16,
+     13
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-28-1",
+   "answer": 1,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "14",
+     "17",
+     "20",
+     "13"
+    ],
+    "why": "Data: A (min) = 29, B (min) = 13, C (min) = 20, D (min) = 17, E (min) = 14.\nAscending order is 13, 14, 17, 20, 29. Select the middle value.\n17 = 17",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "Write the five times in ascending order first. The median is the 3rd value in that sorted list, not the middle row of the chart."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "14",
+     "17",
+     "20",
+     "13"
+    ],
+    "why": "आँकड़े: A (मिनट) = 29, B (मिनट) = 13, C (मिनट) = 20, D (मिनट) = 17, E (मिनट) = 14।\nबढ़ता क्रम 13, 14, 17, 20, 29 है। बीच का मान चुनें।\n17 = 17",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "पहले पाँचों समय बढ़ते क्रम में लिखें। माध्यिका उस क्रम का तीसरा (3) मान है, चार्ट की बीच वाली पंक्ति नहीं।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     29,
+     13,
+     20,
+     17,
+     14
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-28-2",
+   "answer": 2,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "14",
+     "21",
+     "18",
+     "15"
+    ],
+    "why": "Data: A (min) = 30, B (min) = 14, C (min) = 21, D (min) = 18, E (min) = 15.\nAscending order is 14, 15, 18, 21, 30. Select the middle value.\n18 = 18",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "Write the five times in ascending order first. The median is the 3rd value in that sorted list, not the middle row of the chart."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "14",
+     "21",
+     "18",
+     "15"
+    ],
+    "why": "आँकड़े: A (मिनट) = 30, B (मिनट) = 14, C (मिनट) = 21, D (मिनट) = 18, E (मिनट) = 15।\nबढ़ता क्रम 14, 15, 18, 21, 30 है। बीच का मान चुनें।\n18 = 18",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "पहले पाँचों समय बढ़ते क्रम में लिखें। माध्यिका उस क्रम का तीसरा (3) मान है, चार्ट की बीच वाली पंक्ति नहीं।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     30,
+     14,
+     21,
+     18,
+     15
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-28-3",
+   "answer": 3,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "16",
+     "22",
+     "15",
+     "19"
+    ],
+    "why": "Data: A (min) = 31, B (min) = 15, C (min) = 22, D (min) = 19, E (min) = 16.\nAscending order is 15, 16, 19, 22, 31. Select the middle value.\n19 = 19",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "Write the five times in ascending order first. The median is the 3rd value in that sorted list, not the middle row of the chart."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "16",
+     "22",
+     "15",
+     "19"
+    ],
+    "why": "आँकड़े: A (मिनट) = 31, B (मिनट) = 15, C (मिनट) = 22, D (मिनट) = 19, E (मिनट) = 16।\nबढ़ता क्रम 15, 16, 19, 22, 31 है। बीच का मान चुनें।\n19 = 19",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "पहले पाँचों समय बढ़ते क्रम में लिखें। माध्यिका उस क्रम का तीसरा (3) मान है, चार्ट की बीच वाली पंक्ति नहीं।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     31,
+     15,
+     22,
+     19,
+     16
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-28-4",
+   "answer": 1,
+   "level": 2,
+   "en": {
+    "stem": "Daily orders over 6 days: 42, 35, 50, 28, 46, 39. Find the median number of orders.",
+    "options": [
+     "40",
+     "40.5",
+     "39",
+     "42"
+    ],
+    "why": "Sorted: 28, 35, 39, 42, 46, 50. n = 6 is even, so the median = (39 + 42) ÷ 2 = 40.5.",
+    "alternate": "Cross off the smallest and largest in pairs: 28 and 50, then 35 and 46. The two left, 39 and 42, average to 40.5.",
+    "hint": "With an even count, average the two middle values after sorting. (The mean, 40, is a different measure.)"
+   },
+   "hi": {
+    "stem": "6 दिनों के दैनिक ऑर्डर: 42, 35, 50, 28, 46, 39। ऑर्डर की माध्यिका निकालें।",
+    "options": [
+     "40",
+     "40.5",
+     "39",
+     "42"
+    ],
+    "why": "क्रम में: 28, 35, 39, 42, 46, 50। n = 6 सम है, इसलिए माध्यिका = (39 + 42) ÷ 2 = 40.5।",
+    "alternate": "सबसे छोटा और सबसे बड़ा जोड़ों में काटें: 28 और 50, फिर 35 और 46। बचे 39 और 42 का औसत 40.5 है।",
+    "hint": "सम संख्या हो तो क्रम के बाद बीच के दो मानों का औसत लें। (माध्य 40 अलग माप है।)"
+   }
+  },
+  {
+   "id": "DI-28-5",
+   "answer": 3,
+   "level": 3,
+   "en": {
+    "stem": "Shoe sizes sold in a day: size 6 – 5 pairs, size 7 – 8 pairs, size 8 – 12 pairs, size 9 – 6 pairs, size 10 – 4 pairs. What is the median shoe size?",
+    "options": [
+     "7",
+     "9",
+     "12",
+     "8"
+    ],
+    "why": "Total pairs n = 5 + 8 + 12 + 6 + 4 = 35, so the median is the 18th pair. Running count: size 6 up to 5, size 7 up to 13, size 8 up to 25. The 18th pair is size 8.",
+    "alternate": "Count 17 pairs from the bottom (5 + 8 = 13, then 4 more of size 8) and 17 from the top (4 + 6 = 10, then 7 more of size 8). The pair left in the middle is size 8.",
+    "hint": "The numbers of pairs are frequencies, not sizes. Find the middle position (n + 1) ÷ 2 and use a running count."
+   },
+   "hi": {
+    "stem": "एक दिन में बिके जूतों के साइज़: साइज़ 6 – 5 जोड़े, साइज़ 7 – 8 जोड़े, साइज़ 8 – 12 जोड़े, साइज़ 9 – 6 जोड़े, साइज़ 10 – 4 जोड़े। जूतों के साइज़ की माध्यिका क्या है?",
+    "options": [
+     "7",
+     "9",
+     "12",
+     "8"
+    ],
+    "why": "कुल जोड़े n = 5 + 8 + 12 + 6 + 4 = 35, इसलिए माध्यिका 18वाँ जोड़ा है। चलती गिनती: साइज़ 6 – 5 तक, साइज़ 7 – 13 तक, साइज़ 8 – 25 तक। 18वाँ जोड़ा साइज़ 8 है।",
+    "alternate": "नीचे से 17 जोड़े गिनें (5 + 8 = 13, फिर साइज़ 8 के 4 और) और ऊपर से 17 (4 + 6 = 10, फिर साइज़ 8 के 7 और)। बीच में बचा जोड़ा साइज़ 8 का है।",
+    "hint": "जोड़ों की संख्या आवृत्ति है, साइज़ नहीं। बीच का स्थान (n + 1) ÷ 2 निकालें और चलती गिनती लगाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC papers ask for the median of a small data set or of a frequency table, often next to mean and mode questions, and DI sets ask for the 'middle' value of a table that is not in order. In real life the median income or median price describes a typical person better than the mean when a few values are very large.",
+   "examples": [
+    {
+     "text": "32, 16, 23, 20, 17",
+     "note": "Sorted 16, 17, 20, 23, 32; 5 values, the 3rd is 20."
+    },
+    {
+     "text": "12, 7, 15, 9 (even count)",
+     "note": "Sorted 7, 9, 12, 15; middle two 9 and 12; median = (9 + 12) ÷ 2 = 10.5."
+    },
+    {
+     "text": "16, 17, 20, 23, 320",
+     "note": "The median is still 20: one extreme value does not move it."
+    },
+    {
+     "text": "5, 8, 8, 9, 12",
+     "note": "Repeated values stay in the list: the middle value is 8."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: the middle row of an unsorted table (C = 23).",
+     "note": "Table order is not size order. Sort first; the median here is 20."
+    },
+    {
+     "text": "Even number of values: no single middle value.",
+     "note": "Take the average of the two middle values. The median may then be a value that is not in the list."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC पेपर किसी छोटे आँकड़ा समूह या आवृत्ति तालिका की माध्यिका पूछते हैं, अक्सर माध्य और बहुलक (mode) के प्रश्नों के साथ, और DI सेट बिना क्रम वाली तालिका का 'बीच' का मान पूछते हैं। असल जीवन में जब कुछ मान बहुत बड़े हों तो माध्यिका आय या माध्यिका कीमत सामान्य व्यक्ति को माध्य से बेहतर बताती है।",
+   "examples": [
+    {
+     "text": "32, 16, 23, 20, 17",
+     "note": "क्रम में 16, 17, 20, 23, 32; 5 मान, तीसरा (3) 20 है।"
+    },
+    {
+     "text": "12, 7, 15, 9 (सम संख्या)",
+     "note": "क्रम में 7, 9, 12, 15; बीच के दो 9 और 12; माध्यिका = (9 + 12) ÷ 2 = 10.5।"
+    },
+    {
+     "text": "16, 17, 20, 23, 320",
+     "note": "माध्यिका अब भी 20 है: एक चरम मान इसे नहीं हिलाता।"
+    },
+    {
+     "text": "5, 8, 8, 9, 12",
+     "note": "दोहराए मान सूची में रहते हैं: बीच का मान 8 है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: बिना क्रम वाली तालिका की बीच की पंक्ति (C = 23)।",
+     "note": "तालिका का क्रम आकार का क्रम नहीं है। पहले क्रम लगाएँ; यहाँ माध्यिका 20 है।"
+    },
+    {
+     "text": "मानों की सम संख्या: अकेला बीच का मान नहीं।",
+     "note": "बीच के दो मानों का औसत लें। तब माध्यिका ऐसा मान हो सकती है जो सूची में नहीं है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Middle row vs middle after sorting",
+    "left": {
+     "title": "Wrong: middle row of the table",
+     "items": [
+      "A 32",
+      "B 16",
+      "C 23 ← middle row",
+      "D 20",
+      "E 17"
+     ]
+    },
+    "right": {
+     "title": "Right: middle after sorting",
+     "items": [
+      "16",
+      "17",
+      "20 ← median",
+      "23",
+      "32"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "बीच की पंक्ति बनाम क्रम के बाद बीच",
+    "left": {
+     "title": "गलत: तालिका की बीच की पंक्ति",
+     "items": [
+      "A 32",
+      "B 16",
+      "C 23 ← बीच की पंक्ति",
+      "D 20",
+      "E 17"
+     ]
+    },
+    "right": {
+     "title": "सही: क्रम के बाद बीच",
+     "items": [
+      "16",
+      "17",
+      "20 ← माध्यिका",
+      "23",
+      "32"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Delivery times (min): A 32, B 16, C 23, D 20, E 17. Find the median delivery time.",
+    "steps": [
+     "Sort: 16, 17, 20, 23, 32.",
+     "n = 5, middle position = (5 + 1) ÷ 2 = 3.",
+     "The 3rd value is 20."
+    ],
+    "answer": "20 minutes – the middle after sorting, not row C."
+   },
+   "hi": {
+    "problem": "डिलीवरी समय (मिनट): A 32, B 16, C 23, D 20, E 17। डिलीवरी समय की माध्यिका निकालें।",
+    "steps": [
+     "क्रम: 16, 17, 20, 23, 32।",
+     "n = 5, बीच का स्थान = (5 + 1) ÷ 2 = 3।",
+     "तीसरा (3) मान 20 है।"
+    ],
+    "answer": "20 मिनट – क्रम के बाद बीच का मान, पंक्ति C नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Rainfall (mm) on 6 days: 14, 3, 22, 9, 17, 6. Find the median.",
+    "steps": [
+     "Sort: 3, 6, 9, 14, 17, 22.",
+     "n = 6 is even; middle values are 9 and 14.",
+     "(9 + 14) ÷ 2 = 11.5."
+    ],
+    "answer": "11.5 mm – the average of the two middle values."
+   },
+   "hi": {
+    "problem": "6 दिनों की वर्षा (mm): 14, 3, 22, 9, 17, 6। माध्यिका निकालें।",
+    "steps": [
+     "क्रम: 3, 6, 9, 14, 17, 22।",
+     "n = 6 सम है; बीच के मान 9 और 14।",
+     "(9 + 14) ÷ 2 = 11.5।"
+    ],
+    "answer": "11.5 mm – बीच के दो मानों का औसत।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Marks: 10 marks – 3 students, 20 – 5, 30 – 4, 40 – 2. Find the median mark.",
+    "steps": [
+     "n = 3 + 5 + 4 + 2 = 14, so the middle values are the 7th and 8th.",
+     "Running count: 10 covers positions up to 3; 20 covers up to 8.",
+     "The 7th and 8th are both 20."
+    ],
+    "answer": "20 marks."
+   },
+   "hi": {
+    "problem": "अंक: 10 अंक – 3 विद्यार्थी, 20 – 5, 30 – 4, 40 – 2। अंकों की माध्यिका निकालें।",
+    "steps": [
+     "n = 3 + 5 + 4 + 2 = 14, इसलिए बीच के मान 7वाँ और 8वाँ।",
+     "चलती गिनती: 10 वाले स्थान 3 तक; 20 वाले 8 तक।",
+     "7वाँ और 8वाँ दोनों 20 हैं।"
+    ],
+    "answer": "20 अंक।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Monthly salaries (₹ thousand) of 5 staff: 18, 20, 22, 25, 115. Find the median and the mean. Which describes a typical salary better?",
+    "steps": [
+     "Already sorted; median = 3rd value = 22.",
+     "Mean = 200 ÷ 5 = 40.",
+     "Four of five people earn 25 or less."
+    ],
+    "answer": "Median 22 describes the typical salary better; the one big salary (115) pulls the mean to 40."
+   },
+   "hi": {
+    "problem": "5 कर्मचारियों का मासिक वेतन (₹ हज़ार): 18, 20, 22, 25, 115। माध्यिका और माध्य निकालें। सामान्य वेतन कौन बेहतर बताता है?",
+    "steps": [
+     "पहले से क्रम में; माध्यिका = तीसरा (3) मान = 22।",
+     "माध्य = 200 ÷ 5 = 40।",
+     "पाँच में से चार लोग 25 या कम कमाते हैं।"
+    ],
+    "answer": "माध्यिका 22 सामान्य वेतन बेहतर बताती है; एक बड़ा वेतन (115) माध्य को 40 तक खींच देता है।"
+   }
+  }
+ ]
+}

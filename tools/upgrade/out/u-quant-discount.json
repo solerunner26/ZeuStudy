@@ -1,0 +1,464 @@
+{
+ "id": "u-quant-discount",
+ "subject": "quant",
+ "chapter": "profit_loss",
+ "en": {
+  "title": "Discount: the price after a cut",
+  "idea": "The marked price (MP) is the price printed on the tag. A discount is a cut on the marked price, given as a percentage of the MP. The amount you actually pay is the selling price (SP). So MP = SP + discount: what you pay and what you save always add up to the marked price.\n\nBecause the discount is a percentage of the MP, a d% discount means you pay (100 − d)% of the MP: SP = MP × (100 − d) ÷ 100. A 20% discount on ₹500 saves ₹100 and you pay ₹400, which is 80% of 500.\n\nMethod: 1) Treat the marked price as 100%. 2) Subtract the discount percentage to get the percentage you pay. 3) Multiply the MP by it. To find the discount rate from two prices: discount % = (MP − SP) ÷ MP × 100. For two discounts one after the other, apply them one at a time: the second discount is taken on the already reduced price, so the two rates do not simply add.\n\nIllustration: a bag marked ₹600 has a 5% discount. You pay 95% of 600 = 600 × 95 ÷ 100 = ₹570. You save ₹30, and 570 + 30 = 600.",
+  "example": [
+   "A bag marked ₹600 has a 5% discount. How much do you pay?",
+   "You pay 100 − 5 = 95% of the MP.",
+   "600 × 95 ÷ 100 = 570.",
+   "₹570 — you save ₹30."
+  ]
+ },
+ "hi": {
+  "title": "छूट (Discount): कटौती के बाद की कीमत",
+  "idea": "अंकित मूल्य (Marked price, MP) वह कीमत है जो टैग पर छपी होती है। छूट (discount) अंकित मूल्य पर कटौती है, जो MP के प्रतिशत में दी जाती है। आप असल में जो देते हैं वह विक्रय मूल्य (SP) है। इसलिए MP = SP + छूट: जो आप देते हैं और जो बचाते हैं, उनका जोड़ हमेशा अंकित मूल्य होता है।\n\nक्योंकि छूट MP का प्रतिशत है, d% छूट का अर्थ है आप MP का (100 − d)% देते हैं: SP = MP × (100 − d) ÷ 100। ₹500 पर 20% छूट से ₹100 बचते हैं और आप ₹400 देते हैं, जो 500 का 80% है।\n\nतरीका: 1) अंकित मूल्य को 100% मानें। 2) छूट का प्रतिशत घटाकर देखें कि आप कितना प्रतिशत देते हैं। 3) MP को उससे गुणा करें। दो कीमतों से छूट की दर: छूट % = (MP − SP) ÷ MP × 100। एक के बाद एक दो छूटों में उन्हें बारी-बारी लगाएँ: दूसरी छूट पहले से घटी कीमत पर लगती है, इसलिए दोनों दरें सीधे नहीं जुड़तीं।\n\nउदाहरण: ₹600 अंकित बैग पर 5% छूट है। आप 600 का 95% = 600 × 95 ÷ 100 = ₹570 देते हैं। आप ₹30 बचाते हैं, और 570 + 30 = 600।",
+  "example": [
+   "₹600 अंकित बैग पर 5% छूट है। आप कितने रुपये देंगे?",
+   "आप MP का 100 − 5 = 95% देते हैं।",
+   "600 × 95 ÷ 100 = 570।",
+   "₹570 — आप ₹30 बचाते हैं।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-02-1",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "A bag marked ₹600 has a 5% discount. How many rupees do you pay?",
+    "options": [
+     "600",
+     "30",
+     "570",
+     "630"
+    ],
+    "why": "You pay (100 − 5)% = 95% of the marked price: 600 × 95 ÷ 100 = 570. You save 30.",
+    "alternate": "Find the saving first: 5% of 600 = 30; then 600 − 30 = 570.",
+    "hint": "The discount is a percentage of the marked price; you pay what is left after the cut."
+   },
+   "hi": {
+    "stem": "₹600 के बैग पर 5% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "600",
+     "30",
+     "570",
+     "630"
+    ],
+    "why": "आप अंकित मूल्य का (100 − 5)% = 95% देते हैं: 600 × 95 ÷ 100 = 570। आप 30 बचाते हैं।",
+    "alternate": "पहले बचत निकालें: 600 का 5% = 30; फिर 600 − 30 = 570।",
+    "hint": "छूट अंकित मूल्य का प्रतिशत है; कटौती के बाद जो बचता है वही आप देते हैं।"
+   }
+  },
+  {
+   "id": "Maths-02-2",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "A bag marked ₹700 has a 10% discount. How many rupees do you pay?",
+    "options": [
+     "770",
+     "70",
+     "700",
+     "630"
+    ],
+    "why": "You pay (100 − 10)% = 90% of the marked price: 700 × 90 ÷ 100 = 630. You save 70.",
+    "alternate": "Find the saving first: 10% of 700 = 70; then 700 − 70 = 630.",
+    "hint": "The discount is a percentage of the marked price; you pay what is left after the cut."
+   },
+   "hi": {
+    "stem": "₹700 के बैग पर 10% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "770",
+     "70",
+     "700",
+     "630"
+    ],
+    "why": "आप अंकित मूल्य का (100 − 10)% = 90% देते हैं: 700 × 90 ÷ 100 = 630। आप 70 बचाते हैं।",
+    "alternate": "पहले बचत निकालें: 700 का 10% = 70; फिर 700 − 70 = 630।",
+    "hint": "छूट अंकित मूल्य का प्रतिशत है; कटौती के बाद जो बचता है वही आप देते हैं।"
+   }
+  },
+  {
+   "id": "Maths-02-3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "A bag marked ₹800 has a 15% discount. How many rupees do you pay?",
+    "options": [
+     "680",
+     "800",
+     "120",
+     "920"
+    ],
+    "why": "You pay (100 − 15)% = 85% of the marked price: 800 × 85 ÷ 100 = 680. You save 120.",
+    "alternate": "Find the saving first: 15% of 800 = 120; then 800 − 120 = 680.",
+    "hint": "The discount is a percentage of the marked price; you pay what is left after the cut."
+   },
+   "hi": {
+    "stem": "₹800 के बैग पर 15% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "680",
+     "800",
+     "120",
+     "920"
+    ],
+    "why": "आप अंकित मूल्य का (100 − 15)% = 85% देते हैं: 800 × 85 ÷ 100 = 680। आप 120 बचाते हैं।",
+    "alternate": "पहले बचत निकालें: 800 का 15% = 120; फिर 800 − 120 = 680।",
+    "hint": "छूट अंकित मूल्य का प्रतिशत है; कटौती के बाद जो बचता है वही आप देते हैं।"
+   }
+  },
+  {
+   "id": "Maths-17-1",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "A bag marked ₹900 has a 20% discount. How many rupees do you pay?",
+    "options": [
+     "1080",
+     "180",
+     "900",
+     "720"
+    ],
+    "why": "You pay (100 − 20)% = 80% of the marked price: 900 × 80 ÷ 100 = 720. You save 180.",
+    "alternate": "Find the saving first: 20% of 900 = 180; then 900 − 180 = 720.",
+    "hint": "The discount is a percentage of the marked price; you pay what is left after the cut."
+   },
+   "hi": {
+    "stem": "₹900 के बैग पर 20% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "1080",
+     "180",
+     "900",
+     "720"
+    ],
+    "why": "आप अंकित मूल्य का (100 − 20)% = 80% देते हैं: 900 × 80 ÷ 100 = 720। आप 180 बचाते हैं।",
+    "alternate": "पहले बचत निकालें: 900 का 20% = 180; फिर 900 − 180 = 720।",
+    "hint": "छूट अंकित मूल्य का प्रतिशत है; कटौती के बाद जो बचता है वही आप देते हैं।"
+   }
+  },
+  {
+   "id": "Maths-17-2",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "A bag marked ₹1000 has a 25% discount. How many rupees do you pay?",
+    "options": [
+     "750",
+     "1000",
+     "250",
+     "1250"
+    ],
+    "why": "You pay (100 − 25)% = 75% of the marked price: 1000 × 75 ÷ 100 = 750. You save 250.",
+    "alternate": "Find the saving first: 25% of 1000 = 250; then 1000 − 250 = 750.",
+    "hint": "The discount is a percentage of the marked price; you pay what is left after the cut."
+   },
+   "hi": {
+    "stem": "₹1000 के बैग पर 25% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "750",
+     "1000",
+     "250",
+     "1250"
+    ],
+    "why": "आप अंकित मूल्य का (100 − 25)% = 75% देते हैं: 1000 × 75 ÷ 100 = 750। आप 250 बचाते हैं।",
+    "alternate": "पहले बचत निकालें: 1000 का 25% = 250; फिर 1000 − 250 = 750।",
+    "hint": "छूट अंकित मूल्य का प्रतिशत है; कटौती के बाद जो बचता है वही आप देते हैं।"
+   }
+  },
+  {
+   "id": "Maths-17-3",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A bag marked ₹1100 has a 30% discount. How many rupees do you pay?",
+    "options": [
+     "1430",
+     "770",
+     "330",
+     "1100"
+    ],
+    "why": "You pay (100 − 30)% = 70% of the marked price: 1100 × 70 ÷ 100 = 770. You save 330.",
+    "alternate": "Find the saving first: 30% of 1100 = 330; then 1100 − 330 = 770.",
+    "hint": "The discount is a percentage of the marked price; you pay what is left after the cut."
+   },
+   "hi": {
+    "stem": "₹1100 के बैग पर 30% छूट है। कितने रुपये चुकाएँगे?",
+    "options": [
+     "1430",
+     "770",
+     "330",
+     "1100"
+    ],
+    "why": "आप अंकित मूल्य का (100 − 30)% = 70% देते हैं: 1100 × 70 ÷ 100 = 770। आप 330 बचाते हैं।",
+    "alternate": "पहले बचत निकालें: 1100 का 30% = 330; फिर 1100 − 330 = 770।",
+    "hint": "छूट अंकित मूल्य का प्रतिशत है; कटौती के बाद जो बचता है वही आप देते हैं।"
+   }
+  },
+  {
+   "id": "Maths-17-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "A jacket marked ₹2400 is sold for ₹1800. What is the discount percentage?",
+    "options": [
+     "33.33%",
+     "30%",
+     "25%",
+     "20%"
+    ],
+    "why": "Discount = 2400 − 1800 = 600. Discount % = 600 ÷ 2400 × 100 = 25.",
+    "alternate": "SP ÷ MP = 1800 ÷ 2400 = 3/4 = 75%, so the discount is 100 − 75 = 25%.",
+    "hint": "Divide the saving by the marked price, not by the price paid."
+   },
+   "hi": {
+    "stem": "₹2400 अंकित जैकेट ₹1800 में बेची गई। छूट प्रतिशत क्या है?",
+    "options": [
+     "33.33%",
+     "30%",
+     "25%",
+     "20%"
+    ],
+    "why": "छूट = 2400 − 1800 = 600। छूट % = 600 ÷ 2400 × 100 = 25।",
+    "alternate": "SP ÷ MP = 1800 ÷ 2400 = 3/4 = 75%, तो छूट 100 − 75 = 25% है।",
+    "hint": "बचत को अंकित मूल्य से भाग दें, चुकाई गई कीमत से नहीं।"
+   }
+  },
+  {
+   "id": "Maths-17-5",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "A shop gives two successive discounts of 10% and 20% on an item marked ₹5000. How much does the customer pay?",
+    "options": [
+     "3600",
+     "3500",
+     "3750",
+     "4000"
+    ],
+    "why": "After 10%: 5000 × 90 ÷ 100 = 4500. After 20% on 4500: 4500 × 80 ÷ 100 = 3600.",
+    "alternate": "Single discount = 100 − (90 × 80 ÷ 100) = 100 − 72 = 28%, and 72% of 5000 = 3600.",
+    "hint": "Apply the second discount to the reduced price; do not add 10% and 20%."
+   },
+   "hi": {
+    "stem": "एक दुकान ₹5000 अंकित वस्तु पर 10% और 20% की दो क्रमिक छूटें देती है। ग्राहक कितने रुपये देगा?",
+    "options": [
+     "3600",
+     "3500",
+     "3750",
+     "4000"
+    ],
+    "why": "10% के बाद: 5000 × 90 ÷ 100 = 4500। 4500 पर 20% के बाद: 4500 × 80 ÷ 100 = 3600।",
+    "alternate": "एक बराबर छूट = 100 − (90 × 80 ÷ 100) = 100 − 72 = 28%, और 5000 का 72% = 3600।",
+    "hint": "दूसरी छूट घटी हुई कीमत पर लगाएँ; 10% और 20% को न जोड़ें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Every sale in a shop or online store shows a marked price and a discount. SSC asks discount questions in every Quant section, often together with profit: the price after one or two discounts, the discount rate, or the marked price needed to still earn a profit. The common traps are adding two discounts and taking the discount on the wrong price.",
+   "examples": [
+    {
+     "text": "MP ₹1000, discount 10%: you pay ₹900.",
+     "note": "You pay 90% and save ₹100."
+    },
+    {
+     "text": "MP ₹800, SP ₹680: discount = 120 ÷ 800 × 100 = 15%.",
+     "note": "Divide the saving by the marked price."
+    },
+    {
+     "text": "Discounts of 20% and then 10% on ₹1000: 1000 → 800 → 720.",
+     "note": "The second discount is on ₹800, so the total discount is 28%, not 30%."
+    },
+    {
+     "text": "SP ₹450 after a 25% discount: MP = 450 × 100 ÷ 75 = ₹600.",
+     "note": "SP is 75% of MP; scale it back to 100%."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Two discounts do not simply add.",
+     "note": "20% and then 10% is 28% in all: 100 → 80 → 72."
+    },
+    {
+     "text": "Discount is on the marked price; profit is on the cost price.",
+     "note": "In mixed questions, keep the two bases apart."
+    }
+   ]
+  },
+  "hi": {
+   "why": "दुकान या ऑनलाइन स्टोर की हर सेल में अंकित मूल्य और छूट दिखती है। SSC हर Quant भाग में छूट के प्रश्न पूछता है, अक्सर लाभ के साथ: एक या दो छूटों के बाद कीमत, छूट की दर, या लाभ बनाए रखने के लिए ज़रूरी अंकित मूल्य। आम जाल हैं दो छूटों को सीधे जोड़ देना और छूट को गलत कीमत पर लेना।",
+   "examples": [
+    {
+     "text": "MP ₹1000, छूट 10%: आप ₹900 देते हैं।",
+     "note": "आप 90% देते हैं और ₹100 बचाते हैं।"
+    },
+    {
+     "text": "MP ₹800, SP ₹680: छूट = 120 ÷ 800 × 100 = 15%।",
+     "note": "बचत को अंकित मूल्य से भाग दें।"
+    },
+    {
+     "text": "₹1000 पर पहले 20% फिर 10% छूट: 1000 → 800 → 720।",
+     "note": "दूसरी छूट ₹800 पर है, इसलिए कुल छूट 28% है, 30% नहीं।"
+    },
+    {
+     "text": "25% छूट के बाद SP ₹450: MP = 450 × 100 ÷ 75 = ₹600।",
+     "note": "SP, MP का 75% है; उसे 100% पर वापस लाएँ।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "दो छूटें सीधे नहीं जुड़तीं।",
+     "note": "पहले 20% फिर 10% कुल 28% है: 100 → 80 → 72।"
+    },
+    {
+     "text": "छूट अंकित मूल्य पर है; लाभ क्रय मूल्य पर।",
+     "note": "मिले-जुले प्रश्नों में दोनों आधार अलग रखें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Bag marked ₹600 with a 5% discount",
+    "parts": [
+     {
+      "text": "Marked price ₹600",
+      "tag": "100%: the price on the tag"
+     },
+     {
+      "text": "− discount ₹30",
+      "tag": "5% of the marked price"
+     },
+     {
+      "text": "= you pay ₹570",
+      "tag": "95% of the marked price"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "₹600 अंकित बैग पर 5% छूट",
+    "parts": [
+     {
+      "text": "अंकित मूल्य ₹600",
+      "tag": "100%: टैग पर छपी कीमत"
+     },
+     {
+      "text": "− छूट ₹30",
+      "tag": "अंकित मूल्य का 5%"
+     },
+     {
+      "text": "= आप देते हैं ₹570",
+      "tag": "अंकित मूल्य का 95%"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A bag marked ₹600 has a 5% discount. How much do you pay?",
+    "steps": [
+     "You pay 100 − 5 = 95% of the MP.",
+     "600 × 95 ÷ 100 = 570."
+    ],
+    "answer": "₹570 — you save ₹30."
+   },
+   "hi": {
+    "problem": "₹600 अंकित बैग पर 5% छूट है। आप कितने रुपये देंगे?",
+    "steps": [
+     "आप MP का 100 − 5 = 95% देते हैं।",
+     "600 × 95 ÷ 100 = 570।"
+    ],
+    "answer": "₹570 — आप ₹30 बचाते हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A shirt marked ₹1250 is sold for ₹1000. Find the discount percentage.",
+    "steps": [
+     "Discount = 1250 − 1000 = 250.",
+     "250 ÷ 1250 × 100 = 20."
+    ],
+    "answer": "20%."
+   },
+   "hi": {
+    "problem": "₹1250 अंकित कमीज़ ₹1000 में बेची गई। छूट प्रतिशत ज्ञात करें।",
+    "steps": [
+     "छूट = 1250 − 1000 = 250।",
+     "250 ÷ 1250 × 100 = 20।"
+    ],
+    "answer": "20%।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the single discount equal to two successive discounts of 20% and 15%.",
+    "steps": [
+     "Start with 100.",
+     "After 20%: 80.",
+     "After 15% of 80 (that is 12): 68.",
+     "Total cut = 100 − 68 = 32."
+    ],
+    "answer": "32%."
+   },
+   "hi": {
+    "problem": "20% और 15% की दो क्रमिक छूटों के बराबर एक छूट ज्ञात करें।",
+    "steps": [
+     "100 से शुरू करें।",
+     "20% के बाद: 80।",
+     "80 का 15% (यानी 12) घटाने के बाद: 68।",
+     "कुल कटौती = 100 − 68 = 32।"
+    ],
+    "answer": "32%।"
+   }
+  },
+  {
+   "en": {
+    "problem": "After a 20% discount a watch costs ₹1600. What is its marked price?",
+    "steps": [
+     "SP = 80% of MP.",
+     "MP = 1600 × 100 ÷ 80 = 2000."
+    ],
+    "answer": "₹2000."
+   },
+   "hi": {
+    "problem": "20% छूट के बाद एक घड़ी ₹1600 की है। उसका अंकित मूल्य क्या है?",
+    "steps": [
+     "SP = MP का 80%।",
+     "MP = 1600 × 100 ÷ 80 = 2000।"
+    ],
+    "answer": "₹2000।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A shopkeeper marks an item 40% above its cost price of ₹500 and gives a 10% discount. Find his profit percentage.",
+    "steps": [
+     "MP = 500 × 140 ÷ 100 = 700.",
+     "SP = 700 × 90 ÷ 100 = 630.",
+     "Profit = 630 − 500 = 130.",
+     "Profit % = 130 ÷ 500 × 100 = 26."
+    ],
+    "answer": "26% profit."
+   },
+   "hi": {
+    "problem": "दुकानदार ₹500 क्रय मूल्य वाली वस्तु पर 40% अधिक कीमत अंकित करता है और 10% छूट देता है। उसका लाभ प्रतिशत ज्ञात करें।",
+    "steps": [
+     "MP = 500 × 140 ÷ 100 = 700।",
+     "SP = 700 × 90 ÷ 100 = 630।",
+     "लाभ = 630 − 500 = 130।",
+     "लाभ % = 130 ÷ 500 × 100 = 26।"
+    ],
+    "answer": "26% लाभ।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "id": "u-reasoning-turns",
+ "subject": "reasoning",
+ "chapter": "direction",
+ "en": {
+  "title": "Turns",
+  "idea": "A right turn moves clockwise by a quarter circle. An about-turn reverses direction.",
+  "example": [
+   "North → right → East"
+  ]
+ },
+ "hi": {
+  "title": "दिशा परिवर्तन",
+  "idea": "दाएँ मुड़ना घड़ी की दिशा में चौथाई चक्कर है। पीछे मुड़ने पर दिशा उलटती है।",
+  "example": [
+   "उत्तर → दाएँ → पूर्व"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-04-1",
+   "answer": 1,
+   "en": {
+    "stem": "Face East. Follow these turns: right, left, left. Which way are you facing?",
+    "options": [
+     "West",
+     "North",
+     "East",
+     "South"
+    ],
+    "why": "East → South → East → North",
+    "alternate": "Rotate a pencil after each instruction. Your left changes when you turn.",
+    "hint": "A right turn moves clockwise by a quarter circle. An about-turn reverses direction."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख पूर्व की ओर है। क्रम से मुड़ें: दाएँ, बाएँ, बाएँ। अंत में मुख किस ओर है?",
+    "options": [
+     "पश्चिम",
+     "उत्तर",
+     "पूर्व",
+     "दक्षिण"
+    ],
+    "why": "पूर्व → दक्षिण → पूर्व → उत्तर",
+    "alternate": "हर निर्देश पर पेंसिल घुमाएँ। मुड़ने के साथ आपका बायाँ भी बदलता है।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में चौथाई चक्कर है। पीछे मुड़ने पर दिशा उलटती है।"
+   }
+  },
+  {
+   "id": "reasoning-04-2",
+   "answer": 0,
+   "en": {
+    "stem": "Face South. Follow these turns: left, right, right. Which way are you facing?",
+    "options": [
+     "West",
+     "North",
+     "South",
+     "East"
+    ],
+    "why": "South → East → South → West",
+    "alternate": "Rotate a pencil after each instruction. Your left changes when you turn.",
+    "hint": "A right turn moves clockwise by a quarter circle. An about-turn reverses direction."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख दक्षिण की ओर है। क्रम से मुड़ें: बाएँ, दाएँ, दाएँ। अंत में मुख किस ओर है?",
+    "options": [
+     "पश्चिम",
+     "उत्तर",
+     "दक्षिण",
+     "पूर्व"
+    ],
+    "why": "दक्षिण → पूर्व → दक्षिण → पश्चिम",
+    "alternate": "हर निर्देश पर पेंसिल घुमाएँ। मुड़ने के साथ आपका बायाँ भी बदलता है।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में चौथाई चक्कर है। पीछे मुड़ने पर दिशा उलटती है।"
+   }
+  },
+  {
+   "id": "reasoning-14-1",
+   "answer": 3,
+   "en": {
+    "stem": "Face South. Follow these turns: left, turn around, right, right. Which way are you facing?",
+    "options": [
+     "West",
+     "South",
+     "North",
+     "East"
+    ],
+    "why": "South → East → West → North → East",
+    "alternate": "Rotate a pencil after each instruction. Your left changes when you turn.",
+    "hint": "A right turn moves clockwise by a quarter circle. An about-turn reverses direction."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख दक्षिण की ओर है। क्रम से मुड़ें: बाएँ, पीछे मुड़ें, दाएँ, दाएँ। अंत में मुख किस ओर है?",
+    "options": [
+     "पश्चिम",
+     "दक्षिण",
+     "उत्तर",
+     "पूर्व"
+    ],
+    "why": "दक्षिण → पूर्व → पश्चिम → उत्तर → पूर्व",
+    "alternate": "हर निर्देश पर पेंसिल घुमाएँ। मुड़ने के साथ आपका बायाँ भी बदलता है।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में चौथाई चक्कर है। पीछे मुड़ने पर दिशा उलटती है।"
+   }
+  },
+  {
+   "id": "reasoning-14-2",
+   "answer": 2,
+   "en": {
+    "stem": "Face West. Follow these turns: right, turn around, left, left. Which way are you facing?",
+    "options": [
+     "East",
+     "West",
+     "North",
+     "South"
+    ],
+    "why": "West → North → South → East → North",
+    "alternate": "Rotate a pencil after each instruction. Your left changes when you turn.",
+    "hint": "A right turn moves clockwise by a quarter circle. An about-turn reverses direction."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख पश्चिम की ओर है। क्रम से मुड़ें: दाएँ, पीछे मुड़ें, बाएँ, बाएँ। अंत में मुख किस ओर है?",
+    "options": [
+     "पूर्व",
+     "पश्चिम",
+     "उत्तर",
+     "दक्षिण"
+    ],
+    "why": "पश्चिम → उत्तर → दक्षिण → पूर्व → उत्तर",
+    "alternate": "हर निर्देश पर पेंसिल घुमाएँ। मुड़ने के साथ आपका बायाँ भी बदलता है।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में चौथाई चक्कर है। पीछे मुड़ने पर दिशा उलटती है।"
+   }
+  },
+  {
+   "id": "reasoning-24-1",
+   "answer": 0,
+   "en": {
+    "stem": "Face West. Follow these turns: turn around, left, right, left, turn around. Which way are you facing?",
+    "options": [
+     "South",
+     "North",
+     "East",
+     "West"
+    ],
+    "why": "West → East → North → East → North → South",
+    "alternate": "Rotate a pencil after each instruction. Your left changes when you turn.",
+    "hint": "A right turn moves clockwise by a quarter circle. An about-turn reverses direction."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख पश्चिम की ओर है। क्रम से मुड़ें: पीछे मुड़ें, बाएँ, दाएँ, बाएँ, पीछे मुड़ें। अंत में मुख किस ओर है?",
+    "options": [
+     "दक्षिण",
+     "उत्तर",
+     "पूर्व",
+     "पश्चिम"
+    ],
+    "why": "पश्चिम → पूर्व → उत्तर → पूर्व → उत्तर → दक्षिण",
+    "alternate": "हर निर्देश पर पेंसिल घुमाएँ। मुड़ने के साथ आपका बायाँ भी बदलता है।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में चौथाई चक्कर है। पीछे मुड़ने पर दिशा उलटती है।"
+   }
+  },
+  {
+   "id": "reasoning-24-2",
+   "answer": 1,
+   "en": {
+    "stem": "Face North. Follow these turns: turn around, right, left, right, turn around. Which way are you facing?",
+    "options": [
+     "North",
+     "East",
+     "West",
+     "South"
+    ],
+    "why": "North → South → West → South → West → East",
+    "alternate": "Rotate a pencil after each instruction. Your left changes when you turn.",
+    "hint": "A right turn moves clockwise by a quarter circle. An about-turn reverses direction."
+   },
+   "hi": {
+    "stem": "शुरुआत में मुख उत्तर की ओर है। क्रम से मुड़ें: पीछे मुड़ें, दाएँ, बाएँ, दाएँ, पीछे मुड़ें। अंत में मुख किस ओर है?",
+    "options": [
+     "उत्तर",
+     "पूर्व",
+     "पश्चिम",
+     "दक्षिण"
+    ],
+    "why": "उत्तर → दक्षिण → पश्चिम → दक्षिण → पश्चिम → पूर्व",
+    "alternate": "हर निर्देश पर पेंसिल घुमाएँ। मुड़ने के साथ आपका बायाँ भी बदलता है।",
+    "hint": "दाएँ मुड़ना घड़ी की दिशा में चौथाई चक्कर है। पीछे मुड़ने पर दिशा उलटती है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

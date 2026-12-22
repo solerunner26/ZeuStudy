@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-ratio-shares",
+ "subject": "quant",
+ "chapter": "ratio",
+ "en": {
+  "title": "Ratio shares",
+  "idea": "Ratio terms count equal shares, not rupees. Sum the terms to find the number of shares.",
+  "example": [
+   "Ria and Aman divide ₹306 in the ratio 8:10. How many rupees does Aman get?",
+   "One share is ₹17. Aman gets 10 shares.",
+   "306 ÷ (8 + 10) × 10 = 170"
+  ]
+ },
+ "hi": {
+  "title": "अनुपात में बँटवारा",
+  "idea": "अनुपात की संख्याएँ बराबर हिस्से बताती हैं, रुपये नहीं। कुल हिस्सों के लिए दोनों संख्याएँ जोड़ें।",
+  "example": [
+   "रिया और अमन ₹306 को 8:10 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+   "एक हिस्सा ₹17 है। अमन के 10 हिस्से हैं।",
+   "306 ÷ (8 + 10) × 10 = 170"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-04-1",
+   "answer": 0,
+   "en": {
+    "stem": "Ria and Aman divide ₹66 in the ratio 2:4. How many rupees does Aman get?",
+    "options": [
+     "44",
+     "22",
+     "11",
+     "66"
+    ],
+    "why": "One share is ₹11. Aman gets 4 shares.\n66 ÷ (2 + 4) × 4 = 44",
+    "alternate": "Check the order of names. The second name takes the second term.",
+    "hint": "Ratio terms count equal shares, not rupees. Sum the terms to find the number of shares."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹66 को 2:4 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "44",
+     "22",
+     "11",
+     "66"
+    ],
+    "why": "एक हिस्सा ₹11 है। अमन के 4 हिस्से हैं।\n66 ÷ (2 + 4) × 4 = 44",
+    "alternate": "नामों का क्रम देखें। दूसरे नाम का हिस्सा अनुपात की दूसरी संख्या से तय होता है।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से बताती हैं, रुपये नहीं। कुल हिस्सों के लिए दोनों संख्याएँ जोड़ें।"
+   }
+  },
+  {
+   "id": "Maths-04-2",
+   "answer": 1,
+   "en": {
+    "stem": "Ria and Aman divide ₹96 in the ratio 3:5. How many rupees does Aman get?",
+    "options": [
+     "96",
+     "60",
+     "12",
+     "36"
+    ],
+    "why": "One share is ₹12. Aman gets 5 shares.\n96 ÷ (3 + 5) × 5 = 60",
+    "alternate": "Check the order of names. The second name takes the second term.",
+    "hint": "Ratio terms count equal shares, not rupees. Sum the terms to find the number of shares."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹96 को 3:5 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "96",
+     "60",
+     "12",
+     "36"
+    ],
+    "why": "एक हिस्सा ₹12 है। अमन के 5 हिस्से हैं।\n96 ÷ (3 + 5) × 5 = 60",
+    "alternate": "नामों का क्रम देखें। दूसरे नाम का हिस्सा अनुपात की दूसरी संख्या से तय होता है।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से बताती हैं, रुपये नहीं। कुल हिस्सों के लिए दोनों संख्याएँ जोड़ें।"
+   }
+  },
+  {
+   "id": "Maths-04-3",
+   "answer": 2,
+   "en": {
+    "stem": "Ria and Aman divide ₹130 in the ratio 4:6. How many rupees does Aman get?",
+    "options": [
+     "52",
+     "13",
+     "78",
+     "130"
+    ],
+    "why": "One share is ₹13. Aman gets 6 shares.\n130 ÷ (4 + 6) × 6 = 78",
+    "alternate": "Check the order of names. The second name takes the second term.",
+    "hint": "Ratio terms count equal shares, not rupees. Sum the terms to find the number of shares."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹130 को 4:6 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "52",
+     "13",
+     "78",
+     "130"
+    ],
+    "why": "एक हिस्सा ₹13 है। अमन के 6 हिस्से हैं।\n130 ÷ (4 + 6) × 6 = 78",
+    "alternate": "नामों का क्रम देखें। दूसरे नाम का हिस्सा अनुपात की दूसरी संख्या से तय होता है।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से बताती हैं, रुपये नहीं। कुल हिस्सों के लिए दोनों संख्याएँ जोड़ें।"
+   }
+  },
+  {
+   "id": "Maths-19-1",
+   "answer": 1,
+   "en": {
+    "stem": "Ria and Aman divide ₹168 in the ratio 5:7. How many rupees does Aman get?",
+    "options": [
+     "168",
+     "98",
+     "14",
+     "70"
+    ],
+    "why": "One share is ₹14. Aman gets 7 shares.\n168 ÷ (5 + 7) × 7 = 98",
+    "alternate": "Check the order of names. The second name takes the second term.",
+    "hint": "Ratio terms count equal shares, not rupees. Sum the terms to find the number of shares."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹168 को 5:7 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "168",
+     "98",
+     "14",
+     "70"
+    ],
+    "why": "एक हिस्सा ₹14 है। अमन के 7 हिस्से हैं।\n168 ÷ (5 + 7) × 7 = 98",
+    "alternate": "नामों का क्रम देखें। दूसरे नाम का हिस्सा अनुपात की दूसरी संख्या से तय होता है।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से बताती हैं, रुपये नहीं। कुल हिस्सों के लिए दोनों संख्याएँ जोड़ें।"
+   }
+  },
+  {
+   "id": "Maths-19-2",
+   "answer": 2,
+   "en": {
+    "stem": "Ria and Aman divide ₹210 in the ratio 6:8. How many rupees does Aman get?",
+    "options": [
+     "90",
+     "15",
+     "120",
+     "210"
+    ],
+    "why": "One share is ₹15. Aman gets 8 shares.\n210 ÷ (6 + 8) × 8 = 120",
+    "alternate": "Check the order of names. The second name takes the second term.",
+    "hint": "Ratio terms count equal shares, not rupees. Sum the terms to find the number of shares."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹210 को 6:8 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "90",
+     "15",
+     "120",
+     "210"
+    ],
+    "why": "एक हिस्सा ₹15 है। अमन के 8 हिस्से हैं।\n210 ÷ (6 + 8) × 8 = 120",
+    "alternate": "नामों का क्रम देखें। दूसरे नाम का हिस्सा अनुपात की दूसरी संख्या से तय होता है।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से बताती हैं, रुपये नहीं। कुल हिस्सों के लिए दोनों संख्याएँ जोड़ें।"
+   }
+  },
+  {
+   "id": "Maths-19-3",
+   "answer": 3,
+   "en": {
+    "stem": "Ria and Aman divide ₹256 in the ratio 7:9. How many rupees does Aman get?",
+    "options": [
+     "256",
+     "16",
+     "112",
+     "144"
+    ],
+    "why": "One share is ₹16. Aman gets 9 shares.\n256 ÷ (7 + 9) × 9 = 144",
+    "alternate": "Check the order of names. The second name takes the second term.",
+    "hint": "Ratio terms count equal shares, not rupees. Sum the terms to find the number of shares."
+   },
+   "hi": {
+    "stem": "रिया और अमन ₹256 को 7:9 में बाँटते हैं। अमन को कितने रुपये मिलते हैं?",
+    "options": [
+     "256",
+     "16",
+     "112",
+     "144"
+    ],
+    "why": "एक हिस्सा ₹16 है। अमन के 9 हिस्से हैं।\n256 ÷ (7 + 9) × 9 = 144",
+    "alternate": "नामों का क्रम देखें। दूसरे नाम का हिस्सा अनुपात की दूसरी संख्या से तय होता है।",
+    "hint": "अनुपात की संख्याएँ बराबर हिस्से बताती हैं, रुपये नहीं। कुल हिस्सों के लिए दोनों संख्याएँ जोड़ें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,418 @@
+{
+ "id": "u-ga-religious-freedom",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Freedom of religion: Articles 25 to 28",
+  "idea": "India is a secular State: it has no official religion and treats all religions equally. Articles 25 to 28, in Part III, protect freedom of religion, and each one protects a different thing.\n\nArticle 25 is the right of every individual. All persons, citizens or not, have freedom of conscience (to believe what they choose in their own mind) and the right freely to profess (declare), practise and propagate (spread) religion. This is subject to public order, morality and health, and the State may still regulate economic, financial or political activity linked to religion and make laws for social reform. The Article itself says that wearing and carrying a kirpan is included in the profession of the Sikh religion.\n\nArticle 26 is the right of groups. Every religious denomination, or any section of it, may set up and maintain institutions for religious and charitable purposes, manage its own affairs in matters of religion, and own, acquire and administer property according to law.\n\nArticle 27 says no one can be forced to pay a tax whose money is used to promote a particular religion. Article 28 says no religious instruction shall be given in an educational institution wholly maintained out of State funds.\n\nMethod: 1) One person's belief or worship → Article 25. 2) A community managing its own religious affairs, institutions or property → Article 26. 3) A tax to promote one religion → Article 27; religious teaching in a fully State-funded school → Article 28. Illustration: a person choosing how to pray → Article 25; a religious trust running its own place of worship → Article 26.",
+  "example": [
+   "Which Article protects a person's freedom of conscience?",
+   "Conscience is an individual's inner belief.",
+   "Individual religious freedom is in Article 25.",
+   "Article 25."
+  ]
+ },
+ "hi": {
+  "title": "धर्म की स्वतंत्रता: अनुच्छेद 25 से 28",
+  "idea": "भारत एक धर्मनिरपेक्ष (secular) राज्य है: इसका कोई सरकारी धर्म नहीं है और यह सभी धर्मों से बराबर व्यवहार करता है। भाग III के अनुच्छेद 25 से 28 धर्म की स्वतंत्रता की रक्षा करते हैं, और हर अनुच्छेद अलग चीज़ बचाता है।\n\nअनुच्छेद 25 हर व्यक्ति का अधिकार है। सभी व्यक्तियों को, नागरिक हों या नहीं, अंतःकरण की स्वतंत्रता (freedom of conscience – मन में अपनी पसंद का विश्वास रखना) और धर्म को खुलकर मानने (profess), आचरण करने (practise) और प्रचार करने (propagate) का अधिकार है। यह लोक व्यवस्था, नैतिकता और स्वास्थ्य के अधीन है, और राज्य धर्म से जुड़ी आर्थिक, वित्तीय या राजनीतिक गतिविधियों का नियमन और सामाजिक सुधार के क़ानून बना सकता है। अनुच्छेद में ही लिखा है कि कृपाण पहनना और रखना सिख धर्म को मानने में शामिल है।\n\nअनुच्छेद 26 समूहों का अधिकार है। हर धार्मिक संप्रदाय (religious denomination) या उसका कोई भाग धार्मिक और परोपकारी कामों के लिए संस्थाएँ बना और चला सकता है, धर्म के मामलों में अपने कार्यों का प्रबंधन कर सकता है, और क़ानून के अनुसार संपत्ति रख, ख़रीद और संभाल सकता है।\n\nअनुच्छेद 27 कहता है कि किसी को ऐसा कर देने के लिए मजबूर नहीं किया जा सकता जिसका पैसा किसी ख़ास धर्म को बढ़ाने में लगे। अनुच्छेद 28 कहता है कि पूरी तरह राज्य के पैसे से चलने वाली शिक्षा संस्था में धार्मिक शिक्षा नहीं दी जाएगी।\n\nतरीका: 1) एक व्यक्ति का विश्वास या पूजा → अनुच्छेद 25। 2) कोई समुदाय अपने धार्मिक मामले, संस्थाएँ या संपत्ति संभाले → अनुच्छेद 26। 3) किसी एक धर्म के लिए कर → अनुच्छेद 27; पूरी तरह सरकारी पैसे वाले स्कूल में धार्मिक शिक्षा → अनुच्छेद 28। उदाहरण: कोई व्यक्ति कैसे प्रार्थना करे → अनुच्छेद 25; कोई धार्मिक ट्रस्ट अपना पूजा स्थल चलाए → अनुच्छेद 26।",
+  "example": [
+   "किस अनुच्छेद में व्यक्ति की अंतःकरण की स्वतंत्रता है?",
+   "अंतःकरण व्यक्ति का भीतरी विश्वास है।",
+   "व्यक्ति की धार्मिक स्वतंत्रता अनुच्छेद 25 में है।",
+   "अनुच्छेद 25।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_04_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which provision expressly protects a person's freedom of conscience?",
+    "options": [
+     "Article 25",
+     "Article 26",
+     "Article 226",
+     "Article 19"
+    ],
+    "why": "Article 25 gives all persons freedom of conscience and the right to profess, practise and propagate religion.",
+    "alternate": "Article 26 is for groups (denominations); freedom of conscience belongs to the individual.",
+    "hint": "A person's own belief – the first Article of the group 25 to 28."
+   },
+   "hi": {
+    "stem": "व्यक्ति की अंतःकरण की स्वतंत्रता किसमें स्पष्ट है?",
+    "options": [
+     "अनुच्छेद 25",
+     "अनुच्छेद 26",
+     "अनुच्छेद 226",
+     "अनुच्छेद 19"
+    ],
+    "why": "अनुच्छेद 25 सभी व्यक्तियों को अंतःकरण की स्वतंत्रता और धर्म को मानने, आचरण और प्रचार का अधिकार देता है।",
+    "alternate": "अनुच्छेद 26 समूहों (संप्रदायों) के लिए है; अंतःकरण की स्वतंत्रता व्यक्ति की है।",
+    "hint": "व्यक्ति का अपना विश्वास – 25 से 28 के समूह का पहला अनुच्छेद।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_04_2",
+   "answer": 2,
+   "en": {
+    "stem": "A denomination wants to manage its own affairs in religion.",
+    "options": [
+     "Article 25",
+     "Article 21A",
+     "Article 26",
+     "Article 19"
+    ],
+    "why": "Article 26 lets every religious denomination manage its own affairs in matters of religion.",
+    "alternate": "Ask who holds the right: a group → Article 26; an individual → Article 25.",
+    "hint": "The word 'denomination' points to which Article?"
+   },
+   "hi": {
+    "stem": "एक संप्रदाय अपने धार्मिक मामलों का प्रबंधन करना चाहता है।",
+    "options": [
+     "अनुच्छेद 25",
+     "अनुच्छेद 21A",
+     "अनुच्छेद 26",
+     "अनुच्छेद 19"
+    ],
+    "why": "अनुच्छेद 26 हर धार्मिक संप्रदाय को धर्म के मामलों में अपने कार्यों का प्रबंधन करने देता है।",
+    "alternate": "पूछें कि अधिकार किसका है: समूह → अनुच्छेद 26; व्यक्ति → अनुच्छेद 25।",
+    "hint": "'संप्रदाय' शब्द किस अनुच्छेद की ओर इशारा करता है?"
+   },
+   "level": 2
+  },
+  {
+   "id": "GA_04_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Which Article says that wearing and carrying a kirpan is included in the profession of the Sikh religion?",
+    "options": [
+     "Article 25",
+     "Article 26",
+     "Article 29",
+     "Article 30"
+    ],
+    "why": "This is an Explanation attached to Article 25.",
+    "alternate": "Articles 29 and 30 are cultural and educational rights of minorities.",
+    "hint": "It is about an individual's practice."
+   },
+   "hi": {
+    "stem": "कौन सा अनुच्छेद कहता है कि कृपाण पहनना और रखना सिख धर्म को मानने में शामिल है?",
+    "options": [
+     "अनुच्छेद 25",
+     "अनुच्छेद 26",
+     "अनुच्छेद 29",
+     "अनुच्छेद 30"
+    ],
+    "why": "यह अनुच्छेद 25 से जुड़ा एक स्पष्टीकरण (Explanation) है।",
+    "alternate": "अनुच्छेद 29 और 30 अल्पसंख्यकों के सांस्कृतिक और शैक्षिक अधिकार हैं।",
+    "hint": "यह एक व्यक्ति के आचरण के बारे में है।"
+   }
+  },
+  {
+   "id": "GA_04_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Article 27 provides that:",
+    "options": [
+     "Every person may propagate religion",
+     "Religious denominations may own property",
+     "No person shall be compelled to pay taxes for promoting a particular religion",
+     "Minorities may set up educational institutions"
+    ],
+    "why": "Article 27 bars taxes whose money is spent on promoting a particular religion.",
+    "alternate": "Propagation is Article 25, denomination property is Article 26, and minority institutions are Article 30.",
+    "hint": "Link 27 with 'tax'."
+   },
+   "hi": {
+    "stem": "अनुच्छेद 27 क्या प्रावधान करता है?",
+    "options": [
+     "हर व्यक्ति धर्म का प्रचार कर सकता है",
+     "धार्मिक संप्रदाय संपत्ति रख सकते हैं",
+     "किसी व्यक्ति को किसी ख़ास धर्म को बढ़ाने के लिए कर देने पर मजबूर नहीं किया जाएगा",
+     "अल्पसंख्यक शिक्षा संस्थाएँ बना सकते हैं"
+    ],
+    "why": "अनुच्छेद 27 ऐसे करों को मना करता है जिनका पैसा किसी ख़ास धर्म को बढ़ाने में लगे।",
+    "alternate": "प्रचार अनुच्छेद 25, संप्रदाय की संपत्ति अनुच्छेद 26, और अल्पसंख्यक संस्थाएँ अनुच्छेद 30 में हैं।",
+    "hint": "27 को 'कर' से जोड़ें।"
+   }
+  },
+  {
+   "id": "GA_04_5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Freedom of religion under Article 25 is subject to:",
+    "options": [
+     "Public order, morality and health",
+     "The approval of the religious head",
+     "The permission of the Governor",
+     "The rules of each denomination"
+    ],
+    "why": "Article 25 begins 'subject to public order, morality and health'.",
+    "alternate": "The State, not a religious head or Governor's permission, sets limits – and only on these grounds and for reform.",
+    "hint": "Three grounds that protect society as a whole."
+   },
+   "hi": {
+    "stem": "अनुच्छेद 25 की धार्मिक स्वतंत्रता किसके अधीन है?",
+    "options": [
+     "लोक व्यवस्था, नैतिकता और स्वास्थ्य",
+     "धार्मिक प्रमुख की मंज़ूरी",
+     "राज्यपाल की अनुमति",
+     "हर संप्रदाय के नियम"
+    ],
+    "why": "अनुच्छेद 25 'लोक व्यवस्था, नैतिकता और स्वास्थ्य के अधीन' से शुरू होता है।",
+    "alternate": "सीमाएँ राज्य तय करता है, धार्मिक प्रमुख या राज्यपाल की अनुमति नहीं – और केवल इन आधारों व सुधार के लिए।",
+    "hint": "तीन आधार जो पूरे समाज की रक्षा करते हैं।"
+   }
+  },
+  {
+   "id": "GA_04_6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Which statement is correct?",
+    "options": [
+     "Article 25 applies only to citizens",
+     "Article 28 allows religious instruction in schools wholly maintained by State funds",
+     "Article 26 gives rights to religious denominations",
+     "Article 27 allows a tax for one religion if Parliament agrees"
+    ],
+    "why": "Article 26 is the group right of religious denominations.",
+    "alternate": "Article 25 covers all persons, Article 28 bars such instruction, and Article 27 bars such a tax.",
+    "hint": "Three statements reverse what the Article says."
+   },
+   "hi": {
+    "stem": "कौन सा कथन सही है?",
+    "options": [
+     "अनुच्छेद 25 केवल नागरिकों पर लागू होता है",
+     "अनुच्छेद 28 पूरी तरह राज्य के पैसे से चलने वाले स्कूलों में धार्मिक शिक्षा की अनुमति देता है",
+     "अनुच्छेद 26 धार्मिक संप्रदायों को अधिकार देता है",
+     "संसद सहमत हो तो अनुच्छेद 27 एक धर्म के लिए कर की अनुमति देता है"
+    ],
+    "why": "अनुच्छेद 26 धार्मिक संप्रदायों का समूह अधिकार है।",
+    "alternate": "अनुच्छेद 25 सभी व्यक्तियों पर लागू है, अनुच्छेद 28 ऐसी शिक्षा मना करता है, और अनुच्छेद 27 ऐसा कर मना करता है।",
+    "hint": "तीन कथन अनुच्छेद की बात को उलट देते हैं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Religious freedom is central to India's secular democracy and comes up often in court cases and news about temples, festivals and institutions. Knowing which Article protects whom avoids confusion. SSC asks which Article gives freedom of conscience, which protects denominations, what Articles 27 and 28 forbid, and facts like the kirpan explanation.",
+   "examples": [
+    {
+     "text": "A person chooses how and when to pray.",
+     "note": "Freedom of conscience and to practise – Article 25."
+    },
+    {
+     "text": "A Sikh wears and carries a kirpan.",
+     "note": "Expressly included in Article 25."
+    },
+    {
+     "text": "A religious denomination manages its own temple and its property.",
+     "note": "Group right – Article 26."
+    },
+    {
+     "text": "A tax collected only to build places of worship of one religion",
+     "note": "Not allowed – Article 27."
+    },
+    {
+     "text": "Religious instruction in a school run entirely on government money",
+     "note": "Not allowed – Article 28."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Freedom to propagate is not a right to convert another person.",
+     "note": "The Supreme Court has held that 'propagate' means spreading one's beliefs, not a right to convert someone."
+    },
+    {
+     "text": "Article 25 is for all persons, not only citizens.",
+     "note": "A foreigner in India also has this freedom."
+    },
+    {
+     "text": "Religious freedom has limits.",
+     "note": "Public order, morality and health come first, and the State can make social reform laws."
+    }
+   ]
+  },
+  "hi": {
+   "why": "धार्मिक स्वतंत्रता भारत के धर्मनिरपेक्ष लोकतंत्र के केंद्र में है और मंदिरों, त्योहारों व संस्थाओं से जुड़े अदालती मामलों और ख़बरों में अक्सर आती है। कौन सा अनुच्छेद किसकी रक्षा करता है, यह जानने से उलझन नहीं होती। SSC पूछता है कि अंतःकरण की स्वतंत्रता किस अनुच्छेद में है, संप्रदायों की रक्षा कौन करता है, अनुच्छेद 27 और 28 क्या मना करते हैं, और कृपाण जैसे तथ्य।",
+   "examples": [
+    {
+     "text": "एक व्यक्ति तय करता है कि कैसे और कब प्रार्थना करे।",
+     "note": "अंतःकरण और आचरण की स्वतंत्रता – अनुच्छेद 25।"
+    },
+    {
+     "text": "एक सिख कृपाण पहनता और रखता है।",
+     "note": "अनुच्छेद 25 में स्पष्ट रूप से शामिल।"
+    },
+    {
+     "text": "एक धार्मिक संप्रदाय अपने मंदिर और उसकी संपत्ति का प्रबंधन करता है।",
+     "note": "समूह का अधिकार – अनुच्छेद 26।"
+    },
+    {
+     "text": "केवल एक धर्म के पूजा स्थल बनाने के लिए वसूला गया कर",
+     "note": "अनुमति नहीं – अनुच्छेद 27।"
+    },
+    {
+     "text": "पूरी तरह सरकारी पैसे से चलने वाले स्कूल में धार्मिक शिक्षा",
+     "note": "अनुमति नहीं – अनुच्छेद 28।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "प्रचार की स्वतंत्रता किसी दूसरे का धर्म बदलवाने का अधिकार नहीं है।",
+     "note": "सर्वोच्च न्यायालय ने माना है कि 'प्रचार' का अर्थ अपने विश्वास फैलाना है, किसी का धर्म बदलवाने का अधिकार नहीं।"
+    },
+    {
+     "text": "अनुच्छेद 25 सभी व्यक्तियों के लिए है, केवल नागरिकों के लिए नहीं।",
+     "note": "भारत में रह रहे विदेशी को भी यह स्वतंत्रता है।"
+    },
+    {
+     "text": "धार्मिक स्वतंत्रता की सीमाएँ हैं।",
+     "note": "लोक व्यवस्था, नैतिकता और स्वास्थ्य पहले आते हैं, और राज्य सामाजिक सुधार के क़ानून बना सकता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Individual right and group right",
+    "left": {
+     "title": "Article 25 – the individual",
+     "items": [
+      "Every person, citizen or not",
+      "Conscience; profess, practise, propagate",
+      "Subject to public order, morality, health"
+     ]
+    },
+    "right": {
+     "title": "Article 26 – the denomination",
+     "items": [
+      "Religious denominations or their sections",
+      "Run religious and charitable institutions",
+      "Manage religious affairs; own and run property"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "व्यक्ति का अधिकार और समूह का अधिकार",
+    "left": {
+     "title": "अनुच्छेद 25 – व्यक्ति",
+     "items": [
+      "हर व्यक्ति, नागरिक हो या नहीं",
+      "अंतःकरण; मानना, आचरण, प्रचार",
+      "लोक व्यवस्था, नैतिकता, स्वास्थ्य के अधीन"
+     ]
+    },
+    "right": {
+     "title": "अनुच्छेद 26 – संप्रदाय",
+     "items": [
+      "धार्मिक संप्रदाय या उनके भाग",
+      "धार्मिक और परोपकारी संस्थाएँ चलाना",
+      "धार्मिक मामलों का प्रबंधन; संपत्ति रखना और चलाना"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which Article protects a person's freedom of conscience?",
+    "steps": [
+     "Conscience is an individual's inner belief.",
+     "Individual religious freedom is in Article 25."
+    ],
+    "answer": "Article 25."
+   },
+   "hi": {
+    "problem": "किस अनुच्छेद में व्यक्ति की अंतःकरण की स्वतंत्रता है?",
+    "steps": [
+     "अंतःकरण व्यक्ति का भीतरी विश्वास है।",
+     "व्यक्ति की धार्मिक स्वतंत्रता अनुच्छेद 25 में है।"
+    ],
+    "answer": "अनुच्छेद 25।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A denomination wants to run its own charitable hospital and manage its religious affairs. Which Article?",
+    "steps": [
+     "The right-holder is a group, not one person.",
+     "Institutions and management of affairs are in Article 26."
+    ],
+    "answer": "Article 26."
+   },
+   "hi": {
+    "problem": "एक संप्रदाय अपना परोपकारी अस्पताल चलाना और अपने धार्मिक मामले संभालना चाहता है। कौन सा अनुच्छेद?",
+    "steps": [
+     "अधिकार एक समूह का है, एक व्यक्ति का नहीं।",
+     "संस्थाएँ और कार्यों का प्रबंधन अनुच्छेद 26 में है।"
+    ],
+    "answer": "अनुच्छेद 26।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A foreign national living in India wants to practise her religion. Is she protected?",
+    "steps": [
+     "Article 25 says 'all persons'.",
+     "It is not limited to citizens."
+    ],
+    "answer": "Yes – under Article 25."
+   },
+   "hi": {
+    "problem": "भारत में रह रही एक विदेशी नागरिक अपने धर्म का आचरण करना चाहती है। क्या वह सुरक्षित है?",
+    "steps": [
+     "अनुच्छेद 25 'सभी व्यक्ति' कहता है।",
+     "यह केवल नागरिकों तक सीमित नहीं है।"
+    ],
+    "answer": "हाँ – अनुच्छेद 25 के तहत।"
+   }
+  },
+  {
+   "en": {
+    "problem": "During communal violence, the State stops a religious procession for some days. Is this allowed?",
+    "steps": [
+     "Article 25 is subject to public order.",
+     "A reasonable, temporary restriction to keep peace is allowed."
+    ],
+    "answer": "Yes – religious freedom yields to public order."
+   },
+   "hi": {
+    "problem": "सांप्रदायिक हिंसा के दौरान राज्य कुछ दिनों के लिए एक धार्मिक जुलूस रोकता है। क्या यह सही है?",
+    "steps": [
+     "अनुच्छेद 25 लोक व्यवस्था के अधीन है।",
+     "शांति के लिए उचित, अस्थायी प्रतिबंध की अनुमति है।"
+    ],
+    "answer": "हाँ – धार्मिक स्वतंत्रता लोक व्यवस्था के आगे झुकती है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A government levies a special tax whose money goes only to promote one religion. Which Article is violated?",
+    "steps": [
+     "A secular State cannot fund one religion through a compulsory tax.",
+     "This is exactly what Article 27 forbids."
+    ],
+    "answer": "Article 27."
+   },
+   "hi": {
+    "problem": "सरकार एक विशेष कर लगाती है जिसका पैसा केवल एक धर्म को बढ़ाने में जाता है। कौन सा अनुच्छेद टूटा?",
+    "steps": [
+     "धर्मनिरपेक्ष राज्य अनिवार्य कर से एक धर्म को पैसा नहीं दे सकता।",
+     "अनुच्छेद 27 ठीक यही मना करता है।"
+    ],
+    "answer": "अनुच्छेद 27।"
+   }
+  }
+ ]
+}

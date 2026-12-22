@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-sculpted-chariots",
+ "subject": "gk",
+ "chapter": "history_culture",
+ "en": {
+  "title": "Sculpted chariots",
+  "idea": "Konark → Odisha's Sun Temple in the form of a chariot. Mahabalipuram → Pallava monuments on the Tamil Nadu coast.",
+  "example": [
+   "Clue: Pallava monuments on the Tamil Nadu coast. Match: Mahabalipuram. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "रथों का शिल्प",
+  "idea": "कोणार्क → ओडिशा में रथ रूपी सूर्य मंदिर। महाबलीपुरम → तमिलनाडु तट पर पल्लव स्मारक।",
+  "example": [
+   "संकेत: तमिलनाडु तट पर पल्लव स्मारक। सही जोड़ी: महाबलीपुरम। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_09_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which temple site depicts the sun god's chariot with carved stone wheels?",
+    "options": [
+     "Konark",
+     "Jantar Mantar, Jaipur",
+     "Agra Fort",
+     "Mahabalipuram"
+    ],
+    "why": "Konark fits the clue: Odisha's Sun Temple in the form of a chariot. Compare Mahabalipuram: Pallava monuments on the Tamil Nadu coast.",
+    "alternate": "Swap the clue. If the question were about Pallava monuments on the Tamil Nadu coast, choose Mahabalipuram. Here look for Odisha's Sun Temple in the form of a chariot.",
+    "hint": "Konark → Odisha's Sun Temple in the form of a chariot. Mahabalipuram → Pallava monuments on the Tamil Nadu coast."
+   },
+   "hi": {
+    "stem": "किस स्थल पर सूर्यदेव का रथ पत्थर के नक्काशीदार पहियों समेत दिखता है?",
+    "options": [
+     "कोणार्क",
+     "जंतर मंतर, जयपुर",
+     "आगरा किला",
+     "महाबलीपुरम"
+    ],
+    "why": "कोणार्क का संकेत है: ओडिशा में रथ रूपी सूर्य मंदिर। तुलना करें: महाबलीपुरम — तमिलनाडु तट पर पल्लव स्मारक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘तमिलनाडु तट पर पल्लव स्मारक’ की, तो उत्तर होता महाबलीपुरम। यहाँ देखें: ओडिशा में रथ रूपी सूर्य मंदिर।",
+    "hint": "कोणार्क → ओडिशा में रथ रूपी सूर्य मंदिर। महाबलीपुरम → तमिलनाडु तट पर पल्लव स्मारक।"
+   }
+  },
+  {
+   "id": "GK_09_2",
+   "answer": 3,
+   "en": {
+    "stem": "Find the group containing monolithic rathas and the Shore Temple.",
+    "options": [
+     "Qutb Minar",
+     "Taj Mahal",
+     "Konark",
+     "Mahabalipuram"
+    ],
+    "why": "Mahabalipuram fits the clue: Pallava monuments on the Tamil Nadu coast. Compare Konark: Odisha's Sun Temple in the form of a chariot.",
+    "alternate": "Swap the clue. If the question were about Odisha's Sun Temple in the form of a chariot, choose Konark. Here look for Pallava monuments on the Tamil Nadu coast.",
+    "hint": "Konark → Odisha's Sun Temple in the form of a chariot. Mahabalipuram → Pallava monuments on the Tamil Nadu coast."
+   },
+   "hi": {
+    "stem": "एकाश्म रथों और तट मंदिर वाला स्मारक समूह पहचानें।",
+    "options": [
+     "कुतुब मीनार",
+     "ताजमहल",
+     "कोणार्क",
+     "महाबलीपुरम"
+    ],
+    "why": "महाबलीपुरम का संकेत है: तमिलनाडु तट पर पल्लव स्मारक। तुलना करें: कोणार्क — ओडिशा में रथ रूपी सूर्य मंदिर।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘ओडिशा में रथ रूपी सूर्य मंदिर’ की, तो उत्तर होता कोणार्क। यहाँ देखें: तमिलनाडु तट पर पल्लव स्मारक।",
+    "hint": "कोणार्क → ओडिशा में रथ रूपी सूर्य मंदिर। महाबलीपुरम → तमिलनाडु तट पर पल्लव स्मारक।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

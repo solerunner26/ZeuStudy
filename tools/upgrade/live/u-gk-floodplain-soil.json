@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-floodplain-soil",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "Floodplain soil",
+  "idea": "Bhangar → older alluvium above active floodplains. Khadar → newer alluvium renewed by floods.",
+  "example": [
+   "Clue: newer alluvium renewed by floods. Match: Khadar. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "बाढ़ के मैदान की मिट्टी",
+  "idea": "बांगर → सक्रिय बाढ़ मैदान से ऊपर पुराना जलोढ़। खादर → बाढ़ से नया होने वाला जलोढ़।",
+  "example": [
+   "संकेत: बाढ़ से नया होने वाला जलोढ़। सही जोड़ी: खादर। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_03_1",
+   "answer": 3,
+   "en": {
+    "stem": "An elevated terrace contains old alluvial deposits and kankar. Identify it.",
+    "options": [
+     "Khadar",
+     "Coromandel",
+     "Shiwalik",
+     "Bhangar"
+    ],
+    "why": "Bhangar fits the clue: older alluvium above active floodplains. Compare Khadar: newer alluvium renewed by floods.",
+    "alternate": "Swap the clue. If the question were about newer alluvium renewed by floods, choose Khadar. Here look for older alluvium above active floodplains.",
+    "hint": "Bhangar → older alluvium above active floodplains. Khadar → newer alluvium renewed by floods."
+   },
+   "hi": {
+    "stem": "ऊँची वेदिका पर पुराना जलोढ़ और कंकर मिलता है। इसे पहचानें।",
+    "options": [
+     "खादर",
+     "कोरोमंडल",
+     "शिवालिक",
+     "बांगर"
+    ],
+    "why": "बांगर का संकेत है: सक्रिय बाढ़ मैदान से ऊपर पुराना जलोढ़। तुलना करें: खादर — बाढ़ से नया होने वाला जलोढ़।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘बाढ़ से नया होने वाला जलोढ़’ की, तो उत्तर होता खादर। यहाँ देखें: सक्रिय बाढ़ मैदान से ऊपर पुराना जलोढ़।",
+    "hint": "बांगर → सक्रिय बाढ़ मैदान से ऊपर पुराना जलोढ़। खादर → बाढ़ से नया होने वाला जलोढ़।"
+   }
+  },
+  {
+   "id": "GK_03_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which deposit gets fresh sediment from recurring floods?",
+    "options": [
+     "Khadar",
+     "Western Ghats",
+     "Bhangar",
+     "Himadri"
+    ],
+    "why": "Khadar fits the clue: newer alluvium renewed by floods. Compare Bhangar: older alluvium above active floodplains.",
+    "alternate": "Swap the clue. If the question were about older alluvium above active floodplains, choose Bhangar. Here look for newer alluvium renewed by floods.",
+    "hint": "Bhangar → older alluvium above active floodplains. Khadar → newer alluvium renewed by floods."
+   },
+   "hi": {
+    "stem": "बार-बार बाढ़ से किस निक्षेप में नई गाद जुड़ती है?",
+    "options": [
+     "खादर",
+     "पश्चिमी घाट",
+     "बांगर",
+     "हिमाद्रि"
+    ],
+    "why": "खादर का संकेत है: बाढ़ से नया होने वाला जलोढ़। तुलना करें: बांगर — सक्रिय बाढ़ मैदान से ऊपर पुराना जलोढ़।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सक्रिय बाढ़ मैदान से ऊपर पुराना जलोढ़’ की, तो उत्तर होता बांगर। यहाँ देखें: बाढ़ से नया होने वाला जलोढ़।",
+    "hint": "बांगर → सक्रिय बाढ़ मैदान से ऊपर पुराना जलोढ़। खादर → बाढ़ से नया होने वाला जलोढ़।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

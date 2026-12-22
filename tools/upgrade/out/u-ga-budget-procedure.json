@@ -1,0 +1,429 @@
+{
+ "id": "u-ga-budget-procedure",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Budget procedure in Parliament: Articles 112 to 116",
+  "idea": "The Constitution never uses the word 'budget'. It calls it the Annual Financial Statement (Article 112): a statement of the estimated receipts and expenditure of the Union for the financial year, 1 April to 31 March. The President causes it to be laid before both Houses; in practice the Finance Minister presents it, on 1 February since 2017.\n\nWhy a procedure? All government money goes into the Consolidated Fund of India (Article 266), and no money can be taken out of it without a law made by Parliament. So the budget is the people's representatives giving permission, step by step.\n\nThe steps: 1) Presentation of the budget. 2) General discussion in both Houses. 3) Standing committees examine each ministry's demands. 4) Lok Sabha votes on the demands for grants (Article 113); it can approve, reduce or reject a demand but cannot increase it, and Rajya Sabha does not vote on them. 5) The Appropriation Bill (Article 114) turns the voted grants into a law that allows withdrawal from the Consolidated Fund. 6) The Finance Bill puts the tax proposals into law.\n\nSome spending is 'charged' on the Consolidated Fund, such as the emoluments of the President and the salaries of Supreme Court judges and the CAG. It may be discussed but is not voted, which protects these offices. If the budget is not passed by 1 April, a vote on account (Article 116) gives money for part of the year in advance; extra needs during the year are met by supplementary grants (Article 115).\n\nIllustration: think of Parliament holding the key to the treasury. Article 112 shows the plan, Article 113 votes each demand, Article 114 unlocks the money.",
+  "example": [
+   "Which Article requires a 'statement of the estimated receipts and expenditure' of the Union to be laid before Parliament?",
+   "The clue describes the budget itself.",
+   "The Constitution's name for it is the Annual Financial Statement.",
+   "Article 112."
+  ]
+ },
+ "hi": {
+  "title": "संसद में बजट प्रक्रिया: अनुच्छेद 112 से 116",
+  "idea": "संविधान में 'बजट' शब्द कहीं नहीं है। इसे वार्षिक वित्तीय विवरण (Annual Financial Statement, अनुच्छेद 112) कहा गया है: वित्त वर्ष, यानी 1 अप्रैल से 31 मार्च, के लिए संघ की अनुमानित प्राप्तियों और खर्च का विवरण। राष्ट्रपति इसे दोनों सदनों के सामने रखवाते हैं; व्यवहार में वित्त मंत्री इसे पेश करते हैं, 2017 से 1 फरवरी को।\n\nप्रक्रिया क्यों? सरकार का सारा पैसा भारत की संचित निधि (Consolidated Fund of India, अनुच्छेद 266) में जाता है, और संसद के कानून के बिना उसमें से पैसा नहीं निकाला जा सकता। इसलिए बजट जनता के प्रतिनिधियों द्वारा कदम-दर-कदम दी गई अनुमति है।\n\nकदम: 1) बजट पेश होना। 2) दोनों सदनों में सामान्य चर्चा। 3) स्थायी समितियाँ हर मंत्रालय की माँगें जाँचती हैं। 4) लोक सभा अनुदान की माँगों (demands for grants, अनुच्छेद 113) पर मतदान करती है; वह माँग स्वीकार, कम या अस्वीकार कर सकती है पर बढ़ा नहीं सकती, और राज्य सभा इन पर मतदान नहीं करती। 5) विनियोग विधेयक (Appropriation Bill, अनुच्छेद 114) स्वीकृत अनुदानों को कानून बनाता है, जिससे संचित निधि से पैसा निकल सके। 6) वित्त विधेयक (Finance Bill) कर प्रस्तावों को कानून बनाता है।\n\nकुछ खर्च संचित निधि पर 'भारित' (charged) होता है, जैसे राष्ट्रपति की परिलब्धियाँ और सर्वोच्च न्यायालय के न्यायाधीशों तथा CAG के वेतन। इस पर चर्चा हो सकती है पर मतदान नहीं होता, जिससे ये पद सुरक्षित रहते हैं। अगर 1 अप्रैल तक बजट पास न हो, तो लेखानुदान (vote on account, अनुच्छेद 116) साल के कुछ हिस्से के लिए पहले से पैसा देता है; साल में अतिरिक्त ज़रूरत अनुपूरक अनुदान (अनुच्छेद 115) से पूरी होती है।\n\nउदाहरण: मानिए खज़ाने की चाबी संसद के पास है। अनुच्छेद 112 योजना दिखाता है, अनुच्छेद 113 हर माँग पर वोट लेता है, अनुच्छेद 114 पैसा खोलता है।",
+  "example": [
+   "संघ की 'अनुमानित प्राप्तियों और खर्च का विवरण' संसद में रखने का प्रावधान किस अनुच्छेद में है?",
+   "संकेत स्वयं बजट का वर्णन है।",
+   "संविधान में इसका नाम वार्षिक वित्तीय विवरण है।",
+   "अनुच्छेद 112।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "The budget decides how much the country spends on schools, roads, defence and salaries, and the procedure makes sure no rupee is spent without Parliament's consent. SSC regularly asks which Article covers the Annual Financial Statement, demands for grants, the Appropriation Bill or vote on account, and what Lok Sabha can and cannot do.",
+   "examples": [
+    {
+     "text": "Article 112 — Annual Financial Statement",
+     "note": "The Constitution's name for the budget."
+    },
+    {
+     "text": "Article 113 — demands for grants",
+     "note": "Voted only by Lok Sabha; can be reduced or rejected, not increased."
+    },
+    {
+     "text": "Article 114 — Appropriation Bill",
+     "note": "The law that allows money to be withdrawn from the Consolidated Fund."
+    },
+    {
+     "text": "Article 116 — vote on account",
+     "note": "An advance grant for part of the year until the full budget is passed."
+    },
+    {
+     "text": "Salaries of Supreme Court judges",
+     "note": "Charged on the Consolidated Fund: may be discussed, not voted."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The word 'budget' is not in the Constitution.",
+     "note": "A favourite trap: the Constitution's term is Annual Financial Statement."
+    },
+    {
+     "text": "Rajya Sabha does not vote on demands for grants.",
+     "note": "It discusses the budget, but voting on demands is Lok Sabha only."
+    }
+   ]
+  },
+  "hi": {
+   "why": "बजट तय करता है कि देश स्कूलों, सड़कों, रक्षा और वेतन पर कितना खर्च करेगा, और यह प्रक्रिया सुनिश्चित करती है कि संसद की अनुमति के बिना एक रुपया भी खर्च न हो। SSC अक्सर पूछता है कि वार्षिक वित्तीय विवरण, अनुदान की माँगें, विनियोग विधेयक या लेखानुदान किस अनुच्छेद में हैं, और लोक सभा क्या कर सकती है, क्या नहीं।",
+   "examples": [
+    {
+     "text": "अनुच्छेद 112 — वार्षिक वित्तीय विवरण",
+     "note": "बजट के लिए संविधान का नाम।"
+    },
+    {
+     "text": "अनुच्छेद 113 — अनुदान की माँगें",
+     "note": "केवल लोक सभा मतदान करती है; कम या अस्वीकार हो सकती हैं, बढ़ नहीं सकतीं।"
+    },
+    {
+     "text": "अनुच्छेद 114 — विनियोग विधेयक",
+     "note": "वह कानून जिससे संचित निधि से पैसा निकाला जा सकता है।"
+    },
+    {
+     "text": "अनुच्छेद 116 — लेखानुदान",
+     "note": "पूरा बजट पास होने तक साल के कुछ हिस्से के लिए अग्रिम अनुदान।"
+    },
+    {
+     "text": "सर्वोच्च न्यायालय के न्यायाधीशों के वेतन",
+     "note": "संचित निधि पर भारित: चर्चा हो सकती है, मतदान नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "'बजट' शब्द संविधान में नहीं है।",
+     "note": "पसंदीदा जाल: संविधान का शब्द वार्षिक वित्तीय विवरण है।"
+    },
+    {
+     "text": "राज्य सभा अनुदान की माँगों पर मतदान नहीं करती।",
+     "note": "वह बजट पर चर्चा करती है, पर माँगों पर मतदान केवल लोक सभा में होता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "From budget speech to spending",
+    "steps": [
+     "Budget presented (Article 112)",
+     "General discussion in both Houses",
+     "Committees examine demands",
+     "Lok Sabha votes on demands for grants (Article 113)",
+     "Appropriation Bill passed (Article 114)",
+     "Finance Bill passed for taxes"
+    ]
+   },
+   "hi": {
+    "caption": "बजट भाषण से खर्च तक",
+    "steps": [
+     "बजट पेश (अनुच्छेद 112)",
+     "दोनों सदनों में सामान्य चर्चा",
+     "समितियाँ माँगें जाँचती हैं",
+     "लोक सभा अनुदान की माँगों पर मतदान करती है (अनुच्छेद 113)",
+     "विनियोग विधेयक पास (अनुच्छेद 114)",
+     "करों के लिए वित्त विधेयक पास"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which Article requires a 'statement of the estimated receipts and expenditure' of the Union to be laid before Parliament?",
+    "steps": [
+     "The clue describes the budget itself.",
+     "The Constitution's name for it is the Annual Financial Statement."
+    ],
+    "answer": "Article 112."
+   },
+   "hi": {
+    "problem": "संघ की 'अनुमानित प्राप्तियों और खर्च का विवरण' संसद में रखने का प्रावधान किस अनुच्छेद में है?",
+    "steps": [
+     "संकेत स्वयं बजट का वर्णन है।",
+     "संविधान में इसका नाम वार्षिक वित्तीय विवरण है।"
+    ],
+    "answer": "अनुच्छेद 112।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A Lok Sabha member wants to raise a ministry's demand from ₹100 crore to ₹120 crore. Can Lok Sabha do this?",
+    "steps": [
+     "Under Article 113, Lok Sabha can approve, reduce or reject a demand.",
+     "Spending proposals come only on the recommendation of the President, through the government."
+    ],
+    "answer": "No – a demand cannot be increased by the House."
+   },
+   "hi": {
+    "problem": "एक लोक सभा सदस्य किसी मंत्रालय की माँग ₹100 करोड़ से बढ़ाकर ₹120 करोड़ करना चाहता है। क्या लोक सभा ऐसा कर सकती है?",
+    "steps": [
+     "अनुच्छेद 113 के अनुसार लोक सभा माँग स्वीकार, कम या अस्वीकार कर सकती है।",
+     "खर्च के प्रस्ताव केवल राष्ट्रपति की सिफ़ारिश पर, सरकार के माध्यम से आते हैं।"
+    ],
+    "answer": "नहीं – सदन माँग को बढ़ा नहीं सकता।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Put in order: Appropriation Bill, presentation of the budget, voting on demands for grants, general discussion.",
+    "steps": [
+     "First the plan is presented.",
+     "Then it is discussed in general.",
+     "Then each demand is voted.",
+     "Finally the voted amounts are made into law."
+    ],
+    "answer": "Presentation → general discussion → voting on demands → Appropriation Bill."
+   },
+   "hi": {
+    "problem": "क्रम में लगाएँ: विनियोग विधेयक, बजट पेश होना, अनुदान की माँगों पर मतदान, सामान्य चर्चा।",
+    "steps": [
+     "पहले योजना पेश होती है।",
+     "फिर उस पर सामान्य चर्चा होती है।",
+     "फिर हर माँग पर मतदान होता है।",
+     "अंत में स्वीकृत राशियों को कानून बनाया जाता है।"
+    ],
+    "answer": "बजट पेश → सामान्य चर्चा → माँगों पर मतदान → विनियोग विधेयक।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Is the salary of a Supreme Court judge voted by Lok Sabha every year?",
+    "steps": [
+     "It is charged on the Consolidated Fund of India.",
+     "Charged expenditure may be discussed but is not put to vote.",
+     "This keeps judges free from pressure."
+    ],
+    "answer": "No – it is charged expenditure, not voted."
+   },
+   "hi": {
+    "problem": "क्या सर्वोच्च न्यायालय के न्यायाधीश का वेतन हर साल लोक सभा के मतदान से तय होता है?",
+    "steps": [
+     "यह भारत की संचित निधि पर भारित है।",
+     "भारित खर्च पर चर्चा हो सकती है पर मतदान नहीं होता।",
+     "इससे न्यायाधीश दबाव से मुक्त रहते हैं।"
+    ],
+    "answer": "नहीं – यह भारित खर्च है, इस पर मतदान नहीं होता।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The budget will not be fully passed before 1 April. How does the government pay salaries in April and May?",
+    "steps": [
+     "Without a law, nothing can leave the Consolidated Fund.",
+     "Lok Sabha can grant money in advance for part of the year."
+    ],
+    "answer": "Through a vote on account under Article 116."
+   },
+   "hi": {
+    "problem": "बजट 1 अप्रैल से पहले पूरा पास नहीं होगा। सरकार अप्रैल और मई में वेतन कैसे देगी?",
+    "steps": [
+     "कानून के बिना संचित निधि से कुछ नहीं निकल सकता।",
+     "लोक सभा साल के कुछ हिस्से के लिए पहले से पैसा दे सकती है।"
+    ],
+    "answer": "अनुच्छेद 116 के अंतर्गत लेखानुदान से।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_14_1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Where is the requirement to present estimated Union receipts and expenditure?",
+    "options": [
+     "Article 112",
+     "Article 21",
+     "Article 114",
+     "Article 25"
+    ],
+    "why": "Article 112 fits the clue: annual financial statement of the Union. Compare Article 114: appropriation bills for withdrawals from the Consolidated Fund.",
+    "alternate": "Swap the clue. If the question were about appropriation bills for withdrawals from the Consolidated Fund, choose Article 114. Here look for annual financial statement of the Union.",
+    "hint": "Article 112 → annual financial statement of the Union. Article 114 → appropriation bills for withdrawals from the Consolidated Fund."
+   },
+   "hi": {
+    "stem": "संघ की अनुमानित प्राप्तियाँ और व्यय प्रस्तुत करने का प्रावधान कहाँ है?",
+    "options": [
+     "अनुच्छेद 112",
+     "अनुच्छेद 21",
+     "अनुच्छेद 114",
+     "अनुच्छेद 25"
+    ],
+    "why": "अनुच्छेद 112 का संकेत है: संघ का वार्षिक वित्तीय विवरण। तुलना करें: अनुच्छेद 114 — संचित निधि से निकासी के विनियोग विधेयक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘संचित निधि से निकासी के विनियोग विधेयक’ की, तो उत्तर होता अनुच्छेद 114। यहाँ देखें: संघ का वार्षिक वित्तीय विवरण।",
+    "hint": "अनुच्छेद 112 → संघ का वार्षिक वित्तीय विवरण। अनुच्छेद 114 → संचित निधि से निकासी के विनियोग विधेयक।"
+   }
+  },
+  {
+   "id": "GA_14_2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Which provision specifically deals with Union Appropriation Bills?",
+    "options": [
+     "Article 114",
+     "Article 112",
+     "Article 226",
+     "Article 21"
+    ],
+    "why": "Article 114 fits the clue: appropriation bills for withdrawals from the Consolidated Fund. Compare Article 112: annual financial statement of the Union.",
+    "alternate": "Swap the clue. If the question were about annual financial statement of the Union, choose Article 112. Here look for appropriation bills for withdrawals from the Consolidated Fund.",
+    "hint": "Article 112 → annual financial statement of the Union. Article 114 → appropriation bills for withdrawals from the Consolidated Fund."
+   },
+   "hi": {
+    "stem": "संघ के विनियोग विधेयकों का विशेष प्रावधान कहाँ है?",
+    "options": [
+     "अनुच्छेद 114",
+     "अनुच्छेद 112",
+     "अनुच्छेद 226",
+     "अनुच्छेद 21"
+    ],
+    "why": "अनुच्छेद 114 का संकेत है: संचित निधि से निकासी के विनियोग विधेयक। तुलना करें: अनुच्छेद 112 — संघ का वार्षिक वित्तीय विवरण।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘संघ का वार्षिक वित्तीय विवरण’ की, तो उत्तर होता अनुच्छेद 112। यहाँ देखें: संचित निधि से निकासी के विनियोग विधेयक।",
+    "hint": "अनुच्छेद 112 → संघ का वार्षिक वित्तीय विवरण। अनुच्छेद 114 → संचित निधि से निकासी के विनियोग विधेयक।"
+   }
+  },
+  {
+   "id": "GA_14_3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "In the Constitution of India, the Union budget is called the:",
+    "options": [
+     "Annual Financial Statement",
+     "Finance Bill",
+     "Appropriation Account",
+     "Consolidated Fund"
+    ],
+    "why": "Article 112 calls the budget the Annual Financial Statement. The Finance Bill carries tax proposals, and the Consolidated Fund is where government money is kept.",
+    "alternate": "A yearly statement of money: Annual + Financial + Statement.",
+    "hint": "Recall Article 112."
+   },
+   "hi": {
+    "stem": "भारत के संविधान में संघीय बजट को कहा गया है:",
+    "options": [
+     "वार्षिक वित्तीय विवरण",
+     "वित्त विधेयक",
+     "विनियोग लेखा",
+     "संचित निधि"
+    ],
+    "why": "अनुच्छेद 112 बजट को वार्षिक वित्तीय विवरण कहता है। वित्त विधेयक कर प्रस्ताव लाता है और संचित निधि वह जगह है जहाँ सरकार का पैसा रहता है।",
+    "alternate": "पैसे का सालाना विवरण: वार्षिक + वित्तीय + विवरण।",
+    "hint": "अनुच्छेद 112 याद करें।"
+   }
+  },
+  {
+   "id": "GA_14_4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Demands for grants of the Union government are voted by:",
+    "options": [
+     "Both Houses in a joint sitting",
+     "Rajya Sabha only",
+     "Lok Sabha only",
+     "The President"
+    ],
+    "why": "Article 113 gives the vote on demands for grants to Lok Sabha alone, the House directly elected by the people. Rajya Sabha only discusses them.",
+    "alternate": "Money matters belong to the House of the People: Lok Sabha.",
+    "hint": "Which House controls the purse?"
+   },
+   "hi": {
+    "stem": "संघ सरकार की अनुदान की माँगों पर मतदान करती है:",
+    "options": [
+     "दोनों सदन संयुक्त बैठक में",
+     "केवल राज्य सभा",
+     "केवल लोक सभा",
+     "राष्ट्रपति"
+    ],
+    "why": "अनुच्छेद 113 अनुदान की माँगों पर मतदान केवल लोक सभा को देता है, जो जनता द्वारा सीधे चुना गया सदन है। राज्य सभा केवल चर्चा करती है।",
+    "alternate": "पैसे के मामले जनता के सदन, यानी लोक सभा, के हैं।",
+    "hint": "खज़ाने पर किस सदन का नियंत्रण है?"
+   }
+  },
+  {
+   "id": "GA_14_5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Which Article provides for a vote on account?",
+    "options": [
+     "Article 116",
+     "Article 112",
+     "Article 114",
+     "Article 110"
+    ],
+    "why": "Article 116 covers votes on account (and votes of credit and exceptional grants). Article 112 is the budget statement, 114 the Appropriation Bill, 110 the definition of a Money Bill.",
+    "alternate": "Follow the chain: 112 plan, 113 demands, 114 appropriation, 115 supplementary, 116 advance.",
+    "hint": "It comes after the supplementary grants Article."
+   },
+   "hi": {
+    "stem": "लेखानुदान (vote on account) का प्रावधान किस अनुच्छेद में है?",
+    "options": [
+     "अनुच्छेद 116",
+     "अनुच्छेद 112",
+     "अनुच्छेद 114",
+     "अनुच्छेद 110"
+    ],
+    "why": "अनुच्छेद 116 लेखानुदान (और प्रत्यानुदान व अपवादानुदान) का है। 112 बजट विवरण, 114 विनियोग विधेयक, 110 धन विधेयक की परिभाषा है।",
+    "alternate": "क्रम देखें: 112 योजना, 113 माँगें, 114 विनियोग, 115 अनुपूरक, 116 अग्रिम।",
+    "hint": "यह अनुपूरक अनुदान वाले अनुच्छेद के बाद आता है।"
+   }
+  },
+  {
+   "id": "GA_14_6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Which of these is charged on the Consolidated Fund of India, so that it is NOT voted by Lok Sabha?",
+    "options": [
+     "Salaries of staff in a Union ministry",
+     "Grants for building new railway lines",
+     "Salaries and allowances of Supreme Court judges",
+     "Purchase of defence equipment"
+    ],
+    "why": "Article 112(3) lists charged items, including the salaries and allowances of Supreme Court judges. Ministry staff salaries, railway lines and defence purchases are ordinary voted demands.",
+    "alternate": "Charged items protect independent offices (judges, CAG, President) from yearly political votes.",
+    "hint": "Which office must stay independent of the government?"
+   },
+   "hi": {
+    "stem": "इनमें से कौन भारत की संचित निधि पर भारित है, जिस पर लोक सभा मतदान नहीं करती?",
+    "options": [
+     "किसी संघीय मंत्रालय के कर्मचारियों के वेतन",
+     "नई रेल लाइनें बनाने के अनुदान",
+     "सर्वोच्च न्यायालय के न्यायाधीशों के वेतन और भत्ते",
+     "रक्षा उपकरणों की खरीद"
+    ],
+    "why": "अनुच्छेद 112(3) भारित मदों की सूची देता है, जिसमें सर्वोच्च न्यायालय के न्यायाधीशों के वेतन और भत्ते हैं। मंत्रालय कर्मचारियों के वेतन, रेल लाइनें और रक्षा खरीद सामान्य मतदान वाली माँगें हैं।",
+    "alternate": "भारित मदें स्वतंत्र पदों (न्यायाधीश, CAG, राष्ट्रपति) को सालाना राजनीतिक मतदान से बचाती हैं।",
+    "hint": "किस पद को सरकार से स्वतंत्र रहना चाहिए?"
+   }
+  },
+  {
+   "id": "GA_14_7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "While considering demands for grants, Lok Sabha CANNOT:",
+    "options": [
+     "Increase the amount of a demand",
+     "Reject a demand",
+     "Reduce the amount of a demand",
+     "Discuss charged expenditure"
+    ],
+    "why": "Article 113 lets Lok Sabha assent to, refuse or reduce a demand, never increase it. Charged expenditure can be discussed, though not voted.",
+    "alternate": "Parliament is a check on spending: it can cut, but only the government can ask for more.",
+    "hint": "Think of Parliament as a brake, not an accelerator."
+   },
+   "hi": {
+    "stem": "अनुदान की माँगों पर विचार करते समय लोक सभा क्या नहीं कर सकती?",
+    "options": [
+     "किसी माँग की राशि बढ़ाना",
+     "किसी माँग को अस्वीकार करना",
+     "किसी माँग की राशि घटाना",
+     "भारित खर्च पर चर्चा करना"
+    ],
+    "why": "अनुच्छेद 113 लोक सभा को माँग स्वीकार, अस्वीकार या कम करने देता है, बढ़ाने नहीं। भारित खर्च पर चर्चा हो सकती है, मतदान नहीं।",
+    "alternate": "संसद खर्च पर अंकुश है: वह काट सकती है, पर ज़्यादा माँगना केवल सरकार का काम है।",
+    "hint": "संसद को ब्रेक समझें, एक्सीलरेटर नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

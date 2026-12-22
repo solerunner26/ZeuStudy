@@ -1,0 +1,447 @@
+{
+ "id": "u-ga-local-governance",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Panchayats (Part IX) and Municipalities (Part IXA)",
+  "idea": "Local government means people running the affairs of their own village or town – roads, drains, water, street lights – through elected local bodies. The Constitution gave these bodies a firm footing in 1992 through two amendments.\n\nThe 73rd Amendment added Part IX (Articles 243 to 243O) on Panchayats for rural areas, and the Eleventh Schedule listing 29 subjects they may handle. The 74th Amendment added Part IXA (Articles 243P to 243ZG) on Municipalities for urban areas, and the Twelfth Schedule listing 18 subjects. Both came into force in 1993.\n\nPanchayats usually have three tiers: village, intermediate (block) and district. The Gram Sabha, made of all people of the village registered as voters, is the base. Urban areas have three kinds of body: a Nagar Panchayat for an area changing from rural to urban, a Municipal Council for a smaller urban area and a Municipal Corporation for a larger one. Rules common to both: a 5-year term, elections by the State Election Commission, at least one-third of seats reserved for women, and a State Finance Commission to review their finances.\n\nMethod: 1) Village or rural → Part IX, 73rd Amendment, Eleventh Schedule. 2) Town or city → Part IXA, 74th Amendment, Twelfth Schedule. Memory aid: the extra 'A' goes with the later number, 74. Illustration: a Gram Panchayat election → Part IX; a city's Municipal Corporation → Part IXA.",
+  "example": [
+   "Which Part of the Constitution deals with Panchayats?",
+   "Panchayats are rural bodies.",
+   "Rural → 73rd Amendment → Part IX.",
+   "Part IX."
+  ]
+ },
+ "hi": {
+  "title": "पंचायतें (भाग IX) और नगरपालिकाएँ (भाग IXA)",
+  "idea": "स्थानीय शासन का अर्थ है लोग अपने गाँव या शहर के काम – सड़क, नाली, पानी, स्ट्रीट लाइट – चुनी हुई स्थानीय संस्थाओं से ख़ुद चलाएँ। संविधान ने 1992 में दो संशोधनों से इन संस्थाओं को मज़बूत आधार दिया।\n\n73वें संशोधन ने ग्रामीण क्षेत्रों की पंचायतों के लिए भाग IX (अनुच्छेद 243 से 243O) और 29 विषयों वाली ग्यारहवीं अनुसूची (Eleventh Schedule) जोड़ी। 74वें संशोधन ने शहरी क्षेत्रों की नगरपालिकाओं के लिए भाग IXA (अनुच्छेद 243P से 243ZG) और 18 विषयों वाली बारहवीं अनुसूची (Twelfth Schedule) जोड़ी। दोनों 1993 में लागू हुए।\n\nपंचायतों के आमतौर पर तीन स्तर होते हैं: गाँव, मध्यवर्ती (ब्लॉक) और ज़िला। ग्राम सभा, जिसमें गाँव के सभी मतदाता शामिल हैं, इसकी नींव है। शहरों में तीन तरह की संस्थाएँ हैं: ग्रामीण से शहरी बनते क्षेत्र के लिए नगर पंचायत, छोटे शहरी क्षेत्र के लिए नगरपालिका परिषद (Municipal Council) और बड़े के लिए नगर निगम (Municipal Corporation)। दोनों के साझा नियम: 5 साल का कार्यकाल, राज्य निर्वाचन आयोग द्वारा चुनाव, महिलाओं के लिए कम से कम एक-तिहाई सीटें आरक्षित, और वित्त की समीक्षा के लिए राज्य वित्त आयोग।\n\nतरीका: 1) गाँव या ग्रामीण → भाग IX, 73वाँ संशोधन, ग्यारहवीं अनुसूची। 2) क़स्बा या शहर → भाग IXA, 74वाँ संशोधन, बारहवीं अनुसूची। याद रखने का तरीका: अतिरिक्त 'A' बाद वाली संख्या 74 के साथ जाता है। उदाहरण: ग्राम पंचायत चुनाव → भाग IX; किसी शहर का नगर निगम → भाग IXA।",
+  "example": [
+   "संविधान का कौन सा भाग पंचायतों से जुड़ा है?",
+   "पंचायतें ग्रामीण संस्थाएँ हैं।",
+   "ग्रामीण → 73वाँ संशोधन → भाग IX।",
+   "भाग IX।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_10_1",
+   "answer": 3,
+   "en": {
+    "stem": "A village studies the constitutional framework for its Gram Sabha.",
+    "options": [
+     "Part IV",
+     "State List",
+     "Part IXA",
+     "Part IX"
+    ],
+    "why": "The Gram Sabha is part of rural local government, which Part IX (added by the 73rd Amendment) sets out.",
+    "alternate": "Part IXA is for towns and cities; Part IV holds the Directive Principles.",
+    "hint": "Village → which Part, without the 'A'?"
+   },
+   "hi": {
+    "stem": "गाँव अपनी ग्राम सभा का संवैधानिक ढाँचा पढ़ता है।",
+    "options": [
+     "भाग IV",
+     "राज्य सूची",
+     "भाग IXA",
+     "भाग IX"
+    ],
+    "why": "ग्राम सभा ग्रामीण स्थानीय शासन का हिस्सा है, जिसका ढाँचा भाग IX (73वें संशोधन से जुड़ा) देता है।",
+    "alternate": "भाग IXA क़स्बों और शहरों के लिए है; भाग IV में नीति निदेशक तत्व हैं।",
+    "hint": "गाँव → बिना 'A' वाला कौन सा भाग?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_10_2",
+   "answer": 2,
+   "en": {
+    "stem": "Which part sets out the framework for municipal corporations?",
+    "options": [
+     "Part IX",
+     "Finance Commission",
+     "Part IXA",
+     "Consolidated Fund"
+    ],
+    "why": "Municipal corporations are urban local bodies, covered by Part IXA (added by the 74th Amendment).",
+    "alternate": "Part IX is for rural Panchayats; the Finance Commission and the Consolidated Fund are not Parts of the Constitution.",
+    "hint": "City → the Part with the extra 'A'."
+   },
+   "hi": {
+    "stem": "नगर निगमों का संवैधानिक ढाँचा किस भाग में है?",
+    "options": [
+     "भाग IX",
+     "वित्त आयोग",
+     "भाग IXA",
+     "संचित निधि"
+    ],
+    "why": "नगर निगम शहरी स्थानीय निकाय हैं, जो भाग IXA (74वें संशोधन से जुड़ा) में आते हैं।",
+    "alternate": "भाग IX ग्रामीण पंचायतों के लिए है; वित्त आयोग और संचित निधि संविधान के भाग नहीं हैं।",
+    "hint": "शहर → अतिरिक्त 'A' वाला भाग।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_10_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "The 73rd Constitutional Amendment deals with:",
+    "options": [
+     "Municipalities",
+     "Co-operative societies",
+     "Fundamental Duties",
+     "Panchayati Raj"
+    ],
+    "why": "The 73rd Amendment (1992) added Part IX on Panchayats.",
+    "alternate": "Municipalities came with the 74th, co-operatives with the 97th and Fundamental Duties with the 42nd.",
+    "hint": "73 comes before 74: village before town."
+   },
+   "hi": {
+    "stem": "73वाँ संविधान संशोधन किससे संबंधित है?",
+    "options": [
+     "नगरपालिकाएँ",
+     "सहकारी समितियाँ",
+     "मौलिक कर्तव्य",
+     "पंचायती राज"
+    ],
+    "why": "73वें संशोधन (1992) ने पंचायतों पर भाग IX जोड़ा।",
+    "alternate": "नगरपालिकाएँ 74वें, सहकारी समितियाँ 97वें और मौलिक कर्तव्य 42वें संशोधन से आए।",
+    "hint": "73, 74 से पहले: गाँव, शहर से पहले।"
+   }
+  },
+  {
+   "id": "GA_10_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "How many subjects are listed in the Eleventh Schedule?",
+    "options": [
+     "18",
+     "29",
+     "22",
+     "12"
+    ],
+    "why": "The Eleventh Schedule lists 29 subjects for Panchayats.",
+    "alternate": "18 is the count for municipalities in the Twelfth Schedule – the classic trap.",
+    "hint": "Villages handle more subjects than towns here."
+   },
+   "hi": {
+    "stem": "ग्यारहवीं अनुसूची में कितने विषय हैं?",
+    "options": [
+     "18",
+     "29",
+     "22",
+     "12"
+    ],
+    "why": "ग्यारहवीं अनुसूची में पंचायतों के 29 विषय हैं।",
+    "alternate": "18 बारहवीं अनुसूची में नगरपालिकाओं की संख्या है – यही आम जाल है।",
+    "hint": "यहाँ गाँवों के विषय शहरों से ज़्यादा हैं।"
+   }
+  },
+  {
+   "id": "GA_10_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Elections to Panchayats and Municipalities are conducted by:",
+    "options": [
+     "Election Commission of India",
+     "State Finance Commission",
+     "District Collector",
+     "State Election Commission"
+    ],
+    "why": "Articles 243K and 243ZA give this job to the State Election Commission.",
+    "alternate": "The Election Commission of India handles Parliament, state Assemblies, President and Vice-President.",
+    "hint": "Local bodies → state-level election body."
+   },
+   "hi": {
+    "stem": "पंचायतों और नगरपालिकाओं के चुनाव कौन कराता है?",
+    "options": [
+     "भारत निर्वाचन आयोग",
+     "राज्य वित्त आयोग",
+     "ज़िला कलेक्टर",
+     "राज्य निर्वाचन आयोग"
+    ],
+    "why": "अनुच्छेद 243K और 243ZA यह काम राज्य निर्वाचन आयोग को देते हैं।",
+    "alternate": "भारत निर्वाचन आयोग संसद, विधानसभाओं, राष्ट्रपति और उपराष्ट्रपति के चुनाव कराता है।",
+    "hint": "स्थानीय संस्थाएँ → राज्य स्तर का चुनाव आयोग।"
+   }
+  },
+  {
+   "id": "GA_10_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Which pair is correctly matched?",
+    "options": [
+     "Part IXA – Eleventh Schedule",
+     "Part IX – Eleventh Schedule",
+     "Part IX – Twelfth Schedule",
+     "Part IXB – Twelfth Schedule"
+    ],
+    "why": "Panchayats: Part IX with the Eleventh Schedule. Municipalities: Part IXA with the Twelfth Schedule.",
+    "alternate": "Pair them in order: IX with Eleventh, IXA with Twelfth. Part IXB (co-operatives) has no such Schedule.",
+    "hint": "First Part with the first Schedule, second with the second."
+   },
+   "hi": {
+    "stem": "कौन सी जोड़ी सही मिलाई गई है?",
+    "options": [
+     "भाग IXA – ग्यारहवीं अनुसूची",
+     "भाग IX – ग्यारहवीं अनुसूची",
+     "भाग IX – बारहवीं अनुसूची",
+     "भाग IXB – बारहवीं अनुसूची"
+    ],
+    "why": "पंचायतें: भाग IX के साथ ग्यारहवीं अनुसूची। नगरपालिकाएँ: भाग IXA के साथ बारहवीं अनुसूची।",
+    "alternate": "क्रम से जोड़ें: IX के साथ ग्यारहवीं, IXA के साथ बारहवीं। भाग IXB (सहकारी) की ऐसी कोई अनुसूची नहीं।",
+    "hint": "पहला भाग पहली अनुसूची के साथ, दूसरा दूसरी के साथ।"
+   }
+  },
+  {
+   "id": "GA_10_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "The Constitution requires that the share of seats reserved for women in Panchayats be not less than:",
+    "options": [
+     "One-fourth",
+     "One-half",
+     "Two-thirds",
+     "One-third"
+    ],
+    "why": "Article 243D requires not less than one-third of seats to be reserved for women.",
+    "alternate": "Many states have chosen to reserve one-half by their own laws, but the constitutional minimum is one-third.",
+    "hint": "The question asks for the minimum in the Constitution, not a state's choice."
+   },
+   "hi": {
+    "stem": "संविधान के अनुसार पंचायतों में महिलाओं के लिए आरक्षित सीटें कम से कम कितनी होनी चाहिए?",
+    "options": [
+     "एक-चौथाई",
+     "आधी",
+     "दो-तिहाई",
+     "एक-तिहाई"
+    ],
+    "why": "अनुच्छेद 243D कहता है कि कम से कम एक-तिहाई सीटें महिलाओं के लिए आरक्षित हों।",
+    "alternate": "कई राज्यों ने अपने क़ानून से आधी सीटें आरक्षित की हैं, पर संवैधानिक न्यूनतम एक-तिहाई है।",
+    "hint": "प्रश्न संविधान का न्यूनतम पूछता है, किसी राज्य का फ़ैसला नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Panchayats and municipalities are the government closest to you – they run your water supply, sanitation and local roads. The 73rd and 74th Amendments are among the most asked polity topics in SSC: Parts IX and IXA, the Eleventh and Twelfth Schedules, numbers of subjects, reservation for women and who conducts elections.",
+   "examples": [
+    {
+     "text": "Gram Sabha of a village",
+     "note": "All registered voters of the village – the base of Panchayati Raj in Part IX."
+    },
+    {
+     "text": "Zila Parishad",
+     "note": "The district-level Panchayat, the top tier in Part IX."
+    },
+    {
+     "text": "Municipal Corporation of a large city",
+     "note": "An urban local body under Part IXA."
+    },
+    {
+     "text": "Nagar Panchayat",
+     "note": "Despite the word 'Panchayat', it is an urban body for an area in transition – Part IXA."
+    },
+    {
+     "text": "Election of a Municipal Council",
+     "note": "Held by the State Election Commission, not the Election Commission of India."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "A state with a population not above 20 lakh need not have the block level.",
+     "note": "The intermediate tier is optional there (Article 243B)."
+    },
+    {
+     "text": "Part IXB is about co-operative societies, not municipalities.",
+     "note": "It was added by the 97th Amendment (2011); do not confuse IXA and IXB."
+    },
+    {
+     "text": "Local government is a State List subject.",
+     "note": "So each state makes the detailed laws within the framework of Parts IX and IXA."
+    }
+   ]
+  },
+  "hi": {
+   "why": "पंचायतें और नगरपालिकाएँ आपके सबसे पास की सरकार हैं – पानी, सफ़ाई और स्थानीय सड़कें यही चलाती हैं। 73वाँ और 74वाँ संशोधन SSC में सबसे ज़्यादा पूछे जाने वाले राजव्यवस्था विषयों में हैं: भाग IX और IXA, ग्यारहवीं और बारहवीं अनुसूची, विषयों की संख्या, महिलाओं का आरक्षण और चुनाव कौन कराता है।",
+   "examples": [
+    {
+     "text": "गाँव की ग्राम सभा",
+     "note": "गाँव के सभी पंजीकृत मतदाता – भाग IX में पंचायती राज की नींव।"
+    },
+    {
+     "text": "ज़िला परिषद",
+     "note": "ज़िला स्तर की पंचायत, भाग IX का सबसे ऊपरी स्तर।"
+    },
+    {
+     "text": "बड़े शहर का नगर निगम",
+     "note": "भाग IXA के तहत शहरी स्थानीय निकाय।"
+    },
+    {
+     "text": "नगर पंचायत",
+     "note": "नाम में 'पंचायत' होने पर भी यह बदलते क्षेत्र की शहरी संस्था है – भाग IXA।"
+    },
+    {
+     "text": "नगरपालिका परिषद का चुनाव",
+     "note": "राज्य निर्वाचन आयोग कराता है, भारत निर्वाचन आयोग नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "20 लाख से अधिक जनसंख्या न रखने वाले राज्य में ब्लॉक स्तर ज़रूरी नहीं।",
+     "note": "वहाँ मध्यवर्ती स्तर वैकल्पिक है (अनुच्छेद 243B)।"
+    },
+    {
+     "text": "भाग IXB सहकारी समितियों के बारे में है, नगरपालिकाओं के नहीं।",
+     "note": "इसे 97वें संशोधन (2011) ने जोड़ा; IXA और IXB को न मिलाएँ।"
+    },
+    {
+     "text": "स्थानीय शासन राज्य सूची का विषय है।",
+     "note": "इसलिए हर राज्य भाग IX और IXA के ढाँचे के भीतर विस्तृत क़ानून बनाता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Rural and urban local government",
+    "left": {
+     "title": "Part IX – Panchayats",
+     "items": [
+      "73rd Amendment, 1992",
+      "Rural: village, block, district",
+      "Eleventh Schedule – 29 subjects"
+     ]
+    },
+    "right": {
+     "title": "Part IXA – Municipalities",
+     "items": [
+      "74th Amendment, 1992",
+      "Urban: Nagar Panchayat, Municipal Council, Municipal Corporation",
+      "Twelfth Schedule – 18 subjects"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "ग्रामीण और शहरी स्थानीय शासन",
+    "left": {
+     "title": "भाग IX – पंचायतें",
+     "items": [
+      "73वाँ संशोधन, 1992",
+      "ग्रामीण: गाँव, ब्लॉक, ज़िला",
+      "ग्यारहवीं अनुसूची – 29 विषय"
+     ]
+    },
+    "right": {
+     "title": "भाग IXA – नगरपालिकाएँ",
+     "items": [
+      "74वाँ संशोधन, 1992",
+      "शहरी: नगर पंचायत, नगरपालिका परिषद, नगर निगम",
+      "बारहवीं अनुसूची – 18 विषय"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which Part of the Constitution deals with Panchayats?",
+    "steps": [
+     "Panchayats are rural bodies.",
+     "Rural → 73rd Amendment → Part IX."
+    ],
+    "answer": "Part IX."
+   },
+   "hi": {
+    "problem": "संविधान का कौन सा भाग पंचायतों से जुड़ा है?",
+    "steps": [
+     "पंचायतें ग्रामीण संस्थाएँ हैं।",
+     "ग्रामीण → 73वाँ संशोधन → भाग IX।"
+    ],
+    "answer": "भाग IX।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which Schedule lists the 18 subjects of municipalities?",
+    "steps": [
+     "Municipalities → 74th Amendment.",
+     "It added the Twelfth Schedule."
+    ],
+    "answer": "Twelfth Schedule."
+   },
+   "hi": {
+    "problem": "नगरपालिकाओं के 18 विषय किस अनुसूची में हैं?",
+    "steps": [
+     "नगरपालिकाएँ → 74वाँ संशोधन।",
+     "इसने बारहवीं अनुसूची जोड़ी।"
+    ],
+    "answer": "बारहवीं अनुसूची।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Who conducts elections to Panchayats?",
+    "steps": [
+     "Local bodies are a state matter.",
+     "Each state has its own State Election Commission for them."
+    ],
+    "answer": "The State Election Commission."
+   },
+   "hi": {
+    "problem": "पंचायतों के चुनाव कौन कराता है?",
+    "steps": [
+     "स्थानीय संस्थाएँ राज्य का विषय हैं।",
+     "इनके लिए हर राज्य का अपना राज्य निर्वाचन आयोग है।"
+    ],
+    "answer": "राज्य निर्वाचन आयोग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "An area is changing from village to town. Which body does it get, and under which Part?",
+    "steps": [
+     "An area in transition from rural to urban gets a Nagar Panchayat.",
+     "It is an urban body."
+    ],
+    "answer": "Nagar Panchayat, under Part IXA."
+   },
+   "hi": {
+    "problem": "एक क्षेत्र गाँव से क़स्बा बन रहा है। उसे कौन सी संस्था मिलेगी, और किस भाग में?",
+    "steps": [
+     "ग्रामीण से शहरी बनते क्षेत्र को नगर पंचायत मिलती है।",
+     "यह शहरी संस्था है।"
+    ],
+    "answer": "नगर पंचायत, भाग IXA के तहत।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A state has a population of 15 lakh. Must it have block-level Panchayats?",
+    "steps": [
+     "The block level may be skipped in states with population not above 20 lakh.",
+     "15 lakh is below 20 lakh."
+    ],
+    "answer": "No – the intermediate tier is optional for it."
+   },
+   "hi": {
+    "problem": "एक राज्य की जनसंख्या 15 लाख है। क्या वहाँ ब्लॉक स्तर की पंचायतें ज़रूरी हैं?",
+    "steps": [
+     "20 लाख से अधिक जनसंख्या न होने पर ब्लॉक स्तर छोड़ा जा सकता है।",
+     "15 लाख, 20 लाख से कम है।"
+    ],
+    "answer": "नहीं – उसके लिए मध्यवर्ती स्तर वैकल्पिक है।"
+   }
+  }
+ ]
+}

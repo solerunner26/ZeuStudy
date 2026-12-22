@@ -1,0 +1,193 @@
+{
+ "id": "u-reasoning-input-output",
+ "subject": "reasoning",
+ "chapter": "input_output",
+ "en": {
+  "title": "Input output",
+  "idea": "A machine applies the printed operations from left to right. Reuse the rule, not the first output.",
+  "example": [
+   "3 → 6"
+  ]
+ },
+ "hi": {
+  "title": "इनपुट और आउटपुट",
+  "idea": "मशीन दिए गए काम बाएँ से दाएँ करती है। दूसरे इनपुट पर वही नियम लगाएँ, पहले आउटपुट को नहीं।",
+  "example": [
+   "3 → 6"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-09-1",
+   "answer": 3,
+   "en": {
+    "stem": "Rule: × 2. Complete 5 → 10 • 9 → ?",
+    "options": [
+     "20",
+     "17",
+     "19",
+     "18"
+    ],
+    "why": "9 × 2 = 18 → 18 + (0) = 18",
+    "alternate": "Work backward to check. Undo the addition or subtraction before dividing.",
+    "hint": "A machine applies the printed operations from left to right. Reuse the rule, not the first output."
+   },
+   "hi": {
+    "stem": "नियम: × 2। पूरा करें 5 → 10 • 9 → ?",
+    "options": [
+     "20",
+     "17",
+     "19",
+     "18"
+    ],
+    "why": "9 × 2 = 18 → 18 + (0) = 18",
+    "alternate": "उलटी जाँच में भाग देने से पहले जोड़ या घटाव का उलटा काम करें।",
+    "hint": "मशीन दिए गए काम बाएँ से दाएँ करती है। दूसरे इनपुट पर वही नियम लगाएँ, पहले आउटपुट को नहीं।"
+   }
+  },
+  {
+   "id": "reasoning-09-2",
+   "answer": 0,
+   "en": {
+    "stem": "Rule: × 2. Complete 6 → 12 • 10 → ?",
+    "options": [
+     "20",
+     "22",
+     "19",
+     "21"
+    ],
+    "why": "10 × 2 = 20 → 20 + (0) = 20",
+    "alternate": "Work backward to check. Undo the addition or subtraction before dividing.",
+    "hint": "A machine applies the printed operations from left to right. Reuse the rule, not the first output."
+   },
+   "hi": {
+    "stem": "नियम: × 2। पूरा करें 6 → 12 • 10 → ?",
+    "options": [
+     "20",
+     "22",
+     "19",
+     "21"
+    ],
+    "why": "10 × 2 = 20 → 20 + (0) = 20",
+    "alternate": "उलटी जाँच में भाग देने से पहले जोड़ या घटाव का उलटा काम करें।",
+    "hint": "मशीन दिए गए काम बाएँ से दाएँ करती है। दूसरे इनपुट पर वही नियम लगाएँ, पहले आउटपुट को नहीं।"
+   }
+  },
+  {
+   "id": "reasoning-19-1",
+   "answer": 0,
+   "en": {
+    "stem": "Rule: × 3, + 2. Complete 7 → 23 • 11 → ?",
+    "options": [
+     "35",
+     "36",
+     "37",
+     "34"
+    ],
+    "why": "11 × 3 = 33 → 33 + (2) = 35",
+    "alternate": "Work backward to check. Undo the addition or subtraction before dividing.",
+    "hint": "A machine applies the printed operations from left to right. Reuse the rule, not the first output."
+   },
+   "hi": {
+    "stem": "नियम: × 3, + 2। पूरा करें 7 → 23 • 11 → ?",
+    "options": [
+     "35",
+     "36",
+     "37",
+     "34"
+    ],
+    "why": "11 × 3 = 33 → 33 + (2) = 35",
+    "alternate": "उलटी जाँच में भाग देने से पहले जोड़ या घटाव का उलटा काम करें।",
+    "hint": "मशीन दिए गए काम बाएँ से दाएँ करती है। दूसरे इनपुट पर वही नियम लगाएँ, पहले आउटपुट को नहीं।"
+   }
+  },
+  {
+   "id": "reasoning-19-2",
+   "answer": 3,
+   "en": {
+    "stem": "Rule: × 3, + 2. Complete 8 → 26 • 12 → ?",
+    "options": [
+     "40",
+     "37",
+     "39",
+     "38"
+    ],
+    "why": "12 × 3 = 36 → 36 + (2) = 38",
+    "alternate": "Work backward to check. Undo the addition or subtraction before dividing.",
+    "hint": "A machine applies the printed operations from left to right. Reuse the rule, not the first output."
+   },
+   "hi": {
+    "stem": "नियम: × 3, + 2। पूरा करें 8 → 26 • 12 → ?",
+    "options": [
+     "40",
+     "37",
+     "39",
+     "38"
+    ],
+    "why": "12 × 3 = 36 → 36 + (2) = 38",
+    "alternate": "उलटी जाँच में भाग देने से पहले जोड़ या घटाव का उलटा काम करें।",
+    "hint": "मशीन दिए गए काम बाएँ से दाएँ करती है। दूसरे इनपुट पर वही नियम लगाएँ, पहले आउटपुट को नहीं।"
+   }
+  },
+  {
+   "id": "reasoning-29-1",
+   "answer": 1,
+   "en": {
+    "stem": "Rule: × 4, − 3. Complete 9 → 33 • 13 → ?",
+    "options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "why": "13 × 4 = 52 → 52 + (-3) = 49",
+    "alternate": "Work backward to check. Undo the addition or subtraction before dividing.",
+    "hint": "A machine applies the printed operations from left to right. Reuse the rule, not the first output."
+   },
+   "hi": {
+    "stem": "नियम: × 4, − 3। पूरा करें 9 → 33 • 13 → ?",
+    "options": [
+     "50",
+     "49",
+     "48",
+     "51"
+    ],
+    "why": "13 × 4 = 52 → 52 + (-3) = 49",
+    "alternate": "उलटी जाँच में भाग देने से पहले जोड़ या घटाव का उलटा काम करें।",
+    "hint": "मशीन दिए गए काम बाएँ से दाएँ करती है। दूसरे इनपुट पर वही नियम लगाएँ, पहले आउटपुट को नहीं।"
+   }
+  },
+  {
+   "id": "reasoning-29-2",
+   "answer": 1,
+   "en": {
+    "stem": "Rule: × 4, − 3. Complete 10 → 37 • 14 → ?",
+    "options": [
+     "55",
+     "53",
+     "54",
+     "52"
+    ],
+    "why": "14 × 4 = 56 → 56 + (-3) = 53",
+    "alternate": "Work backward to check. Undo the addition or subtraction before dividing.",
+    "hint": "A machine applies the printed operations from left to right. Reuse the rule, not the first output."
+   },
+   "hi": {
+    "stem": "नियम: × 4, − 3। पूरा करें 10 → 37 • 14 → ?",
+    "options": [
+     "55",
+     "53",
+     "54",
+     "52"
+    ],
+    "why": "14 × 4 = 56 → 56 + (-3) = 53",
+    "alternate": "उलटी जाँच में भाग देने से पहले जोड़ या घटाव का उलटा काम करें।",
+    "hint": "मशीन दिए गए काम बाएँ से दाएँ करती है। दूसरे इनपुट पर वही नियम लगाएँ, पहले आउटपुट को नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

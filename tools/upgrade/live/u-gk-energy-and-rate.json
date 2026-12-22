@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-energy-and-rate",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Energy and rate",
+  "idea": "joule → energy transferred or work done. watt → power as energy transferred per unit time.",
+  "example": [
+   "Clue: power as energy transferred per unit time. Match: watt. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "ऊर्जा और दर",
+  "idea": "जूल → स्थानांतरित ऊर्जा या किया गया कार्य। वाट → प्रति इकाई समय ऊर्जा अंतरण की दर यानी शक्ति।",
+  "example": [
+   "संकेत: प्रति इकाई समय ऊर्जा अंतरण की दर यानी शक्ति। सही जोड़ी: वाट। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_24_1",
+   "answer": 0,
+   "en": {
+    "stem": "A book is lifted onto a shelf. Which SI unit measures work done?",
+    "options": [
+     "joule",
+     "ampere",
+     "volt",
+     "watt"
+    ],
+    "why": "joule fits the clue: energy transferred or work done. Compare watt: power as energy transferred per unit time.",
+    "alternate": "Swap the clue. If the question were about power as energy transferred per unit time, choose watt. Here look for energy transferred or work done.",
+    "hint": "joule → energy transferred or work done. watt → power as energy transferred per unit time."
+   },
+   "hi": {
+    "stem": "किताब शेल्फ पर उठाई गई। किया गया कार्य किस एसआई मात्रक में है?",
+    "options": [
+     "जूल",
+     "ऐम्पियर",
+     "वोल्ट",
+     "वाट"
+    ],
+    "why": "जूल का संकेत है: स्थानांतरित ऊर्जा या किया गया कार्य। तुलना करें: वाट — प्रति इकाई समय ऊर्जा अंतरण की दर यानी शक्ति।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘प्रति इकाई समय ऊर्जा अंतरण की दर यानी शक्ति’ की, तो उत्तर होता वाट। यहाँ देखें: स्थानांतरित ऊर्जा या किया गया कार्य।",
+    "hint": "जूल → स्थानांतरित ऊर्जा या किया गया कार्य। वाट → प्रति इकाई समय ऊर्जा अंतरण की दर यानी शक्ति।"
+   }
+  },
+  {
+   "id": "GK_24_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which named SI unit equals a joule per second?",
+    "options": [
+     "joule",
+     "pascal",
+     "lumen",
+     "watt"
+    ],
+    "why": "watt fits the clue: power as energy transferred per unit time. Compare joule: energy transferred or work done.",
+    "alternate": "Swap the clue. If the question were about energy transferred or work done, choose joule. Here look for power as energy transferred per unit time.",
+    "hint": "joule → energy transferred or work done. watt → power as energy transferred per unit time."
+   },
+   "hi": {
+    "stem": "एक जूल प्रति सेकंड किस एसआई मात्रक के बराबर है?",
+    "options": [
+     "जूल",
+     "पास्कल",
+     "ल्यूमेन",
+     "वाट"
+    ],
+    "why": "वाट का संकेत है: प्रति इकाई समय ऊर्जा अंतरण की दर यानी शक्ति। तुलना करें: जूल — स्थानांतरित ऊर्जा या किया गया कार्य।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘स्थानांतरित ऊर्जा या किया गया कार्य’ की, तो उत्तर होता जूल। यहाँ देखें: प्रति इकाई समय ऊर्जा अंतरण की दर यानी शक्ति।",
+    "hint": "जूल → स्थानांतरित ऊर्जा या किया गया कार्य। वाट → प्रति इकाई समय ऊर्जा अंतरण की दर यानी शक्ति।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

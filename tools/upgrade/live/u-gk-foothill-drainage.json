@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-foothill-drainage",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "Foothill drainage",
+  "idea": "Bhabar → porous pebbles absorb streams. Terai → streams emerge again and form wetlands.",
+  "example": [
+   "Clue: streams emerge again and form wetlands. Match: Terai. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "तराई का जल प्रवाह",
+  "idea": "भाबर → छिद्रयुक्त कंकड़ों में धाराएँ लुप्त होती हैं। तराई → धाराएँ फिर उभरती हैं और दलदली भूभाग बनता है।",
+  "example": [
+   "संकेत: धाराएँ फिर उभरती हैं और दलदली भूभाग बनता है। सही जोड़ी: तराई। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_02_1",
+   "answer": 2,
+   "en": {
+    "stem": "A walker below the Shiwaliks sees streams vanish into gravel. Name the belt.",
+    "options": [
+     "Eastern Ghats",
+     "Coromandel",
+     "Bhabar",
+     "Terai"
+    ],
+    "why": "Bhabar fits the clue: porous pebbles absorb streams. Compare Terai: streams emerge again and form wetlands.",
+    "alternate": "Swap the clue. If the question were about streams emerge again and form wetlands, choose Terai. Here look for porous pebbles absorb streams.",
+    "hint": "Bhabar → porous pebbles absorb streams. Terai → streams emerge again and form wetlands."
+   },
+   "hi": {
+    "stem": "शिवालिक के नीचे धाराएँ बजरी में लुप्त हो जाती हैं। पट्टी पहचानें।",
+    "options": [
+     "पूर्वी घाट",
+     "कोरोमंडल",
+     "भाबर",
+     "तराई"
+    ],
+    "why": "भाबर का संकेत है: छिद्रयुक्त कंकड़ों में धाराएँ लुप्त होती हैं। तुलना करें: तराई — धाराएँ फिर उभरती हैं और दलदली भूभाग बनता है।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘धाराएँ फिर उभरती हैं और दलदली भूभाग बनता है’ की, तो उत्तर होता तराई। यहाँ देखें: छिद्रयुक्त कंकड़ों में धाराएँ लुप्त होती हैं।",
+    "hint": "भाबर → छिद्रयुक्त कंकड़ों में धाराएँ लुप्त होती हैं। तराई → धाराएँ फिर उभरती हैं और दलदली भूभाग बनता है।"
+   }
+  },
+  {
+   "id": "GK_02_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which wet belt lies just south of the porous foothill strip?",
+    "options": [
+     "Khadar",
+     "Bhabar",
+     "Eastern Ghats",
+     "Terai"
+    ],
+    "why": "Terai fits the clue: streams emerge again and form wetlands. Compare Bhabar: porous pebbles absorb streams.",
+    "alternate": "Swap the clue. If the question were about porous pebbles absorb streams, choose Bhabar. Here look for streams emerge again and form wetlands.",
+    "hint": "Bhabar → porous pebbles absorb streams. Terai → streams emerge again and form wetlands."
+   },
+   "hi": {
+    "stem": "कंकरीली पादपर्वतीय पट्टी के ठीक दक्षिण में कौन सा आर्द्र क्षेत्र है?",
+    "options": [
+     "खादर",
+     "भाबर",
+     "पूर्वी घाट",
+     "तराई"
+    ],
+    "why": "तराई का संकेत है: धाराएँ फिर उभरती हैं और दलदली भूभाग बनता है। तुलना करें: भाबर — छिद्रयुक्त कंकड़ों में धाराएँ लुप्त होती हैं।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘छिद्रयुक्त कंकड़ों में धाराएँ लुप्त होती हैं’ की, तो उत्तर होता भाबर। यहाँ देखें: धाराएँ फिर उभरती हैं और दलदली भूभाग बनता है।",
+    "hint": "भाबर → छिद्रयुक्त कंकड़ों में धाराएँ लुप्त होती हैं। तराई → धाराएँ फिर उभरती हैं और दलदली भूभाग बनता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

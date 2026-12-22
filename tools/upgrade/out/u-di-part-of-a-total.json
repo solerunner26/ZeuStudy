@@ -1,0 +1,572 @@
+{
+ "id": "u-di-part-of-a-total",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Percentage share: part of a total",
+  "idea": "Many DI questions ask what share of the whole one category is: 'what percent of all trips were by bus?'. The answer compares the part with the total, and the total includes that part itself. Formula: share % = part ÷ total × 100.\n\nThe total is usually not printed. You make it by adding every category in the table. The shares of all categories together always make 100%, which is a handy check.\n\nMethod: 1) Find the part named in the question. 2) Add all the categories to get the total (the part is inside it). 3) Divide the part by the total. 4) Multiply by 100. Reverse forms: part = total × share ÷ 100, and total = part × 100 ÷ share.\n\nIllustration: trips by cycle 81, bus 147, walk 72. Total = 81 + 147 + 72 = 300. Bus share = 147 ÷ 300 × 100 = 49%. Cycle = 27% and walk = 24%, and 49 + 27 + 24 = 100.\n\nRead the base carefully. 'Bus trips as a percent of all trips' uses the total. 'Bus trips as a percent of walking trips' uses walking (72) as the base and is a different question.",
+  "example": [
+   "Trips: Cycle 81, Bus 147, Walk 72. What percentage of all trips were by bus?",
+   "Total = 81 + 147 + 72 = 300.",
+   "Bus share = 147 × 100 ÷ 300.",
+   "= 49.",
+   "49% – the bus trips are part of the 300."
+  ]
+ },
+ "hi": {
+  "title": "प्रतिशत हिस्सा: कुल में एक भाग का हिस्सा",
+  "idea": "DI के कई प्रश्न पूछते हैं कि पूरे में किसी एक श्रेणी का हिस्सा कितना है: 'कुल यात्राओं में बस से कितने प्रतिशत?'। उत्तर में भाग की तुलना कुल से होती है, और कुल में वह भाग भी शामिल है। सूत्र: हिस्सा % = भाग ÷ कुल × 100।\n\nकुल अक्सर छपा नहीं होता। तालिका की सारी श्रेणियाँ जोड़कर उसे बनाना पड़ता है। सभी श्रेणियों के हिस्से मिलकर हमेशा 100% होते हैं, जो अच्छी जाँच है।\n\nतरीका: 1) प्रश्न में बताया गया भाग खोजें। 2) सारी श्रेणियाँ जोड़कर कुल निकालें (भाग उसके अंदर है)। 3) भाग को कुल से भाग दें। 4) 100 से गुणा करें। उल्टे रूप: भाग = कुल × हिस्सा ÷ 100, और कुल = भाग × 100 ÷ हिस्सा।\n\nउदाहरण: यात्राएँ साइकिल 81, बस 147, पैदल 72। कुल = 81 + 147 + 72 = 300। बस का हिस्सा = 147 ÷ 300 × 100 = 49%। साइकिल = 27% और पैदल = 24%, और 49 + 27 + 24 = 100।\n\nआधार ध्यान से पढ़ें। 'कुल यात्राओं में बस का प्रतिशत' कुल को आधार लेता है। 'पैदल यात्राओं के प्रतिशत के रूप में बस यात्राएँ' पैदल (72) को आधार लेता है, और यह अलग प्रश्न है।",
+  "example": [
+   "यात्राएँ: साइकिल 81, बस 147, पैदल 72। कुल यात्राओं में बस से कितने प्रतिशत?",
+   "कुल = 81 + 147 + 72 = 300।",
+   "बस का हिस्सा = 147 × 100 ÷ 300।",
+   "= 49।",
+   "49% – बस यात्राएँ 300 का हिस्सा हैं।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-04-1",
+   "answer": 1,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "21",
+     "37",
+     "42",
+     "63"
+    ],
+    "why": "Data: Cycle (trips) = 63, Bus (trips) = 111, Walk (trips) = 126.\nUse all modes to form the base, then convert the bus share to a percentage.\n111 × 100 ÷ (63 + 111 + 126) = 37",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "Add all three modes to get the total, then bus × 100 ÷ total."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "21",
+     "37",
+     "42",
+     "63"
+    ],
+    "why": "आँकड़े: साइकिल (यात्राएँ) = 63, बस (यात्राएँ) = 111, पैदल (यात्राएँ) = 126।\nसभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n111 × 100 ÷ (63 + 111 + 126) = 37",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "तीनों साधन जोड़कर कुल बनाएँ, फिर बस × 100 ÷ कुल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     63,
+     111,
+     126
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-04-2",
+   "answer": 2,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "49",
+     "61",
+     "39",
+     "22"
+    ],
+    "why": "Data: Cycle (trips) = 66, Bus (trips) = 117, Walk (trips) = 117.\nUse all modes to form the base, then convert the bus share to a percentage.\n117 × 100 ÷ (66 + 117 + 117) = 39",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "Add all three modes to get the total, then bus × 100 ÷ total."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "49",
+     "61",
+     "39",
+     "22"
+    ],
+    "why": "आँकड़े: साइकिल (यात्राएँ) = 66, बस (यात्राएँ) = 117, पैदल (यात्राएँ) = 117।\nसभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n117 × 100 ÷ (66 + 117 + 117) = 39",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "तीनों साधन जोड़कर कुल बनाएँ, फिर बस × 100 ÷ कुल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     66,
+     117,
+     117
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-04-3",
+   "answer": 3,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "23",
+     "36",
+     "59",
+     "41"
+    ],
+    "why": "Data: Cycle (trips) = 69, Bus (trips) = 123, Walk (trips) = 108.\nUse all modes to form the base, then convert the bus share to a percentage.\n123 × 100 ÷ (69 + 123 + 108) = 41",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "Add all three modes to get the total, then bus × 100 ÷ total."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "23",
+     "36",
+     "59",
+     "41"
+    ],
+    "why": "आँकड़े: साइकिल (यात्राएँ) = 69, बस (यात्राएँ) = 123, पैदल (यात्राएँ) = 108।\nसभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n123 × 100 ÷ (69 + 123 + 108) = 41",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "तीनों साधन जोड़कर कुल बनाएँ, फिर बस × 100 ÷ कुल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     69,
+     123,
+     108
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   },
+   "level": 1
+  },
+  {
+   "id": "DI-19-1",
+   "answer": 2,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "57",
+     "33",
+     "43",
+     "24"
+    ],
+    "why": "Data: Cycle (trips) = 72, Bus (trips) = 129, Walk (trips) = 99.\nUse all modes to form the base, then convert the bus share to a percentage.\n129 × 100 ÷ (72 + 129 + 99) = 43",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "Add all three modes to get the total, then bus × 100 ÷ total."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "57",
+     "33",
+     "43",
+     "24"
+    ],
+    "why": "आँकड़े: साइकिल (यात्राएँ) = 72, बस (यात्राएँ) = 129, पैदल (यात्राएँ) = 99।\nसभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n129 × 100 ÷ (72 + 129 + 99) = 43",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "तीनों साधन जोड़कर कुल बनाएँ, फिर बस × 100 ÷ कुल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     72,
+     129,
+     99
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-19-2",
+   "answer": 3,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "25",
+     "30",
+     "55",
+     "45"
+    ],
+    "why": "Data: Cycle (trips) = 75, Bus (trips) = 135, Walk (trips) = 90.\nUse all modes to form the base, then convert the bus share to a percentage.\n135 × 100 ÷ (75 + 135 + 90) = 45",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "Add all three modes to get the total, then bus × 100 ÷ total."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "25",
+     "30",
+     "55",
+     "45"
+    ],
+    "why": "आँकड़े: साइकिल (यात्राएँ) = 75, बस (यात्राएँ) = 135, पैदल (यात्राएँ) = 90।\nसभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n135 × 100 ÷ (75 + 135 + 90) = 45",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "तीनों साधन जोड़कर कुल बनाएँ, फिर बस × 100 ÷ कुल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     75,
+     135,
+     90
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-19-3",
+   "answer": 0,
+   "en": {
+    "stem": "What percentage of all trips were by bus?",
+    "options": [
+     "47",
+     "53",
+     "27",
+     "26"
+    ],
+    "why": "Data: Cycle (trips) = 78, Bus (trips) = 141, Walk (trips) = 81.\nUse all modes to form the base, then convert the bus share to a percentage.\n141 × 100 ÷ (78 + 141 + 81) = 47",
+    "alternate": "The three shares must add up to 100%.",
+    "hint": "Add all three modes to get the total, then bus × 100 ÷ total."
+   },
+   "hi": {
+    "stem": "कुल यात्राओं में बस से हुई यात्राएँ कितने प्रतिशत हैं?",
+    "options": [
+     "47",
+     "53",
+     "27",
+     "26"
+    ],
+    "why": "आँकड़े: साइकिल (यात्राएँ) = 78, बस (यात्राएँ) = 141, पैदल (यात्राएँ) = 81।\nसभी साधनों को जोड़कर आधार बनाएँ और बस का हिस्सा प्रतिशत में बदलें।\n141 × 100 ÷ (78 + 141 + 81) = 47",
+    "alternate": "तीनों के प्रतिशत का योग 100% होगा।",
+    "hint": "तीनों साधन जोड़कर कुल बनाएँ, फिर बस × 100 ÷ कुल।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     78,
+     141,
+     81
+    ],
+    "en": [
+     "Cycle (trips)",
+     "Bus (trips)",
+     "Walk (trips)"
+    ],
+    "hi": [
+     "साइकिल (यात्राएँ)",
+     "बस (यात्राएँ)",
+     "पैदल (यात्राएँ)"
+    ]
+   },
+   "level": 2
+  },
+  {
+   "id": "DI-19-4",
+   "answer": 3,
+   "level": 2,
+   "en": {
+    "stem": "Votes polled: P 2400, Q 1800, R 1200, S 600. What percentage of all votes did Q get?",
+    "options": [
+     "42.86%",
+     "75%",
+     "18%",
+     "30%"
+    ],
+    "why": "Total = 2400 + 1800 + 1200 + 600 = 6000. Q's share = 1800 × 100 ÷ 6000 = 30.",
+    "alternate": "1800 out of 6000 = 3 out of 10 = 30 out of 100.",
+    "hint": "Q's own votes are part of the total. Add all four parties."
+   },
+   "hi": {
+    "stem": "पड़े वोट: P 2400, Q 1800, R 1200, S 600। कुल वोटों में Q को कितने प्रतिशत मिले?",
+    "options": [
+     "42.86%",
+     "75%",
+     "18%",
+     "30%"
+    ],
+    "why": "कुल = 2400 + 1800 + 1200 + 600 = 6000। Q का हिस्सा = 1800 × 100 ÷ 6000 = 30।",
+    "alternate": "6000 में 1800 = 10 में 3 = 100 में 30।",
+    "hint": "Q के अपने वोट भी कुल में हैं। चारों दल जोड़ें।"
+   }
+  },
+  {
+   "id": "DI-19-5",
+   "answer": 1,
+   "level": 3,
+   "en": {
+    "stem": "Monthly spending (₹): Rent 7200, Food 5400, Travel 2700, Others 2700. By how many percentage points is rent's share of the total higher than food's share?",
+    "options": [
+     "33.33",
+     "10",
+     "25",
+     "18"
+    ],
+    "why": "Total = 18000. Rent = 7200 × 100 ÷ 18000 = 40%. Food = 5400 × 100 ÷ 18000 = 30%. Difference = 40 − 30 = 10 percentage points.",
+    "alternate": "Shares have the same base, so take the money difference first: (7200 − 5400) × 100 ÷ 18000 = 10.",
+    "hint": "Find each share of the total first. 'Percentage points' means subtract the two percentages; it is not rent compared with food."
+   },
+   "hi": {
+    "stem": "मासिक ख़र्च (₹): किराया 7200, भोजन 5400, यात्रा 2700, अन्य 2700। कुल में किराए का हिस्सा भोजन के हिस्से से कितने प्रतिशत अंक अधिक है?",
+    "options": [
+     "33.33",
+     "10",
+     "25",
+     "18"
+    ],
+    "why": "कुल = 18000। किराया = 7200 × 100 ÷ 18000 = 40%। भोजन = 5400 × 100 ÷ 18000 = 30%। अंतर = 40 − 30 = 10 प्रतिशत अंक।",
+    "alternate": "दोनों हिस्सों का आधार एक है, इसलिए पहले रुपयों का अंतर लें: (7200 − 5400) × 100 ÷ 18000 = 10।",
+    "hint": "पहले कुल में हर एक का हिस्सा निकालें। 'प्रतिशत अंक' का अर्थ है दोनों प्रतिशत घटाना; यह किराए की भोजन से तुलना नहीं है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Share-of-total questions appear in almost every SSC DI set: share of a state in production, share of a party in votes, share of a head in a budget. Budgets, election results and market share in the news are described this way. The trap is the base: dividing by the other categories only, or by the wrong category.",
+   "examples": [
+    {
+     "text": "Cycle 81, Bus 147, Walk 72",
+     "note": "Total 300; bus = 147 × 100 ÷ 300 = 49%."
+    },
+    {
+     "text": "All three shares",
+     "note": "27% + 49% + 24% = 100%: the shares always add to 100."
+    },
+    {
+     "text": "35% of 640 employees work in sales.",
+     "note": "Part = 640 × 35 ÷ 100 = 224."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Trap: 147 ÷ (81 + 72) × 100 ≈ 96.08%.",
+     "note": "This leaves the bus trips out of the whole. The total must include the part itself."
+    },
+    {
+     "text": "Bus trips as a percent of walking trips: 147 × 100 ÷ 72 ≈ 204.17%.",
+     "note": "Here the question names walking as the base, so the answer can be more than 100%."
+    }
+   ]
+  },
+  "hi": {
+   "why": "कुल में हिस्से वाले प्रश्न लगभग हर SSC DI सेट में आते हैं: उत्पादन में किसी राज्य का हिस्सा, वोटों में किसी दल का हिस्सा, बजट में किसी मद का हिस्सा। ख़बरों में बजट, चुनाव परिणाम और बाज़ार हिस्सेदारी ऐसे ही बताए जाते हैं। जाल आधार में है: केवल बाकी श्रेणियों से या गलत श्रेणी से भाग देना।",
+   "examples": [
+    {
+     "text": "साइकिल 81, बस 147, पैदल 72",
+     "note": "कुल 300; बस = 147 × 100 ÷ 300 = 49%।"
+    },
+    {
+     "text": "तीनों हिस्से",
+     "note": "27% + 49% + 24% = 100%: हिस्सों का योग हमेशा 100।"
+    },
+    {
+     "text": "640 कर्मचारियों में 35% बिक्री में हैं।",
+     "note": "भाग = 640 × 35 ÷ 100 = 224।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "जाल: 147 ÷ (81 + 72) × 100 ≈ 96.08%।",
+     "note": "इसमें बस यात्राएँ पूरे से बाहर रह गईं। कुल में भाग स्वयं शामिल होना चाहिए।"
+    },
+    {
+     "text": "पैदल यात्राओं के प्रतिशत के रूप में बस यात्राएँ: 147 × 100 ÷ 72 ≈ 204.17%।",
+     "note": "यहाँ प्रश्न ने पैदल को आधार बताया है, इसलिए उत्तर 100% से अधिक हो सकता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Share % = part ÷ total × 100",
+    "parts": [
+     {
+      "text": "147",
+      "tag": "part: bus trips"
+     },
+     {
+      "text": "÷ (81 + 147 + 72)",
+      "tag": "total, including the part"
+     },
+     {
+      "text": "× 100",
+      "tag": "turn into percent"
+     },
+     {
+      "text": "= 49%",
+      "tag": "share of the whole"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "हिस्सा % = भाग ÷ कुल × 100",
+    "parts": [
+     {
+      "text": "147",
+      "tag": "भाग: बस यात्राएँ"
+     },
+     {
+      "text": "÷ (81 + 147 + 72)",
+      "tag": "कुल, भाग सहित"
+     },
+     {
+      "text": "× 100",
+      "tag": "प्रतिशत में बदलें"
+     },
+     {
+      "text": "= 49%",
+      "tag": "पूरे में हिस्सा"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Trips: Cycle 81, Bus 147, Walk 72. What percentage of all trips were by bus?",
+    "steps": [
+     "Total = 81 + 147 + 72 = 300.",
+     "Bus share = 147 × 100 ÷ 300.",
+     "= 49."
+    ],
+    "answer": "49% – the bus trips are part of the 300."
+   },
+   "hi": {
+    "problem": "यात्राएँ: साइकिल 81, बस 147, पैदल 72। कुल यात्राओं में बस से कितने प्रतिशत?",
+    "steps": [
+     "कुल = 81 + 147 + 72 = 300।",
+     "बस का हिस्सा = 147 × 100 ÷ 300।",
+     "= 49।"
+    ],
+    "answer": "49% – बस यात्राएँ 300 का हिस्सा हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A company has 640 employees and 35% of them work in sales. How many work in sales?",
+    "steps": [
+     "Part = total × share ÷ 100.",
+     "640 × 35 ÷ 100 = 224."
+    ],
+    "answer": "224 employees."
+   },
+   "hi": {
+    "problem": "एक कंपनी में 640 कर्मचारी हैं और उनमें से 35% बिक्री में काम करते हैं। बिक्री में कितने हैं?",
+    "steps": [
+     "भाग = कुल × हिस्सा ÷ 100।",
+     "640 × 35 ÷ 100 = 224।"
+    ],
+    "answer": "224 कर्मचारी।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Rice is 45% of a farm's output, which is 270 tonnes. What is the total output?",
+    "steps": [
+     "Total = part × 100 ÷ share.",
+     "270 × 100 ÷ 45 = 600."
+    ],
+    "answer": "600 tonnes – check: 45% of 600 = 270."
+   },
+   "hi": {
+    "problem": "किसी खेत के उत्पादन में चावल 45% है, जो 270 टन है। कुल उत्पादन कितना है?",
+    "steps": [
+     "कुल = भाग × 100 ÷ हिस्सा।",
+     "270 × 100 ÷ 45 = 600।"
+    ],
+    "answer": "600 टन – जाँच: 600 का 45% = 270।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Students: Science 120, Commerce 90, Arts 150, Vocational 40. What percentage study Science or Commerce?",
+    "steps": [
+     "Total = 120 + 90 + 150 + 40 = 400.",
+     "Part = 120 + 90 = 210.",
+     "210 × 100 ÷ 400 = 52.5."
+    ],
+    "answer": "52.5% – add the two named parts first."
+   },
+   "hi": {
+    "problem": "विद्यार्थी: विज्ञान 120, वाणिज्य 90, कला 150, व्यावसायिक 40। कितने प्रतिशत विज्ञान या वाणिज्य पढ़ते हैं?",
+    "steps": [
+     "कुल = 120 + 90 + 150 + 40 = 400।",
+     "भाग = 120 + 90 = 210।",
+     "210 × 100 ÷ 400 = 52.5।"
+    ],
+    "answer": "52.5% – पहले दोनों बताए गए भाग जोड़ें।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Same table. By how many percentage points is the Arts share larger than the Vocational share?",
+    "steps": [
+     "Arts = 150 × 100 ÷ 400 = 37.5%.",
+     "Vocational = 40 × 100 ÷ 400 = 10%.",
+     "37.5 − 10 = 27.5."
+    ],
+    "answer": "27.5 percentage points – a difference of two shares."
+   },
+   "hi": {
+    "problem": "वही तालिका। कला का हिस्सा व्यावसायिक के हिस्से से कितने प्रतिशत अंक (percentage points) अधिक है?",
+    "steps": [
+     "कला = 150 × 100 ÷ 400 = 37.5%।",
+     "व्यावसायिक = 40 × 100 ÷ 400 = 10%।",
+     "37.5 − 10 = 27.5।"
+    ],
+    "answer": "27.5 प्रतिशत अंक – दो हिस्सों का अंतर।"
+   }
+  }
+ ]
+}

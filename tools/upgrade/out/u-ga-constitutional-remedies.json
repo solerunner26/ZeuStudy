@@ -1,0 +1,416 @@
+{
+ "id": "u-ga-constitutional-remedies",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Constitutional remedies: Article 32, Article 226 and the five writs",
+  "idea": "A right on paper is useless if no one can enforce it. So the Constitution gives a way to go to court when fundamental rights are violated, and it makes that way itself a fundamental right. Dr B. R. Ambedkar called Article 32 the 'heart and soul' of the Constitution.\n\nArticle 32 gives every person whose fundamental right is violated the right to move the Supreme Court directly. The Supreme Court can issue directions, orders or writs. Article 226 gives High Courts the power to issue writs for fundamental rights and also 'for any other purpose', meaning other legal rights too. So the High Court's writ power is wider in scope, but Article 226 is not itself a fundamental right, while Article 32 is.\n\nThe five writs, each a court order for a particular wrong: Habeas corpus ('have the body') — produce a detained person and free them if held unlawfully. Mandamus ('we command') — orders a public official or body to do a duty it has failed to do. Prohibition — stops a lower court or tribunal from going beyond its powers, before it decides. Certiorari — quashes an order a lower court or tribunal has already passed beyond its powers. Quo warranto ('by what authority') — asks a person holding a public office to show their right to it.\n\nMethod: 1) Is a fundamental right involved? Yes → Supreme Court (Article 32) or High Court (Article 226); only another legal right → High Court (Article 226). 2) Match the wrong to the writ: detention → habeas corpus; duty not done → mandamus; case pending beyond powers → prohibition; decision already given beyond powers → certiorari; office held without right → quo warranto. Illustration: police hold a person for days without producing him before a magistrate — his family seeks habeas corpus.",
+  "example": [
+   "Police detain a man for several days without producing him before a magistrate. Which writ should his family seek?",
+   "The wrong is unlawful detention.",
+   "The writ that asks for the body to be produced is habeas corpus.",
+   "Habeas corpus."
+  ]
+ },
+ "hi": {
+  "title": "संवैधानिक उपचार: अनुच्छेद 32, अनुच्छेद 226 और पाँच रिट",
+  "idea": "कागज़ पर लिखा अधिकार बेकार है अगर उसे कोई लागू न करा सके। इसलिए संविधान मूल अधिकारों के उल्लंघन पर अदालत जाने का रास्ता देता है, और इस रास्ते को स्वयं एक मूल अधिकार बनाता है। डॉ. बी. आर. आंबेडकर ने अनुच्छेद 32 को संविधान का 'हृदय और आत्मा' कहा।\n\nअनुच्छेद 32 हर उस व्यक्ति को, जिसका मूल अधिकार टूटा हो, सीधे सर्वोच्च न्यायालय जाने का अधिकार देता है। सर्वोच्च न्यायालय निर्देश, आदेश या रिट (writ) जारी कर सकता है। अनुच्छेद 226 उच्च न्यायालयों को मूल अधिकारों के लिए और 'किसी अन्य प्रयोजन' के लिए, यानी दूसरे कानूनी अधिकारों के लिए भी, रिट जारी करने की शक्ति देता है। इसलिए उच्च न्यायालय की रिट शक्ति का दायरा बड़ा है, पर अनुच्छेद 226 स्वयं मूल अधिकार नहीं है, जबकि अनुच्छेद 32 है।\n\nपाँच रिट, हर एक किसी खास गलती के लिए अदालत का आदेश: बंदी प्रत्यक्षीकरण (Habeas corpus, 'शरीर प्रस्तुत करो') — हिरासत में लिए व्यक्ति को पेश कराना और गैरकानूनी हिरासत हो तो छुड़ाना। परमादेश (Mandamus, 'हम आदेश देते हैं') — किसी लोक अधिकारी या संस्था को उसका न किया गया कर्तव्य करने का आदेश। प्रतिषेध (Prohibition) — निचली अदालत या अधिकरण को फ़ैसले से पहले अपनी सीमा से बाहर जाने से रोकना। उत्प्रेषण (Certiorari) — निचली अदालत या अधिकरण का सीमा से बाहर दिया गया फ़ैसला रद्द करना। अधिकार पृच्छा (Quo warranto, 'किस अधिकार से') — सरकारी पद पर बैठे व्यक्ति से उस पद का अधिकार दिखाने को कहना।\n\nतरीका: 1) क्या मूल अधिकार का मामला है? हाँ → सर्वोच्च न्यायालय (अनुच्छेद 32) या उच्च न्यायालय (अनुच्छेद 226); केवल अन्य कानूनी अधिकार → उच्च न्यायालय (अनुच्छेद 226)। 2) गलती से रिट मिलाएँ: हिरासत → बंदी प्रत्यक्षीकरण; कर्तव्य नहीं किया → परमादेश; सीमा से बाहर मामला चल रहा → प्रतिषेध; सीमा से बाहर फ़ैसला हो चुका → उत्प्रेषण; बिना अधिकार पद पर → अधिकार पृच्छा। उदाहरण: पुलिस किसी को कई दिन मजिस्ट्रेट के सामने पेश किए बिना रखती है — परिवार बंदी प्रत्यक्षीकरण माँगता है।",
+  "example": [
+   "पुलिस एक व्यक्ति को कई दिन मजिस्ट्रेट के सामने पेश किए बिना हिरासत में रखती है। परिवार को कौन-सी रिट माँगनी चाहिए?",
+   "गलती गैरकानूनी हिरासत है।",
+   "'शरीर प्रस्तुत करो' वाली रिट बंदी प्रत्यक्षीकरण है।",
+   "बंदी प्रत्यक्षीकरण।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "These remedies are what make fundamental rights real: they let an ordinary person challenge illegal detention, an official who will not do his duty, or a wrong order. SSC asks which Article lets you go to the Supreme Court, how Article 226 differs, who called Article 32 the heart and soul, and which writ fits a given situation.",
+   "examples": [
+    {
+     "text": "Habeas corpus",
+     "note": "Against unlawful detention: the court orders the person to be produced."
+    },
+    {
+     "text": "Mandamus",
+     "note": "Commands a public authority to perform a duty it has neglected."
+    },
+    {
+     "text": "Prohibition",
+     "note": "Stops a lower court from continuing a case beyond its powers."
+    },
+    {
+     "text": "Certiorari",
+     "note": "Quashes an order already passed by a lower court beyond its powers."
+    },
+    {
+     "text": "Quo warranto",
+     "note": "Asks by what authority a person holds a public office."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Article 226 is wider, but it is not a fundamental right.",
+     "note": "Article 32 covers only fundamental rights yet is itself one; Article 226 covers more but sits outside Part III."
+    },
+    {
+     "text": "Prohibition vs certiorari",
+     "note": "Prohibition acts while the case is pending; certiorari acts after the order is passed."
+    }
+   ]
+  },
+  "hi": {
+   "why": "यही उपचार मूल अधिकारों को असली बनाते हैं: इनसे एक आम व्यक्ति गैरकानूनी हिरासत, कर्तव्य न करने वाले अधिकारी या गलत आदेश को चुनौती दे सकता है। SSC पूछता है कि कौन-सा अनुच्छेद सर्वोच्च न्यायालय ले जाता है, अनुच्छेद 226 कैसे अलग है, अनुच्छेद 32 को हृदय और आत्मा किसने कहा, और किस स्थिति में कौन-सी रिट लगेगी।",
+   "examples": [
+    {
+     "text": "बंदी प्रत्यक्षीकरण (Habeas corpus)",
+     "note": "गैरकानूनी हिरासत के विरुद्ध: अदालत व्यक्ति को पेश करने का आदेश देती है।"
+    },
+    {
+     "text": "परमादेश (Mandamus)",
+     "note": "किसी लोक प्राधिकारी को उसका छोड़ा गया कर्तव्य करने का आदेश।"
+    },
+    {
+     "text": "प्रतिषेध (Prohibition)",
+     "note": "निचली अदालत को सीमा से बाहर का मामला आगे चलाने से रोकता है।"
+    },
+    {
+     "text": "उत्प्रेषण (Certiorari)",
+     "note": "निचली अदालत का सीमा से बाहर दिया गया आदेश रद्द करता है।"
+    },
+    {
+     "text": "अधिकार पृच्छा (Quo warranto)",
+     "note": "पूछता है कि कोई व्यक्ति किस अधिकार से सरकारी पद पर है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "अनुच्छेद 226 का दायरा बड़ा है, पर यह मूल अधिकार नहीं है।",
+     "note": "अनुच्छेद 32 केवल मूल अधिकारों के लिए है पर स्वयं मूल अधिकार है; अनुच्छेद 226 ज़्यादा मामलों के लिए है पर भाग III से बाहर है।"
+    },
+    {
+     "text": "प्रतिषेध बनाम उत्प्रेषण",
+     "note": "प्रतिषेध मामला चलते समय लगता है; उत्प्रेषण आदेश दिए जाने के बाद।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two doors to the court",
+    "left": {
+     "title": "Article 32",
+     "items": [
+      "Supreme Court",
+      "Only for fundamental rights",
+      "Is itself a fundamental right",
+      "'Heart and soul' – Ambedkar"
+     ]
+    },
+    "right": {
+     "title": "Article 226",
+     "items": [
+      "High Courts",
+      "Fundamental rights and any other purpose",
+      "Not a fundamental right",
+      "Wider in scope"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "अदालत के दो दरवाज़े",
+    "left": {
+     "title": "अनुच्छेद 32",
+     "items": [
+      "सर्वोच्च न्यायालय",
+      "केवल मूल अधिकारों के लिए",
+      "स्वयं एक मूल अधिकार",
+      "'हृदय और आत्मा' – आंबेडकर"
+     ]
+    },
+    "right": {
+     "title": "अनुच्छेद 226",
+     "items": [
+      "उच्च न्यायालय",
+      "मूल अधिकार और कोई अन्य प्रयोजन",
+      "मूल अधिकार नहीं",
+      "दायरा अधिक बड़ा"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Police detain a man for several days without producing him before a magistrate. Which writ should his family seek?",
+    "steps": [
+     "The wrong is unlawful detention.",
+     "The writ that asks for the body to be produced is habeas corpus."
+    ],
+    "answer": "Habeas corpus."
+   },
+   "hi": {
+    "problem": "पुलिस एक व्यक्ति को कई दिन मजिस्ट्रेट के सामने पेश किए बिना हिरासत में रखती है। परिवार को कौन-सी रिट माँगनी चाहिए?",
+    "steps": [
+     "गलती गैरकानूनी हिरासत है।",
+     "'शरीर प्रस्तुत करो' वाली रिट बंदी प्रत्यक्षीकरण है।"
+    ],
+    "answer": "बंदी प्रत्यक्षीकरण।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A trader's right under an ordinary tax law (not a fundamental right) is violated by a department. Can he use Article 32?",
+    "steps": [
+     "Article 32 is only for fundamental rights.",
+     "Article 226 covers 'any other purpose' as well."
+    ],
+    "answer": "No – he should approach the High Court under Article 226."
+   },
+   "hi": {
+    "problem": "एक व्यापारी का किसी साधारण कर कानून के अंतर्गत अधिकार (मूल अधिकार नहीं) एक विभाग तोड़ता है। क्या वह अनुच्छेद 32 का उपयोग कर सकता है?",
+    "steps": [
+     "अनुच्छेद 32 केवल मूल अधिकारों के लिए है।",
+     "अनुच्छेद 226 'किसी अन्य प्रयोजन' को भी शामिल करता है।"
+    ],
+    "answer": "नहीं – उसे अनुच्छेद 226 के अंतर्गत उच्च न्यायालय जाना चाहिए।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A person who does not meet the legal qualifications has been appointed to a public office. Which writ challenges this?",
+    "steps": [
+     "The question is: by what authority does he hold the office?",
+     "That is the meaning of 'quo warranto'."
+    ],
+    "answer": "Quo warranto."
+   },
+   "hi": {
+    "problem": "ऐसा व्यक्ति सरकारी पद पर नियुक्त हुआ है जो कानूनी योग्यता पूरी नहीं करता। इसे कौन-सी रिट चुनौती देती है?",
+    "steps": [
+     "प्रश्न है: वह किस अधिकार से पद पर है?",
+     "यही 'अधिकार पृच्छा' (quo warranto) का अर्थ है।"
+    ],
+    "answer": "अधिकार पृच्छा।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A tribunal has already given a decision on a matter outside its powers. Prohibition or certiorari?",
+    "steps": [
+     "Prohibition stops a case still going on.",
+     "Here the decision is already made, so it must be quashed."
+    ],
+    "answer": "Certiorari – it quashes an order already passed."
+   },
+   "hi": {
+    "problem": "एक अधिकरण अपनी शक्ति से बाहर के मामले में फ़ैसला दे चुका है। प्रतिषेध या उत्प्रेषण?",
+    "steps": [
+     "प्रतिषेध चल रहे मामले को रोकता है।",
+     "यहाँ फ़ैसला हो चुका है, इसलिए उसे रद्द करना होगा।"
+    ],
+    "answer": "उत्प्रेषण – यह दिया जा चुका आदेश रद्द करता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A municipal body refuses for months to issue a licence that the law requires it to issue. Which writ fits?",
+    "steps": [
+     "A public body has a legal duty.",
+     "It is failing to perform it.",
+     "The writ that commands performance is 'we command'."
+    ],
+    "answer": "Mandamus."
+   },
+   "hi": {
+    "problem": "एक नगर निकाय महीनों से वह लाइसेंस नहीं दे रहा जो कानून के अनुसार उसे देना ही है। कौन-सी रिट लगेगी?",
+    "steps": [
+     "लोक निकाय का एक कानूनी कर्तव्य है।",
+     "वह उसे पूरा नहीं कर रहा।",
+     "कर्तव्य करने का आदेश देने वाली रिट 'हम आदेश देते हैं' है।"
+    ],
+    "answer": "परमादेश।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_05_1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Which right takes a fundamental rights petition directly to the Supreme Court?",
+    "options": [
+     "Article 32",
+     "Article 226",
+     "Article 21",
+     "Article 25"
+    ],
+    "why": "Article 32 fits the clue: moving the Supreme Court to enforce fundamental rights. Compare Article 226: High Court writs for fundamental rights and other purposes.",
+    "alternate": "Swap the clue. If the question were about High Court writs for fundamental rights and other purposes, choose Article 226. Here look for moving the Supreme Court to enforce fundamental rights.",
+    "hint": "Article 32 → moving the Supreme Court to enforce fundamental rights. Article 226 → High Court writs for fundamental rights and other purposes."
+   },
+   "hi": {
+    "stem": "मूल अधिकार की याचिका सीधे सर्वोच्च न्यायालय ले जाने का अधिकार कहाँ है?",
+    "options": [
+     "अनुच्छेद 32",
+     "अनुच्छेद 226",
+     "अनुच्छेद 21",
+     "अनुच्छेद 25"
+    ],
+    "why": "अनुच्छेद 32 का संकेत है: मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना। तुलना करें: अनुच्छेद 226 — मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट’ की, तो उत्तर होता अनुच्छेद 226। यहाँ देखें: मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना।",
+    "hint": "अनुच्छेद 32 → मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना। अनुच्छेद 226 → मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट।"
+   }
+  },
+  {
+   "id": "GA_05_2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Which provision allows a High Court writ beyond fundamental rights?",
+    "options": [
+     "Article 21",
+     "Article 226",
+     "Article 32",
+     "Article 23"
+    ],
+    "why": "Article 226 fits the clue: High Court writs for fundamental rights and other purposes. Compare Article 32: moving the Supreme Court to enforce fundamental rights.",
+    "alternate": "Swap the clue. If the question were about moving the Supreme Court to enforce fundamental rights, choose Article 32. Here look for High Court writs for fundamental rights and other purposes.",
+    "hint": "Article 32 → moving the Supreme Court to enforce fundamental rights. Article 226 → High Court writs for fundamental rights and other purposes."
+   },
+   "hi": {
+    "stem": "मूल अधिकारों से आगे भी उच्च न्यायालय की रिट किसमें संभव है?",
+    "options": [
+     "अनुच्छेद 21",
+     "अनुच्छेद 226",
+     "अनुच्छेद 32",
+     "अनुच्छेद 23"
+    ],
+    "why": "अनुच्छेद 226 का संकेत है: मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट। तुलना करें: अनुच्छेद 32 — मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना’ की, तो उत्तर होता अनुच्छेद 32। यहाँ देखें: मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट।",
+    "hint": "अनुच्छेद 32 → मूल अधिकार लागू कराने हेतु सर्वोच्च न्यायालय जाना। अनुच्छेद 226 → मूल अधिकारों और अन्य प्रयोजनों के लिए उच्च न्यायालय की रिट।"
+   }
+  },
+  {
+   "id": "GA_05_3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "Who called Article 32 the 'heart and soul' of the Constitution?",
+    "options": [
+     "Jawaharlal Nehru",
+     "Sardar Patel",
+     "B. R. Ambedkar",
+     "Rajendra Prasad"
+    ],
+    "why": "Dr B. R. Ambedkar, chairman of the Drafting Committee, said this in the Constituent Assembly because without Article 32 the other rights could not be enforced.",
+    "alternate": "The chief architect of the Constitution praised its enforcement clause.",
+    "hint": "Think of the Drafting Committee chairman."
+   },
+   "hi": {
+    "stem": "अनुच्छेद 32 को संविधान का 'हृदय और आत्मा' किसने कहा?",
+    "options": [
+     "जवाहरलाल नेहरू",
+     "सरदार पटेल",
+     "बी. आर. आंबेडकर",
+     "राजेंद्र प्रसाद"
+    ],
+    "why": "प्रारूप समिति के अध्यक्ष डॉ. बी. आर. आंबेडकर ने संविधान सभा में यह कहा, क्योंकि अनुच्छेद 32 के बिना बाकी अधिकार लागू नहीं हो सकते।",
+    "alternate": "संविधान के मुख्य शिल्पी ने इसके लागू कराने वाले प्रावधान की प्रशंसा की।",
+    "hint": "प्रारूप समिति के अध्यक्ष को याद करें।"
+   }
+  },
+  {
+   "id": "GA_05_4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Which writ is issued to free a person held in unlawful detention?",
+    "options": [
+     "Habeas corpus",
+     "Mandamus",
+     "Quo warranto",
+     "Certiorari"
+    ],
+    "why": "Habeas corpus means 'have the body': the detained person is produced and freed if the detention is unlawful. The others deal with duties, offices and lower-court orders.",
+    "alternate": "Detention is about a person's body, so the writ is about producing the body.",
+    "hint": "Which writ name means 'have the body'?"
+   },
+   "hi": {
+    "stem": "गैरकानूनी हिरासत में रखे व्यक्ति को छुड़ाने के लिए कौन-सी रिट जारी होती है?",
+    "options": [
+     "बंदी प्रत्यक्षीकरण",
+     "परमादेश",
+     "अधिकार पृच्छा",
+     "उत्प्रेषण"
+    ],
+    "why": "बंदी प्रत्यक्षीकरण का अर्थ है 'शरीर प्रस्तुत करो': हिरासत वाले व्यक्ति को पेश किया जाता है और हिरासत गैरकानूनी हो तो छोड़ा जाता है। बाकी रिटें कर्तव्य, पद और निचली अदालत के आदेशों से जुड़ी हैं।",
+    "alternate": "हिरासत व्यक्ति के शरीर की है, इसलिए रिट शरीर पेश करने की है।",
+    "hint": "किस रिट का अर्थ 'शरीर प्रस्तुत करो' है?"
+   }
+  },
+  {
+   "id": "GA_05_5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Which writ orders a public official to perform a duty he has failed to perform?",
+    "options": [
+     "Prohibition",
+     "Habeas corpus",
+     "Mandamus",
+     "Quo warranto"
+    ],
+    "why": "Mandamus means 'we command' and directs a public authority to do its legal duty. Prohibition stops a lower court, habeas corpus deals with detention, quo warranto with the right to an office.",
+    "alternate": "Duty not done → a command to do it.",
+    "hint": "Which writ means 'we command'?"
+   },
+   "hi": {
+    "stem": "कौन-सी रिट किसी लोक अधिकारी को वह कर्तव्य करने का आदेश देती है जो उसने नहीं किया?",
+    "options": [
+     "प्रतिषेध",
+     "बंदी प्रत्यक्षीकरण",
+     "परमादेश",
+     "अधिकार पृच्छा"
+    ],
+    "why": "परमादेश का अर्थ 'हम आदेश देते हैं' है और यह लोक प्राधिकारी को उसका कानूनी कर्तव्य करने का निर्देश देता है। प्रतिषेध निचली अदालत को रोकता है, बंदी प्रत्यक्षीकरण हिरासत से और अधिकार पृच्छा पद के अधिकार से जुड़ी है।",
+    "alternate": "कर्तव्य नहीं किया → उसे करने का आदेश।",
+    "hint": "किस रिट का अर्थ 'हम आदेश देते हैं' है?"
+   }
+  },
+  {
+   "id": "GA_05_6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Which statement about constitutional remedies is correct?",
+    "options": [
+     "High Courts can issue writs for fundamental rights and also for other legal rights",
+     "Article 226 is a fundamental right, while Article 32 is not",
+     "Only the Supreme Court can issue writs in India",
+     "Article 32 lets the Supreme Court issue writs for any legal right"
+    ],
+    "why": "Article 226 allows High Courts to issue writs for fundamental rights 'and for any other purpose'. Article 32 is the fundamental right (not 226), High Courts also issue writs, and Article 32 is limited to fundamental rights.",
+    "alternate": "Remember the swap: 32 is narrower but a fundamental right; 226 is wider but not one.",
+    "hint": "Which Article has the words 'any other purpose'?"
+   },
+   "hi": {
+    "stem": "संवैधानिक उपचारों के बारे में कौन-सा कथन सही है?",
+    "options": [
+     "उच्च न्यायालय मूल अधिकारों के साथ अन्य कानूनी अधिकारों के लिए भी रिट जारी कर सकते हैं",
+     "अनुच्छेद 226 मूल अधिकार है, जबकि अनुच्छेद 32 नहीं",
+     "भारत में केवल सर्वोच्च न्यायालय रिट जारी कर सकता है",
+     "अनुच्छेद 32 से सर्वोच्च न्यायालय किसी भी कानूनी अधिकार के लिए रिट जारी कर सकता है"
+    ],
+    "why": "अनुच्छेद 226 उच्च न्यायालयों को मूल अधिकारों के लिए 'और किसी अन्य प्रयोजन' के लिए रिट जारी करने देता है। मूल अधिकार अनुच्छेद 32 है (226 नहीं), उच्च न्यायालय भी रिट जारी करते हैं, और अनुच्छेद 32 केवल मूल अधिकारों तक सीमित है।",
+    "alternate": "उलटफेर याद रखें: 32 सीमित है पर मूल अधिकार है; 226 बड़ा है पर मूल अधिकार नहीं।",
+    "hint": "किस अनुच्छेद में 'कोई अन्य प्रयोजन' शब्द हैं?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

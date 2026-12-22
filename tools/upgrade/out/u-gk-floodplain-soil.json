@@ -1,0 +1,437 @@
+{
+ "id": "u-gk-floodplain-soil",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "Bhangar and khadar: old and new alluvium",
+  "idea": "The Northern Plains of India, built by the Indus, Ganga and Brahmaputra river systems, are made of alluvium: fine sand, silt and clay that rivers carry down from the Himalayas and drop when they slow down or flood. Alluvial soil is the most widespread soil in India and supports most of its farming. Geographers divide it by age into two kinds.\n\nBhangar is the older alluvium. It was laid down long ago and now lies higher than the present floodplain, forming terrace-like land above flood level. Floods no longer reach it, so it is not renewed. It contains lumps of lime called kankar (calcareous nodules). Most of the northern plain is bhangar.\n\nKhadar is the newer, younger alluvium. It lies on the low floodplains close to the river channels. Almost every year floods spread a fresh layer of fine silt over it, so it is renewed again and again. That is why khadar is more fertile and ideal for intensive agriculture.\n\nMethod to tell them apart: 1) Ask: is the land high and out of reach of floods? → bhangar. 2) Is it low, beside the river, and flooded often? → khadar. 3) Clue words: 'old', 'terrace', 'kankar', 'above flood level' → bhangar; 'new', 'fresh silt', 'renewed', 'fertile' → khadar.\n\nIllustration: a village on a high bank of the Ganga farms bhangar; the fields on the sandy flats inside the river's flood zone are khadar. Memory aid: 'Bhangar = Boodha (old, up high); Khadar = Kal ki mitti (new, by the river)'.",
+  "example": [
+   "Land well above the river, never flooded now, with lime nodules in the soil. Bhangar or khadar?",
+   "High and out of reach of floods → old deposit.",
+   "Lime nodules = kankar.",
+   "Bhangar."
+  ]
+ },
+ "hi": {
+  "title": "बांगर और खादर: पुराना और नया जलोढ़",
+  "idea": "भारत का उत्तरी मैदान सिंधु, गंगा और ब्रह्मपुत्र नदी तंत्रों ने बनाया है, और यह जलोढ़ (alluvium) से बना है: बारीक रेत, गाद (silt) और चिकनी मिट्टी जो नदियाँ हिमालय से लाती हैं और धीमी होने या बाढ़ आने पर जमा कर देती हैं। जलोढ़ मिट्टी भारत में सबसे ज़्यादा फैली मिट्टी है और ज़्यादातर खेती इसी पर होती है। भूगोलवेत्ता इसे उम्र के आधार पर दो प्रकारों में बाँटते हैं।\n\nबांगर (bhangar) पुराना जलोढ़ है। यह बहुत पहले जमा हुआ था और अब वर्तमान बाढ़ के मैदान से ऊँचा है, बाढ़ के स्तर से ऊपर वेदिका (terrace) जैसी ज़मीन बनाता है। बाढ़ अब वहाँ नहीं पहुँचती, इसलिए यह नया नहीं होता। इसमें चूने की गाँठें मिलती हैं जिन्हें कंकर (kankar) कहते हैं। उत्तरी मैदान का ज़्यादातर भाग बांगर है।\n\nखादर (khadar) नया, युवा जलोढ़ है। यह नदी की धाराओं के पास निचले बाढ़ के मैदानों पर है। लगभग हर साल बाढ़ इस पर बारीक गाद की नई परत बिछा देती है, इसलिए यह बार-बार नया होता रहता है। इसीलिए खादर ज़्यादा उपजाऊ है और गहन खेती (intensive agriculture) के लिए आदर्श है।\n\nदोनों को पहचानने का तरीका: 1) पूछें: क्या ज़मीन ऊँची है और बाढ़ की पहुँच से बाहर है? → बांगर। 2) क्या वह नीची, नदी के पास, और अक्सर बाढ़ में डूबती है? → खादर। 3) संकेत शब्द: 'पुराना', 'वेदिका', 'कंकर', 'बाढ़ स्तर से ऊपर' → बांगर; 'नया', 'ताज़ी गाद', 'हर साल नया', 'उपजाऊ' → खादर।\n\nउदाहरण: गंगा के ऊँचे किनारे पर बसा गाँव बांगर पर खेती करता है; नदी के बाढ़ क्षेत्र के अंदर रेतीले समतल खेत खादर हैं। याद रखने का तरीका: 'बांगर = बूढ़ा (पुराना, ऊपर); खादर = कल की मिट्टी (नई, नदी के पास)'।",
+  "example": [
+   "नदी से काफ़ी ऊपर की ज़मीन, अब कभी बाढ़ नहीं, मिट्टी में चूने की गाँठें। बांगर या खादर?",
+   "ऊँची और बाढ़ की पहुँच से बाहर → पुराना जमाव।",
+   "चूने की गाँठें = कंकर।",
+   "बांगर।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_03_1",
+   "answer": 3,
+   "en": {
+    "stem": "An elevated terrace contains old alluvial deposits and kankar. Identify it.",
+    "options": [
+     "Khadar",
+     "Coromandel",
+     "Shiwalik",
+     "Bhangar"
+    ],
+    "why": "An elevated terrace of old alluvium with kankar is bhangar, the older alluvium above the floodplain.",
+    "alternate": "Khadar is low and new, Coromandel is a coast and the Shiwalik is a mountain range.",
+    "hint": "Old + high + kankar."
+   },
+   "hi": {
+    "stem": "ऊँची वेदिका पर पुराना जलोढ़ और कंकर मिलता है। इसे पहचानें।",
+    "options": [
+     "खादर",
+     "कोरोमंडल",
+     "शिवालिक",
+     "बांगर"
+    ],
+    "why": "कंकर वाली पुराने जलोढ़ की ऊँची वेदिका बांगर है, बाढ़ मैदान से ऊपर का पुराना जलोढ़।",
+    "alternate": "खादर नीचा और नया है, कोरोमंडल एक तट है और शिवालिक एक पर्वत श्रेणी।",
+    "hint": "पुराना + ऊँचा + कंकर।"
+   },
+   "level": 2
+  },
+  {
+   "id": "GK_03_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which deposit gets fresh sediment from recurring floods?",
+    "options": [
+     "Khadar",
+     "Western Ghats",
+     "Bhangar",
+     "Himadri"
+    ],
+    "why": "Khadar lies on the floodplain, so recurring floods keep adding fresh sediment and renewing it.",
+    "alternate": "Bhangar is above flood level, so floods do not reach it; the Western Ghats and Himadri are mountains.",
+    "hint": "Fresh = new alluvium."
+   },
+   "hi": {
+    "stem": "बार-बार बाढ़ से किस निक्षेप में नई गाद जुड़ती है?",
+    "options": [
+     "खादर",
+     "पश्चिमी घाट",
+     "बांगर",
+     "हिमाद्रि"
+    ],
+    "why": "खादर बाढ़ मैदान पर है, इसलिए बार-बार की बाढ़ उसमें नई गाद जोड़कर उसे नया करती रहती है।",
+    "alternate": "बांगर बाढ़ स्तर से ऊपर है, इसलिए बाढ़ वहाँ नहीं पहुँचती; पश्चिमी घाट और हिमाद्रि पर्वत हैं।",
+    "hint": "ताज़ा = नया जलोढ़।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_03_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Which alluvial soil of the northern plains is more fertile because it is renewed by floods?",
+    "options": [
+     "Bhangar",
+     "Khadar",
+     "Bhabar",
+     "Laterite"
+    ],
+    "why": "Khadar gets a fresh layer of silt almost every year, which keeps it very fertile.",
+    "alternate": "Bhangar is above flood level, bhabar is a pebble belt and laterite is a leached soil of hot, wet uplands.",
+    "hint": "New alluvium."
+   },
+   "hi": {
+    "stem": "उत्तरी मैदान की कौन-सी जलोढ़ मिट्टी बाढ़ से नई होने के कारण ज़्यादा उपजाऊ है?",
+    "options": [
+     "बांगर",
+     "खादर",
+     "भाबर",
+     "लैटेराइट"
+    ],
+    "why": "खादर पर लगभग हर साल गाद की नई परत बिछती है, जो इसे बहुत उपजाऊ बनाए रखती है।",
+    "alternate": "बांगर बाढ़ स्तर से ऊपर है, भाबर कंकड़ों की पट्टी है और लैटेराइट गर्म-गीले ऊँचे इलाकों की निक्षालित मिट्टी है।",
+    "hint": "नया जलोढ़।"
+   }
+  },
+  {
+   "id": "GK_03_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The alluvium of India's northern plains has been deposited mainly by:",
+    "options": [
+     "Wind",
+     "Volcanic lava",
+     "Sea waves",
+     "Rivers"
+    ],
+    "why": "The Indus, Ganga and Brahmaputra and their tributaries carried silt from the mountains and spread it over the plains.",
+    "alternate": "\"Alluvium\" itself means material laid down by running water.",
+    "hint": "जल + ओढ़: what does the word say?"
+   },
+   "hi": {
+    "stem": "भारत के उत्तरी मैदान का जलोढ़ मुख्यतः किसने जमा किया है?",
+    "options": [
+     "हवा",
+     "ज्वालामुखीय लावा",
+     "समुद्री लहरें",
+     "नदियाँ"
+    ],
+    "why": "सिंधु, गंगा और ब्रह्मपुत्र और उनकी सहायक नदियों ने पहाड़ों से गाद लाकर मैदान पर फैलाई।",
+    "alternate": "\"जलोढ़\" शब्द का ही अर्थ है बहते जल से जमा पदार्थ।",
+    "hint": "जल + ओढ़: शब्द क्या कहता है?"
+   }
+  },
+  {
+   "id": "GK_03_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Where is khadar usually found?",
+    "options": [
+     "On high terraces far from rivers",
+     "On low floodplains close to rivers",
+     "On the lava plateau of the Deccan",
+     "On the snowy peaks of the Himadri"
+    ],
+    "why": "Khadar must be flooded often to get fresh silt, so it lies on the low floodplains beside the rivers.",
+    "alternate": "High terraces far from rivers describe bhangar, the opposite of khadar.",
+    "hint": "Where do floods reach every year?"
+   },
+   "hi": {
+    "stem": "खादर आमतौर पर कहाँ मिलता है?",
+    "options": [
+     "नदियों से दूर ऊँची वेदिकाओं पर",
+     "नदियों के पास निचले बाढ़ मैदानों पर",
+     "दक्कन के लावा पठार पर",
+     "हिमाद्रि की बर्फ़ीली चोटियों पर"
+    ],
+    "why": "ताज़ी गाद पाने के लिए खादर का अक्सर बाढ़ में डूबना ज़रूरी है, इसलिए यह नदियों के पास निचले बाढ़ मैदानों पर होता है।",
+    "alternate": "नदियों से दूर ऊँची वेदिकाएँ बांगर का वर्णन हैं, जो खादर का उल्टा है।",
+    "hint": "बाढ़ हर साल कहाँ पहुँचती है?"
+   }
+  },
+  {
+   "id": "GK_03_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Which statement about bhangar and khadar is correct?",
+    "options": [
+     "Khadar lies above flood level and bhangar is flooded every year",
+     "Khadar contains more kankar than bhangar",
+     "Both are found mainly in the Western Ghats",
+     "Bhangar lies above flood level, while khadar is flooded and renewed often"
+    ],
+    "why": "Bhangar is the old, higher alluvium out of reach of floods; khadar is the new alluvium on the floodplain, renewed often.",
+    "alternate": "The first wrong choice simply swaps the two names, and kankar belongs to bhangar, not khadar.",
+    "hint": "Bhangar = Boodha, up high."
+   },
+   "hi": {
+    "stem": "बांगर और खादर के बारे में कौन-सा कथन सही है?",
+    "options": [
+     "खादर बाढ़ स्तर से ऊपर है और बांगर हर साल डूबता है",
+     "खादर में बांगर से ज़्यादा कंकर है",
+     "दोनों मुख्यतः पश्चिमी घाट में मिलते हैं",
+     "बांगर बाढ़ स्तर से ऊपर है, जबकि खादर अक्सर डूबकर नया होता है"
+    ],
+    "why": "बांगर पुराना, ऊँचा जलोढ़ है जहाँ बाढ़ नहीं पहुँचती; खादर बाढ़ मैदान का नया जलोढ़ है, जो अक्सर नया होता है।",
+    "alternate": "पहला गलत विकल्प बस दोनों नाम अदल-बदल देता है, और कंकर बांगर में होता है, खादर में नहीं।",
+    "hint": "बांगर = बूढ़ा, ऊपर।"
+   }
+  },
+  {
+   "id": "GK_03_7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Which of these is NOT true of alluvial soil?",
+    "options": [
+     "It is the most widespread soil in India",
+     "It is formed from weathered volcanic basalt rock",
+     "It is divided into bhangar and khadar by age",
+     "It is deposited by rivers"
+    ],
+    "why": "Soil formed from weathered basalt is black (regur) soil of the Deccan. Alluvial soil comes from river deposits.",
+    "alternate": "Three statements describe rivers and the plains; the odd one describes the lava plateau, a different soil.",
+    "hint": "Which statement describes black soil?"
+   },
+   "hi": {
+    "stem": "इनमें से कौन-सा जलोढ़ मिट्टी के बारे में सत्य नहीं है?",
+    "options": [
+     "यह भारत में सबसे ज़्यादा फैली मिट्टी है",
+     "यह अपक्षयित ज्वालामुखीय बेसाल्ट चट्टान से बनती है",
+     "उम्र के आधार पर यह बांगर और खादर में बँटती है",
+     "यह नदियों द्वारा जमा होती है"
+    ],
+    "why": "अपक्षयित बेसाल्ट से बनी मिट्टी दक्कन की काली (रेगुर) मिट्टी है। जलोढ़ मिट्टी नदी के जमाव से बनती है।",
+    "alternate": "तीन कथन नदियों और मैदान के बारे में हैं; अलग वाला लावा पठार की, एक दूसरी मिट्टी की बात करता है।",
+    "hint": "कौन-सा कथन काली मिट्टी का वर्णन है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "The Northern Plains feed a large share of India's people, and the difference between bhangar and khadar decides where farmers get the richest crops and where floods are a yearly risk. SSC asks which soil is older, which has kankar, which is renewed by floods and which is more fertile, often with confusing look-alike options such as bhabar and terai.",
+   "examples": [
+    {
+     "text": "High terrace land with kankar → bhangar",
+     "note": "Old alluvium above flood level; lime nodules have formed in it."
+    },
+    {
+     "text": "Low land by the river covered with fresh silt after the monsoon → khadar",
+     "note": "Floods renew it almost every year."
+    },
+    {
+     "text": "Khadar is more fertile than bhangar.",
+     "note": "Each flood adds new fine soil rich in nutrients."
+    },
+    {
+     "text": "Most of the northern plain is bhangar.",
+     "note": "Khadar is limited to the floodplains near the rivers."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Bhabar is not bhangar.",
+     "note": "Bhabar is the pebble belt at the foot of the Shiwaliks where streams vanish; bhangar is old alluvium of the plains."
+    },
+    {
+     "text": "Black soil is not alluvial.",
+     "note": "Black (regur) soil of the Deccan forms from weathered volcanic basalt rock, not from river deposits."
+    }
+   ]
+  },
+  "hi": {
+   "why": "उत्तरी मैदान भारत की बड़ी आबादी का पेट भरता है, और बांगर व खादर का अंतर तय करता है कि किसानों को सबसे अच्छी फ़सल कहाँ मिलेगी और कहाँ हर साल बाढ़ का ख़तरा है। SSC पूछता है कि कौन-सी मिट्टी पुरानी है, किसमें कंकर है, कौन बाढ़ से नई होती है और कौन ज़्यादा उपजाऊ है, अक्सर भाबर और तराई जैसे मिलते-जुलते विकल्पों के साथ।",
+   "examples": [
+    {
+     "text": "कंकर वाली ऊँची वेदिका ज़मीन → बांगर",
+     "note": "बाढ़ स्तर से ऊपर पुराना जलोढ़; इसमें चूने की गाँठें बन गई हैं।"
+    },
+    {
+     "text": "मानसून के बाद ताज़ी गाद से ढकी नदी के पास की नीची ज़मीन → खादर",
+     "note": "बाढ़ इसे लगभग हर साल नया करती है।"
+    },
+    {
+     "text": "खादर बांगर से ज़्यादा उपजाऊ है।",
+     "note": "हर बाढ़ पोषक तत्वों वाली नई बारीक मिट्टी जोड़ती है।"
+    },
+    {
+     "text": "उत्तरी मैदान का ज़्यादातर भाग बांगर है।",
+     "note": "खादर सिर्फ़ नदियों के पास के बाढ़ मैदानों तक सीमित है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "भाबर, बांगर नहीं है।",
+     "note": "भाबर शिवालिक की तलहटी में कंकड़ों की पट्टी है जहाँ धाराएँ गायब होती हैं; बांगर मैदान का पुराना जलोढ़ है।"
+    },
+    {
+     "text": "काली मिट्टी जलोढ़ नहीं है।",
+     "note": "दक्कन की काली (रेगुर) मिट्टी अपक्षयित ज्वालामुखीय बेसाल्ट चट्टान से बनती है, नदी के जमाव से नहीं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Old and new alluvium of the northern plains",
+    "left": {
+     "title": "Bhangar (old)",
+     "items": [
+      "Higher, above flood level",
+      "Terrace-like",
+      "Contains kankar",
+      "Not renewed; less fertile"
+     ]
+    },
+    "right": {
+     "title": "Khadar (new)",
+     "items": [
+      "Low floodplain by the river",
+      "Fresh silt almost every year",
+      "Little or no kankar",
+      "Very fertile"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "उत्तरी मैदान का पुराना और नया जलोढ़",
+    "left": {
+     "title": "बांगर (पुराना)",
+     "items": [
+      "ऊँचा, बाढ़ स्तर से ऊपर",
+      "वेदिका जैसा",
+      "कंकर मिलता है",
+      "नया नहीं होता; कम उपजाऊ"
+     ]
+    },
+    "right": {
+     "title": "खादर (नया)",
+     "items": [
+      "नदी के पास निचला बाढ़ मैदान",
+      "लगभग हर साल ताज़ी गाद",
+      "कंकर बहुत कम या नहीं",
+      "बहुत उपजाऊ"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Land well above the river, never flooded now, with lime nodules in the soil. Bhangar or khadar?",
+    "steps": [
+     "High and out of reach of floods → old deposit.",
+     "Lime nodules = kankar."
+    ],
+    "answer": "Bhangar."
+   },
+   "hi": {
+    "problem": "नदी से काफ़ी ऊपर की ज़मीन, अब कभी बाढ़ नहीं, मिट्टी में चूने की गाँठें। बांगर या खादर?",
+    "steps": [
+     "ऊँची और बाढ़ की पहुँच से बाहर → पुराना जमाव।",
+     "चूने की गाँठें = कंकर।"
+    ],
+    "answer": "बांगर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "After every monsoon a fresh layer of silt covers fields beside the Ganga. Name the soil.",
+    "steps": [
+     "Fresh silt each year means the soil is renewed.",
+     "Renewed by floods, beside the river = new alluvium."
+    ],
+    "answer": "Khadar."
+   },
+   "hi": {
+    "problem": "हर मानसून के बाद गंगा के पास के खेतों पर गाद की नई परत बिछ जाती है। मिट्टी का नाम बताइए।",
+    "steps": [
+     "हर साल ताज़ी गाद यानी मिट्टी नई होती है।",
+     "बाढ़ से नई, नदी के पास = नया जलोढ़।"
+    ],
+    "answer": "खादर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A farmer wants the most fertile land for intensive farming. Which should he choose?",
+    "steps": [
+     "Fertility comes from fresh nutrient-rich silt.",
+     "Only khadar gets new silt again and again."
+    ],
+    "answer": "Khadar – it is renewed and very fertile (though it carries a flood risk)."
+   },
+   "hi": {
+    "problem": "एक किसान गहन खेती के लिए सबसे उपजाऊ ज़मीन चाहता है। वह कौन-सी चुने?",
+    "steps": [
+     "उर्वरता ताज़ी पोषक गाद से आती है।",
+     "सिर्फ़ खादर को बार-बार नई गाद मिलती है।"
+    ],
+    "answer": "खादर – यह नया होता है और बहुत उपजाऊ है (हालाँकि बाढ़ का ख़तरा रहता है)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which part covers most of the northern plain: bhangar or khadar?",
+    "steps": [
+     "Khadar is found only on the narrow floodplains next to rivers.",
+     "The wide land between rivers lies above flood level."
+    ],
+    "answer": "Bhangar."
+   },
+   "hi": {
+    "problem": "उत्तरी मैदान का ज़्यादातर भाग कौन-सा है: बांगर या खादर?",
+    "steps": [
+     "खादर सिर्फ़ नदियों के पास के संकरे बाढ़ मैदानों में है।",
+     "नदियों के बीच की चौड़ी ज़मीन बाढ़ स्तर से ऊपर है।"
+    ],
+    "answer": "बांगर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the wrong statement: (i) khadar is renewed by floods; (ii) bhangar contains kankar; (iii) bhangar is newer than khadar.",
+    "steps": [
+     "Khadar = new, flood-renewed: statement (i) is right.",
+     "Bhangar has kankar: statement (ii) is right.",
+     "Bhangar is the OLD alluvium."
+    ],
+    "answer": "Statement (iii) is wrong – bhangar is older."
+   },
+   "hi": {
+    "problem": "गलत कथन पहचानें: (i) खादर बाढ़ से नया होता है; (ii) बांगर में कंकर है; (iii) बांगर खादर से नया है।",
+    "steps": [
+     "खादर = नया, बाढ़ से नया होने वाला: कथन (i) सही।",
+     "बांगर में कंकर: कथन (ii) सही।",
+     "बांगर पुराना जलोढ़ है।"
+    ],
+    "answer": "कथन (iii) गलत है – बांगर पुराना है।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-central-banking",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Central banking",
+  "idea": "Currency management → issue and supply of banknotes. Foreign exchange management → oversight of foreign exchange dealings.",
+  "example": [
+   "Clue: oversight of foreign exchange dealings. Match: Foreign exchange management. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "केंद्रीय बैंकिंग",
+  "idea": "मुद्रा प्रबंधन → बैंक नोटों का निर्गम और आपूर्ति। विदेशी मुद्रा प्रबंधन → विदेशी मुद्रा लेनदेन का प्रबंधन।",
+  "example": [
+   "संकेत: विदेशी मुद्रा लेनदेन का प्रबंधन। सही जोड़ी: विदेशी मुद्रा प्रबंधन। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_15_1",
+   "answer": 0,
+   "en": {
+    "stem": "Which RBI function manages the supply of banknotes to the public?",
+    "options": [
+     "Currency management",
+     "Foreign exchange management"
+    ],
+    "why": "Currency management fits the clue: issue and supply of banknotes. Compare Foreign exchange management: oversight of foreign exchange dealings.",
+    "alternate": "Swap the clue. If the question were about oversight of foreign exchange dealings, choose Foreign exchange management. Here look for issue and supply of banknotes.",
+    "hint": "Currency management → issue and supply of banknotes. Foreign exchange management → oversight of foreign exchange dealings."
+   },
+   "hi": {
+    "stem": "जनता को बैंक नोटों की आपूर्ति रिज़र्व बैंक का कौन सा कार्य है?",
+    "options": [
+     "मुद्रा प्रबंधन",
+     "विदेशी मुद्रा प्रबंधन"
+    ],
+    "why": "मुद्रा प्रबंधन का संकेत है: बैंक नोटों का निर्गम और आपूर्ति। तुलना करें: विदेशी मुद्रा प्रबंधन — विदेशी मुद्रा लेनदेन का प्रबंधन।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘विदेशी मुद्रा लेनदेन का प्रबंधन’ की, तो उत्तर होता विदेशी मुद्रा प्रबंधन। यहाँ देखें: बैंक नोटों का निर्गम और आपूर्ति।",
+    "hint": "मुद्रा प्रबंधन → बैंक नोटों का निर्गम और आपूर्ति। विदेशी मुद्रा प्रबंधन → विदेशी मुद्रा लेनदेन का प्रबंधन।"
+   }
+  },
+  {
+   "id": "GA_15_2",
+   "answer": 1,
+   "en": {
+    "stem": "An RBI file concerns transactions in foreign currency.",
+    "options": [
+     "Currency management",
+     "Foreign exchange management"
+    ],
+    "why": "Foreign exchange management fits the clue: oversight of foreign exchange dealings. Compare Currency management: issue and supply of banknotes.",
+    "alternate": "Swap the clue. If the question were about issue and supply of banknotes, choose Currency management. Here look for oversight of foreign exchange dealings.",
+    "hint": "Currency management → issue and supply of banknotes. Foreign exchange management → oversight of foreign exchange dealings."
+   },
+   "hi": {
+    "stem": "रिज़र्व बैंक की फ़ाइल विदेशी मुद्राओं में लेनदेन की है।",
+    "options": [
+     "मुद्रा प्रबंधन",
+     "विदेशी मुद्रा प्रबंधन"
+    ],
+    "why": "विदेशी मुद्रा प्रबंधन का संकेत है: विदेशी मुद्रा लेनदेन का प्रबंधन। तुलना करें: मुद्रा प्रबंधन — बैंक नोटों का निर्गम और आपूर्ति।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘बैंक नोटों का निर्गम और आपूर्ति’ की, तो उत्तर होता मुद्रा प्रबंधन। यहाँ देखें: विदेशी मुद्रा लेनदेन का प्रबंधन।",
+    "hint": "मुद्रा प्रबंधन → बैंक नोटों का निर्गम और आपूर्ति। विदेशी मुद्रा प्रबंधन → विदेशी मुद्रा लेनदेन का प्रबंधन।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-combined-work",
+ "subject": "quant",
+ "chapter": "time_work",
+ "en": {
+  "title": "Combined work",
+  "idea": "Add the fractions of work completed per day, not the times needed separately.",
+  "example": [
+   "Two machines finish the same job alone in 24 and 48 days. Together at constant rates, how many days do they need?",
+   "Take the reciprocal of their combined daily work.",
+   "1 ÷ (1 ÷ 24 + 1 ÷ 48) = 16"
+  ]
+ },
+ "hi": {
+  "title": "मिलकर काम",
+  "idea": "एक दिन में पूरे हुए काम के अंश जोड़ें। अलग-अलग लगने वाले दिन नहीं।",
+  "example": [
+   "दो मशीनें अकेले वही काम 24 और 48 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+   "दोनों के एक दिन के कुल काम का व्युत्क्रम लें।",
+   "1 ÷ (1 ÷ 24 + 1 ÷ 48) = 16"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-09-1",
+   "answer": 3,
+   "en": {
+    "stem": "Two machines finish the same job alone in 6 and 12 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "18",
+     "12",
+     "6",
+     "4"
+    ],
+    "why": "Take the reciprocal of their combined daily work.\n1 ÷ (1 ÷ 6 + 1 ÷ 12) = 4",
+    "alternate": "Imagine 12 units of work. They make 2 and 1 units each day. Together they make 3.",
+    "hint": "Add the fractions of work completed per day, not the times needed separately."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 6 और 12 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "18",
+     "12",
+     "6",
+     "4"
+    ],
+    "why": "दोनों के एक दिन के कुल काम का व्युत्क्रम लें।\n1 ÷ (1 ÷ 6 + 1 ÷ 12) = 4",
+    "alternate": "काम को 12 इकाइयाँ मानें। रोज़ 2 और 1 इकाइयाँ बनती हैं। मिलकर 3 बनेंगी।",
+    "hint": "एक दिन में पूरे हुए काम के अंश जोड़ें। अलग-अलग लगने वाले दिन नहीं।"
+   }
+  },
+  {
+   "id": "Maths-09-2",
+   "answer": 0,
+   "en": {
+    "stem": "Two machines finish the same job alone in 9 and 18 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "6",
+     "9",
+     "18",
+     "27"
+    ],
+    "why": "Take the reciprocal of their combined daily work.\n1 ÷ (1 ÷ 9 + 1 ÷ 18) = 6",
+    "alternate": "Imagine 18 units of work. They make 2 and 1 units each day. Together they make 3.",
+    "hint": "Add the fractions of work completed per day, not the times needed separately."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 9 और 18 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "6",
+     "9",
+     "18",
+     "27"
+    ],
+    "why": "दोनों के एक दिन के कुल काम का व्युत्क्रम लें।\n1 ÷ (1 ÷ 9 + 1 ÷ 18) = 6",
+    "alternate": "काम को 18 इकाइयाँ मानें। रोज़ 2 और 1 इकाइयाँ बनती हैं। मिलकर 3 बनेंगी।",
+    "hint": "एक दिन में पूरे हुए काम के अंश जोड़ें। अलग-अलग लगने वाले दिन नहीं।"
+   }
+  },
+  {
+   "id": "Maths-09-3",
+   "answer": 1,
+   "en": {
+    "stem": "Two machines finish the same job alone in 12 and 24 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "36",
+     "8",
+     "24",
+     "12"
+    ],
+    "why": "Take the reciprocal of their combined daily work.\n1 ÷ (1 ÷ 12 + 1 ÷ 24) = 8",
+    "alternate": "Imagine 24 units of work. They make 2 and 1 units each day. Together they make 3.",
+    "hint": "Add the fractions of work completed per day, not the times needed separately."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 12 और 24 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "36",
+     "8",
+     "24",
+     "12"
+    ],
+    "why": "दोनों के एक दिन के कुल काम का व्युत्क्रम लें।\n1 ÷ (1 ÷ 12 + 1 ÷ 24) = 8",
+    "alternate": "काम को 24 इकाइयाँ मानें। रोज़ 2 और 1 इकाइयाँ बनती हैं। मिलकर 3 बनेंगी।",
+    "hint": "एक दिन में पूरे हुए काम के अंश जोड़ें। अलग-अलग लगने वाले दिन नहीं।"
+   }
+  },
+  {
+   "id": "Maths-24-1",
+   "answer": 0,
+   "en": {
+    "stem": "Two machines finish the same job alone in 15 and 30 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "10",
+     "15",
+     "30",
+     "45"
+    ],
+    "why": "Take the reciprocal of their combined daily work.\n1 ÷ (1 ÷ 15 + 1 ÷ 30) = 10",
+    "alternate": "Imagine 30 units of work. They make 2 and 1 units each day. Together they make 3.",
+    "hint": "Add the fractions of work completed per day, not the times needed separately."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 15 और 30 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "10",
+     "15",
+     "30",
+     "45"
+    ],
+    "why": "दोनों के एक दिन के कुल काम का व्युत्क्रम लें।\n1 ÷ (1 ÷ 15 + 1 ÷ 30) = 10",
+    "alternate": "काम को 30 इकाइयाँ मानें। रोज़ 2 और 1 इकाइयाँ बनती हैं। मिलकर 3 बनेंगी।",
+    "hint": "एक दिन में पूरे हुए काम के अंश जोड़ें। अलग-अलग लगने वाले दिन नहीं।"
+   }
+  },
+  {
+   "id": "Maths-24-2",
+   "answer": 1,
+   "en": {
+    "stem": "Two machines finish the same job alone in 18 and 36 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "54",
+     "12",
+     "36",
+     "18"
+    ],
+    "why": "Take the reciprocal of their combined daily work.\n1 ÷ (1 ÷ 18 + 1 ÷ 36) = 12",
+    "alternate": "Imagine 36 units of work. They make 2 and 1 units each day. Together they make 3.",
+    "hint": "Add the fractions of work completed per day, not the times needed separately."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 18 और 36 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "54",
+     "12",
+     "36",
+     "18"
+    ],
+    "why": "दोनों के एक दिन के कुल काम का व्युत्क्रम लें।\n1 ÷ (1 ÷ 18 + 1 ÷ 36) = 12",
+    "alternate": "काम को 36 इकाइयाँ मानें। रोज़ 2 और 1 इकाइयाँ बनती हैं। मिलकर 3 बनेंगी।",
+    "hint": "एक दिन में पूरे हुए काम के अंश जोड़ें। अलग-अलग लगने वाले दिन नहीं।"
+   }
+  },
+  {
+   "id": "Maths-24-3",
+   "answer": 2,
+   "en": {
+    "stem": "Two machines finish the same job alone in 21 and 42 days. Together at constant rates, how many days do they need?",
+    "options": [
+     "21",
+     "42",
+     "14",
+     "63"
+    ],
+    "why": "Take the reciprocal of their combined daily work.\n1 ÷ (1 ÷ 21 + 1 ÷ 42) = 14",
+    "alternate": "Imagine 42 units of work. They make 2 and 1 units each day. Together they make 3.",
+    "hint": "Add the fractions of work completed per day, not the times needed separately."
+   },
+   "hi": {
+    "stem": "दो मशीनें अकेले वही काम 21 और 42 दिनों में करती हैं। एकसमान दर से मिलकर वे कितने दिन लेंगी?",
+    "options": [
+     "21",
+     "42",
+     "14",
+     "63"
+    ],
+    "why": "दोनों के एक दिन के कुल काम का व्युत्क्रम लें।\n1 ÷ (1 ÷ 21 + 1 ÷ 42) = 14",
+    "alternate": "काम को 42 इकाइयाँ मानें। रोज़ 2 और 1 इकाइयाँ बनती हैं। मिलकर 3 बनेंगी।",
+    "hint": "एक दिन में पूरे हुए काम के अंश जोड़ें। अलग-अलग लगने वाले दिन नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

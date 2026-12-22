@@ -1,0 +1,435 @@
+{
+ "id": "u-gk-circuit-readings",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Volt and ohm: potential difference and resistance",
+  "idea": "An electric circuit is a closed path in which a battery pushes electric charge through wires and devices such as a bulb. Two readings describe what happens: how hard the charge is pushed, and how much the path resists the flow.\n\nThe push is the potential difference (voltage) between two points. Its SI unit is the volt (V). A torch cell gives about 1.5 V, and Indian home supply is 220 V. Potential difference is measured with a voltmeter, which is always connected in parallel, across the two ends of the part being measured.\n\nThe opposition to the flow is resistance. Its SI unit is the ohm (symbol Ω). A long thin wire has more resistance than a short thick one, and the coil of a heater has high resistance so that it gets hot.\n\nThe two are linked by Ohm's law: V = I × R, where I is the current in ampere. So R = V ÷ I, and 1 ohm = 1 volt ÷ 1 ampere. Method for any question: 1) Write down which two of V, I and R are given. 2) Pick the form: V = I × R, I = V ÷ R or R = V ÷ I. 3) Put in the numbers and write the unit: volt for V, ampere for I, ohm for R.\n\nIllustration: a 12 V battery drives 2 A through a lamp. R = 12 ÷ 2 = 6 Ω. Memory aid: 'Volt pushes, Ohm opposes'.",
+  "example": [
+   "Which unit measures the potential difference across a bulb?",
+   "Potential difference is the push between two points.",
+   "Its SI unit is named after Volta.",
+   "volt (V)."
+  ]
+ },
+ "hi": {
+  "title": "वोल्ट और ओम: विभवांतर और प्रतिरोध",
+  "idea": "विद्युत परिपथ (electric circuit) एक बंद रास्ता है जिसमें बैटरी आवेश को तारों और बल्ब जैसे उपकरणों से धकेलती है। दो माप बताते हैं कि क्या हो रहा है: आवेश को कितनी ज़ोर से धकेला जा रहा है, और रास्ता बहाव को कितना रोकता है।\n\nधक्का दो बिंदुओं के बीच का विभवांतर (potential difference, voltage) है। इसका SI मात्रक वोल्ट (V) है। टॉर्च का सेल लगभग 1.5 V देता है, और भारत में घर की सप्लाई 220 V है। विभवांतर वोल्टमीटर (voltmeter) से मापा जाता है, जो हमेशा समानांतर (parallel) में, यानी मापे जाने वाले हिस्से के दोनों सिरों पर जोड़ा जाता है।\n\nबहाव का विरोध प्रतिरोध (resistance) है। इसका SI मात्रक ओम (प्रतीक Ω) है। लंबे पतले तार का प्रतिरोध छोटे मोटे तार से ज़्यादा होता है, और हीटर की कुंडली का प्रतिरोध ज़्यादा होता है ताकि वह गर्म हो।\n\nदोनों ओम के नियम (Ohm's law) से जुड़े हैं: V = I × R, जहाँ I ऐम्पियर में धारा है। तो R = V ÷ I, और 1 ओम = 1 वोल्ट ÷ 1 ऐम्पियर। हर प्रश्न का तरीका: 1) लिखें कि V, I और R में से कौन-से दो दिए हैं। 2) रूप चुनें: V = I × R, I = V ÷ R या R = V ÷ I। 3) संख्याएँ रखें और मात्रक लिखें: V के लिए वोल्ट, I के लिए ऐम्पियर, R के लिए ओम।\n\nउदाहरण: 12 V की बैटरी एक लैंप में 2 A धारा चलाती है। R = 12 ÷ 2 = 6 Ω। याद रखने का तरीका: 'वोल्ट धकेलता है, ओम रोकता है'।",
+  "example": [
+   "बल्ब के आर-पार विभवांतर किस मात्रक में मापेंगे?",
+   "विभवांतर दो बिंदुओं के बीच का धक्का है।",
+   "इसका SI मात्रक Volta के नाम पर है।",
+   "वोल्ट (V)।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_26_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which unit measures the potential difference between battery terminals?",
+    "options": [
+     "ohm",
+     "kelvin",
+     "coulomb",
+     "volt"
+    ],
+    "why": "Potential difference between the terminals of a battery is measured in volt.",
+    "alternate": "ohm is resistance, kelvin is temperature and coulomb is charge; only volt is potential difference.",
+    "hint": "Batteries are labelled with this unit, like 1.5 V."
+   },
+   "hi": {
+    "stem": "बैटरी के सिरों का विभवांतर किस मात्रक में मापेंगे?",
+    "options": [
+     "ओम",
+     "केल्विन",
+     "कूलॉम",
+     "वोल्ट"
+    ],
+    "why": "बैटरी के सिरों के बीच विभवांतर वोल्ट में मापा जाता है।",
+    "alternate": "ओम प्रतिरोध, केल्विन ताप और कूलॉम आवेश है; विभवांतर सिर्फ़ वोल्ट है।",
+    "hint": "बैटरी पर यही मात्रक लिखा होता है, जैसे 1.5 V।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_26_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which named SI unit is a volt divided by an ampere?",
+    "options": [
+     "ohm",
+     "volt",
+     "second",
+     "joule"
+    ],
+    "why": "From Ohm's law, R = V ÷ I, so 1 volt ÷ 1 ampere = 1 ohm, the unit of resistance.",
+    "alternate": "Volt × ampere would give the watt (power); volt ÷ ampere gives the ohm.",
+    "hint": "Rearrange V = I × R to get R."
+   },
+   "hi": {
+    "stem": "वोल्ट को ऐम्पियर से भाग देने पर कौन सा एसआई मात्रक मिलता है?",
+    "options": [
+     "ओम",
+     "वोल्ट",
+     "सेकंड",
+     "जूल"
+    ],
+    "why": "ओम के नियम से R = V ÷ I, इसलिए 1 वोल्ट ÷ 1 ऐम्पियर = 1 ओम, प्रतिरोध का मात्रक।",
+    "alternate": "वोल्ट × ऐम्पियर से वाट (शक्ति) बनता; वोल्ट ÷ ऐम्पियर से ओम बनता है।",
+    "hint": "V = I × R से R निकालें।"
+   },
+   "level": 2
+  },
+  {
+   "id": "GK_26_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Which instrument measures the potential difference across a part of a circuit?",
+    "options": [
+     "Ammeter",
+     "Barometer",
+     "Odometer",
+     "Voltmeter"
+    ],
+    "why": "A voltmeter measures potential difference in volt. An ammeter measures current, a barometer air pressure and an odometer distance travelled.",
+    "alternate": "The name tells the unit: volt-meter reads volts.",
+    "hint": "Unit of potential difference + \"meter\"."
+   },
+   "hi": {
+    "stem": "परिपथ के किसी हिस्से का विभवांतर किस उपकरण से मापते हैं?",
+    "options": [
+     "ऐमीटर",
+     "बैरोमीटर",
+     "ओडोमीटर",
+     "वोल्टमीटर"
+    ],
+    "why": "वोल्टमीटर विभवांतर वोल्ट में मापता है। ऐमीटर धारा, बैरोमीटर वायुदाब और ओडोमीटर तय की गई दूरी मापता है।",
+    "alternate": "नाम ही मात्रक बताता है: volt-meter वोल्ट पढ़ता है।",
+    "hint": "विभवांतर का मात्रक + \"मीटर\"।"
+   }
+  },
+  {
+   "id": "GK_26_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A bulb draws 0.5 A from a 220 V supply. What is its resistance?",
+    "options": [
+     "110 Ω",
+     "440 Ω",
+     "220.5 Ω",
+     "4.4 Ω"
+    ],
+    "why": "R = V ÷ I = 220 ÷ 0.5 = 440 Ω. Multiplying instead of dividing gives the wrong 110.",
+    "alternate": "Dividing by 0.5 is the same as doubling: 220 × 2 = 440.",
+    "hint": "R = V ÷ I."
+   },
+   "hi": {
+    "stem": "एक बल्ब 220 V सप्लाई से 0.5 A धारा लेता है। उसका प्रतिरोध कितना है?",
+    "options": [
+     "110 Ω",
+     "440 Ω",
+     "220.5 Ω",
+     "4.4 Ω"
+    ],
+    "why": "R = V ÷ I = 220 ÷ 0.5 = 440 Ω। भाग की जगह गुणा करने पर गलत 110 आता है।",
+    "alternate": "0.5 से भाग देना दोगुना करने जैसा है: 220 × 2 = 440।",
+    "hint": "R = V ÷ I।"
+   }
+  },
+  {
+   "id": "GK_26_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "A voltmeter is connected to a resistor in a circuit:",
+    "options": [
+     "In series with the resistor",
+     "Only between the battery and the switch",
+     "It is not connected by wires",
+     "In parallel, across the resistor"
+    ],
+    "why": "A voltmeter compares the two ends of the resistor, so it is connected in parallel across it. The ammeter is the one placed in series.",
+    "alternate": "Think of measuring the height difference of a step: you must touch the top and the bottom.",
+    "hint": "Voltage is measured between two points."
+   },
+   "hi": {
+    "stem": "परिपथ में वोल्टमीटर को प्रतिरोधक से कैसे जोड़ा जाता है?",
+    "options": [
+     "प्रतिरोधक के साथ श्रेणी (series) में",
+     "सिर्फ़ बैटरी और स्विच के बीच",
+     "इसे तारों से नहीं जोड़ते",
+     "समानांतर (parallel) में, प्रतिरोधक के आर-पार"
+    ],
+    "why": "वोल्टमीटर प्रतिरोधक के दोनों सिरों की तुलना करता है, इसलिए उसे समानांतर में आर-पार जोड़ते हैं। श्रेणी में ऐमीटर लगता है।",
+    "alternate": "सीढ़ी के एक पायदान की ऊँचाई का अंतर मापने की सोचें: ऊपर और नीचे दोनों को छूना पड़ता है।",
+    "hint": "वोल्टेज दो बिंदुओं के बीच मापा जाता है।"
+   }
+  },
+  {
+   "id": "GK_26_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "The voltage across a fixed resistor is doubled while its temperature stays the same. The current:",
+    "options": [
+     "Becomes half",
+     "Becomes double",
+     "Stays the same",
+     "Becomes four times"
+    ],
+    "why": "I = V ÷ R. With R fixed, current is directly proportional to voltage, so doubling V doubles I.",
+    "alternate": "Try numbers: R = 2 Ω. At 4 V, I = 2 A; at 8 V, I = 4 A, which is double.",
+    "hint": "Use I = V ÷ R with R unchanged."
+   },
+   "hi": {
+    "stem": "स्थिर ताप पर एक निश्चित प्रतिरोधक का वोल्टेज दोगुना कर दिया गया। धारा:",
+    "options": [
+     "आधी हो जाती है",
+     "दोगुनी हो जाती है",
+     "वैसी ही रहती है",
+     "चार गुनी हो जाती है"
+    ],
+    "why": "I = V ÷ R। R स्थिर हो तो धारा वोल्टेज के अनुक्रमानुपाती है, इसलिए V दोगुना होने पर I दोगुनी।",
+    "alternate": "संख्याएँ रखें: R = 2 Ω। 4 V पर I = 2 A; 8 V पर I = 4 A, यानी दोगुनी।",
+    "hint": "R बदले बिना I = V ÷ R लगाएँ।"
+   }
+  },
+  {
+   "id": "GK_26_7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "A 3 V cell drives a current of 0.2 A through a wire. What is the resistance of the wire?",
+    "options": [
+     "0.6 Ω",
+     "1.5 Ω",
+     "60 Ω",
+     "15 Ω"
+    ],
+    "why": "R = V ÷ I = 3 ÷ 0.2 = 15 Ω. 0.6 comes from wrongly multiplying 3 × 0.2.",
+    "alternate": "0.2 A is one-fifth of an ampere, so R = 3 × 5 = 15 Ω.",
+    "hint": "Divide volts by amperes."
+   },
+   "hi": {
+    "stem": "3 V का सेल एक तार में 0.2 A धारा चलाता है। तार का प्रतिरोध कितना है?",
+    "options": [
+     "0.6 Ω",
+     "1.5 Ω",
+     "60 Ω",
+     "15 Ω"
+    ],
+    "why": "R = V ÷ I = 3 ÷ 0.2 = 15 Ω। 0.6 गलती से 3 × 0.2 गुणा करने पर आता है।",
+    "alternate": "0.2 A एक ऐम्पियर का पाँचवाँ भाग है, इसलिए R = 3 × 5 = 15 Ω।",
+    "hint": "वोल्ट को ऐम्पियर से भाग दें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Every electrical device, from a phone charger to a ceiling fan, is rated in volts, and electricians use Ohm's law to choose wires and fuses. SSC asks the unit of potential difference or resistance, how a voltmeter is connected, that ohm = volt ÷ ampere, and simple V = IR calculations. Knowing the formula in all three forms turns these into quick marks.",
+   "examples": [
+    {
+     "text": "A torch cell: about 1.5 V",
+     "note": "Volt tells the push of the cell, its potential difference."
+    },
+    {
+     "text": "Home supply in India: 220 V",
+     "note": "A higher voltage pushes charge harder."
+    },
+    {
+     "text": "12 V across a lamp, 2 A through it: R = 6 Ω",
+     "note": "R = V ÷ I = 12 ÷ 2."
+    },
+    {
+     "text": "1 Ω = 1 V ÷ 1 A",
+     "note": "1 ohm lets 1 ampere flow when 1 volt is applied."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "A voltmeter goes in parallel, an ammeter in series.",
+     "note": "Students mix these up. The voltmeter compares two points, so it sits across the part."
+    },
+    {
+     "text": "Ohm's law needs a steady temperature.",
+     "note": "V = IR holds when the temperature of the conductor does not change; a hot filament's resistance rises."
+    }
+   ]
+  },
+  "hi": {
+   "why": "फ़ोन चार्जर से छत के पंखे तक हर विद्युत उपकरण वोल्ट में रेट किया जाता है, और बिजली मिस्त्री तार और फ़्यूज़ चुनने में ओम का नियम इस्तेमाल करते हैं। SSC पूछता है कि विभवांतर या प्रतिरोध का मात्रक क्या है, वोल्टमीटर कैसे जोड़ते हैं, ओम = वोल्ट ÷ ऐम्पियर, और V = IR के सरल प्रश्न। सूत्र के तीनों रूप याद हों तो ये जल्दी के अंक हैं।",
+   "examples": [
+    {
+     "text": "टॉर्च का सेल: लगभग 1.5 V",
+     "note": "वोल्ट सेल का धक्का, यानी विभवांतर बताता है।"
+    },
+    {
+     "text": "भारत में घर की सप्लाई: 220 V",
+     "note": "ज़्यादा वोल्टेज आवेश को ज़्यादा ज़ोर से धकेलता है।"
+    },
+    {
+     "text": "लैंप पर 12 V, उसमें 2 A: R = 6 Ω",
+     "note": "R = V ÷ I = 12 ÷ 2।"
+    },
+    {
+     "text": "1 Ω = 1 V ÷ 1 A",
+     "note": "1 वोल्ट लगाने पर 1 ऐम्पियर बहने दे, वह 1 ओम है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "वोल्टमीटर समानांतर में, ऐमीटर श्रेणी (series) में।",
+     "note": "छात्र इन्हें उलझा देते हैं। वोल्टमीटर दो बिंदुओं की तुलना करता है, इसलिए वह हिस्से के आर-पार लगता है।"
+    },
+    {
+     "text": "ओम के नियम के लिए ताप स्थिर होना चाहिए।",
+     "note": "V = IR तभी लागू है जब चालक का ताप न बदले; गर्म फ़िलामेंट का प्रतिरोध बढ़ जाता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Ohm's law, part by part",
+    "parts": [
+     {
+      "text": "V",
+      "tag": "potential difference – volt"
+     },
+     {
+      "text": "=",
+      "tag": "equals"
+     },
+     {
+      "text": "I",
+      "tag": "current – ampere"
+     },
+     {
+      "text": "× R",
+      "tag": "resistance – ohm (Ω)"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "ओम का नियम, भाग-दर-भाग",
+    "parts": [
+     {
+      "text": "V",
+      "tag": "विभवांतर – वोल्ट"
+     },
+     {
+      "text": "=",
+      "tag": "बराबर"
+     },
+     {
+      "text": "I",
+      "tag": "धारा – ऐम्पियर"
+     },
+     {
+      "text": "× R",
+      "tag": "प्रतिरोध – ओम (Ω)"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Which unit measures the potential difference across a bulb?",
+    "steps": [
+     "Potential difference is the push between two points.",
+     "Its SI unit is named after Volta."
+    ],
+    "answer": "volt (V)."
+   },
+   "hi": {
+    "problem": "बल्ब के आर-पार विभवांतर किस मात्रक में मापेंगे?",
+    "steps": [
+     "विभवांतर दो बिंदुओं के बीच का धक्का है।",
+     "इसका SI मात्रक Volta के नाम पर है।"
+    ],
+    "answer": "वोल्ट (V)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A 12 V battery sends 2 A through a lamp. Find the resistance.",
+    "steps": [
+     "Given V = 12 V, I = 2 A.",
+     "R = V ÷ I = 12 ÷ 2."
+    ],
+    "answer": "R = 6 Ω."
+   },
+   "hi": {
+    "problem": "12 V की बैटरी लैंप में 2 A भेजती है। प्रतिरोध ज्ञात करें।",
+    "steps": [
+     "दिया है V = 12 V, I = 2 A।",
+     "R = V ÷ I = 12 ÷ 2।"
+    ],
+    "answer": "R = 6 Ω।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A 10 Ω resistor carries 0.5 A. What is the voltage across it?",
+    "steps": [
+     "Given R = 10 Ω, I = 0.5 A.",
+     "V = I × R = 0.5 × 10."
+    ],
+    "answer": "V = 5 V."
+   },
+   "hi": {
+    "problem": "10 Ω के प्रतिरोधक में 0.5 A धारा है। उस पर वोल्टेज कितना है?",
+    "steps": [
+     "दिया है R = 10 Ω, I = 0.5 A।",
+     "V = I × R = 0.5 × 10।"
+    ],
+    "answer": "V = 5 V।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A 110 Ω heater coil is connected to 220 V. What current flows?",
+    "steps": [
+     "Given V = 220 V, R = 110 Ω.",
+     "I = V ÷ R = 220 ÷ 110."
+    ],
+    "answer": "I = 2 A."
+   },
+   "hi": {
+    "problem": "110 Ω की हीटर कुंडली 220 V से जुड़ी है। कितनी धारा बहेगी?",
+    "steps": [
+     "दिया है V = 220 V, R = 110 Ω।",
+     "I = V ÷ R = 220 ÷ 110।"
+    ],
+    "answer": "I = 2 A।"
+   }
+  },
+  {
+   "en": {
+    "problem": "How must a voltmeter be connected to read the voltage across a bulb?",
+    "steps": [
+     "Voltage is a difference between the two ends of the bulb.",
+     "So the meter must touch both ends."
+    ],
+    "answer": "In parallel, across the bulb."
+   },
+   "hi": {
+    "problem": "बल्ब का वोल्टेज पढ़ने के लिए वोल्टमीटर कैसे जोड़ें?",
+    "steps": [
+     "वोल्टेज बल्ब के दो सिरों के बीच का अंतर है।",
+     "इसलिए मीटर को दोनों सिरों को छूना चाहिए।"
+    ],
+    "answer": "समानांतर में, बल्ब के आर-पार।"
+   }
+  }
+ ]
+}

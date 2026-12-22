@@ -1,0 +1,73 @@
+{
+ "id": "u-ga-securities-markets",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Securities markets",
+  "idea": "Primary market → the issuer offers new securities. Secondary market → existing securities change hands between investors.",
+  "example": [
+   "Clue: existing securities change hands between investors. Match: Secondary market. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "प्रतिभूति बाज़ार",
+  "idea": "प्राथमिक बाज़ार → जारीकर्ता नई प्रतिभूतियाँ देता है। द्वितीयक बाज़ार → मौजूदा प्रतिभूतियाँ निवेशकों के बीच बिकती हैं।",
+  "example": [
+   "संकेत: मौजूदा प्रतिभूतियाँ निवेशकों के बीच बिकती हैं। सही जोड़ी: द्वितीयक बाज़ार। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_21_1",
+   "answer": 1,
+   "en": {
+    "stem": "A company raises capital through newly issued shares. Identify the market.",
+    "options": [
+     "Secondary market",
+     "Primary market"
+    ],
+    "why": "Primary market fits the clue: the issuer offers new securities. Compare Secondary market: existing securities change hands between investors.",
+    "alternate": "Swap the clue. If the question were about existing securities change hands between investors, choose Secondary market. Here look for the issuer offers new securities.",
+    "hint": "Primary market → the issuer offers new securities. Secondary market → existing securities change hands between investors."
+   },
+   "hi": {
+    "stem": "नई शेयर पूँजी जारी करके कंपनी रकम जुटाती है। बाज़ार पहचानें।",
+    "options": [
+     "द्वितीयक बाज़ार",
+     "प्राथमिक बाज़ार"
+    ],
+    "why": "प्राथमिक बाज़ार का संकेत है: जारीकर्ता नई प्रतिभूतियाँ देता है। तुलना करें: द्वितीयक बाज़ार — मौजूदा प्रतिभूतियाँ निवेशकों के बीच बिकती हैं।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘मौजूदा प्रतिभूतियाँ निवेशकों के बीच बिकती हैं’ की, तो उत्तर होता द्वितीयक बाज़ार। यहाँ देखें: जारीकर्ता नई प्रतिभूतियाँ देता है।",
+    "hint": "प्राथमिक बाज़ार → जारीकर्ता नई प्रतिभूतियाँ देता है। द्वितीयक बाज़ार → मौजूदा प्रतिभूतियाँ निवेशकों के बीच बिकती हैं।"
+   }
+  },
+  {
+   "id": "GA_21_2",
+   "answer": 1,
+   "en": {
+    "stem": "An investor buys existing shares from a different investor on an exchange.",
+    "options": [
+     "Primary market",
+     "Secondary market"
+    ],
+    "why": "Secondary market fits the clue: existing securities change hands between investors. Compare Primary market: the issuer offers new securities.",
+    "alternate": "Swap the clue. If the question were about the issuer offers new securities, choose Primary market. Here look for existing securities change hands between investors.",
+    "hint": "Primary market → the issuer offers new securities. Secondary market → existing securities change hands between investors."
+   },
+   "hi": {
+    "stem": "एक निवेशक एक्सचेंज पर दूसरे निवेशक के मौजूदा शेयर खरीदता है।",
+    "options": [
+     "प्राथमिक बाज़ार",
+     "द्वितीयक बाज़ार"
+    ],
+    "why": "द्वितीयक बाज़ार का संकेत है: मौजूदा प्रतिभूतियाँ निवेशकों के बीच बिकती हैं। तुलना करें: प्राथमिक बाज़ार — जारीकर्ता नई प्रतिभूतियाँ देता है।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘जारीकर्ता नई प्रतिभूतियाँ देता है’ की, तो उत्तर होता प्राथमिक बाज़ार। यहाँ देखें: मौजूदा प्रतिभूतियाँ निवेशकों के बीच बिकती हैं।",
+    "hint": "प्राथमिक बाज़ार → जारीकर्ता नई प्रतिभूतियाँ देता है। द्वितीयक बाज़ार → मौजूदा प्रतिभूतियाँ निवेशकों के बीच बिकती हैं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,410 @@
+{
+ "id": "u-ga-eligible-deposits",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Which deposits DICGC insures, and which it does not",
+  "idea": "Deposit insurance exists to protect ordinary depositors, people and businesses who cannot check a bank's health for themselves. So DICGC, the Reserve Bank's deposit insurer, covers almost every kind of deposit, but leaves out a few depositors who do not need this protection.\n\nCovered: all usual bank deposits — savings, fixed, current and recurring deposits — kept in an insured bank in India. It does not matter whether the depositor is an individual, a shop, a company or a trust; each is a depositor and is insured up to the limit (₹5 lakh per depositor per bank since February 2020).\n\nNot covered: 1) deposits of foreign governments; 2) deposits of the Central or State Governments; 3) inter-bank deposits, that is, money one bank keeps with another; 4) deposits of State Land Development Banks with the State co-operative bank; 5) any amount due on deposits received outside India; 6) any amount specifically exempted by DICGC with the prior approval of RBI. The logic: governments can protect themselves, banks are professionals that judge each other's risk, and deposits taken abroad fall outside the Indian scheme.\n\nMethod: 1) Is the bank insured by DICGC? 2) Is it a savings, fixed, current or recurring deposit? 3) Is the depositor a government, a foreign government or another bank, or was the deposit taken outside India? If yes, it is excluded. 4) Otherwise it is eligible — then apply the limit per depositor per bank.\n\nIllustration: a shopkeeper's current account is covered up to the limit. Money that a State Government keeps in the same bank is not, and neither is money another bank has placed there.",
+  "example": [
+   "A kirana shop keeps ₹2 lakh in a current account at an insured bank. Is it covered?",
+   "Current accounts are an eligible type.",
+   "A shop is an ordinary depositor, not a government or bank.",
+   "₹2 lakh is within the limit.",
+   "Yes – fully covered."
+  ]
+ },
+ "hi": {
+  "title": "DICGC किन जमाओं का बीमा करता है, और किनका नहीं",
+  "idea": "जमा बीमा आम जमाकर्ताओं — लोगों और कारोबारों — की रक्षा के लिए है, जो खुद बैंक की हालत नहीं जाँच सकते। इसलिए रिज़र्व बैंक की जमा बीमा संस्था DICGC लगभग हर तरह की जमा का बीमा करती है, पर कुछ ऐसे जमाकर्ताओं को बाहर रखती है जिन्हें इस सुरक्षा की ज़रूरत नहीं।\n\nशामिल: सभी सामान्य बैंक जमाएँ — बचत, सावधि (fixed), चालू (current) और आवर्ती (recurring) जमा — जो भारत में किसी बीमित बैंक में रखी हों। जमाकर्ता व्यक्ति हो, दुकान हो, कंपनी हो या ट्रस्ट, कोई फ़र्क नहीं; हर एक जमाकर्ता है और सीमा तक बीमित है (फरवरी 2020 से प्रति जमाकर्ता प्रति बैंक ₹5 लाख)।\n\nशामिल नहीं: 1) विदेशी सरकारों की जमा; 2) केंद्र या राज्य सरकारों की जमा; 3) अंतरबैंक जमा, यानी एक बैंक का दूसरे बैंक में रखा पैसा; 4) राज्य भूमि विकास बैंकों की राज्य सहकारी बैंक में जमा; 5) भारत के बाहर ली गई जमा पर देय राशि; 6) कोई राशि जिसे DICGC ने RBI की पूर्व अनुमति से विशेष रूप से छूट दी हो। तर्क: सरकारें अपनी रक्षा खुद कर सकती हैं, बैंक पेशेवर हैं जो एक-दूसरे का जोखिम आँकते हैं, और विदेश में ली गई जमा भारतीय योजना से बाहर है।\n\nतरीका: 1) क्या बैंक DICGC से बीमित है? 2) क्या यह बचत, सावधि, चालू या आवर्ती जमा है? 3) क्या जमाकर्ता सरकार, विदेशी सरकार या दूसरा बैंक है, या जमा भारत के बाहर ली गई? हाँ तो बाहर। 4) वरना यह पात्र है — फिर प्रति जमाकर्ता प्रति बैंक सीमा लगाएँ।\n\nउदाहरण: एक दुकानदार का चालू खाता सीमा तक बीमित है। उसी बैंक में राज्य सरकार का पैसा बीमित नहीं, और किसी दूसरे बैंक का रखा पैसा भी नहीं।",
+  "example": [
+   "एक किराना दुकान का एक बीमित बैंक के चालू खाते में ₹2 लाख है। क्या यह बीमित है?",
+   "चालू खाता पात्र प्रकार है।",
+   "दुकान सामान्य जमाकर्ता है, सरकार या बैंक नहीं।",
+   "₹2 लाख सीमा के भीतर है।",
+   "हाँ – पूरी तरह बीमित।"
+  ]
+ },
+ "concept": {
+  "en": {
+   "why": "Knowing which deposits are insured tells savers and businesses what is truly safe, and explains why the scheme is designed around small depositors. Banking awareness questions in SSC and bank exams often give a type of deposit or depositor and ask whether DICGC covers it.",
+   "examples": [
+    {
+     "text": "A student's recurring deposit",
+     "note": "An ordinary deposit by an individual: covered."
+    },
+    {
+     "text": "A small trader's current account",
+     "note": "Business depositors are covered too, up to the limit."
+    },
+    {
+     "text": "A State Government's deposit",
+     "note": "Government deposits are excluded."
+    },
+    {
+     "text": "Bank A keeps money with Bank B",
+     "note": "Inter-bank deposit: excluded."
+    },
+    {
+     "text": "Deposit taken at an Indian bank's branch abroad",
+     "note": "Deposits received outside India are excluded."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "A company's deposit is not excluded.",
+     "note": "A common slip: companies, firms and trusts are covered; only governments and banks are left out."
+    },
+    {
+     "text": "Eligible does not mean fully insured.",
+     "note": "An eligible deposit is covered only up to the limit per depositor per bank."
+    }
+   ]
+  },
+  "hi": {
+   "why": "कौन-सी जमा बीमित है, यह जानने से बचतकर्ताओं और कारोबारों को पता चलता है कि क्या सच में सुरक्षित है, और यह भी कि योजना छोटे जमाकर्ताओं को ध्यान में रखकर क्यों बनी है। SSC और बैंक परीक्षाओं के बैंकिंग जागरूकता प्रश्न अक्सर जमा या जमाकर्ता का प्रकार देकर पूछते हैं कि DICGC उसे शामिल करता है या नहीं।",
+   "examples": [
+    {
+     "text": "एक छात्र की आवर्ती जमा (RD)",
+     "note": "व्यक्ति की सामान्य जमा: बीमित।"
+    },
+    {
+     "text": "एक छोटे व्यापारी का चालू खाता",
+     "note": "कारोबारी जमाकर्ता भी सीमा तक बीमित हैं।"
+    },
+    {
+     "text": "राज्य सरकार की जमा",
+     "note": "सरकारी जमा बाहर हैं।"
+    },
+    {
+     "text": "बैंक A अपना पैसा बैंक B में रखता है",
+     "note": "अंतरबैंक जमा: बाहर।"
+    },
+    {
+     "text": "किसी भारतीय बैंक की विदेशी शाखा में ली गई जमा",
+     "note": "भारत के बाहर ली गई जमा बाहर है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "कंपनी की जमा बाहर नहीं है।",
+     "note": "आम भूल: कंपनियाँ, फ़र्म और ट्रस्ट शामिल हैं; केवल सरकारें और बैंक बाहर हैं।"
+    },
+    {
+     "text": "पात्र होने का अर्थ पूरा बीमित होना नहीं।",
+     "note": "पात्र जमा भी केवल प्रति जमाकर्ता प्रति बैंक सीमा तक बीमित है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Covered vs not covered",
+    "left": {
+     "title": "Covered (up to the limit)",
+     "items": [
+      "Savings deposits",
+      "Fixed deposits",
+      "Current accounts, including businesses",
+      "Recurring deposits"
+     ]
+    },
+    "right": {
+     "title": "Not covered",
+     "items": [
+      "Central or State Government deposits",
+      "Foreign government deposits",
+      "Inter-bank deposits",
+      "Deposits received outside India"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "बीमित बनाम बाहर",
+    "left": {
+     "title": "बीमित (सीमा तक)",
+     "items": [
+      "बचत जमा",
+      "सावधि जमा",
+      "चालू खाते, कारोबारों के भी",
+      "आवर्ती जमा"
+     ]
+    },
+    "right": {
+     "title": "बाहर",
+     "items": [
+      "केंद्र या राज्य सरकार की जमा",
+      "विदेशी सरकार की जमा",
+      "अंतरबैंक जमा",
+      "भारत के बाहर ली गई जमा"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A kirana shop keeps ₹2 lakh in a current account at an insured bank. Is it covered?",
+    "steps": [
+     "Current accounts are an eligible type.",
+     "A shop is an ordinary depositor, not a government or bank.",
+     "₹2 lakh is within the limit."
+    ],
+    "answer": "Yes – fully covered."
+   },
+   "hi": {
+    "problem": "एक किराना दुकान का एक बीमित बैंक के चालू खाते में ₹2 लाख है। क्या यह बीमित है?",
+    "steps": [
+     "चालू खाता पात्र प्रकार है।",
+     "दुकान सामान्य जमाकर्ता है, सरकार या बैंक नहीं।",
+     "₹2 लाख सीमा के भीतर है।"
+    ],
+    "answer": "हाँ – पूरी तरह बीमित।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A State Government department keeps ₹50 crore with a bank that fails. Does DICGC pay?",
+    "steps": [
+     "Check the depositor: a State Government.",
+     "Deposits of Central and State Governments are excluded."
+    ],
+    "answer": "No – government deposits are not insured."
+   },
+   "hi": {
+    "problem": "एक राज्य सरकार विभाग ने एक बैंक में ₹50 करोड़ रखे हैं और बैंक डूब जाता है। क्या DICGC भुगतान करेगा?",
+    "steps": [
+     "जमाकर्ता देखें: राज्य सरकार।",
+     "केंद्र और राज्य सरकारों की जमा बाहर है।"
+    ],
+    "answer": "नहीं – सरकारी जमा बीमित नहीं है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Bank A has placed a term deposit with Bank B. Bank B fails. Is Bank A covered?",
+    "steps": [
+     "The depositor is itself a bank.",
+     "Inter-bank deposits are excluded; banks are expected to judge each other's risk."
+    ],
+    "answer": "No – it is an inter-bank deposit."
+   },
+   "hi": {
+    "problem": "बैंक A ने बैंक B में सावधि जमा रखी है। बैंक B डूब जाता है। क्या बैंक A बीमित है?",
+    "steps": [
+     "जमाकर्ता स्वयं एक बैंक है।",
+     "अंतरबैंक जमा बाहर है; बैंकों से उम्मीद है कि वे एक-दूसरे का जोखिम आँकें।"
+    ],
+    "answer": "नहीं – यह अंतरबैंक जमा है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "An NRI opened a deposit at an Indian bank's branch in London. The bank fails. Is it covered by DICGC?",
+    "steps": [
+     "Where was the deposit received? Outside India.",
+     "Amounts due on deposits received outside India are excluded."
+    ],
+    "answer": "No – deposits received outside India are not covered."
+   },
+   "hi": {
+    "problem": "एक प्रवासी भारतीय ने किसी भारतीय बैंक की लंदन शाखा में जमा खोली। बैंक डूब जाता है। क्या यह DICGC से बीमित है?",
+    "steps": [
+     "जमा कहाँ ली गई? भारत के बाहर।",
+     "भारत के बाहर ली गई जमा पर देय राशि बाहर है।"
+    ],
+    "answer": "नहीं – भारत के बाहर ली गई जमा बीमित नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A private company has ₹12 lakh in an FD at an insured bank, which fails. How much does DICGC cover? (limit ₹5 lakh)",
+    "steps": [
+     "A company is not in the excluded list, so the deposit is eligible.",
+     "Apply the limit per depositor per bank: 12 is more than 5."
+    ],
+    "answer": "₹5 lakh is covered; ₹7 lakh is not."
+   },
+   "hi": {
+    "problem": "एक निजी कंपनी की एक बीमित बैंक में ₹12 लाख की FD है, और बैंक डूब जाता है। DICGC कितना देगा? (सीमा ₹5 लाख)",
+    "steps": [
+     "कंपनी बाहर वाली सूची में नहीं है, इसलिए जमा पात्र है।",
+     "प्रति जमाकर्ता प्रति बैंक सीमा लगाएँ: 12, 5 से ज़्यादा है।"
+    ],
+    "answer": "₹5 लाख बीमित; ₹7 लाख नहीं।"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "GA_20_1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Which is an example of an ordinary household savings balance covered at an insured bank?",
+    "options": [
+     "Personal savings deposit",
+     "Interbank deposit"
+    ],
+    "why": "Personal savings deposit fits the clue: ordinary eligible retail bank savings. Compare Interbank deposit: money deposited by another bank, excluded from cover.",
+    "alternate": "Swap the clue. If the question were about money deposited by another bank, excluded from cover, choose Interbank deposit. Here look for ordinary eligible retail bank savings.",
+    "hint": "Personal savings deposit → ordinary eligible retail bank savings. Interbank deposit → money deposited by another bank, excluded from cover."
+   },
+   "hi": {
+    "stem": "बीमित बैंक में परिवार की साधारण बीमित बचत का उदाहरण क्या है?",
+    "options": [
+     "व्यक्तिगत बचत जमा",
+     "अंतरबैंक जमा"
+    ],
+    "why": "व्यक्तिगत बचत जमा का संकेत है: सामान्य पात्र व्यक्तिगत बैंक बचत। तुलना करें: अंतरबैंक जमा — दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है’ की, तो उत्तर होता अंतरबैंक जमा। यहाँ देखें: सामान्य पात्र व्यक्तिगत बैंक बचत।",
+    "hint": "व्यक्तिगत बचत जमा → सामान्य पात्र व्यक्तिगत बैंक बचत। अंतरबैंक जमा → दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है।"
+   }
+  },
+  {
+   "id": "GA_20_2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Which excluded category applies when the depositor itself is another bank?",
+    "options": [
+     "Personal savings deposit",
+     "Interbank deposit"
+    ],
+    "why": "Interbank deposit fits the clue: money deposited by another bank, excluded from cover. Compare Personal savings deposit: ordinary eligible retail bank savings.",
+    "alternate": "Swap the clue. If the question were about ordinary eligible retail bank savings, choose Personal savings deposit. Here look for money deposited by another bank, excluded from cover.",
+    "hint": "Personal savings deposit → ordinary eligible retail bank savings. Interbank deposit → money deposited by another bank, excluded from cover."
+   },
+   "hi": {
+    "stem": "जमाकर्ता स्वयं दूसरा बैंक हो तो वह किस अपवर्जित श्रेणी में आएगा?",
+    "options": [
+     "व्यक्तिगत बचत जमा",
+     "अंतरबैंक जमा"
+    ],
+    "why": "अंतरबैंक जमा का संकेत है: दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है। तुलना करें: व्यक्तिगत बचत जमा — सामान्य पात्र व्यक्तिगत बैंक बचत।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सामान्य पात्र व्यक्तिगत बैंक बचत’ की, तो उत्तर होता व्यक्तिगत बचत जमा। यहाँ देखें: दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है।",
+    "hint": "व्यक्तिगत बचत जमा → सामान्य पात्र व्यक्तिगत बैंक बचत। अंतरबैंक जमा → दूसरे बैंक द्वारा जमा धन जो बीमा से बाहर है।"
+   }
+  },
+  {
+   "id": "GA_20_3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Which of these deposits is covered by DICGC insurance?",
+    "options": [
+     "Deposit of a foreign government",
+     "Recurring deposit of an individual",
+     "Deposit of the Central Government",
+     "Deposit placed by another bank"
+    ],
+    "why": "An individual's recurring deposit is an ordinary eligible deposit. Foreign government, Central Government and inter-bank deposits are all excluded.",
+    "alternate": "Remove every government and every bank; the ordinary saver remains.",
+    "hint": "DICGC protects ordinary depositors."
+   },
+   "hi": {
+    "stem": "इनमें से कौन-सी जमा DICGC बीमा में शामिल है?",
+    "options": [
+     "विदेशी सरकार की जमा",
+     "किसी व्यक्ति की आवर्ती जमा",
+     "केंद्र सरकार की जमा",
+     "दूसरे बैंक द्वारा रखी जमा"
+    ],
+    "why": "किसी व्यक्ति की आवर्ती जमा सामान्य पात्र जमा है। विदेशी सरकार, केंद्र सरकार और अंतरबैंक जमा सब बाहर हैं।",
+    "alternate": "हर सरकार और हर बैंक को हटा दें; आम बचतकर्ता बचता है।",
+    "hint": "DICGC आम जमाकर्ताओं की रक्षा करता है।"
+   }
+  },
+  {
+   "id": "GA_20_4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Which of these deposits is excluded from DICGC cover?",
+    "options": [
+     "Fixed deposit of a pensioner",
+     "Current account of a small trader",
+     "Savings account of a student",
+     "Deposit of a State Government"
+    ],
+    "why": "Deposits of Central and State Governments are excluded. The pensioner, the trader and the student are ordinary depositors and are covered up to the limit.",
+    "alternate": "Ask who needs protection least: a government can look after its own money.",
+    "hint": "Look at who the depositor is, not the type of account."
+   },
+   "hi": {
+    "stem": "इनमें से कौन-सी जमा DICGC बीमा से बाहर है?",
+    "options": [
+     "एक पेंशनभोगी की सावधि जमा",
+     "एक छोटे व्यापारी का चालू खाता",
+     "एक छात्र का बचत खाता",
+     "राज्य सरकार की जमा"
+    ],
+    "why": "केंद्र और राज्य सरकारों की जमा बाहर है। पेंशनभोगी, व्यापारी और छात्र सामान्य जमाकर्ता हैं और सीमा तक बीमित हैं।",
+    "alternate": "पूछें कि सुरक्षा की सबसे कम ज़रूरत किसे है: सरकार अपना पैसा खुद संभाल सकती है।",
+    "hint": "खाते का प्रकार नहीं, जमाकर्ता कौन है यह देखें।"
+   }
+  },
+  {
+   "id": "GA_20_5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "A deposit received at an Indian bank's branch outside India is:",
+    "options": [
+     "Covered for the full amount",
+     "Not covered by DICGC",
+     "Covered only if held in rupees",
+     "Covered up to half the usual limit"
+    ],
+    "why": "DICGC excludes any amount due on deposits received outside India. No rule gives full, rupee-only or half cover to such deposits.",
+    "alternate": "The scheme is for deposits taken in India; where the deposit was received decides it.",
+    "hint": "Where was the deposit taken?"
+   },
+   "hi": {
+    "stem": "किसी भारतीय बैंक की भारत से बाहर की शाखा में ली गई जमा:",
+    "options": [
+     "पूरी राशि तक बीमित है",
+     "DICGC से बीमित नहीं है",
+     "केवल रुपये में हो तो बीमित है",
+     "सामान्य सीमा के आधे तक बीमित है"
+    ],
+    "why": "DICGC भारत के बाहर ली गई जमा पर देय किसी भी राशि को बाहर रखता है। ऐसी जमा के लिए पूरा, केवल रुपये वाला या आधा बीमा देने का कोई नियम नहीं है।",
+    "alternate": "योजना भारत में ली गई जमा के लिए है; जमा कहाँ ली गई, यही तय करता है।",
+    "hint": "जमा कहाँ ली गई?"
+   }
+  },
+  {
+   "id": "GA_20_6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "A private company keeps ₹12 lakh in a current account with an insured bank that fails. With a cover limit of ₹5 lakh, the company receives from DICGC:",
+    "options": [
+     "Nothing, because companies are excluded",
+     "₹12 lakh",
+     "₹7 lakh",
+     "₹5 lakh"
+    ],
+    "why": "Companies are not in the excluded list, so the deposit is eligible, but cover is capped at ₹5 lakh per depositor per bank. ₹7 lakh is the uninsured part, not the payout.",
+    "alternate": "Two checks: is the depositor excluded? No. Is the amount above the limit? Yes, so pay the limit.",
+    "hint": "Only governments and banks are excluded as depositors."
+   },
+   "hi": {
+    "stem": "एक निजी कंपनी का एक बीमित बैंक के चालू खाते में ₹12 लाख है, और बैंक डूब जाता है। ₹5 लाख की सीमा के साथ कंपनी को DICGC से मिलेगा:",
+    "options": [
+     "कुछ नहीं, क्योंकि कंपनियाँ बाहर हैं",
+     "₹12 लाख",
+     "₹7 लाख",
+     "₹5 लाख"
+    ],
+    "why": "कंपनियाँ बाहर वाली सूची में नहीं हैं, इसलिए जमा पात्र है, पर बीमा प्रति जमाकर्ता प्रति बैंक ₹5 लाख तक सीमित है। ₹7 लाख बिना बीमा वाला हिस्सा है, भुगतान नहीं।",
+    "alternate": "दो जाँच: क्या जमाकर्ता बाहर है? नहीं। क्या राशि सीमा से ऊपर है? हाँ, तो सीमा जितना भुगतान।",
+    "hint": "जमाकर्ता के रूप में केवल सरकारें और बैंक बाहर हैं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

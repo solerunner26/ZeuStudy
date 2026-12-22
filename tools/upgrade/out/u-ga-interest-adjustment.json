@@ -1,0 +1,400 @@
+{
+ "id": "u-ga-interest-adjustment",
+ "subject": "ga",
+ "chapter": "banking_awareness",
+ "en": {
+  "title": "Primary deficit: fiscal deficit minus interest",
+  "idea": "When the government spends more than it earns, it must borrow to fill the gap. That gap is the fiscal deficit: total expenditure minus all receipts other than borrowing (revenue receipts plus non-debt capital receipts such as recovery of loans and disinvestment). So the fiscal deficit equals the government's borrowing in the year.\n\nPart of every year's spending is interest on loans taken in earlier years. That bill comes from past borrowing, not from today's policy. To see how much the government borrows for its present needs alone, we take interest out: Primary deficit = Fiscal deficit − Interest payments. Only the interest cost of old debt is removed; repaying the loan amount (principal) is not part of it.\n\nMethod: 1) Find the fiscal deficit, or take it from the question. 2) Find the interest payments. 3) Subtract. 4) Read the result: a positive figure means the government borrows even for today's work; zero means it borrows only to pay interest; a negative figure is called a primary surplus.\n\nIllustration: spending ₹100 crore, revenue receipts ₹70 crore, non-debt capital receipts ₹5 crore. Fiscal deficit = 100 − 75 = ₹25 crore. If interest payments are ₹15 crore, primary deficit = 25 − 15 = ₹10 crore. Going back: 10 + 15 = 25.",
+  "example": [
+   "Fiscal deficit is ₹80 crore and interest payments are ₹30 crore. Find the primary deficit.",
+   "Primary deficit = Fiscal deficit − Interest.",
+   "80 − 30 = 50.",
+   "₹50 crore – interest is removed from the fiscal deficit."
+  ]
+ },
+ "hi": {
+  "title": "प्राथमिक घाटा: राजकोषीय घाटा घटा ब्याज (Primary deficit)",
+  "idea": "जब सरकार अपनी कमाई से ज़्यादा खर्च करती है, तो कमी पूरी करने के लिए उधार लेती है। यही कमी राजकोषीय घाटा (fiscal deficit) है: कुल खर्च घटा उधार के अलावा सभी प्राप्तियाँ (राजस्व प्राप्तियाँ + गैर-ऋण पूँजी प्राप्तियाँ, जैसे दिए गए ऋण की वसूली और विनिवेश)। इसलिए राजकोषीय घाटा = उस साल सरकार का कुल उधार।\n\nहर साल के खर्च का एक हिस्सा पहले लिए गए ऋणों पर ब्याज होता है। यह बोझ पुराने उधार से आता है, आज की नीति से नहीं। यह देखने के लिए कि सरकार सिर्फ़ आज की ज़रूरतों के लिए कितना उधार ले रही है, ब्याज हटा देते हैं: प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान। केवल पुराने ऋण की ब्याज लागत हटती है; ऋण की मूल राशि (principal) लौटाना इसमें नहीं है।\n\nतरीका: 1) राजकोषीय घाटा निकालें या प्रश्न से लें। 2) ब्याज भुगतान देखें। 3) घटाएँ। 4) नतीजा पढ़ें: धनात्मक हो तो सरकार आज के काम के लिए भी उधार ले रही है; शून्य हो तो उधार केवल ब्याज चुकाने के लिए है; ऋणात्मक हो तो इसे प्राथमिक अधिशेष (primary surplus) कहते हैं।\n\nउदाहरण: खर्च ₹100 करोड़, राजस्व प्राप्तियाँ ₹70 करोड़, गैर-ऋण पूँजी प्राप्तियाँ ₹5 करोड़। राजकोषीय घाटा = 100 − 75 = ₹25 करोड़। ब्याज भुगतान ₹15 करोड़ हो तो प्राथमिक घाटा = 25 − 15 = ₹10 करोड़। उल्टा जाँचें: 10 + 15 = 25।",
+  "example": [
+   "राजकोषीय घाटा ₹80 करोड़ और ब्याज भुगतान ₹30 करोड़ है। प्राथमिक घाटा निकालें।",
+   "प्राथमिक घाटा = राजकोषीय घाटा − ब्याज।",
+   "80 − 30 = 50।",
+   "₹50 करोड़ – राजकोषीय घाटे से ब्याज हटाया।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_29_1",
+   "answer": 1,
+   "en": {
+    "stem": "Which gap remains once interest payments are removed from the fiscal deficit?",
+    "options": [
+     "Interest payments",
+     "Primary deficit"
+    ],
+    "why": "Primary deficit = fiscal deficit − interest payments. It is what remains once the interest on old debt is removed.",
+    "alternate": "Think of it as 'borrowing for today': take away what is paid for yesterday's loans.",
+    "hint": "Fiscal deficit minus interest gives which deficit?"
+   },
+   "hi": {
+    "stem": "राजकोषीय घाटे से ब्याज भुगतान हटाने पर कौन सा घाटा बचता है?",
+    "options": [
+     "ब्याज भुगतान",
+     "प्राथमिक घाटा"
+    ],
+    "why": "प्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान। पुराने कर्ज़ का ब्याज हटाने पर यही बचता है।",
+    "alternate": "इसे 'आज के लिए उधार' समझें: पुराने ऋणों पर जो दिया जाता है, उसे हटा दें।",
+    "hint": "राजकोषीय घाटे से ब्याज घटाने पर कौन सा घाटा मिलता है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "GA_29_2",
+   "answer": 1,
+   "en": {
+    "stem": "Which amount is added to primary deficit to recover fiscal deficit?",
+    "options": [
+     "Primary deficit",
+     "Interest payments"
+    ],
+    "why": "Since primary deficit = fiscal deficit − interest, adding interest payments back to the primary deficit gives the fiscal deficit.",
+    "alternate": "Undo the subtraction: whatever was taken away (interest) must be added back.",
+    "hint": "What was subtracted from the fiscal deficit to get the primary deficit?"
+   },
+   "hi": {
+    "stem": "प्राथमिक घाटे में क्या जोड़ने पर राजकोषीय घाटा मिलता है?",
+    "options": [
+     "प्राथमिक घाटा",
+     "ब्याज भुगतान"
+    ],
+    "why": "क्योंकि प्राथमिक घाटा = राजकोषीय घाटा − ब्याज, इसलिए प्राथमिक घाटे में ब्याज भुगतान जोड़ने पर राजकोषीय घाटा मिलता है।",
+    "alternate": "घटाव उल्टा करें: जो घटाया गया था (ब्याज), वही वापस जोड़ें।",
+    "hint": "प्राथमिक घाटा पाने के लिए राजकोषीय घाटे से क्या घटाया गया था?"
+   },
+   "level": 2
+  },
+  {
+   "id": "GA_29_3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Primary deficit is equal to:",
+    "options": [
+     "Fiscal deficit plus interest payments",
+     "Revenue deficit minus interest payments",
+     "Total expenditure minus revenue receipts",
+     "Fiscal deficit minus interest payments"
+    ],
+    "why": "Primary deficit removes the interest on old debt from the fiscal deficit.",
+    "alternate": "The other formulas either add interest or start from the wrong deficit.",
+    "hint": "Start from the fiscal deficit and remove interest."
+   },
+   "hi": {
+    "stem": "प्राथमिक घाटा किसके बराबर है?",
+    "options": [
+     "राजकोषीय घाटा + ब्याज भुगतान",
+     "राजस्व घाटा − ब्याज भुगतान",
+     "कुल व्यय − राजस्व प्राप्तियाँ",
+     "राजकोषीय घाटा − ब्याज भुगतान"
+    ],
+    "why": "प्राथमिक घाटा राजकोषीय घाटे से पुराने कर्ज़ का ब्याज हटाता है।",
+    "alternate": "बाकी सूत्र या तो ब्याज जोड़ते हैं या गलत घाटे से शुरू करते हैं।",
+    "hint": "राजकोषीय घाटे से शुरू करें और ब्याज हटाएँ।"
+   }
+  },
+  {
+   "id": "GA_29_4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The fiscal deficit is ₹90 crore and interest payments are ₹35 crore. The primary deficit is:",
+    "options": [
+     "₹125 crore",
+     "₹55 crore",
+     "₹35 crore",
+     "₹45 crore"
+    ],
+    "why": "90 − 35 = 55, so the primary deficit is ₹55 crore.",
+    "alternate": "Check: 55 + 35 = 90, the fiscal deficit. ₹125 crore comes from adding instead of subtracting.",
+    "hint": "Subtract interest from the fiscal deficit."
+   },
+   "hi": {
+    "stem": "राजकोषीय घाटा ₹90 करोड़ और ब्याज भुगतान ₹35 करोड़ है। प्राथमिक घाटा कितना है?",
+    "options": [
+     "₹125 करोड़",
+     "₹55 करोड़",
+     "₹35 करोड़",
+     "₹45 करोड़"
+    ],
+    "why": "90 − 35 = 55, इसलिए प्राथमिक घाटा ₹55 करोड़ है।",
+    "alternate": "जाँच: 55 + 35 = 90, यही राजकोषीय घाटा है। ₹125 करोड़ घटाने की जगह जोड़ने से आता है।",
+    "hint": "राजकोषीय घाटे से ब्याज घटाएँ।"
+   }
+  },
+  {
+   "id": "GA_29_5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "If the primary deficit is zero, the government's borrowing in that year is:",
+    "options": [
+     "Zero",
+     "Equal to its revenue deficit",
+     "Equal to its total debt",
+     "Equal to its interest payments"
+    ],
+    "why": "Fiscal deficit − interest = 0 means fiscal deficit (borrowing) = interest payments.",
+    "alternate": "A zero primary deficit does not mean zero borrowing; the government still borrows to pay interest.",
+    "hint": "Put primary deficit = 0 in the formula."
+   },
+   "hi": {
+    "stem": "अगर प्राथमिक घाटा शून्य है, तो उस साल सरकार का उधार कितना है?",
+    "options": [
+     "शून्य",
+     "उसके राजस्व घाटे के बराबर",
+     "उसके कुल कर्ज़ के बराबर",
+     "उसके ब्याज भुगतान के बराबर"
+    ],
+    "why": "राजकोषीय घाटा − ब्याज = 0 का अर्थ है राजकोषीय घाटा (उधार) = ब्याज भुगतान।",
+    "alternate": "शून्य प्राथमिक घाटे का अर्थ शून्य उधार नहीं है; सरकार ब्याज चुकाने के लिए फिर भी उधार लेती है।",
+    "hint": "सूत्र में प्राथमिक घाटा = 0 रखें।"
+   }
+  },
+  {
+   "id": "GA_29_6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Total expenditure ₹500 crore, revenue receipts ₹380 crore, non-debt capital receipts ₹20 crore and interest payments ₹110 crore. Which is correct?",
+    "options": [
+     "Primary deficit of ₹10 crore",
+     "Primary surplus of ₹10 crore",
+     "Primary deficit of ₹100 crore",
+     "Primary deficit of ₹210 crore"
+    ],
+    "why": "Fiscal deficit = 500 − (380 + 20) = 100. Primary = 100 − 110 = −10, which is a primary surplus of ₹10 crore.",
+    "alternate": "₹100 crore is only the fiscal deficit; ₹210 crore adds interest instead of subtracting it.",
+    "hint": "Find the fiscal deficit first, then compare it with interest."
+   },
+   "hi": {
+    "stem": "कुल व्यय ₹500 करोड़, राजस्व प्राप्तियाँ ₹380 करोड़, गैर-ऋण पूँजी प्राप्तियाँ ₹20 करोड़ और ब्याज भुगतान ₹110 करोड़ है। सही क्या है?",
+    "options": [
+     "₹10 करोड़ का प्राथमिक घाटा",
+     "₹10 करोड़ का प्राथमिक अधिशेष",
+     "₹100 करोड़ का प्राथमिक घाटा",
+     "₹210 करोड़ का प्राथमिक घाटा"
+    ],
+    "why": "राजकोषीय घाटा = 500 − (380 + 20) = 100। प्राथमिक = 100 − 110 = −10, यानी ₹10 करोड़ का प्राथमिक अधिशेष।",
+    "alternate": "₹100 करोड़ केवल राजकोषीय घाटा है; ₹210 करोड़ में ब्याज घटाने की जगह जोड़ा गया है।",
+    "hint": "पहले राजकोषीय घाटा निकालें, फिर उसकी तुलना ब्याज से करें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Deficits appear in every Union Budget and in news about the economy. The primary deficit shows whether the government is living within its means once the burden of old debt is set aside. SSC asks the formula, which deficit is left after removing interest, and short sums linking fiscal and primary deficit.",
+   "examples": [
+    {
+     "text": "Fiscal deficit ₹50 crore, interest ₹20 crore → primary deficit ₹30 crore.",
+     "note": "Subtract interest from the fiscal deficit."
+    },
+    {
+     "text": "Fiscal deficit = Primary deficit + Interest payments",
+     "note": "The same formula turned around, to go back from primary to fiscal deficit."
+    },
+    {
+     "text": "Primary deficit = 0",
+     "note": "The whole year's borrowing goes only to pay interest on old loans."
+    },
+    {
+     "text": "Fiscal deficit ₹40 crore, interest ₹45 crore → primary surplus ₹5 crore.",
+     "note": "Interest is larger than all the borrowing, so without interest the budget would be in surplus."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Repaying the principal of a loan is not 'interest payments'.",
+     "note": "Only the interest cost is subtracted to get the primary deficit."
+    },
+    {
+     "text": "Revenue deficit is a different measure.",
+     "note": "Revenue deficit = revenue expenditure − revenue receipts. Do not mix it up with the primary deficit formula."
+    },
+    {
+     "text": "Fiscal deficit is not the total debt.",
+     "note": "It is one year's borrowing; total debt is all past borrowing still unpaid."
+    }
+   ]
+  },
+  "hi": {
+   "why": "घाटे हर केंद्रीय बजट और अर्थव्यवस्था की ख़बरों में आते हैं। प्राथमिक घाटा बताता है कि पुराने कर्ज़ का बोझ अलग रखने पर सरकार अपनी आय में चल रही है या नहीं। SSC इसका सूत्र, ब्याज हटाने पर कौन सा घाटा बचता है, और राजकोषीय व प्राथमिक घाटे को जोड़ने वाले छोटे सवाल पूछता है।",
+   "examples": [
+    {
+     "text": "राजकोषीय घाटा ₹50 करोड़, ब्याज ₹20 करोड़ → प्राथमिक घाटा ₹30 करोड़।",
+     "note": "राजकोषीय घाटे से ब्याज घटाएँ।"
+    },
+    {
+     "text": "राजकोषीय घाटा = प्राथमिक घाटा + ब्याज भुगतान",
+     "note": "वही सूत्र उल्टा करके, प्राथमिक से राजकोषीय घाटे पर लौटें।"
+    },
+    {
+     "text": "प्राथमिक घाटा = 0",
+     "note": "साल का पूरा उधार केवल पुराने ऋणों का ब्याज चुकाने में जाता है।"
+    },
+    {
+     "text": "राजकोषीय घाटा ₹40 करोड़, ब्याज ₹45 करोड़ → प्राथमिक अधिशेष ₹5 करोड़।",
+     "note": "ब्याज पूरे उधार से बड़ा है, इसलिए ब्याज हटाने पर बजट में अधिशेष है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "ऋण की मूल राशि लौटाना 'ब्याज भुगतान' नहीं है।",
+     "note": "प्राथमिक घाटा निकालने में केवल ब्याज की लागत घटाई जाती है।"
+    },
+    {
+     "text": "राजस्व घाटा (revenue deficit) अलग माप है।",
+     "note": "राजस्व घाटा = राजस्व व्यय − राजस्व प्राप्तियाँ। इसे प्राथमिक घाटे के सूत्र से न मिलाएँ।"
+    },
+    {
+     "text": "राजकोषीय घाटा कुल कर्ज़ नहीं है।",
+     "note": "यह एक साल का उधार है; कुल कर्ज़ सारे पुराने उधार हैं जो अभी चुकाए नहीं गए।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Take interest out of the fiscal deficit",
+    "parts": [
+     {
+      "text": "Fiscal deficit",
+      "tag": "all borrowing in the year"
+     },
+     {
+      "text": "− Interest payments",
+      "tag": "cost of old loans"
+     },
+     {
+      "text": "= Primary deficit",
+      "tag": "borrowing for today's needs"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "राजकोषीय घाटे से ब्याज निकालें",
+    "parts": [
+     {
+      "text": "राजकोषीय घाटा",
+      "tag": "साल का कुल उधार"
+     },
+     {
+      "text": "− ब्याज भुगतान",
+      "tag": "पुराने ऋणों की लागत"
+     },
+     {
+      "text": "= प्राथमिक घाटा",
+      "tag": "आज की ज़रूरतों के लिए उधार"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Fiscal deficit is ₹80 crore and interest payments are ₹30 crore. Find the primary deficit.",
+    "steps": [
+     "Primary deficit = Fiscal deficit − Interest.",
+     "80 − 30 = 50."
+    ],
+    "answer": "₹50 crore – interest is removed from the fiscal deficit."
+   },
+   "hi": {
+    "problem": "राजकोषीय घाटा ₹80 करोड़ और ब्याज भुगतान ₹30 करोड़ है। प्राथमिक घाटा निकालें।",
+    "steps": [
+     "प्राथमिक घाटा = राजकोषीय घाटा − ब्याज।",
+     "80 − 30 = 50।"
+    ],
+    "answer": "₹50 करोड़ – राजकोषीय घाटे से ब्याज हटाया।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Primary deficit is ₹12 crore and interest payments are ₹18 crore. Find the fiscal deficit.",
+    "steps": [
+     "Turn the formula around: Fiscal deficit = Primary deficit + Interest.",
+     "12 + 18 = 30."
+    ],
+    "answer": "₹30 crore – add the interest back."
+   },
+   "hi": {
+    "problem": "प्राथमिक घाटा ₹12 करोड़ और ब्याज भुगतान ₹18 करोड़ है। राजकोषीय घाटा निकालें।",
+    "steps": [
+     "सूत्र उल्टा करें: राजकोषीय घाटा = प्राथमिक घाटा + ब्याज।",
+     "12 + 18 = 30।"
+    ],
+    "answer": "₹30 करोड़ – ब्याज वापस जोड़ा।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Total expenditure ₹200 crore, revenue receipts ₹150 crore, non-debt capital receipts ₹10 crore, interest ₹25 crore. Find the primary deficit.",
+    "steps": [
+     "Receipts other than borrowing: 150 + 10 = 160.",
+     "Fiscal deficit: 200 − 160 = 40.",
+     "Primary deficit: 40 − 25 = 15."
+    ],
+    "answer": "₹15 crore – first the fiscal deficit, then remove interest."
+   },
+   "hi": {
+    "problem": "कुल व्यय ₹200 करोड़, राजस्व प्राप्तियाँ ₹150 करोड़, गैर-ऋण पूँजी प्राप्तियाँ ₹10 करोड़, ब्याज ₹25 करोड़। प्राथमिक घाटा निकालें।",
+    "steps": [
+     "उधार के अलावा प्राप्तियाँ: 150 + 10 = 160।",
+     "राजकोषीय घाटा: 200 − 160 = 40।",
+     "प्राथमिक घाटा: 40 − 25 = 15।"
+    ],
+    "answer": "₹15 करोड़ – पहले राजकोषीय घाटा, फिर ब्याज हटाया।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A country's primary deficit is zero. What does this tell you?",
+    "steps": [
+     "Fiscal deficit − Interest = 0.",
+     "So fiscal deficit = interest payments."
+    ],
+    "answer": "All the year's borrowing goes to pay interest on old loans."
+   },
+   "hi": {
+    "problem": "किसी देश का प्राथमिक घाटा शून्य है। इससे क्या पता चलता है?",
+    "steps": [
+     "राजकोषीय घाटा − ब्याज = 0।",
+     "यानी राजकोषीय घाटा = ब्याज भुगतान।"
+    ],
+    "answer": "साल का सारा उधार पुराने ऋणों का ब्याज चुकाने में जाता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Fiscal deficit ₹60 crore, interest payments ₹70 crore. Describe the primary balance.",
+    "steps": [
+     "60 − 70 = −10.",
+     "A negative primary deficit is a primary surplus."
+    ],
+    "answer": "Primary surplus of ₹10 crore – without old interest, receipts exceed spending."
+   },
+   "hi": {
+    "problem": "राजकोषीय घाटा ₹60 करोड़, ब्याज भुगतान ₹70 करोड़। प्राथमिक संतुलन बताइए।",
+    "steps": [
+     "60 − 70 = −10।",
+     "ऋणात्मक प्राथमिक घाटा = प्राथमिक अधिशेष।"
+    ],
+    "answer": "₹10 करोड़ का प्राथमिक अधिशेष – पुराने ब्याज के बिना प्राप्तियाँ खर्च से अधिक हैं।"
+   }
+  }
+ ]
+}

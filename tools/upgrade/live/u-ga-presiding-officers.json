@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-presiding-officers",
+ "subject": "ga",
+ "chapter": "polity",
+ "en": {
+  "title": "Presiding officers",
+  "idea": "Vice-President → ex officio chair of the Council of States. Speaker → presiding officer elected by the House of the People.",
+  "example": [
+   "Clue: presiding officer elected by the House of the People. Match: Speaker. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "पीठासीन अधिकारी",
+  "idea": "उपराष्ट्रपति → राज्य सभा के पदेन सभापति। लोक सभा अध्यक्ष → लोक सभा द्वारा चुना गया अध्यक्ष।",
+  "example": [
+   "संकेत: लोक सभा द्वारा चुना गया अध्यक्ष। सही जोड़ी: लोक सभा अध्यक्ष। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_08_1",
+   "answer": 0,
+   "en": {
+    "stem": "Who normally chairs the upper House by virtue of another office?",
+    "options": [
+     "Vice-President",
+     "Part IX",
+     "Speaker",
+     "CAG"
+    ],
+    "why": "Vice-President fits the clue: ex officio chair of the Council of States. Compare Speaker: presiding officer elected by the House of the People.",
+    "alternate": "Swap the clue. If the question were about presiding officer elected by the House of the People, choose Speaker. Here look for ex officio chair of the Council of States.",
+    "hint": "Vice-President → ex officio chair of the Council of States. Speaker → presiding officer elected by the House of the People."
+   },
+   "hi": {
+    "stem": "दूसरे पद के कारण उच्च सदन की अध्यक्षता सामान्यतः कौन करता है?",
+    "options": [
+     "उपराष्ट्रपति",
+     "भाग IX",
+     "लोक सभा अध्यक्ष",
+     "नियंत्रक एवं महालेखापरीक्षक"
+    ],
+    "why": "उपराष्ट्रपति का संकेत है: राज्य सभा के पदेन सभापति। तुलना करें: लोक सभा अध्यक्ष — लोक सभा द्वारा चुना गया अध्यक्ष।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘लोक सभा द्वारा चुना गया अध्यक्ष’ की, तो उत्तर होता लोक सभा अध्यक्ष। यहाँ देखें: राज्य सभा के पदेन सभापति।",
+    "hint": "उपराष्ट्रपति → राज्य सभा के पदेन सभापति। लोक सभा अध्यक्ष → लोक सभा द्वारा चुना गया अध्यक्ष।"
+   }
+  },
+  {
+   "id": "GA_08_2",
+   "answer": 2,
+   "en": {
+    "stem": "Which officer certifies a Money Bill in the lower House?",
+    "options": [
+     "Finance Commission",
+     "Part IV",
+     "Speaker",
+     "Vice-President"
+    ],
+    "why": "Speaker fits the clue: presiding officer elected by the House of the People. Compare Vice-President: ex officio chair of the Council of States.",
+    "alternate": "Swap the clue. If the question were about ex officio chair of the Council of States, choose Vice-President. Here look for presiding officer elected by the House of the People.",
+    "hint": "Vice-President → ex officio chair of the Council of States. Speaker → presiding officer elected by the House of the People."
+   },
+   "hi": {
+    "stem": "निचले सदन में धन विधेयक को प्रमाणित कौन करता है?",
+    "options": [
+     "वित्त आयोग",
+     "भाग IV",
+     "लोक सभा अध्यक्ष",
+     "उपराष्ट्रपति"
+    ],
+    "why": "लोक सभा अध्यक्ष का संकेत है: लोक सभा द्वारा चुना गया अध्यक्ष। तुलना करें: उपराष्ट्रपति — राज्य सभा के पदेन सभापति।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘राज्य सभा के पदेन सभापति’ की, तो उत्तर होता उपराष्ट्रपति। यहाँ देखें: लोक सभा द्वारा चुना गया अध्यक्ष।",
+    "hint": "उपराष्ट्रपति → राज्य सभा के पदेन सभापति। लोक सभा अध्यक्ष → लोक सभा द्वारा चुना गया अध्यक्ष।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

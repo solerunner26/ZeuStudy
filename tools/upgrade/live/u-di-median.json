@@ -1,0 +1,351 @@
+{
+ "id": "u-di-median",
+ "subject": "di",
+ "chapter": "di_stats",
+ "en": {
+  "title": "Median",
+  "idea": "The median is the middle observation after sorting. The middle row of an unsorted table can be wrong.",
+  "example": [
+   "A · min: 32",
+   "B · min: 16",
+   "C · min: 23",
+   "D · min: 20",
+   "E · min: 17",
+   "Find the median delivery time in minutes.",
+   "Ascending order is 16, 17, 20, 23, 32. Select the middle value.",
+   "20 = 20"
+  ]
+ },
+ "hi": {
+  "title": "माध्यिका",
+  "idea": "मानों को क्रम में रखने पर बीच का मान माध्यिका है। बिना क्रम वाली तालिका की बीच की पंक्ति गलत हो सकती है।",
+  "example": [
+   "A · मिनट: 32",
+   "B · मिनट: 16",
+   "C · मिनट: 23",
+   "D · मिनट: 20",
+   "E · मिनट: 17",
+   "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+   "बढ़ता क्रम 16, 17, 20, 23, 32 है। बीच का मान चुनें।",
+   "20 = 20"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-13-1",
+   "answer": 0,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "14",
+     "10",
+     "17",
+     "11"
+    ],
+    "why": "Ascending order is 10, 11, 14, 17, 26. Select the middle value.\n14 = 14",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "The median is the middle observation after sorting. The middle row of an unsorted table can be wrong."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "14",
+     "10",
+     "17",
+     "11"
+    ],
+    "why": "बढ़ता क्रम 10, 11, 14, 17, 26 है। बीच का मान चुनें।\n14 = 14",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "मानों को क्रम में रखने पर बीच का मान माध्यिका है। बिना क्रम वाली तालिका की बीच की पंक्ति गलत हो सकती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     26,
+     10,
+     17,
+     14,
+     11
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   }
+  },
+  {
+   "id": "DI-13-2",
+   "answer": 1,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "12",
+     "15",
+     "18",
+     "11"
+    ],
+    "why": "Ascending order is 11, 12, 15, 18, 27. Select the middle value.\n15 = 15",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "The median is the middle observation after sorting. The middle row of an unsorted table can be wrong."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "12",
+     "15",
+     "18",
+     "11"
+    ],
+    "why": "बढ़ता क्रम 11, 12, 15, 18, 27 है। बीच का मान चुनें।\n15 = 15",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "मानों को क्रम में रखने पर बीच का मान माध्यिका है। बिना क्रम वाली तालिका की बीच की पंक्ति गलत हो सकती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     27,
+     11,
+     18,
+     15,
+     12
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   }
+  },
+  {
+   "id": "DI-13-3",
+   "answer": 2,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "12",
+     "19",
+     "16",
+     "13"
+    ],
+    "why": "Ascending order is 12, 13, 16, 19, 28. Select the middle value.\n16 = 16",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "The median is the middle observation after sorting. The middle row of an unsorted table can be wrong."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "12",
+     "19",
+     "16",
+     "13"
+    ],
+    "why": "बढ़ता क्रम 12, 13, 16, 19, 28 है। बीच का मान चुनें।\n16 = 16",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "मानों को क्रम में रखने पर बीच का मान माध्यिका है। बिना क्रम वाली तालिका की बीच की पंक्ति गलत हो सकती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     28,
+     12,
+     19,
+     16,
+     13
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   }
+  },
+  {
+   "id": "DI-28-1",
+   "answer": 1,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "14",
+     "17",
+     "20",
+     "13"
+    ],
+    "why": "Ascending order is 13, 14, 17, 20, 29. Select the middle value.\n17 = 17",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "The median is the middle observation after sorting. The middle row of an unsorted table can be wrong."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "14",
+     "17",
+     "20",
+     "13"
+    ],
+    "why": "बढ़ता क्रम 13, 14, 17, 20, 29 है। बीच का मान चुनें।\n17 = 17",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "मानों को क्रम में रखने पर बीच का मान माध्यिका है। बिना क्रम वाली तालिका की बीच की पंक्ति गलत हो सकती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     29,
+     13,
+     20,
+     17,
+     14
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   }
+  },
+  {
+   "id": "DI-28-2",
+   "answer": 2,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "14",
+     "21",
+     "18",
+     "15"
+    ],
+    "why": "Ascending order is 14, 15, 18, 21, 30. Select the middle value.\n18 = 18",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "The median is the middle observation after sorting. The middle row of an unsorted table can be wrong."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "14",
+     "21",
+     "18",
+     "15"
+    ],
+    "why": "बढ़ता क्रम 14, 15, 18, 21, 30 है। बीच का मान चुनें।\n18 = 18",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "मानों को क्रम में रखने पर बीच का मान माध्यिका है। बिना क्रम वाली तालिका की बीच की पंक्ति गलत हो सकती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     30,
+     14,
+     21,
+     18,
+     15
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   }
+  },
+  {
+   "id": "DI-28-3",
+   "answer": 3,
+   "en": {
+    "stem": "Find the median delivery time in minutes.",
+    "options": [
+     "16",
+     "22",
+     "15",
+     "19"
+    ],
+    "why": "Ascending order is 15, 16, 19, 22, 31. Select the middle value.\n19 = 19",
+    "alternate": "Cross off the smallest and largest repeatedly until one remains.",
+    "hint": "The median is the middle observation after sorting. The middle row of an unsorted table can be wrong."
+   },
+   "hi": {
+    "stem": "डिलीवरी के समय की माध्यिका मिनटों में निकालें।",
+    "options": [
+     "16",
+     "22",
+     "15",
+     "19"
+    ],
+    "why": "बढ़ता क्रम 15, 16, 19, 22, 31 है। बीच का मान चुनें।\n19 = 19",
+    "alternate": "सबसे छोटा और सबसे बड़ा मान बार-बार हटाएँ जब तक एक मान बच जाए।",
+    "hint": "मानों को क्रम में रखने पर बीच का मान माध्यिका है। बिना क्रम वाली तालिका की बीच की पंक्ति गलत हो सकती है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     31,
+     15,
+     22,
+     19,
+     16
+    ],
+    "en": [
+     "A (min)",
+     "B (min)",
+     "C (min)",
+     "D (min)",
+     "E (min)"
+    ],
+    "hi": [
+     "A (मिनट)",
+     "B (मिनट)",
+     "C (मिनट)",
+     "D (मिनट)",
+     "E (मिनट)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

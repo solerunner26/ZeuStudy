@@ -1,0 +1,311 @@
+{
+ "id": "u-di-residual-category",
+ "subject": "di",
+ "chapter": "di_tables",
+ "en": {
+  "title": "Residual category",
+  "idea": "If the total includes every category exactly once, the unknown category is the leftover.",
+  "example": [
+   "Total · seats: 111",
+   "Paid · seats: 25",
+   "Free · seats: 26",
+   "Each seat is paid, free or vacant. How many are vacant?",
+   "Remove all occupied seats from the total.",
+   "111 − 25 − 26 = 60"
+  ]
+ },
+ "hi": {
+  "title": "बची हुई श्रेणी",
+  "idea": "यदि कुल में हर श्रेणी ठीक एक बार शामिल है तो बची मात्रा अज्ञात श्रेणी की है।",
+  "example": [
+   "कुल · सीटें: 111",
+   "सशुल्क · सीटें: 25",
+   "निःशुल्क · सीटें: 26",
+   "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+   "कुल से सभी भरी सीटें घटाएँ।",
+   "111 − 25 − 26 = 60"
+  ]
+ },
+ "questions": [
+  {
+   "id": "DI-07-1",
+   "answer": 2,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "55",
+     "14",
+     "36",
+     "19"
+    ],
+    "why": "Remove all occupied seats from the total.\n69 − 19 − 14 = 36",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "If the total includes every category exactly once, the unknown category is the leftover."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "55",
+     "14",
+     "36",
+     "19"
+    ],
+    "why": "कुल से सभी भरी सीटें घटाएँ।\n69 − 19 − 14 = 36",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "यदि कुल में हर श्रेणी ठीक एक बार शामिल है तो बची मात्रा अज्ञात श्रेणी की है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     69,
+     19,
+     14
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   }
+  },
+  {
+   "id": "DI-07-2",
+   "answer": 3,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "20",
+     "16",
+     "60",
+     "40"
+    ],
+    "why": "Remove all occupied seats from the total.\n76 − 20 − 16 = 40",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "If the total includes every category exactly once, the unknown category is the leftover."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "20",
+     "16",
+     "60",
+     "40"
+    ],
+    "why": "कुल से सभी भरी सीटें घटाएँ।\n76 − 20 − 16 = 40",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "यदि कुल में हर श्रेणी ठीक एक बार शामिल है तो बची मात्रा अज्ञात श्रेणी की है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     76,
+     20,
+     16
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   }
+  },
+  {
+   "id": "DI-07-3",
+   "answer": 0,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "44",
+     "65",
+     "18",
+     "21"
+    ],
+    "why": "Remove all occupied seats from the total.\n83 − 21 − 18 = 44",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "If the total includes every category exactly once, the unknown category is the leftover."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "44",
+     "65",
+     "18",
+     "21"
+    ],
+    "why": "कुल से सभी भरी सीटें घटाएँ।\n83 − 21 − 18 = 44",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "यदि कुल में हर श्रेणी ठीक एक बार शामिल है तो बची मात्रा अज्ञात श्रेणी की है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     83,
+     21,
+     18
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   }
+  },
+  {
+   "id": "DI-22-1",
+   "answer": 3,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "22",
+     "20",
+     "70",
+     "48"
+    ],
+    "why": "Remove all occupied seats from the total.\n90 − 22 − 20 = 48",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "If the total includes every category exactly once, the unknown category is the leftover."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "22",
+     "20",
+     "70",
+     "48"
+    ],
+    "why": "कुल से सभी भरी सीटें घटाएँ।\n90 − 22 − 20 = 48",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "यदि कुल में हर श्रेणी ठीक एक बार शामिल है तो बची मात्रा अज्ञात श्रेणी की है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     90,
+     22,
+     20
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   }
+  },
+  {
+   "id": "DI-22-2",
+   "answer": 0,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "52",
+     "75",
+     "22",
+     "23"
+    ],
+    "why": "Remove all occupied seats from the total.\n97 − 23 − 22 = 52",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "If the total includes every category exactly once, the unknown category is the leftover."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "52",
+     "75",
+     "22",
+     "23"
+    ],
+    "why": "कुल से सभी भरी सीटें घटाएँ।\n97 − 23 − 22 = 52",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "यदि कुल में हर श्रेणी ठीक एक बार शामिल है तो बची मात्रा अज्ञात श्रेणी की है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     97,
+     23,
+     22
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   }
+  },
+  {
+   "id": "DI-22-3",
+   "answer": 1,
+   "en": {
+    "stem": "Each seat is paid, free or vacant. How many are vacant?",
+    "options": [
+     "24",
+     "56",
+     "80",
+     "57"
+    ],
+    "why": "Remove all occupied seats from the total.\n104 − 24 − 24 = 56",
+    "alternate": "Do not add the total row to its own components.",
+    "hint": "If the total includes every category exactly once, the unknown category is the leftover."
+   },
+   "hi": {
+    "stem": "हर सीट सशुल्क, निःशुल्क या खाली है। कितनी सीटें खाली हैं?",
+    "options": [
+     "24",
+     "56",
+     "80",
+     "57"
+    ],
+    "why": "कुल से सभी भरी सीटें घटाएँ।\n104 − 24 − 24 = 56",
+    "alternate": "कुल वाली पंक्ति को उसी के घटकों में न जोड़ें।",
+    "hint": "यदि कुल में हर श्रेणी ठीक एक बार शामिल है तो बची मात्रा अज्ञात श्रेणी की है।"
+   },
+   "visual": {
+    "type": "bar",
+    "values": [
+     104,
+     24,
+     24
+    ],
+    "en": [
+     "Total (seats)",
+     "Paid (seats)",
+     "Free (seats)"
+    ],
+    "hi": [
+     "कुल (सीटें)",
+     "सशुल्क (सीटें)",
+     "निःशुल्क (सीटें)"
+    ]
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

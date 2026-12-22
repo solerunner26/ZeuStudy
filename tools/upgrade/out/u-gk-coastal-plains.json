@@ -1,0 +1,439 @@
+{
+ "id": "u-gk-coastal-plains",
+ "subject": "gk",
+ "chapter": "geography",
+ "en": {
+  "title": "Coastal plains of India: Konkan to Coromandel",
+  "idea": "The Peninsular plateau of India is bordered by two strips of low, flat land along the sea: the western coastal plain along the Arabian Sea and the eastern coastal plain along the Bay of Bengal. Each strip has different names for its northern and southern parts, and SSC asks you to match the name to the place.\n\nThe western coastal plain lies between the Western Ghats and the Arabian Sea, so it is narrow. From north to south it has three parts: Konkan (from Mumbai to Goa), the Kannad plain (the central stretch along Karnataka) and the Malabar coast (along Kerala). The Malabar coast has backwaters (lagoons). West-flowing rivers such as the Narmada and Tapi end in estuaries, not deltas.\n\nThe eastern coastal plain lies between the Eastern Ghats and the Bay of Bengal. It is wider and flatter. Its northern part is the Northern Circars (Odisha and Andhra Pradesh) and its southern part is the Coromandel coast (mainly Tamil Nadu). Big rivers, the Mahanadi, Godavari, Krishna and Kaveri, build large fertile deltas here. Chilika Lake in Odisha, a large lagoon, lies on this coast.\n\nMethod: 1) Decide which sea the place faces: Arabian Sea = west coast, Bay of Bengal = east coast. 2) Decide north or south. 3) West, north to south: Konkan, Kannad, Malabar. East, north to south: Northern Circars, Coromandel.\n\nMemory aid: west is 'K-K-M' (Konkan, Kannad, Malabar); east is 'N-C' (North Circars, then Coromandel).",
+  "example": [
+   "A ship sails along the coast from Mumbai to Goa. Which coastal stretch is this?",
+   "Mumbai and Goa face the Arabian Sea: west coast.",
+   "It is the northern part of the west coast.",
+   "Konkan."
+  ]
+ },
+ "hi": {
+  "title": "भारत के तटीय मैदान: कोंकण से कोरोमंडल तक",
+  "idea": "भारत का प्रायद्वीपीय पठार समुद्र के किनारे नीची, समतल ज़मीन की दो पट्टियों से घिरा है: अरब सागर के किनारे पश्चिमी तटीय मैदान और बंगाल की खाड़ी के किनारे पूर्वी तटीय मैदान। हर पट्टी के उत्तरी और दक्षिणी भाग के अलग नाम हैं, और SSC नाम को जगह से मिलाने को कहता है।\n\nपश्चिमी तटीय मैदान पश्चिमी घाट और अरब सागर के बीच है, इसलिए संकरा है। उत्तर से दक्षिण इसके तीन भाग हैं: कोंकण (मुंबई से गोवा तक), कन्नड़ मैदान (कर्नाटक के साथ बीच का हिस्सा) और मालाबार तट (केरल के साथ)। मालाबार तट पर कयाल (backwaters, लैगून) हैं। नर्मदा और तापी जैसी पश्चिम की ओर बहने वाली नदियाँ ज्वारनदमुख (estuary) बनाती हैं, डेल्टा नहीं।\n\nपूर्वी तटीय मैदान पूर्वी घाट और बंगाल की खाड़ी के बीच है। यह ज़्यादा चौड़ा और समतल है। इसका उत्तरी भाग उत्तरी सरकार (Northern Circars; ओडिशा और आंध्र प्रदेश) और दक्षिणी भाग कोरोमंडल तट (मुख्यतः तमिलनाडु) है। बड़ी नदियाँ, महानदी, गोदावरी, कृष्णा और कावेरी, यहाँ बड़े उपजाऊ डेल्टा बनाती हैं। ओडिशा की चिल्का झील, एक बड़ा लैगून, इसी तट पर है।\n\nतरीका: 1) तय करें कि जगह किस समुद्र की ओर है: अरब सागर = पश्चिमी तट, बंगाल की खाड़ी = पूर्वी तट। 2) उत्तर या दक्षिण तय करें। 3) पश्चिम, उत्तर से दक्षिण: कोंकण, कन्नड़, मालाबार। पूर्व, उत्तर से दक्षिण: उत्तरी सरकार, कोरोमंडल।\n\nयाद रखने का तरीका: पश्चिम 'K-K-M' (कोंकण, कन्नड़, मालाबार); पूर्व 'N-C' (नॉर्दर्न सरकार, फिर कोरोमंडल)।",
+  "example": [
+   "एक जहाज़ मुंबई से गोवा तक तट के साथ चलता है। यह कौन-सी तटीय पट्टी है?",
+   "मुंबई और गोवा अरब सागर की ओर हैं: पश्चिमी तट।",
+   "यह पश्चिमी तट का उत्तरी भाग है।",
+   "कोंकण।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_05_1",
+   "answer": 3,
+   "en": {
+    "stem": "A traveller follows the coast from Mumbai to Goa. Name this coastal stretch.",
+    "options": [
+     "Terai",
+     "Coromandel",
+     "Eastern Ghats",
+     "Konkan"
+    ],
+    "why": "Mumbai to Goa is the northern part of the western coastal plain, called Konkan.",
+    "alternate": "Coromandel is on the east coast, the Eastern Ghats are hills, and the Terai is at the foot of the Himalayas.",
+    "hint": "Arabian Sea, northern part."
+   },
+   "hi": {
+    "stem": "मुंबई से गोवा तक तटीय रास्ते का नाम बताइए।",
+    "options": [
+     "तराई",
+     "कोरोमंडल",
+     "पूर्वी घाट",
+     "कोंकण"
+    ],
+    "why": "मुंबई से गोवा पश्चिमी तटीय मैदान का उत्तरी भाग है, जिसे कोंकण कहते हैं।",
+    "alternate": "कोरोमंडल पूर्वी तट पर है, पूर्वी घाट पहाड़ियाँ हैं, और तराई हिमालय की तलहटी में है।",
+    "hint": "अरब सागर, उत्तरी भाग।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_05_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which coastal plain runs along the southeastern Tamil Nadu shore?",
+    "options": [
+     "Bhangar",
+     "Konkan",
+     "Khadar",
+     "Coromandel"
+    ],
+    "why": "The southern part of the eastern coastal plain, along Tamil Nadu, is the Coromandel coast.",
+    "alternate": "Konkan is on the west coast, while bhangar and khadar are soils of the northern plains, not coasts.",
+    "hint": "Bay of Bengal, southern part."
+   },
+   "hi": {
+    "stem": "तमिलनाडु के दक्षिण-पूर्वी तट पर कौन सा तटीय मैदान है?",
+    "options": [
+     "बांगर",
+     "कोंकण",
+     "खादर",
+     "कोरोमंडल"
+    ],
+    "why": "पूर्वी तटीय मैदान का दक्षिणी भाग, तमिलनाडु के साथ, कोरोमंडल तट है।",
+    "alternate": "कोंकण पश्चिमी तट पर है, जबकि बांगर और खादर उत्तरी मैदान की मिट्टियाँ हैं, तट नहीं।",
+    "hint": "बंगाल की खाड़ी, दक्षिणी भाग।"
+   },
+   "level": 1
+  },
+  {
+   "id": "GK_05_3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "The Malabar coast lies mainly in which state?",
+    "options": [
+     "Odisha",
+     "Gujarat",
+     "Kerala",
+     "West Bengal"
+    ],
+    "why": "Malabar is the southern part of the western coastal plain, along Kerala.",
+    "alternate": "Odisha and West Bengal face the Bay of Bengal, so they are on the east; Gujarat is the far north-west.",
+    "hint": "West coast, southern end."
+   },
+   "hi": {
+    "stem": "मालाबार तट मुख्यतः किस राज्य में है?",
+    "options": [
+     "ओडिशा",
+     "गुजरात",
+     "केरल",
+     "पश्चिम बंगाल"
+    ],
+    "why": "मालाबार पश्चिमी तटीय मैदान का दक्षिणी भाग है, केरल के साथ।",
+    "alternate": "ओडिशा और पश्चिम बंगाल बंगाल की खाड़ी की ओर हैं, यानी पूर्व में; गुजरात सुदूर उत्तर-पश्चिम में है।",
+    "hint": "पश्चिमी तट, दक्षिणी छोर।"
+   }
+  },
+  {
+   "id": "GK_05_4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "The northern part of the eastern coastal plain is called:",
+    "options": [
+     "Northern Circars",
+     "Konkan",
+     "Malabar coast",
+     "Kannad plain"
+    ],
+    "why": "On the east coast, the northern part (Odisha and Andhra Pradesh) is the Northern Circars and the southern part is Coromandel.",
+    "alternate": "Konkan, Kannad and Malabar are the three parts of the west coast, so they cannot be the answer.",
+    "hint": "The word \"Northern\" is a clue."
+   },
+   "hi": {
+    "stem": "पूर्वी तटीय मैदान का उत्तरी भाग कहलाता है:",
+    "options": [
+     "उत्तरी सरकार",
+     "कोंकण",
+     "मालाबार तट",
+     "कन्नड़ मैदान"
+    ],
+    "why": "पूर्वी तट पर उत्तरी भाग (ओडिशा और आंध्र प्रदेश) उत्तरी सरकार और दक्षिणी भाग कोरोमंडल है।",
+    "alternate": "कोंकण, कन्नड़ और मालाबार पश्चिमी तट के तीन भाग हैं, इसलिए ये उत्तर नहीं हो सकते।",
+    "hint": "\"उत्तरी\" शब्द ही संकेत है।"
+   }
+  },
+  {
+   "id": "GK_05_5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Chilika Lake, a large lagoon on the eastern coastal plain, is in which state?",
+    "options": [
+     "Kerala",
+     "Goa",
+     "Odisha",
+     "Maharashtra"
+    ],
+    "why": "Chilika Lake lies in Odisha, south of the Mahanadi delta.",
+    "alternate": "The stem says eastern coast; Kerala, Goa and Maharashtra all face the Arabian Sea.",
+    "hint": "Pick the only state on the Bay of Bengal."
+   },
+   "hi": {
+    "stem": "चिल्का झील, पूर्वी तटीय मैदान का एक बड़ा लैगून, किस राज्य में है?",
+    "options": [
+     "केरल",
+     "गोवा",
+     "ओडिशा",
+     "महाराष्ट्र"
+    ],
+    "why": "चिल्का झील ओडिशा में, महानदी डेल्टा के दक्षिण में है।",
+    "alternate": "प्रश्न में पूर्वी तट लिखा है; केरल, गोवा और महाराष्ट्र सब अरब सागर की ओर हैं।",
+    "hint": "बंगाल की खाड़ी वाला अकेला राज्य चुनें।"
+   }
+  },
+  {
+   "id": "GK_05_6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Which river forms an estuary, not a delta, where it meets the sea?",
+    "options": [
+     "Narmada",
+     "Godavari",
+     "Krishna",
+     "Mahanadi"
+    ],
+    "why": "The Narmada flows west into the Arabian Sea and ends in an estuary. The Godavari, Krishna and Mahanadi flow east and build deltas.",
+    "alternate": "Group the rivers by the sea they reach: three go to the Bay of Bengal, only one to the Arabian Sea.",
+    "hint": "Which one flows west?"
+   },
+   "hi": {
+    "stem": "कौन-सी नदी समुद्र से मिलते समय डेल्टा नहीं, ज्वारनदमुख (estuary) बनाती है?",
+    "options": [
+     "नर्मदा",
+     "गोदावरी",
+     "कृष्णा",
+     "महानदी"
+    ],
+    "why": "नर्मदा पश्चिम की ओर अरब सागर में बहती है और ज्वारनदमुख बनाती है। गोदावरी, कृष्णा और महानदी पूर्व की ओर बहकर डेल्टा बनाती हैं।",
+    "alternate": "नदियों को उनके समुद्र से बाँटें: तीन बंगाल की खाड़ी में जाती हैं, सिर्फ़ एक अरब सागर में।",
+    "hint": "कौन-सी पश्चिम की ओर बहती है?"
+   }
+  },
+  {
+   "id": "GK_05_7",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Arrange the parts of the western coastal plain from north to south.",
+    "options": [
+     "Malabar, Kannad plain, Konkan",
+     "Kannad plain, Konkan, Malabar",
+     "Konkan, Kannad plain, Malabar",
+     "Konkan, Malabar, Kannad plain"
+    ],
+    "why": "Konkan (Maharashtra–Goa) is furthest north, the Kannad plain (Karnataka) is in the middle and Malabar (Kerala) is in the south.",
+    "alternate": "Follow the states down the map: Maharashtra, Karnataka, Kerala.",
+    "hint": "Remember K-K-M."
+   },
+   "hi": {
+    "stem": "पश्चिमी तटीय मैदान के भागों को उत्तर से दक्षिण क्रम में रखें।",
+    "options": [
+     "मालाबार, कन्नड़ मैदान, कोंकण",
+     "कन्नड़ मैदान, कोंकण, मालाबार",
+     "कोंकण, कन्नड़ मैदान, मालाबार",
+     "कोंकण, मालाबार, कन्नड़ मैदान"
+    ],
+    "why": "कोंकण (महाराष्ट्र–गोवा) सबसे उत्तर में, कन्नड़ मैदान (कर्नाटक) बीच में और मालाबार (केरल) दक्षिण में है।",
+    "alternate": "नक्शे पर राज्यों को नीचे की ओर देखें: महाराष्ट्र, कर्नाटक, केरल।",
+    "hint": "K-K-M याद रखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "The coastal plains hold major ports such as Mumbai and Chennai, rich rice-growing deltas, fishing villages and lagoons like Chilika. Knowing which coast is which helps you read any map of India. SSC asks the name of a coastal stretch, which state it lies in, which coast has deltas, and the north-to-south order of the parts.",
+   "examples": [
+    {
+     "text": "Konkan coast: Mumbai to Goa",
+     "note": "Faces the Arabian Sea and is the northern part of the west coast."
+    },
+    {
+     "text": "Malabar coast: Kerala",
+     "note": "Southern part of the west coast, known for backwaters."
+    },
+    {
+     "text": "Coromandel coast: Tamil Nadu",
+     "note": "Southern part of the east coast, facing the Bay of Bengal."
+    },
+    {
+     "text": "Chilika Lake: Odisha",
+     "note": "A large lagoon on the eastern coastal plain."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The Narmada and Tapi make estuaries, not deltas.",
+     "note": "Students assume every big river makes a delta; the west-flowing rivers reach the Arabian Sea through estuaries."
+    },
+    {
+     "text": "Coromandel is on the east, not the west.",
+     "note": "Konkan and Coromandel both start with \"Ko\" and get mixed up; Konkan is west, Coromandel is east."
+    }
+   ]
+  },
+  "hi": {
+   "why": "तटीय मैदानों में मुंबई और चेन्नई जैसे बड़े बंदरगाह, धान उगाने वाले उपजाऊ डेल्टा, मछुआरों के गाँव और चिल्का जैसे लैगून हैं। कौन-सा तट कौन-सा है, यह जानकर आप भारत का कोई भी नक्शा पढ़ सकते हैं। SSC पूछता है कि किसी तटीय पट्टी का नाम क्या है, वह किस राज्य में है, किस तट पर डेल्टा हैं, और भागों का उत्तर से दक्षिण क्रम।",
+   "examples": [
+    {
+     "text": "कोंकण तट: मुंबई से गोवा",
+     "note": "अरब सागर की ओर है और पश्चिमी तट का उत्तरी भाग है।"
+    },
+    {
+     "text": "मालाबार तट: केरल",
+     "note": "पश्चिमी तट का दक्षिणी भाग, कयाल (backwaters) के लिए प्रसिद्ध।"
+    },
+    {
+     "text": "कोरोमंडल तट: तमिलनाडु",
+     "note": "पूर्वी तट का दक्षिणी भाग, बंगाल की खाड़ी की ओर।"
+    },
+    {
+     "text": "चिल्का झील: ओडिशा",
+     "note": "पूर्वी तटीय मैदान पर एक बड़ा लैगून।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "नर्मदा और तापी डेल्टा नहीं, ज्वारनदमुख बनाती हैं।",
+     "note": "छात्र मान लेते हैं कि हर बड़ी नदी डेल्टा बनाती है; पश्चिम की ओर बहने वाली नदियाँ ज्वारनदमुख से अरब सागर में मिलती हैं।"
+    },
+    {
+     "text": "कोरोमंडल पूर्व में है, पश्चिम में नहीं।",
+     "note": "कोंकण और कोरोमंडल दोनों \"को\" से शुरू होते हैं और उलझ जाते हैं; कोंकण पश्चिम में, कोरोमंडल पूर्व में।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two coasts, north to south",
+    "left": {
+     "title": "West coast (Arabian Sea)",
+     "items": [
+      "Konkan – Mumbai to Goa",
+      "Kannad plain – Karnataka",
+      "Malabar – Kerala",
+      "Narrow; estuaries"
+     ]
+    },
+    "right": {
+     "title": "East coast (Bay of Bengal)",
+     "items": [
+      "Northern Circars – Odisha, Andhra",
+      "Coromandel – Tamil Nadu",
+      "Wide; large deltas"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "दो तट, उत्तर से दक्षिण",
+    "left": {
+     "title": "पश्चिमी तट (अरब सागर)",
+     "items": [
+      "कोंकण – मुंबई से गोवा",
+      "कन्नड़ मैदान – कर्नाटक",
+      "मालाबार – केरल",
+      "संकरा; ज्वारनदमुख"
+     ]
+    },
+    "right": {
+     "title": "पूर्वी तट (बंगाल की खाड़ी)",
+     "items": [
+      "उत्तरी सरकार – ओडिशा, आंध्र",
+      "कोरोमंडल – तमिलनाडु",
+      "चौड़ा; बड़े डेल्टा"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A ship sails along the coast from Mumbai to Goa. Which coastal stretch is this?",
+    "steps": [
+     "Mumbai and Goa face the Arabian Sea: west coast.",
+     "It is the northern part of the west coast."
+    ],
+    "answer": "Konkan."
+   },
+   "hi": {
+    "problem": "एक जहाज़ मुंबई से गोवा तक तट के साथ चलता है। यह कौन-सी तटीय पट्टी है?",
+    "steps": [
+     "मुंबई और गोवा अरब सागर की ओर हैं: पश्चिमी तट।",
+     "यह पश्चिमी तट का उत्तरी भाग है।"
+    ],
+    "answer": "कोंकण।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Name the coast of Kerala.",
+    "steps": [
+     "Kerala faces the Arabian Sea: west coast.",
+     "Kerala is in the far south of it.",
+     "West coast, south part = Malabar."
+    ],
+    "answer": "Malabar coast."
+   },
+   "hi": {
+    "problem": "केरल के तट का नाम बताइए।",
+    "steps": [
+     "केरल अरब सागर की ओर है: पश्चिमी तट।",
+     "केरल उसके सबसे दक्षिण में है।",
+     "पश्चिमी तट, दक्षिणी भाग = मालाबार।"
+    ],
+    "answer": "मालाबार तट।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which coastal plain is wider, and why are deltas found there?",
+    "steps": [
+     "The Western Ghats come close to the Arabian Sea, leaving a narrow strip.",
+     "The east coast is broad and flat.",
+     "Big east-flowing rivers drop their silt on it at the sea."
+    ],
+    "answer": "The eastern coastal plain – rivers like the Godavari and Krishna form deltas there."
+   },
+   "hi": {
+    "problem": "कौन-सा तटीय मैदान ज़्यादा चौड़ा है, और वहाँ डेल्टा क्यों मिलते हैं?",
+    "steps": [
+     "पश्चिमी घाट अरब सागर के पास हैं, इसलिए पट्टी संकरी है।",
+     "पूर्वी तट चौड़ा और समतल है।",
+     "पूर्व की ओर बहने वाली बड़ी नदियाँ समुद्र के पास उस पर गाद जमा करती हैं।"
+    ],
+    "answer": "पूर्वी तटीय मैदान – गोदावरी और कृष्णा जैसी नदियाँ वहाँ डेल्टा बनाती हैं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Arrange the west coast parts from north to south: Malabar, Konkan, Kannad plain.",
+    "steps": [
+     "Konkan begins at Mumbai, the furthest north.",
+     "Karnataka lies south of Goa.",
+     "Kerala is at the southern end."
+    ],
+    "answer": "Konkan → Kannad plain → Malabar."
+   },
+   "hi": {
+    "problem": "पश्चिमी तट के भागों को उत्तर से दक्षिण क्रम में रखें: मालाबार, कोंकण, कन्नड़ मैदान।",
+    "steps": [
+     "कोंकण मुंबई से शुरू होता है, सबसे उत्तर में।",
+     "कर्नाटक गोवा के दक्षिण में है।",
+     "केरल दक्षिणी छोर पर है।"
+    ],
+    "answer": "कोंकण → कन्नड़ मैदान → मालाबार।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which of the Narmada and the Godavari forms a delta?",
+    "steps": [
+     "The Narmada flows west into the Arabian Sea and forms an estuary.",
+     "The Godavari flows east across the plateau to the Bay of Bengal."
+    ],
+    "answer": "The Godavari – it builds a delta on the east coast."
+   },
+   "hi": {
+    "problem": "नर्मदा और गोदावरी में से कौन डेल्टा बनाती है?",
+    "steps": [
+     "नर्मदा पश्चिम की ओर अरब सागर में बहती है और ज्वारनदमुख बनाती है।",
+     "गोदावरी पठार पार करके पूर्व में बंगाल की खाड़ी में जाती है।"
+    ],
+    "answer": "गोदावरी – यह पूर्वी तट पर डेल्टा बनाती है।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "id": "u-reasoning-number-gaps",
+ "subject": "reasoning",
+ "chapter": "series",
+ "en": {
+  "title": "Number gaps",
+  "idea": "Subtract adjacent terms. The gaps reveal how the next term changes.",
+  "example": [
+   "4 → 7 → 10  (+3, +3)"
+  ]
+ },
+ "hi": {
+  "title": "संख्या का अंतर",
+  "idea": "लगातार पदों का अंतर निकालें। अंतर से अगली बढ़त का नियम मिलता है।",
+  "example": [
+   "4 → 7 → 10  (+3, +3)"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-01-1",
+   "answer": 2,
+   "en": {
+    "stem": "The gap stays constant. What comes next? 7, 10, 13, 16, ?",
+    "options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "why": "Gaps including the next one: [3, 3, 3, 3]. 16 + 3 = 19.",
+    "alternate": "Write the differences on a separate line. The next gap is not the answer itself.",
+    "hint": "Subtract adjacent terms. The gaps reveal how the next term changes."
+   },
+   "hi": {
+    "stem": "अंतर समान रहता है। अगला पद क्या है? 7, 10, 13, 16, ?",
+    "options": [
+     "21",
+     "18",
+     "19",
+     "20"
+    ],
+    "why": "अगले अंतर समेत सूची [3, 3, 3, 3] है। 16 + 3 = 19।",
+    "alternate": "अंतर अलग पंक्ति में लिखें। आखिरी पद में नया अंतर जोड़ना भी ज़रूरी है।",
+    "hint": "लगातार पदों का अंतर निकालें। अंतर से अगली बढ़त का नियम मिलता है।"
+   }
+  },
+  {
+   "id": "reasoning-01-2",
+   "answer": 1,
+   "en": {
+    "stem": "The gap stays constant. What comes next? 10, 14, 18, 22, ?",
+    "options": [
+     "27",
+     "26",
+     "25",
+     "28"
+    ],
+    "why": "Gaps including the next one: [4, 4, 4, 4]. 22 + 4 = 26.",
+    "alternate": "Write the differences on a separate line. The next gap is not the answer itself.",
+    "hint": "Subtract adjacent terms. The gaps reveal how the next term changes."
+   },
+   "hi": {
+    "stem": "अंतर समान रहता है। अगला पद क्या है? 10, 14, 18, 22, ?",
+    "options": [
+     "27",
+     "26",
+     "25",
+     "28"
+    ],
+    "why": "अगले अंतर समेत सूची [4, 4, 4, 4] है। 22 + 4 = 26।",
+    "alternate": "अंतर अलग पंक्ति में लिखें। आखिरी पद में नया अंतर जोड़ना भी ज़रूरी है।",
+    "hint": "लगातार पदों का अंतर निकालें। अंतर से अगली बढ़त का नियम मिलता है।"
+   }
+  },
+  {
+   "id": "reasoning-11-1",
+   "answer": 1,
+   "en": {
+    "stem": "Each gap grows by 1. What comes next? 13, 18, 24, 31, ?",
+    "options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "why": "Gaps including the next one: [5, 6, 7, 8]. 31 + 8 = 39.",
+    "alternate": "Write the differences on a separate line. The next gap is not the answer itself.",
+    "hint": "Subtract adjacent terms. The gaps reveal how the next term changes."
+   },
+   "hi": {
+    "stem": "हर अगला अंतर 1 बढ़ता है। अगला पद क्या है? 13, 18, 24, 31, ?",
+    "options": [
+     "41",
+     "39",
+     "40",
+     "38"
+    ],
+    "why": "अगले अंतर समेत सूची [5, 6, 7, 8] है। 31 + 8 = 39।",
+    "alternate": "अंतर अलग पंक्ति में लिखें। आखिरी पद में नया अंतर जोड़ना भी ज़रूरी है।",
+    "hint": "लगातार पदों का अंतर निकालें। अंतर से अगली बढ़त का नियम मिलता है।"
+   }
+  },
+  {
+   "id": "reasoning-11-2",
+   "answer": 1,
+   "en": {
+    "stem": "Each gap grows by 1. What comes next? 16, 22, 29, 37, ?",
+    "options": [
+     "48",
+     "46",
+     "45",
+     "47"
+    ],
+    "why": "Gaps including the next one: [6, 7, 8, 9]. 37 + 9 = 46.",
+    "alternate": "Write the differences on a separate line. The next gap is not the answer itself.",
+    "hint": "Subtract adjacent terms. The gaps reveal how the next term changes."
+   },
+   "hi": {
+    "stem": "हर अगला अंतर 1 बढ़ता है। अगला पद क्या है? 16, 22, 29, 37, ?",
+    "options": [
+     "48",
+     "46",
+     "45",
+     "47"
+    ],
+    "why": "अगले अंतर समेत सूची [6, 7, 8, 9] है। 37 + 9 = 46।",
+    "alternate": "अंतर अलग पंक्ति में लिखें। आखिरी पद में नया अंतर जोड़ना भी ज़रूरी है।",
+    "hint": "लगातार पदों का अंतर निकालें। अंतर से अगली बढ़त का नियम मिलता है।"
+   }
+  },
+  {
+   "id": "reasoning-21-1",
+   "answer": 1,
+   "en": {
+    "stem": "Each gap shrinks by 1. What comes next? 19, 26, 32, 37, ?",
+    "options": [
+     "43",
+     "41",
+     "42",
+     "40"
+    ],
+    "why": "Gaps including the next one: [7, 6, 5, 4]. 37 + 4 = 41.",
+    "alternate": "Write the differences on a separate line. The next gap is not the answer itself.",
+    "hint": "Subtract adjacent terms. The gaps reveal how the next term changes."
+   },
+   "hi": {
+    "stem": "हर अगला अंतर 1 घटता है। अगला पद क्या है? 19, 26, 32, 37, ?",
+    "options": [
+     "43",
+     "41",
+     "42",
+     "40"
+    ],
+    "why": "अगले अंतर समेत सूची [7, 6, 5, 4] है। 37 + 4 = 41।",
+    "alternate": "अंतर अलग पंक्ति में लिखें। आखिरी पद में नया अंतर जोड़ना भी ज़रूरी है।",
+    "hint": "लगातार पदों का अंतर निकालें। अंतर से अगली बढ़त का नियम मिलता है।"
+   }
+  },
+  {
+   "id": "reasoning-21-2",
+   "answer": 2,
+   "en": {
+    "stem": "Each gap shrinks by 1. What comes next? 22, 30, 37, 43, ?",
+    "options": [
+     "49",
+     "47",
+     "48",
+     "50"
+    ],
+    "why": "Gaps including the next one: [8, 7, 6, 5]. 43 + 5 = 48.",
+    "alternate": "Write the differences on a separate line. The next gap is not the answer itself.",
+    "hint": "Subtract adjacent terms. The gaps reveal how the next term changes."
+   },
+   "hi": {
+    "stem": "हर अगला अंतर 1 घटता है। अगला पद क्या है? 22, 30, 37, 43, ?",
+    "options": [
+     "49",
+     "47",
+     "48",
+     "50"
+    ],
+    "why": "अगले अंतर समेत सूची [8, 7, 6, 5] है। 43 + 5 = 48।",
+    "alternate": "अंतर अलग पंक्ति में लिखें। आखिरी पद में नया अंतर जोड़ना भी ज़रूरी है।",
+    "hint": "लगातार पदों का अंतर निकालें। अंतर से अगली बढ़त का नियम मिलता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

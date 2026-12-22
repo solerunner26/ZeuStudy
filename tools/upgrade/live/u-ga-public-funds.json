@@ -1,0 +1,81 @@
+{
+ "id": "u-ga-public-funds",
+ "subject": "ga",
+ "chapter": "economy",
+ "en": {
+  "title": "Public funds",
+  "idea": "Consolidated Fund → government revenue and loans raised. Contingency Fund → advances for unforeseen expenditure pending authorization.",
+  "example": [
+   "Clue: advances for unforeseen expenditure pending authorization. Match: Contingency Fund. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "लोक निधियाँ",
+  "idea": "संचित निधि → सरकारी राजस्व और लिए गए ऋण। आकस्मिकता निधि → अनुमोदन से पहले अप्रत्याशित खर्च के लिए अग्रिम।",
+  "example": [
+   "संकेत: अनुमोदन से पहले अप्रत्याशित खर्च के लिए अग्रिम। सही जोड़ी: आकस्मिकता निधि। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GA_13_1",
+   "answer": 1,
+   "en": {
+    "stem": "Where does the Union normally credit its tax receipts?",
+    "options": [
+     "Contingency Fund",
+     "Consolidated Fund",
+     "Union List",
+     "Part IXA"
+    ],
+    "why": "Consolidated Fund fits the clue: government revenue and loans raised. Compare Contingency Fund: advances for unforeseen expenditure pending authorization.",
+    "alternate": "Swap the clue. If the question were about advances for unforeseen expenditure pending authorization, choose Contingency Fund. Here look for government revenue and loans raised.",
+    "hint": "Consolidated Fund → government revenue and loans raised. Contingency Fund → advances for unforeseen expenditure pending authorization."
+   },
+   "hi": {
+    "stem": "संघ की कर प्राप्तियाँ सामान्यतः किस निधि में जमा होती हैं?",
+    "options": [
+     "आकस्मिकता निधि",
+     "संचित निधि",
+     "संघ सूची",
+     "भाग IXA"
+    ],
+    "why": "संचित निधि का संकेत है: सरकारी राजस्व और लिए गए ऋण। तुलना करें: आकस्मिकता निधि — अनुमोदन से पहले अप्रत्याशित खर्च के लिए अग्रिम।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘अनुमोदन से पहले अप्रत्याशित खर्च के लिए अग्रिम’ की, तो उत्तर होता आकस्मिकता निधि। यहाँ देखें: सरकारी राजस्व और लिए गए ऋण।",
+    "hint": "संचित निधि → सरकारी राजस्व और लिए गए ऋण। आकस्मिकता निधि → अनुमोदन से पहले अप्रत्याशित खर्च के लिए अग्रिम।"
+   }
+  },
+  {
+   "id": "GA_13_2",
+   "answer": 3,
+   "en": {
+    "stem": "Which fund can advance money for an unforeseen emergency pending parliamentary approval?",
+    "options": [
+     "Lok Sabha",
+     "Consolidated Fund",
+     "Election Commission",
+     "Contingency Fund"
+    ],
+    "why": "Contingency Fund fits the clue: advances for unforeseen expenditure pending authorization. Compare Consolidated Fund: government revenue and loans raised.",
+    "alternate": "Swap the clue. If the question were about government revenue and loans raised, choose Consolidated Fund. Here look for advances for unforeseen expenditure pending authorization.",
+    "hint": "Consolidated Fund → government revenue and loans raised. Contingency Fund → advances for unforeseen expenditure pending authorization."
+   },
+   "hi": {
+    "stem": "संसदीय अनुमोदन मिलने तक अप्रत्याशित खर्च के लिए अग्रिम कहाँ से मिल सकता है?",
+    "options": [
+     "लोक सभा",
+     "संचित निधि",
+     "निर्वाचन आयोग",
+     "आकस्मिकता निधि"
+    ],
+    "why": "आकस्मिकता निधि का संकेत है: अनुमोदन से पहले अप्रत्याशित खर्च के लिए अग्रिम। तुलना करें: संचित निधि — सरकारी राजस्व और लिए गए ऋण।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘सरकारी राजस्व और लिए गए ऋण’ की, तो उत्तर होता संचित निधि। यहाँ देखें: अनुमोदन से पहले अप्रत्याशित खर्च के लिए अग्रिम।",
+    "hint": "संचित निधि → सरकारी राजस्व और लिए गए ऋण। आकस्मिकता निधि → अनुमोदन से पहले अप्रत्याशित खर्च के लिए अग्रिम।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

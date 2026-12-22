@@ -1,0 +1,482 @@
+{
+ "id": "u-quant-common-multiples",
+ "subject": "quant",
+ "chapter": "lcm_hcf",
+ "en": {
+  "title": "LCM: when repeating events meet again",
+  "idea": "A multiple of a number is that number times 1, 2, 3 and so on. Multiples of 4 are 4, 8, 12, 16, 20, 24 …; multiples of 6 are 6, 12, 18, 24 … Numbers found in both lists are common multiples (12, 24 …). The smallest of them is the LCM, the Least Common Multiple. Here LCM(4, 6) = 12.\n\nWhy it answers 'when do they meet again': a bell that rings every 4 minutes rings at minute 4, 8, 12 …, and one that rings every 6 minutes rings at 6, 12, 18 … They ring together only at times found in both lists, and the first such time is the LCM. After that they meet again every LCM minutes.\n\nMethod with prime factors: 1) Break each number into primes: 4 = 2 × 2 and 6 = 2 × 3. 2) Take every prime that appears, each as many times as it appears most in any one number: 2 × 2 and 3. 3) Multiply: 2 × 2 × 3 = 12. For exactly two numbers there is also a shortcut: LCM = product ÷ HCF, where the HCF is the largest number that divides both. For 4 and 6, HCF = 2, so LCM = 24 ÷ 2 = 12.\n\nIllustration: two lights blink every 8 and 12 seconds and blink together now. 8 = 2 × 2 × 2 and 12 = 2 × 2 × 3, so LCM = 2 × 2 × 2 × 3 = 24. They blink together again after 24 seconds.",
+  "example": [
+   "Two bells ring together now, then every 4 and 6 minutes. After how many minutes do they next ring together?",
+   "Multiples of 4: 4, 8, 12 …",
+   "Multiples of 6: 6, 12 …",
+   "First common multiple: 12.",
+   "12 minutes."
+  ]
+ },
+ "hi": {
+  "title": "लघुत्तम समापवर्त्य (LCM): दोबारा साथ कब होंगे",
+  "idea": "किसी संख्या का गुणज (multiple) वह संख्या गुणा 1, 2, 3 आदि होता है। 4 के गुणज 4, 8, 12, 16, 20, 24 … हैं; 6 के गुणज 6, 12, 18, 24 … हैं। जो संख्याएँ दोनों सूचियों में हैं, वे सार्व गुणज (common multiples) हैं (12, 24 …)। इनमें सबसे छोटी LCM यानी लघुत्तम समापवर्त्य है। यहाँ LCM(4, 6) = 12।\n\nयह 'दोबारा साथ कब' का उत्तर क्यों है: जो घंटी हर 4 मिनट पर बजती है वह मिनट 4, 8, 12 … पर बजती है, और जो हर 6 मिनट पर बजती है वह 6, 12, 18 … पर। दोनों साथ तभी बजती हैं जब समय दोनों सूचियों में हो, और ऐसा पहला समय LCM है। उसके बाद वे हर LCM मिनट पर फिर साथ बजती हैं।\n\nअभाज्य गुणनखंड (prime factors) से तरीका: 1) हर संख्या को अभाज्य संख्याओं में तोड़ें: 4 = 2 × 2 और 6 = 2 × 3। 2) जो भी अभाज्य आए, उसे उतनी बार लें जितनी बार वह किसी एक संख्या में सबसे ज़्यादा आया: 2 × 2 और 3। 3) गुणा करें: 2 × 2 × 3 = 12। ठीक दो संख्याओं के लिए शॉर्टकट भी है: LCM = गुणनफल ÷ HCF, जहाँ HCF वह सबसे बड़ी संख्या है जो दोनों को पूरा बाँटती है। 4 और 6 का HCF = 2, तो LCM = 24 ÷ 2 = 12।\n\nउदाहरण: दो बत्तियाँ हर 8 और 12 सेकंड पर जलती हैं और अभी साथ जलीं। 8 = 2 × 2 × 2 और 12 = 2 × 2 × 3, तो LCM = 2 × 2 × 2 × 3 = 24। वे 24 सेकंड बाद फिर साथ जलेंगी।",
+  "example": [
+   "दो घंटियाँ अभी साथ बजीं, फिर हर 4 और 6 मिनट पर बजती हैं। कितने मिनट बाद वे फिर साथ बजेंगी?",
+   "4 के गुणज: 4, 8, 12 …",
+   "6 के गुणज: 6, 12 …",
+   "पहला सार्व गुणज: 12।",
+   "12 मिनट।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-12-1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Two bells ring together now, then every 4 and 6 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "12",
+     "4",
+     "6",
+     "10"
+    ],
+    "why": "The HCF of 4 and 6 is 2. LCM = 4 × 6 ÷ 2 = 24 ÷ 2 = 12.",
+    "alternate": "List multiples of 6: 6, 12 … The first one that 4 also divides is 12.",
+    "hint": "They meet at the smallest number that both periods divide: the LCM, not the product."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 4 और 6 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "12",
+     "4",
+     "6",
+     "10"
+    ],
+    "why": "4 और 6 का HCF 2 है। LCM = 4 × 6 ÷ 2 = 24 ÷ 2 = 12।",
+    "alternate": "6 के गुणज लिखें: 6, 12 … पहला गुणज जिसे 4 भी पूरा बाँटे, 12 है।",
+    "hint": "वे उस सबसे छोटी संख्या पर मिलती हैं जिसे दोनों अंतराल पूरा बाँटें: LCM, गुणनफल नहीं।"
+   }
+  },
+  {
+   "id": "Maths-12-2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Two bells ring together now, then every 6 and 9 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "15",
+     "18",
+     "9",
+     "6"
+    ],
+    "why": "The HCF of 6 and 9 is 3. LCM = 6 × 9 ÷ 3 = 54 ÷ 3 = 18.",
+    "alternate": "List multiples of 9: 9, 18 … The first one that 6 also divides is 18.",
+    "hint": "They meet at the smallest number that both periods divide: the LCM, not the product."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 6 और 9 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "15",
+     "18",
+     "9",
+     "6"
+    ],
+    "why": "6 और 9 का HCF 3 है। LCM = 6 × 9 ÷ 3 = 54 ÷ 3 = 18।",
+    "alternate": "9 के गुणज लिखें: 9, 18 … पहला गुणज जिसे 6 भी पूरा बाँटे, 18 है।",
+    "hint": "वे उस सबसे छोटी संख्या पर मिलती हैं जिसे दोनों अंतराल पूरा बाँटें: LCM, गुणनफल नहीं।"
+   }
+  },
+  {
+   "id": "Maths-12-3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "Two bells ring together now, then every 8 and 12 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "8",
+     "12",
+     "24",
+     "20"
+    ],
+    "why": "The HCF of 8 and 12 is 4. LCM = 8 × 12 ÷ 4 = 96 ÷ 4 = 24.",
+    "alternate": "List multiples of 12: 12, 24 … The first one that 8 also divides is 24.",
+    "hint": "They meet at the smallest number that both periods divide: the LCM, not the product."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 8 और 12 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "8",
+     "12",
+     "24",
+     "20"
+    ],
+    "why": "8 और 12 का HCF 4 है। LCM = 8 × 12 ÷ 4 = 96 ÷ 4 = 24।",
+    "alternate": "12 के गुणज लिखें: 12, 24 … पहला गुणज जिसे 8 भी पूरा बाँटे, 24 है।",
+    "hint": "वे उस सबसे छोटी संख्या पर मिलती हैं जिसे दोनों अंतराल पूरा बाँटें: LCM, गुणनफल नहीं।"
+   }
+  },
+  {
+   "id": "Maths-27-1",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Two bells ring together now, then every 10 and 15 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "25",
+     "30",
+     "15",
+     "10"
+    ],
+    "why": "The HCF of 10 and 15 is 5. LCM = 10 × 15 ÷ 5 = 150 ÷ 5 = 30.",
+    "alternate": "List multiples of 15: 15, 30 … The first one that 10 also divides is 30.",
+    "hint": "They meet at the smallest number that both periods divide: the LCM, not the product."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 10 और 15 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "25",
+     "30",
+     "15",
+     "10"
+    ],
+    "why": "10 और 15 का HCF 5 है। LCM = 10 × 15 ÷ 5 = 150 ÷ 5 = 30।",
+    "alternate": "15 के गुणज लिखें: 15, 30 … पहला गुणज जिसे 10 भी पूरा बाँटे, 30 है।",
+    "hint": "वे उस सबसे छोटी संख्या पर मिलती हैं जिसे दोनों अंतराल पूरा बाँटें: LCM, गुणनफल नहीं।"
+   }
+  },
+  {
+   "id": "Maths-27-2",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Two bells ring together now, then every 12 and 18 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "12",
+     "18",
+     "36",
+     "30"
+    ],
+    "why": "The HCF of 12 and 18 is 6. LCM = 12 × 18 ÷ 6 = 216 ÷ 6 = 36.",
+    "alternate": "List multiples of 18: 18, 36 … The first one that 12 also divides is 36.",
+    "hint": "They meet at the smallest number that both periods divide: the LCM, not the product."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 12 और 18 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "12",
+     "18",
+     "36",
+     "30"
+    ],
+    "why": "12 और 18 का HCF 6 है। LCM = 12 × 18 ÷ 6 = 216 ÷ 6 = 36।",
+    "alternate": "18 के गुणज लिखें: 18, 36 … पहला गुणज जिसे 12 भी पूरा बाँटे, 36 है।",
+    "hint": "वे उस सबसे छोटी संख्या पर मिलती हैं जिसे दोनों अंतराल पूरा बाँटें: LCM, गुणनफल नहीं।"
+   }
+  },
+  {
+   "id": "Maths-27-3",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Two bells ring together now, then every 14 and 21 minutes. After how many minutes do they next coincide?",
+    "options": [
+     "35",
+     "21",
+     "14",
+     "42"
+    ],
+    "why": "The HCF of 14 and 21 is 7. LCM = 14 × 21 ÷ 7 = 294 ÷ 7 = 42.",
+    "alternate": "List multiples of 21: 21, 42 … The first one that 14 also divides is 42.",
+    "hint": "They meet at the smallest number that both periods divide: the LCM, not the product."
+   },
+   "hi": {
+    "stem": "दो घंटियाँ अभी साथ बजीं। फिर वे हर 14 और 21 मिनट बाद बजती हैं। अगली बार कितने मिनट बाद साथ बजेंगी?",
+    "options": [
+     "35",
+     "21",
+     "14",
+     "42"
+    ],
+    "why": "14 और 21 का HCF 7 है। LCM = 14 × 21 ÷ 7 = 294 ÷ 7 = 42।",
+    "alternate": "21 के गुणज लिखें: 21, 42 … पहला गुणज जिसे 14 भी पूरा बाँटे, 42 है।",
+    "hint": "वे उस सबसे छोटी संख्या पर मिलती हैं जिसे दोनों अंतराल पूरा बाँटें: LCM, गुणनफल नहीं।"
+   }
+  },
+  {
+   "id": "Maths-27-4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Find the LCM of 18, 24 and 36.",
+    "options": [
+     "36",
+     "144",
+     "6",
+     "72"
+    ],
+    "why": "18 = 2 × 3 × 3, 24 = 2 × 2 × 2 × 3, 36 = 2 × 2 × 3 × 3. LCM = 2 × 2 × 2 × 3 × 3 = 72.",
+    "alternate": "Multiples of 36: 36, 72. 24 does not divide 36, but 18 and 24 both divide 72.",
+    "hint": "Take each prime as many times as it appears most in any one number."
+   },
+   "hi": {
+    "stem": "18, 24 और 36 का LCM ज्ञात करें।",
+    "options": [
+     "36",
+     "144",
+     "6",
+     "72"
+    ],
+    "why": "18 = 2 × 3 × 3, 24 = 2 × 2 × 2 × 3, 36 = 2 × 2 × 3 × 3। LCM = 2 × 2 × 2 × 3 × 3 = 72।",
+    "alternate": "36 के गुणज: 36, 72। 24, 36 को पूरा नहीं बाँटता, पर 18 और 24 दोनों 72 को बाँटते हैं।",
+    "hint": "हर अभाज्य को उतनी बार लें जितनी बार वह किसी एक संख्या में सबसे ज़्यादा आता है।"
+   }
+  },
+  {
+   "id": "Maths-27-5",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Three bells ring at intervals of 12, 15 and 20 minutes. They ring together at 10:00 a.m. At what time will they next ring together?",
+    "options": [
+     "10:47 a.m.",
+     "11:00 a.m.",
+     "1:00 p.m.",
+     "10:20 a.m."
+    ],
+    "why": "12 = 2 × 2 × 3, 15 = 3 × 5, 20 = 2 × 2 × 5. LCM = 2 × 2 × 3 × 5 = 60 minutes, so they ring together 1 hour later, at 11:00 a.m.",
+    "alternate": "Multiples of 20: 20, 40, 60. Only 60 is also divisible by 12 and 15.",
+    "hint": "Find the LCM of the three intervals and add it to 10:00 a.m. Do not add the intervals."
+   },
+   "hi": {
+    "stem": "तीन घंटियाँ 12, 15 और 20 मिनट के अंतराल पर बजती हैं। वे सुबह 10:00 बजे साथ बजीं। वे फिर साथ कब बजेंगी?",
+    "options": [
+     "सुबह 10:47",
+     "सुबह 11:00",
+     "दोपहर 1:00",
+     "सुबह 10:20"
+    ],
+    "why": "12 = 2 × 2 × 3, 15 = 3 × 5, 20 = 2 × 2 × 5। LCM = 2 × 2 × 3 × 5 = 60 मिनट, यानी 1 घंटे बाद, सुबह 11:00 बजे।",
+    "alternate": "20 के गुणज: 20, 40, 60। केवल 60 ही 12 और 15 से भी पूरा बँटता है।",
+    "hint": "तीनों अंतरालों का LCM निकालें और उसे सुबह 10:00 में जोड़ें। अंतरालों को आपस में न जोड़ें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "LCM questions appear in every SSC paper under Number System: bells ringing together, traffic lights, runners on a circular track, or the smallest number that leaves the same remainder. In daily life, the LCM tells you when two repeating schedules — buses, duty shifts, medicine doses — line up again.",
+   "examples": [
+    {
+     "text": "LCM(3, 5) = 15",
+     "note": "No prime factor is shared, so the LCM is simply 3 × 5."
+    },
+    {
+     "text": "LCM(6, 8) = 24",
+     "note": "6 = 2 × 3 and 8 = 2 × 2 × 2; take 2 × 2 × 2 and 3, giving 24."
+    },
+    {
+     "text": "LCM(4, 12) = 12",
+     "note": "If one number divides the other, the bigger one is the LCM."
+    },
+    {
+     "text": "Buses leave every 15 and 20 minutes, together at 9:00; next together at 10:00.",
+     "note": "LCM(15, 20) = 60 minutes."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Product ÷ HCF works only for two numbers.",
+     "note": "For 2, 4 and 6: product 48 and HCF 2 give 24, but the LCM is 12. Use prime factors for three or more numbers."
+    },
+    {
+     "text": "LCM is not the same as HCF.",
+     "note": "LCM is the smallest number both divide into (meeting time); HCF is the largest number that divides both (equal groups, biggest tile)."
+    },
+    {
+     "text": "Do not just multiply the periods.",
+     "note": "Bells every 6 and 9 minutes meet after 18 minutes, not 54, because 6 and 9 share the factor 3."
+    }
+   ]
+  },
+  "hi": {
+   "why": "LCM के प्रश्न हर SSC पेपर में संख्या पद्धति (Number System) में आते हैं: साथ बजती घंटियाँ, ट्रैफ़िक लाइटें, गोल ट्रैक पर धावक, या वह सबसे छोटी संख्या जो एक जैसा शेषफल छोड़े। रोज़ की ज़िंदगी में LCM बताता है कि दो दोहराने वाले कार्यक्रम — बसें, ड्यूटी की पालियाँ, दवा की खुराक — फिर कब साथ होंगे।",
+   "examples": [
+    {
+     "text": "LCM(3, 5) = 15",
+     "note": "कोई अभाज्य गुणनखंड साझा नहीं, इसलिए LCM सीधे 3 × 5 है।"
+    },
+    {
+     "text": "LCM(6, 8) = 24",
+     "note": "6 = 2 × 3 और 8 = 2 × 2 × 2; 2 × 2 × 2 और 3 लें, तो 24।"
+    },
+    {
+     "text": "LCM(4, 12) = 12",
+     "note": "अगर एक संख्या दूसरी को पूरा बाँटती है, तो बड़ी संख्या ही LCM है।"
+    },
+    {
+     "text": "बसें हर 15 और 20 मिनट पर चलती हैं, 9:00 पर साथ चलीं; अगली बार साथ 10:00 पर।",
+     "note": "LCM(15, 20) = 60 मिनट।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "गुणनफल ÷ HCF केवल दो संख्याओं के लिए है।",
+     "note": "2, 4 और 6 के लिए: गुणनफल 48 और HCF 2 से 24 आता है, पर LCM 12 है। तीन या ज़्यादा संख्याओं के लिए अभाज्य गुणनखंड लें।"
+    },
+    {
+     "text": "LCM और HCF एक नहीं हैं।",
+     "note": "LCM वह सबसे छोटी संख्या है जिसे दोनों पूरा बाँटते हैं (मिलने का समय); HCF वह सबसे बड़ी संख्या है जो दोनों को बाँटती है (बराबर समूह, सबसे बड़ी टाइल)।"
+    },
+    {
+     "text": "अंतरालों का सीधा गुणा न करें।",
+     "note": "हर 6 और 9 मिनट वाली घंटियाँ 18 मिनट बाद मिलती हैं, 54 नहीं, क्योंकि 6 और 9 में 3 साझा गुणनखंड है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "LCM of 8 and 12 with prime factors",
+    "parts": [
+     {
+      "text": "8 = 2 × 2 × 2",
+      "tag": "brings three 2s"
+     },
+     {
+      "text": "12 = 2 × 2 × 3",
+      "tag": "brings the 3"
+     },
+     {
+      "text": "LCM = 2 × 2 × 2 × 3",
+      "tag": "each prime, most times it appears"
+     },
+     {
+      "text": "= 24",
+      "tag": "first time both meet"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "अभाज्य गुणनखंड से 8 और 12 का LCM",
+    "parts": [
+     {
+      "text": "8 = 2 × 2 × 2",
+      "tag": "तीन बार 2 देता है"
+     },
+     {
+      "text": "12 = 2 × 2 × 3",
+      "tag": "3 देता है"
+     },
+     {
+      "text": "LCM = 2 × 2 × 2 × 3",
+      "tag": "हर अभाज्य, जितनी बार सबसे ज़्यादा आया"
+     },
+     {
+      "text": "= 24",
+      "tag": "दोनों पहली बार यहीं मिलते हैं"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Two bells ring together now, then every 4 and 6 minutes. After how many minutes do they next ring together?",
+    "steps": [
+     "Multiples of 4: 4, 8, 12 …",
+     "Multiples of 6: 6, 12 …",
+     "First common multiple: 12."
+    ],
+    "answer": "12 minutes."
+   },
+   "hi": {
+    "problem": "दो घंटियाँ अभी साथ बजीं, फिर हर 4 और 6 मिनट पर बजती हैं। कितने मिनट बाद वे फिर साथ बजेंगी?",
+    "steps": [
+     "4 के गुणज: 4, 8, 12 …",
+     "6 के गुणज: 6, 12 …",
+     "पहला सार्व गुणज: 12।"
+    ],
+    "answer": "12 मिनट।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the LCM of 12, 18 and 30.",
+    "steps": [
+     "12 = 2 × 2 × 3.",
+     "18 = 2 × 3 × 3.",
+     "30 = 2 × 3 × 5.",
+     "Take 2 × 2, 3 × 3 and 5: LCM = 4 × 9 × 5 = 180."
+    ],
+    "answer": "180."
+   },
+   "hi": {
+    "problem": "12, 18 और 30 का LCM ज्ञात करें।",
+    "steps": [
+     "12 = 2 × 2 × 3।",
+     "18 = 2 × 3 × 3।",
+     "30 = 2 × 3 × 5।",
+     "2 × 2, 3 × 3 और 5 लें: LCM = 4 × 9 × 5 = 180।"
+    ],
+    "answer": "180।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Two numbers are 16 and 24, and their HCF is 8. Find their LCM.",
+    "steps": [
+     "Product = 16 × 24 = 384.",
+     "LCM = 384 ÷ 8 = 48."
+    ],
+    "answer": "48 — check: 48 ÷ 16 = 3 and 48 ÷ 24 = 2."
+   },
+   "hi": {
+    "problem": "दो संख्याएँ 16 और 24 हैं, और उनका HCF 8 है। उनका LCM ज्ञात करें।",
+    "steps": [
+     "गुणनफल = 16 × 24 = 384।",
+     "LCM = 384 ÷ 8 = 48।"
+    ],
+    "answer": "48 — जाँच: 48 ÷ 16 = 3 और 48 ÷ 24 = 2।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Three traffic lights change every 30, 45 and 60 seconds. They change together at 8:00:00. When do they next change together?",
+    "steps": [
+     "30 = 2 × 3 × 5, 45 = 3 × 3 × 5, 60 = 2 × 2 × 3 × 5.",
+     "LCM = 2 × 2 × 3 × 3 × 5 = 180 seconds.",
+     "180 seconds = 3 minutes."
+    ],
+    "answer": "At 8:03:00."
+   },
+   "hi": {
+    "problem": "तीन ट्रैफ़िक लाइटें हर 30, 45 और 60 सेकंड पर बदलती हैं। वे 8:00:00 पर साथ बदलीं। फिर साथ कब बदलेंगी?",
+    "steps": [
+     "30 = 2 × 3 × 5, 45 = 3 × 3 × 5, 60 = 2 × 2 × 3 × 5।",
+     "LCM = 2 × 2 × 3 × 3 × 5 = 180 सेकंड।",
+     "180 सेकंड = 3 मिनट।"
+    ],
+    "answer": "8:03:00 पर।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Find the smallest number that leaves remainder 3 when divided by 4, 6 or 9.",
+    "steps": [
+     "LCM of 4, 6 and 9 = 2 × 2 × 3 × 3 = 36.",
+     "Add the remainder: 36 + 3 = 39."
+    ],
+    "answer": "39 — dividing 39 by 4, 6 or 9 leaves 3 each time."
+   },
+   "hi": {
+    "problem": "वह सबसे छोटी संख्या ज्ञात करें जिसे 4, 6 या 9 से भाग देने पर शेषफल 3 बचे।",
+    "steps": [
+     "4, 6 और 9 का LCM = 2 × 2 × 3 × 3 = 36।",
+     "शेषफल जोड़ें: 36 + 3 = 39।"
+    ],
+    "answer": "39 — 39 को 4, 6 या 9 से भाग देने पर हर बार 3 बचता है।"
+   }
+  }
+ ]
+}

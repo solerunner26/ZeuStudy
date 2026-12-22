@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-rock-cut-heritage",
+ "subject": "gk",
+ "chapter": "history_culture",
+ "en": {
+  "title": "Rock-cut heritage",
+  "idea": "Ajanta → Buddhist cave paintings in Maharashtra. Ellora → Buddhist, Hindu and Jain monuments at one site.",
+  "example": [
+   "Clue: Buddhist, Hindu and Jain monuments at one site. Match: Ellora. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "शैलकृत धरोहर",
+  "idea": "अजंता → महाराष्ट्र में बौद्ध गुफा चित्रकला। एलोरा → एक ही स्थल पर बौद्ध, हिंदू और जैन स्मारक।",
+  "example": [
+   "संकेत: एक ही स्थल पर बौद्ध, हिंदू और जैन स्मारक। सही जोड़ी: एलोरा। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_08_1",
+   "answer": 1,
+   "en": {
+    "stem": "Which cave group near Ellora is famous for its painted Buddhist narratives?",
+    "options": [
+     "Sanchi",
+     "Ajanta",
+     "Ellora",
+     "Konark"
+    ],
+    "why": "Ajanta fits the clue: Buddhist cave paintings in Maharashtra. Compare Ellora: Buddhist, Hindu and Jain monuments at one site.",
+    "alternate": "Swap the clue. If the question were about Buddhist, Hindu and Jain monuments at one site, choose Ellora. Here look for Buddhist cave paintings in Maharashtra.",
+    "hint": "Ajanta → Buddhist cave paintings in Maharashtra. Ellora → Buddhist, Hindu and Jain monuments at one site."
+   },
+   "hi": {
+    "stem": "एलोरा के निकट किस स्थल की बौद्ध गुफाएँ अपनी कथात्मक चित्रकला के लिए प्रसिद्ध हैं?",
+    "options": [
+     "साँची",
+     "अजंता",
+     "एलोरा",
+     "कोणार्क"
+    ],
+    "why": "अजंता का संकेत है: महाराष्ट्र में बौद्ध गुफा चित्रकला। तुलना करें: एलोरा — एक ही स्थल पर बौद्ध, हिंदू और जैन स्मारक।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘एक ही स्थल पर बौद्ध, हिंदू और जैन स्मारक’ की, तो उत्तर होता एलोरा। यहाँ देखें: महाराष्ट्र में बौद्ध गुफा चित्रकला।",
+    "hint": "अजंता → महाराष्ट्र में बौद्ध गुफा चित्रकला। एलोरा → एक ही स्थल पर बौद्ध, हिंदू और जैन स्मारक।"
+   }
+  },
+  {
+   "id": "GK_08_2",
+   "answer": 3,
+   "en": {
+    "stem": "A cave itinerary includes the Kailasa temple and Jain caves. Which site is it?",
+    "options": [
+     "Bodh Gaya",
+     "Ajanta",
+     "Agra Fort",
+     "Ellora"
+    ],
+    "why": "Ellora fits the clue: Buddhist, Hindu and Jain monuments at one site. Compare Ajanta: Buddhist cave paintings in Maharashtra.",
+    "alternate": "Swap the clue. If the question were about Buddhist cave paintings in Maharashtra, choose Ajanta. Here look for Buddhist, Hindu and Jain monuments at one site.",
+    "hint": "Ajanta → Buddhist cave paintings in Maharashtra. Ellora → Buddhist, Hindu and Jain monuments at one site."
+   },
+   "hi": {
+    "stem": "गुफा यात्रा में कैलास मंदिर और जैन गुफाएँ हैं। स्थल पहचानें।",
+    "options": [
+     "बोधगया",
+     "अजंता",
+     "आगरा किला",
+     "एलोरा"
+    ],
+    "why": "एलोरा का संकेत है: एक ही स्थल पर बौद्ध, हिंदू और जैन स्मारक। तुलना करें: अजंता — महाराष्ट्र में बौद्ध गुफा चित्रकला।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘महाराष्ट्र में बौद्ध गुफा चित्रकला’ की, तो उत्तर होता अजंता। यहाँ देखें: एक ही स्थल पर बौद्ध, हिंदू और जैन स्मारक।",
+    "hint": "अजंता → महाराष्ट्र में बौद्ध गुफा चित्रकला। एलोरा → एक ही स्थल पर बौद्ध, हिंदू और जैन स्मारक।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

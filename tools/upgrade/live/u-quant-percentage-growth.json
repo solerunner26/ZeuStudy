@@ -1,0 +1,197 @@
+{
+ "id": "u-quant-percentage-growth",
+ "subject": "quant",
+ "chapter": "percentage",
+ "en": {
+  "title": "Percentage growth",
+  "idea": "A rise is measured against where you started. Circle the old amount before subtracting.",
+  "example": [
+   "A course fee rises from ₹1100 to ₹1210. What is the percentage increase?",
+   "The rise is ₹110. The old fee represents 100%.",
+   "(1210 − 1100) × 100 ÷ 1100 = 10"
+  ]
+ },
+ "hi": {
+  "title": "प्रतिशत वृद्धि",
+  "idea": "बढ़त की तुलना शुरुआती रकम से होती है। घटाने से पहले पुरानी रकम पहचानें।",
+  "example": [
+   "कोर्स की फ़ीस ₹1100 से ₹1210 हुई। कितने प्रतिशत बढ़ी?",
+   "बढ़त ₹110 है। पुरानी फ़ीस को 100% मानें।",
+   "(1210 − 1100) × 100 ÷ 1100 = 10"
+  ]
+ },
+ "questions": [
+  {
+   "id": "Maths-01-1",
+   "answer": 3,
+   "en": {
+    "stem": "A course fee rises from ₹500 to ₹550. What is the percentage increase?",
+    "options": [
+     "20",
+     "5",
+     "15",
+     "10"
+    ],
+    "why": "The rise is ₹50. The old fee represents 100%.\n(550 − 500) × 100 ÷ 500 = 10",
+    "alternate": "Dividing by the new fee measures the reverse discount, not the original growth.",
+    "hint": "A rise is measured against where you started. Circle the old amount before subtracting."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹500 से ₹550 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "20",
+     "5",
+     "15",
+     "10"
+    ],
+    "why": "बढ़त ₹50 है। पुरानी फ़ीस को 100% मानें।\n(550 − 500) × 100 ÷ 500 = 10",
+    "alternate": "नई फ़ीस से भाग देने पर पुरानी फ़ीस तक वापस आने की छूट मिलती है।",
+    "hint": "बढ़त की तुलना शुरुआती रकम से होती है। घटाने से पहले पुरानी रकम पहचानें।"
+   }
+  },
+  {
+   "id": "Maths-01-2",
+   "answer": 0,
+   "en": {
+    "stem": "A course fee rises from ₹600 to ₹750. What is the percentage increase?",
+    "options": [
+     "25",
+     "30",
+     "20",
+     "50"
+    ],
+    "why": "The rise is ₹150. The old fee represents 100%.\n(750 − 600) × 100 ÷ 600 = 25",
+    "alternate": "Dividing by the new fee measures the reverse discount, not the original growth.",
+    "hint": "A rise is measured against where you started. Circle the old amount before subtracting."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹600 से ₹750 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "25",
+     "30",
+     "20",
+     "50"
+    ],
+    "why": "बढ़त ₹150 है। पुरानी फ़ीस को 100% मानें।\n(750 − 600) × 100 ÷ 600 = 25",
+    "alternate": "नई फ़ीस से भाग देने पर पुरानी फ़ीस तक वापस आने की छूट मिलती है।",
+    "hint": "बढ़त की तुलना शुरुआती रकम से होती है। घटाने से पहले पुरानी रकम पहचानें।"
+   }
+  },
+  {
+   "id": "Maths-01-3",
+   "answer": 1,
+   "en": {
+    "stem": "A course fee rises from ₹700 to ₹840. What is the percentage increase?",
+    "options": [
+     "40",
+     "20",
+     "15",
+     "25"
+    ],
+    "why": "The rise is ₹140. The old fee represents 100%.\n(840 − 700) × 100 ÷ 700 = 20",
+    "alternate": "Dividing by the new fee measures the reverse discount, not the original growth.",
+    "hint": "A rise is measured against where you started. Circle the old amount before subtracting."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹700 से ₹840 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "40",
+     "20",
+     "15",
+     "25"
+    ],
+    "why": "बढ़त ₹140 है। पुरानी फ़ीस को 100% मानें।\n(840 − 700) × 100 ÷ 700 = 20",
+    "alternate": "नई फ़ीस से भाग देने पर पुरानी फ़ीस तक वापस आने की छूट मिलती है।",
+    "hint": "बढ़त की तुलना शुरुआती रकम से होती है। घटाने से पहले पुरानी रकम पहचानें।"
+   }
+  },
+  {
+   "id": "Maths-16-1",
+   "answer": 0,
+   "en": {
+    "stem": "A course fee rises from ₹800 to ₹920. What is the percentage increase?",
+    "options": [
+     "15",
+     "20",
+     "10",
+     "30"
+    ],
+    "why": "The rise is ₹120. The old fee represents 100%.\n(920 − 800) × 100 ÷ 800 = 15",
+    "alternate": "Dividing by the new fee measures the reverse discount, not the original growth.",
+    "hint": "A rise is measured against where you started. Circle the old amount before subtracting."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹800 से ₹920 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "15",
+     "20",
+     "10",
+     "30"
+    ],
+    "why": "बढ़त ₹120 है। पुरानी फ़ीस को 100% मानें।\n(920 − 800) × 100 ÷ 800 = 15",
+    "alternate": "नई फ़ीस से भाग देने पर पुरानी फ़ीस तक वापस आने की छूट मिलती है।",
+    "hint": "बढ़त की तुलना शुरुआती रकम से होती है। घटाने से पहले पुरानी रकम पहचानें।"
+   }
+  },
+  {
+   "id": "Maths-16-2",
+   "answer": 1,
+   "en": {
+    "stem": "A course fee rises from ₹900 to ₹1170. What is the percentage increase?",
+    "options": [
+     "60",
+     "30",
+     "25",
+     "35"
+    ],
+    "why": "The rise is ₹270. The old fee represents 100%.\n(1170 − 900) × 100 ÷ 900 = 30",
+    "alternate": "Dividing by the new fee measures the reverse discount, not the original growth.",
+    "hint": "A rise is measured against where you started. Circle the old amount before subtracting."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹900 से ₹1170 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "60",
+     "30",
+     "25",
+     "35"
+    ],
+    "why": "बढ़त ₹270 है। पुरानी फ़ीस को 100% मानें।\n(1170 − 900) × 100 ÷ 900 = 30",
+    "alternate": "नई फ़ीस से भाग देने पर पुरानी फ़ीस तक वापस आने की छूट मिलती है।",
+    "hint": "बढ़त की तुलना शुरुआती रकम से होती है। घटाने से पहले पुरानी रकम पहचानें।"
+   }
+  },
+  {
+   "id": "Maths-16-3",
+   "answer": 2,
+   "en": {
+    "stem": "A course fee rises from ₹1000 to ₹1400. What is the percentage increase?",
+    "options": [
+     "45",
+     "35",
+     "40",
+     "80"
+    ],
+    "why": "The rise is ₹400. The old fee represents 100%.\n(1400 − 1000) × 100 ÷ 1000 = 40",
+    "alternate": "Dividing by the new fee measures the reverse discount, not the original growth.",
+    "hint": "A rise is measured against where you started. Circle the old amount before subtracting."
+   },
+   "hi": {
+    "stem": "कोर्स की फ़ीस ₹1000 से ₹1400 हुई। कितने प्रतिशत बढ़ी?",
+    "options": [
+     "45",
+     "35",
+     "40",
+     "80"
+    ],
+    "why": "बढ़त ₹400 है। पुरानी फ़ीस को 100% मानें।\n(1400 − 1000) × 100 ÷ 1000 = 40",
+    "alternate": "नई फ़ीस से भाग देने पर पुरानी फ़ीस तक वापस आने की छूट मिलती है।",
+    "hint": "बढ़त की तुलना शुरुआती रकम से होती है। घटाने से पहले पुरानी रकम पहचानें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

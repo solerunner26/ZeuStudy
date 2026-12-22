@@ -1,0 +1,435 @@
+{
+ "id": "u-reasoning-queue-rank",
+ "subject": "reasoning",
+ "chapter": "ranking",
+ "en": {
+  "title": "Ranking in a queue",
+  "idea": "A rank tells a person's place in a line, and the count always includes that person. If Riya is 3rd from the front, 2 people stand ahead of her and she is the 3rd. The same person has two ranks: one counted from the front (or top, or left) and one counted from the back (or bottom, or right).\n\nKey rule: rank from front + rank from back = total + 1. Why + 1? When you add both ranks, the person is counted twice, once in each count. So total = front + back − 1, and back = total − front + 1.\n\nMethod: 1) Draw a short line and mark the person. 2) Write what you know: front rank, back rank or total. 3) Use the rule for the missing value. 4) If the person moves, find the rank from the needed end first and apply the move last: moving 3 places towards the front makes the front rank 3 smaller. 5) For two people, put both ranks on the same side; the number of people between them = bigger rank − smaller rank − 1.\n\nIllustration: A B [C] D E. C is 3rd from the front and 3rd from the back. 3 + 3 = 6, but only 5 people stand there, because C was counted twice: 3 + 3 − 1 = 5.",
+  "example": [
+   "Asha is 6th from the front and 10th from the back of a queue. How many people are in the queue?",
+   "Asha is counted in both ranks.",
+   "6 + 10 − 1 = 15.",
+   "15 – total = front + back − 1."
+  ]
+ },
+ "hi": {
+  "title": "कतार में स्थान (Ranking)",
+  "idea": "स्थान (rank) किसी व्यक्ति की कतार में जगह बताता है, और गिनती में वह व्यक्ति खुद भी शामिल होता है। अगर रिया आगे से 3वें स्थान पर है, तो उसके आगे 2 लोग हैं और वह 3वीं है। एक ही व्यक्ति के दो स्थान होते हैं: एक आगे (या ऊपर, या बाएँ) से गिना हुआ और एक पीछे (या नीचे, या दाएँ) से।\n\nमुख्य नियम: आगे से स्थान + पीछे से स्थान = कुल + 1। + 1 क्यों? दोनों स्थान जोड़ने पर वह व्यक्ति दो बार गिना जाता है, हर गिनती में एक बार। इसलिए कुल = आगे + पीछे − 1, और पीछे = कुल − आगे + 1।\n\nतरीका: 1) एक छोटी कतार बनाकर व्यक्ति पर निशान लगाएँ। 2) जो पता है लिखें: आगे से स्थान, पीछे से स्थान या कुल। 3) नियम से छूटा मान निकालें। 4) अगर व्यक्ति जगह बदले, तो पहले ज़रूरी ओर से स्थान निकालें और बदलाव अंत में लगाएँ: आगे की ओर 3 स्थान बढ़ने से आगे वाला स्थान 3 कम हो जाता है। 5) दो लोगों के लिए दोनों स्थान एक ही ओर से लें; उनके बीच के लोग = बड़ा स्थान − छोटा स्थान − 1।\n\nउदाहरण: A B [C] D E। C आगे से 3वाँ और पीछे से 3वाँ है। 3 + 3 = 6, पर वहाँ केवल 5 लोग हैं, क्योंकि C दो बार गिना गया: 3 + 3 − 1 = 5।",
+  "example": [
+   "आशा एक कतार में आगे से 6वें और पीछे से 10वें स्थान पर है। कतार में कितने लोग हैं?",
+   "आशा दोनों स्थानों में गिनी गई है।",
+   "6 + 10 − 1 = 15।",
+   "15 – कुल = आगे + पीछे − 1।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "reasoning-03-1",
+   "answer": 3,
+   "en": {
+    "stem": "Riya is 7 from the front and 14 from the back in a queue. How many people are there?",
+    "options": [
+     "21",
+     "22",
+     "19",
+     "20"
+    ],
+    "why": "Riya is counted in both ranks, so add them and remove her once: 7 + 14 − 1 = 20.",
+    "alternate": "Count the others: 6 people ahead of her, 13 behind her, plus Riya herself: 6 + 13 + 1 = 20.",
+    "hint": "Front rank + back rank counts the same person twice."
+   },
+   "hi": {
+    "stem": "एक कतार में रिया आगे से 7 और पीछे से 14 स्थान पर है। कुल कितने लोग हैं?",
+    "options": [
+     "21",
+     "22",
+     "19",
+     "20"
+    ],
+    "why": "रिया दोनों स्थानों में गिनी गई है, इसलिए जोड़कर एक बार घटाएँ: 7 + 14 − 1 = 20।",
+    "alternate": "बाकी लोग गिनें: उसके आगे 6, पीछे 13, और खुद रिया: 6 + 13 + 1 = 20।",
+    "hint": "आगे का स्थान + पीछे का स्थान एक ही व्यक्ति को दो बार गिनता है।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-03-2",
+   "answer": 1,
+   "en": {
+    "stem": "Riya is 9 from the front and 15 from the back in a queue. How many people are there?",
+    "options": [
+     "25",
+     "23",
+     "24",
+     "22"
+    ],
+    "why": "Riya is counted in both ranks, so add them and remove her once: 9 + 15 − 1 = 23.",
+    "alternate": "Count the others: 8 people ahead of her, 14 behind her, plus Riya herself: 8 + 14 + 1 = 23.",
+    "hint": "Front rank + back rank counts the same person twice."
+   },
+   "hi": {
+    "stem": "एक कतार में रिया आगे से 9 और पीछे से 15 स्थान पर है। कुल कितने लोग हैं?",
+    "options": [
+     "25",
+     "23",
+     "24",
+     "22"
+    ],
+    "why": "रिया दोनों स्थानों में गिनी गई है, इसलिए जोड़कर एक बार घटाएँ: 9 + 15 − 1 = 23।",
+    "alternate": "बाकी लोग गिनें: उसके आगे 8, पीछे 14, और खुद रिया: 8 + 14 + 1 = 23।",
+    "hint": "आगे का स्थान + पीछे का स्थान एक ही व्यक्ति को दो बार गिनता है।"
+   },
+   "level": 1
+  },
+  {
+   "id": "reasoning-13-1",
+   "answer": 2,
+   "en": {
+    "stem": "Among 26 runners, Dev is ranked 11 from the top. What is his rank from the bottom?",
+    "options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "why": "Rank from bottom = total − rank from top + 1 = 26 − 11 + 1 = 16.",
+    "alternate": "10 runners are above Dev, so 26 − 10 − 1 = 15 are below him; he is 15 + 1 = 16 from the bottom.",
+    "hint": "Top rank + bottom rank = total + 1."
+   },
+   "hi": {
+    "stem": "26 धावकों में देव का ऊपर से स्थान 11 है। नीचे से उसका स्थान क्या है?",
+    "options": [
+     "18",
+     "17",
+     "16",
+     "15"
+    ],
+    "why": "नीचे से स्थान = कुल − ऊपर से स्थान + 1 = 26 − 11 + 1 = 16।",
+    "alternate": "देव से ऊपर 10 धावक हैं, इसलिए उससे नीचे 26 − 10 − 1 = 15 हैं; वह नीचे से 15 + 1 = 16 है।",
+    "hint": "ऊपर से स्थान + नीचे से स्थान = कुल + 1।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-13-2",
+   "answer": 1,
+   "en": {
+    "stem": "Among 29 runners, Dev is ranked 13 from the top. What is his rank from the bottom?",
+    "options": [
+     "16",
+     "17",
+     "19",
+     "18"
+    ],
+    "why": "Rank from bottom = total − rank from top + 1 = 29 − 13 + 1 = 17.",
+    "alternate": "12 runners are above Dev, so 29 − 12 − 1 = 16 are below him; he is 16 + 1 = 17 from the bottom.",
+    "hint": "Top rank + bottom rank = total + 1."
+   },
+   "hi": {
+    "stem": "29 धावकों में देव का ऊपर से स्थान 13 है। नीचे से उसका स्थान क्या है?",
+    "options": [
+     "16",
+     "17",
+     "19",
+     "18"
+    ],
+    "why": "नीचे से स्थान = कुल − ऊपर से स्थान + 1 = 29 − 13 + 1 = 17।",
+    "alternate": "देव से ऊपर 12 धावक हैं, इसलिए उससे नीचे 29 − 12 − 1 = 16 हैं; वह नीचे से 16 + 1 = 17 है।",
+    "hint": "ऊपर से स्थान + नीचे से स्थान = कुल + 1।"
+   },
+   "level": 2
+  },
+  {
+   "id": "reasoning-23-1",
+   "answer": 1,
+   "en": {
+    "stem": "In a line of 32, Neha is 18 from the back. She moves 3 places towards the front. What is her new position from the front?",
+    "options": [
+     "14",
+     "12",
+     "13",
+     "11"
+    ],
+    "why": "First convert: front rank = 32 − 18 + 1 = 15. Moving 3 places towards the front lowers it: 15 − 3 = 12.",
+    "alternate": "After the move she is 18 + 3 = 21 from the back, so from the front she is 32 − 21 + 1 = 12.",
+    "hint": "Find her rank from the front first, then apply the move last."
+   },
+   "hi": {
+    "stem": "32 लोगों में नेहा पीछे से 18 स्थान पर है। वह 3 स्थान आगे बढ़ती है। अब आगे से उसका स्थान क्या है?",
+    "options": [
+     "14",
+     "12",
+     "13",
+     "11"
+    ],
+    "why": "पहले बदलें: आगे से स्थान = 32 − 18 + 1 = 15। 3 स्थान आगे बढ़ने से यह घटता है: 15 − 3 = 12।",
+    "alternate": "आगे बढ़ने के बाद वह पीछे से 18 + 3 = 21 पर है, इसलिए आगे से 32 − 21 + 1 = 12।",
+    "hint": "पहले आगे से स्थान निकालें, फिर अंत में स्थान बदलें।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-23-2",
+   "answer": 0,
+   "en": {
+    "stem": "In a line of 35, Neha is 19 from the back. She moves 3 places towards the front. What is her new position from the front?",
+    "options": [
+     "14",
+     "15",
+     "13",
+     "16"
+    ],
+    "why": "First convert: front rank = 35 − 19 + 1 = 17. Moving 3 places towards the front lowers it: 17 − 3 = 14.",
+    "alternate": "After the move she is 19 + 3 = 22 from the back, so from the front she is 35 − 22 + 1 = 14.",
+    "hint": "Find her rank from the front first, then apply the move last."
+   },
+   "hi": {
+    "stem": "35 लोगों में नेहा पीछे से 19 स्थान पर है। वह 3 स्थान आगे बढ़ती है। अब आगे से उसका स्थान क्या है?",
+    "options": [
+     "14",
+     "15",
+     "13",
+     "16"
+    ],
+    "why": "पहले बदलें: आगे से स्थान = 35 − 19 + 1 = 17। 3 स्थान आगे बढ़ने से यह घटता है: 17 − 3 = 14।",
+    "alternate": "आगे बढ़ने के बाद वह पीछे से 19 + 3 = 22 पर है, इसलिए आगे से 35 − 22 + 1 = 14।",
+    "hint": "पहले आगे से स्थान निकालें, फिर अंत में स्थान बदलें।"
+   },
+   "level": 3
+  },
+  {
+   "id": "reasoning-23-3",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "In a row of 40 children, Anil is 14th from the left and Sunil is 17th from the right. How many children are between them?",
+    "options": [
+     "10",
+     "9",
+     "8",
+     "11"
+    ],
+    "why": "Sunil from the left = 40 − 17 + 1 = 24. Between the 14th and the 24th places: 24 − 14 − 1 = 9.",
+    "alternate": "Since 14 + 17 = 31 is less than 40, they do not overlap: children between = 40 − 14 − 17 = 9.",
+    "hint": "Put both on the same side first (both from the left), then count the places strictly between them."
+   },
+   "hi": {
+    "stem": "40 बच्चों की एक पंक्ति में अनिल बाएँ से 14वें और सुनील दाएँ से 17वें स्थान पर है। उनके बीच कितने बच्चे हैं?",
+    "options": [
+     "10",
+     "9",
+     "8",
+     "11"
+    ],
+    "why": "सुनील बाएँ से = 40 − 17 + 1 = 24। 14वें और 24वें स्थान के बीच: 24 − 14 − 1 = 9।",
+    "alternate": "14 + 17 = 31, जो 40 से कम है, इसलिए दोनों के हिस्से आपस में नहीं मिलते: बीच के बच्चे = 40 − 14 − 17 = 9।",
+    "hint": "पहले दोनों को एक ही ओर से लें (दोनों बाएँ से), फिर ठीक उनके बीच के स्थान गिनें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Ranking questions come in almost every SSC reasoning paper: total in a row, rank from the other end, people between two persons, or a new rank after a move. The one rule 'front + back = total + 1' solves most of them. The same thinking is used to read merit lists, seat numbers and positions in a waiting list.",
+   "examples": [
+    {
+     "text": "Front 5, back 8 → total 12",
+     "note": "5 + 8 − 1 = 12: the person is counted in both ranks."
+    },
+    {
+     "text": "Total 30, 12th from top → 19th from bottom",
+     "note": "30 − 12 + 1 = 19."
+    },
+    {
+     "text": "Total 25, 25th from back → 1st from front",
+     "note": "25 − 25 + 1 = 1: last from one end is first from the other."
+    },
+    {
+     "text": "21 in a row: the middle one is 11th from both ends",
+     "note": "11 + 11 − 1 = 21."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "7th from front, 14th from back: total is 20, not 21",
+     "note": "Adding 7 + 14 = 21 counts the person twice. Subtract 1."
+    },
+    {
+     "text": "20 in a row, 10th from back, moves 2 places forward → 9th from front",
+     "note": "Convert first: 20 − 10 + 1 = 11 from the front; then move: 11 − 2 = 9. Moving forward makes the front rank smaller."
+    }
+   ]
+  },
+  "hi": {
+   "why": "Ranking के प्रश्न लगभग हर SSC reasoning पेपर में आते हैं: पंक्ति में कुल लोग, दूसरी ओर से स्थान, दो लोगों के बीच कितने, या जगह बदलने के बाद नया स्थान। एक नियम 'आगे + पीछे = कुल + 1' इनमें से ज़्यादातर हल कर देता है। यही सोच मेरिट सूची, सीट नंबर और प्रतीक्षा सूची (waiting list) में स्थान समझने में भी काम आती है।",
+   "examples": [
+    {
+     "text": "आगे से 5, पीछे से 8 → कुल 12",
+     "note": "5 + 8 − 1 = 12: व्यक्ति दोनों स्थानों में गिना गया है।"
+    },
+    {
+     "text": "कुल 30, ऊपर से 12वाँ → नीचे से 19वाँ",
+     "note": "30 − 12 + 1 = 19।"
+    },
+    {
+     "text": "कुल 25, पीछे से 25वाँ → आगे से स्थान 1",
+     "note": "25 − 25 + 1 = 1: एक ओर से आखिरी, दूसरी ओर से पहला है।"
+    },
+    {
+     "text": "पंक्ति में 21: बीच वाला दोनों ओर से 11वाँ",
+     "note": "11 + 11 − 1 = 21।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "आगे से 7वाँ, पीछे से 14वाँ: कुल 20, 21 नहीं",
+     "note": "7 + 14 = 21 जोड़ने से व्यक्ति दो बार गिना जाता है। 1 घटाएँ।"
+    },
+    {
+     "text": "20 की पंक्ति, पीछे से 10वाँ, 2 स्थान आगे बढ़ा → आगे से 9वाँ",
+     "note": "पहले बदलें: 20 − 10 + 1 = 11 आगे से; फिर बढ़ें: 11 − 2 = 9। आगे बढ़ने से आगे वाला स्थान घटता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "A B [C] D E: C is counted from both ends",
+    "parts": [
+     {
+      "text": "A B",
+      "tag": "2 people ahead"
+     },
+     {
+      "text": "C",
+      "tag": "3rd from front and 3rd from back"
+     },
+     {
+      "text": "D E",
+      "tag": "2 people behind"
+     },
+     {
+      "text": "3 + 3 − 1 = 5",
+      "tag": "total: remove the double count"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "A B [C] D E: C दोनों ओर से गिना जाता है",
+    "parts": [
+     {
+      "text": "A B",
+      "tag": "आगे 2 लोग"
+     },
+     {
+      "text": "C",
+      "tag": "आगे से 3वाँ और पीछे से 3वाँ"
+     },
+     {
+      "text": "D E",
+      "tag": "पीछे 2 लोग"
+     },
+     {
+      "text": "3 + 3 − 1 = 5",
+      "tag": "कुल: दोहरी गिनती हटाएँ"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Asha is 6th from the front and 10th from the back of a queue. How many people are in the queue?",
+    "steps": [
+     "Asha is counted in both ranks.",
+     "6 + 10 − 1 = 15."
+    ],
+    "answer": "15 – total = front + back − 1."
+   },
+   "hi": {
+    "problem": "आशा एक कतार में आगे से 6वें और पीछे से 10वें स्थान पर है। कतार में कितने लोग हैं?",
+    "steps": [
+     "आशा दोनों स्थानों में गिनी गई है।",
+     "6 + 10 − 1 = 15।"
+    ],
+    "answer": "15 – कुल = आगे + पीछे − 1।"
+   }
+  },
+  {
+   "en": {
+    "problem": "In a row of 40, Ravi is 17th from the left. What is his rank from the right?",
+    "steps": [
+     "Right rank = total − left rank + 1.",
+     "40 − 17 + 1 = 24."
+    ],
+    "answer": "24th – check: 17 + 24 − 1 = 40."
+   },
+   "hi": {
+    "problem": "40 की पंक्ति में रवि बाएँ से 17वें स्थान पर है। दाएँ से उसका स्थान क्या है?",
+    "steps": [
+     "दाएँ से स्थान = कुल − बाएँ से स्थान + 1।",
+     "40 − 17 + 1 = 24।"
+    ],
+    "answer": "24वाँ – जाँच: 17 + 24 − 1 = 40।"
+   }
+  },
+  {
+   "en": {
+    "problem": "In a queue, Amit is 8th from the front and Bina is 15th from the front. How many people are between them?",
+    "steps": [
+     "Both ranks are from the front.",
+     "Between = 15 − 8 − 1 = 6 (places 9 to 14)."
+    ],
+    "answer": "6 – do not count Amit or Bina."
+   },
+   "hi": {
+    "problem": "एक कतार में अमित आगे से 8वें और बीना आगे से 15वें स्थान पर है। उनके बीच कितने लोग हैं?",
+    "steps": [
+     "दोनों स्थान आगे से हैं।",
+     "बीच में = 15 − 8 − 1 = 6 (स्थान 9 से 14)।"
+    ],
+    "answer": "6 – अमित या बीना को न गिनें।"
+   }
+  },
+  {
+   "en": {
+    "problem": "In a class of 35, Mohan is 10th from the top. Sohan is 5 ranks below Mohan. What is Sohan’s rank from the bottom?",
+    "steps": [
+     "Sohan from the top = 10 + 5 = 15.",
+     "From the bottom = 35 − 15 + 1 = 21."
+    ],
+    "answer": "21st – find the rank from one end first, then convert."
+   },
+   "hi": {
+    "problem": "35 की कक्षा में मोहन ऊपर से 10वें स्थान पर है। सोहन, मोहन से 5 स्थान नीचे है। नीचे से सोहन का स्थान क्या है?",
+    "steps": [
+     "सोहन ऊपर से = 10 + 5 = 15।",
+     "नीचे से = 35 − 15 + 1 = 21।"
+    ],
+    "answer": "21वाँ – पहले एक ओर से स्थान निकालें, फिर बदलें।"
+   }
+  },
+  {
+   "en": {
+    "problem": "In a row of 30, A is 12th from the left and B is 9th from the right. How many people are between them?",
+    "steps": [
+     "B from the left = 30 − 9 + 1 = 22.",
+     "Between the 12th and 22nd places: 22 − 12 − 1 = 9."
+    ],
+    "answer": "9 – shortcut when they do not overlap: 30 − 12 − 9 = 9."
+   },
+   "hi": {
+    "problem": "30 की पंक्ति में A बाएँ से 12वें और B दाएँ से 9वें स्थान पर है। उनके बीच कितने लोग हैं?",
+    "steps": [
+     "B बाएँ से = 30 − 9 + 1 = 22।",
+     "12वें और 22वें स्थान के बीच: 22 − 12 − 1 = 9।"
+    ],
+    "answer": "9 – जब दोनों आपस में न मिलें तो छोटा तरीका: 30 − 12 − 9 = 9।"
+   }
+  }
+ ]
+}

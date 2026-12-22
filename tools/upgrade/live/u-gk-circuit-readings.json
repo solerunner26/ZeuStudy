@@ -1,0 +1,81 @@
+{
+ "id": "u-gk-circuit-readings",
+ "subject": "gk",
+ "chapter": "physics_units",
+ "en": {
+  "title": "Circuit readings",
+  "idea": "volt → electric potential difference. ohm → electrical resistance.",
+  "example": [
+   "Clue: electrical resistance. Match: ohm. Now try the opposite case."
+  ]
+ },
+ "hi": {
+  "title": "परिपथ के माप",
+  "idea": "वोल्ट → विद्युत विभवांतर। ओम → विद्युत प्रतिरोध।",
+  "example": [
+   "संकेत: विद्युत प्रतिरोध। सही जोड़ी: ओम। अब दूसरा मामला आज़माएँ।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "GK_26_1",
+   "answer": 3,
+   "en": {
+    "stem": "Which unit measures the potential difference between battery terminals?",
+    "options": [
+     "ohm",
+     "kelvin",
+     "coulomb",
+     "volt"
+    ],
+    "why": "volt fits the clue: electric potential difference. Compare ohm: electrical resistance.",
+    "alternate": "Swap the clue. If the question were about electrical resistance, choose ohm. Here look for electric potential difference.",
+    "hint": "volt → electric potential difference. ohm → electrical resistance."
+   },
+   "hi": {
+    "stem": "बैटरी के सिरों का विभवांतर किस मात्रक में मापेंगे?",
+    "options": [
+     "ओम",
+     "केल्विन",
+     "कूलॉम",
+     "वोल्ट"
+    ],
+    "why": "वोल्ट का संकेत है: विद्युत विभवांतर। तुलना करें: ओम — विद्युत प्रतिरोध।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘विद्युत प्रतिरोध’ की, तो उत्तर होता ओम। यहाँ देखें: विद्युत विभवांतर।",
+    "hint": "वोल्ट → विद्युत विभवांतर। ओम → विद्युत प्रतिरोध।"
+   }
+  },
+  {
+   "id": "GK_26_2",
+   "answer": 0,
+   "en": {
+    "stem": "Which named SI unit is a volt divided by an ampere?",
+    "options": [
+     "ohm",
+     "volt",
+     "second",
+     "joule"
+    ],
+    "why": "ohm fits the clue: electrical resistance. Compare volt: electric potential difference.",
+    "alternate": "Swap the clue. If the question were about electric potential difference, choose volt. Here look for electrical resistance.",
+    "hint": "volt → electric potential difference. ohm → electrical resistance."
+   },
+   "hi": {
+    "stem": "वोल्ट को ऐम्पियर से भाग देने पर कौन सा एसआई मात्रक मिलता है?",
+    "options": [
+     "ओम",
+     "वोल्ट",
+     "सेकंड",
+     "जूल"
+    ],
+    "why": "ओम का संकेत है: विद्युत प्रतिरोध। तुलना करें: वोल्ट — विद्युत विभवांतर।",
+    "alternate": "संकेत बदलकर देखें। अगर बात होती ‘विद्युत विभवांतर’ की, तो उत्तर होता वोल्ट। यहाँ देखें: विद्युत प्रतिरोध।",
+    "hint": "वोल्ट → विद्युत विभवांतर। ओम → विद्युत प्रतिरोध।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}
