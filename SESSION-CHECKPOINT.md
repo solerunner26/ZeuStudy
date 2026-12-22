@@ -150,3 +150,10 @@ The owner makes content with any AI tool using `studio/CONTENT-PROMPT.md` (attac
 4. UI feedback system (loading, empty, error, offline states) across all screens.
 5. Review of the content-pipeline workflow against the Constitution and Architecture.
 6. Telegram/Hermes demand-signal pipeline. Opinion given: anonymised and read-only, using a separate account. The owner types the api_id/hash into a local file; never paste them into chat.
+
+## 2026-12-22 — Lesson format v2 (concept-first) released
+- Constitution C4.1 / Amendment A1 defines a concept lesson; docs/LESSON-FORMAT.md is its checked form.
+- Live: server version 04f36682 (gate, prompt, Content → Upgrades page); app 1.3.0 (versionCode 5, sha256 ffffb2ac…821e) is the live release. GitHub main = dbdc379. GitHub release v1.3.0 NOT created (blocked; owner can create it).
+- 30 upgraded English lessons in tools/upgrade/out (check with tools/upgrade/check.mjs). NOT live: owner loads them in Content → Upgrades, sends TEST copies to phone, approves.
+- Owner phone is signed out: needs a New invite code from the portal.
+- Next: other subjects (di, ga, gk, quant, reasoning) to v2; Colab Analogy days are old format.
