@@ -163,3 +163,4 @@ The owner makes content with any AI tool using `studio/CONTENT-PROMPT.md` (attac
 - No app/server code changed, so no new app release (1.3.0 stays current).
 - Pending: Colab Analogy days (licensed PDF — keep out of git) need the v2 rewrite before sending; owner to check DICGC limit and Hindi transliterations (आनैमलाई, कोटली/पाटली दून).
 - Later the same day: the Colab Analogy run produced nothing usable (day 1 had 42 check problems and copied the PDF; days 2–7 had no valid JSON). Instead, 4 Analogy lessons were written from the licensed PDF in v2 format (word relations, letter groups, number pairs, number groups; 34 questions) and published as content v7, chapter `analogy`. Source files are kept OUTSIDE git (licensed).
+- 4 Classification lessons (words, letter groups, numbers and pairs, word pairs; 33 questions) written from the licensed PDF and published as content v8 in chapter `analogy`. Kept outside git.
