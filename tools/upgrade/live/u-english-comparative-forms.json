@@ -1,0 +1,81 @@
+{
+ "id": "u-english-comparative-forms",
+ "subject": "english",
+ "chapter": "comparison",
+ "en": {
+  "title": "Comparative forms",
+  "idea": "Use one comparative marker. Than introduces the second side of a direct comparison.",
+  "example": [
+   "This route is shorter than that one. → shorter, not more shorter"
+  ]
+ },
+ "hi": {
+  "title": "तुलना का सही ढाँचा",
+  "idea": "तुलना के लिए एक ही चिह्न लगाएँ। सीधी तुलना में दूसरी चीज़ से पहले than आता है।",
+  "example": [
+   "This route is shorter than that one. → shorter, not more shorter"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-12-1",
+   "answer": 1,
+   "en": {
+    "stem": "This bag is ___ than my old one.",
+    "options": [
+     "light",
+     "lighter",
+     "more lighter",
+     "lightest"
+    ],
+    "why": "This bag is lighter than my old one. — Use one comparative marker. Than introduces the second side of a direct comparison.",
+    "alternate": "Do not combine more with a comparative already ending in er.",
+    "hint": "Use one comparative marker. Than introduces the second side of a direct comparison."
+   },
+   "hi": {
+    "stem": "This bag is ___ than my old one.",
+    "options": [
+     "light",
+     "lighter",
+     "more lighter",
+     "lightest"
+    ],
+    "why": "This bag is lighter than my old one. — तुलना के लिए एक ही चिह्न लगाएँ। सीधी तुलना में दूसरी चीज़ से पहले than आता है।",
+    "alternate": "जिस तुलनात्मक रूप के अंत में पहले से er है, उसके साथ more न लगाएँ।",
+    "hint": "तुलना के लिए एक ही चिह्न लगाएँ। सीधी तुलना में दूसरी चीज़ से पहले than आता है।"
+   }
+  },
+  {
+   "id": "english-12-2",
+   "answer": 3,
+   "en": {
+    "stem": "Today's exercise was ___ than yesterday's.",
+    "options": [
+     "most difficult",
+     "more difficulter",
+     "difficulter",
+     "more difficult"
+    ],
+    "why": "Today's exercise was more difficult than yesterday's. — Use one comparative marker. Than introduces the second side of a direct comparison.",
+    "alternate": "Do not combine more with a comparative already ending in er.",
+    "hint": "Use one comparative marker. Than introduces the second side of a direct comparison."
+   },
+   "hi": {
+    "stem": "Today's exercise was ___ than yesterday's.",
+    "options": [
+     "most difficult",
+     "more difficulter",
+     "difficulter",
+     "more difficult"
+    ],
+    "why": "Today's exercise was more difficult than yesterday's. — तुलना के लिए एक ही चिह्न लगाएँ। सीधी तुलना में दूसरी चीज़ से पहले than आता है।",
+    "alternate": "जिस तुलनात्मक रूप के अंत में पहले से er है, उसके साथ more न लगाएँ।",
+    "hint": "तुलना के लिए एक ही चिह्न लगाएँ। सीधी तुलना में दूसरी चीज़ से पहले than आता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

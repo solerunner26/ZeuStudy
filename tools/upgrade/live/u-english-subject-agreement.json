@@ -1,0 +1,81 @@
+{
+ "id": "u-english-subject-agreement",
+ "subject": "english",
+ "chapter": "agreement",
+ "en": {
+  "title": "Subject agreement",
+  "idea": "Match the verb to the main noun, even when another noun sits closer.",
+  "example": [
+   "The key to the lockers is missing. → key + is"
+  ]
+ },
+ "hi": {
+  "title": "कर्ता और क्रिया",
+  "idea": "क्रिया का वचन मुख्य संज्ञा से मिलाएँ, पास की संज्ञा से नहीं।",
+  "example": [
+   "The key to the lockers is missing. → key + is"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-01-1",
+   "answer": 3,
+   "en": {
+    "stem": "The box of receipts ___ on my desk.",
+    "options": [
+     "am",
+     "are",
+     "be",
+     "is"
+    ],
+    "why": "The box of receipts is on my desk. — Match the verb to the main noun, even when another noun sits closer.",
+    "alternate": "Cover the phrase starting with of or with, then read the short sentence.",
+    "hint": "Match the verb to the main noun, even when another noun sits closer."
+   },
+   "hi": {
+    "stem": "The box of receipts ___ on my desk.",
+    "options": [
+     "am",
+     "are",
+     "be",
+     "is"
+    ],
+    "why": "The box of receipts is on my desk. — क्रिया का वचन मुख्य संज्ञा से मिलाएँ, पास की संज्ञा से नहीं।",
+    "alternate": "of या with से शुरू होने वाला हिस्सा हटाकर छोटा वाक्य पढ़ें।",
+    "hint": "क्रिया का वचन मुख्य संज्ञा से मिलाएँ, पास की संज्ञा से नहीं।"
+   }
+  },
+  {
+   "id": "english-01-2",
+   "answer": 3,
+   "en": {
+    "stem": "The clerks with the blue folder ___ ready.",
+    "options": [
+     "am",
+     "is",
+     "being",
+     "are"
+    ],
+    "why": "The clerks with the blue folder are ready. — Match the verb to the main noun, even when another noun sits closer.",
+    "alternate": "Cover the phrase starting with of or with, then read the short sentence.",
+    "hint": "Match the verb to the main noun, even when another noun sits closer."
+   },
+   "hi": {
+    "stem": "The clerks with the blue folder ___ ready.",
+    "options": [
+     "am",
+     "is",
+     "being",
+     "are"
+    ],
+    "why": "The clerks with the blue folder are ready. — क्रिया का वचन मुख्य संज्ञा से मिलाएँ, पास की संज्ञा से नहीं।",
+    "alternate": "of या with से शुरू होने वाला हिस्सा हटाकर छोटा वाक्य पढ़ें।",
+    "hint": "क्रिया का वचन मुख्य संज्ञा से मिलाएँ, पास की संज्ञा से नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "id": "u-english-equality",
+ "subject": "english",
+ "chapter": "comparison",
+ "en": {
+  "title": "Equality",
+  "idea": "Place the ordinary adjective between as and as to compare equal qualities.",
+  "example": [
+   "The hall is as wide as the stage. → as + wide + as"
+  ]
+ },
+ "hi": {
+  "title": "बराबरी की तुलना",
+  "idea": "बराबर गुण बताने के लिए as और as के बीच विशेषण का सामान्य रूप रखें।",
+  "example": [
+   "The hall is as wide as the stage. → as + wide + as"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-13-1",
+   "answer": 1,
+   "en": {
+    "stem": "The spare key is as ___ as the original.",
+    "options": [
+     "usefully",
+     "useful",
+     "most useful",
+     "more useful"
+    ],
+    "why": "The spare key is as useful as the original. — Place the ordinary adjective between as and as to compare equal qualities.",
+    "alternate": "No er or more is needed in the as … as frame.",
+    "hint": "Place the ordinary adjective between as and as to compare equal qualities."
+   },
+   "hi": {
+    "stem": "The spare key is as ___ as the original.",
+    "options": [
+     "usefully",
+     "useful",
+     "most useful",
+     "more useful"
+    ],
+    "why": "The spare key is as useful as the original. — बराबर गुण बताने के लिए as और as के बीच विशेषण का सामान्य रूप रखें।",
+    "alternate": "as … as के बीच er या more जोड़ने की ज़रूरत नहीं है।",
+    "hint": "बराबर गुण बताने के लिए as और as के बीच विशेषण का सामान्य रूप रखें।"
+   }
+  },
+  {
+   "id": "english-13-2",
+   "answer": 0,
+   "en": {
+    "stem": "My new desk is as tall ___ yours.",
+    "options": [
+     "as",
+     "for",
+     "than",
+     "to"
+    ],
+    "why": "My new desk is as tall as yours. — Place the ordinary adjective between as and as to compare equal qualities.",
+    "alternate": "No er or more is needed in the as … as frame.",
+    "hint": "Place the ordinary adjective between as and as to compare equal qualities."
+   },
+   "hi": {
+    "stem": "My new desk is as tall ___ yours.",
+    "options": [
+     "as",
+     "for",
+     "than",
+     "to"
+    ],
+    "why": "My new desk is as tall as yours. — बराबर गुण बताने के लिए as और as के बीच विशेषण का सामान्य रूप रखें।",
+    "alternate": "as … as के बीच er या more जोड़ने की ज़रूरत नहीं है।",
+    "hint": "बराबर गुण बताने के लिए as और as के बीच विशेषण का सामान्य रूप रखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

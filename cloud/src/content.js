@@ -21,7 +21,7 @@ export function checkUnit(u) {
   for (const lang of LANGS) {
     const w = u[lang] || {};
     add(filled(w.title, 120), `${lang}.title`);
-    add(filled(w.idea, 1200), `${lang}.idea`);
+    add(filled(w.idea, u.concept != null ? 2500 : 1200), `${lang}.idea`);
     add(Array.isArray(w.example) && w.example.length >= 1 && w.example.length <= 12 &&
       w.example.every((l) => filled(l, 400)), `${lang}.example lines`);
   }
@@ -64,8 +64,67 @@ export function checkUnit(u) {
     }
   }
   checkExtras(u, add);
+  checkConcept(u, add);
   checkDay(u, add);
   return p;
+}
+
+// Lesson format v2 (docs/LESSON-FORMAT.md): the concept is taught before practice.
+const sameNums = (a, b) => JSON.stringify(numbers(a ?? '')) === JSON.stringify(numbers(b ?? ''));
+const both = (x, f) => LANGS.every((l) => f(x?.[l], l));
+const items = (v, lo, hi) => Array.isArray(v) && v.length >= lo && v.length <= hi;
+
+function checkConcept(u, add) {
+  const qs = Array.isArray(u.questions) ? u.questions : [];
+  qs.forEach((q, i) => { if (q.level != null) add([1, 2, 3].includes(q.level), `question ${i + 1}: level must be 1, 2 or 3`); });
+  if (u.concept == null) {
+    add(u.worked == null, 'worked examples need a concept');
+    return;
+  }
+  const c = u.concept;
+  add(typeof c === 'object', 'concept must be an object');
+  add(LANGS.every((l) => (u[l]?.idea || '').length >= 300), 'concept: the explanation (idea) needs at least 300 characters');
+  add(both(c, (w) => filled(w?.why, 700) && w.why.length >= 80), 'concept.why: 80 to 700 characters in both languages');
+  add(DEVANAGARI.test(c.hi?.why || ''), 'concept.hi.why must be in Hindi');
+  const pairs = (key, lo, hi) => {
+    add(both(c, (w) => items(w?.[key], lo, hi) && w[key].every((e) => filled(e?.text, 400) && filled(e?.note, 500))),
+      `concept.${key}: ${lo} to ${hi} items, each with text and note, in both languages`);
+    add(c.en?.[key]?.length === c.hi?.[key]?.length, `concept.${key}: English and Hindi have different counts`);
+    (c.en?.[key] || []).forEach((e, i) => add(sameNums(e?.text, c.hi?.[key]?.[i]?.text), `concept.${key} ${i + 1}: numbers differ between languages`));
+  };
+  pairs('examples', 3, 5);
+  if (c.en?.exceptions != null || c.hi?.exceptions != null) pairs('exceptions', 0, 3);
+  if (c.picture != null) checkPicture(c.picture, add);
+  const w = u.worked;
+  add(items(w, 4, 7), 'worked: 4 to 7 worked examples');
+  (Array.isArray(w) ? w : []).forEach((x, i) => {
+    const at = `worked ${i + 1}`;
+    add(both(x, (s) => filled(s?.problem, 600) && filled(s?.answer, 400) && items(s?.steps, 1, 6) && s.steps.every((t) => filled(t, 400))),
+      `${at}: problem, 1 to 6 steps and answer in both languages`);
+    add(x?.en?.steps?.length === x?.hi?.steps?.length, `${at}: English and Hindi have different step counts`);
+    add(sameNums([x?.en?.problem, ...(x?.en?.steps || []), x?.en?.answer].join(' '), [x?.hi?.problem, ...(x?.hi?.steps || []), x?.hi?.answer].join(' ')),
+      `${at}: numbers differ between languages`);
+  });
+  add(qs.length >= 5, 'a concept lesson needs at least 5 questions');
+  add(qs.every((q) => [1, 2, 3].includes(q.level)), 'every question needs a level (1 easy, 2 medium, 3 hard)');
+  add(qs.some((q) => q.level === 1) && qs.some((q) => q.level === 3), 'questions need at least one easy (1) and one hard (3)');
+}
+
+function checkPicture(pic, add) {
+  const t = pic.type;
+  add(['parts', 'flow', 'compare'].includes(t), 'picture type must be parts, flow or compare');
+  add(both(pic, (w) => filled(w?.caption, 200)), 'picture caption in both languages');
+  if (t === 'parts') {
+    add(both(pic, (w) => items(w?.parts, 2, 6) && w.parts.every((x) => filled(x?.text, 80) && filled(x?.tag, 60))), 'picture: 2 to 6 parts with text and tag');
+    add(pic.en?.parts?.length === pic.hi?.parts?.length, 'picture: part counts differ between languages');
+  } else if (t === 'flow') {
+    add(both(pic, (w) => items(w?.steps, 2, 6) && w.steps.every((x) => filled(x, 200))), 'picture: 2 to 6 steps');
+    add(pic.en?.steps?.length === pic.hi?.steps?.length, 'picture: step counts differ between languages');
+  } else if (t === 'compare') {
+    add(both(pic, (w) => ['left', 'right'].every((k) => filled(w?.[k]?.title, 60) && items(w?.[k]?.items, 1, 5) && w[k].items.every((x) => filled(x, 200)))),
+      'picture: left and right each need a title and 1 to 5 items');
+    add(['left', 'right'].every((k) => pic.en?.[k]?.items?.length === pic.hi?.[k]?.items?.length), 'picture: item counts differ between languages');
+  }
 }
 
 // Optional lesson parts: video, tricks, summary, flashcards and games. Same text must exist in both languages.

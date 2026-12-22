@@ -1,0 +1,435 @@
+{
+ "id": "u-english-reading-for-detail",
+ "subject": "english",
+ "chapter": "reading",
+ "en": {
+  "title": "Reading for detail: rules, conditions and exceptions",
+  "idea": "A detail question asks what a text actually says – not what is usual, fair or likely. Notices, rules, timetables and short passages are written with exact words, and the correct option is the one those words prove. If an option needs something the text never says, it is wrong, even if it sounds sensible.\n\nSmall words carry the meaning. Limiting words such as only, except, unless, before, after, all, some, most, must and may decide who, when and what is allowed. 'Pickup is available after noon only' means a morning pickup is not allowed. 'Returns are accepted daily' includes Sunday, even if another line says forms are issued only on weekdays.\n\nMethod: 1) Read the question first and note what it asks: who, when, what, how much. 2) Find the sentence in the text that talks about it. 3) Underline the limiting words. 4) Test each option: is it stated, contradicted, or not stated? 5) Choose only the option the text proves. Reject options that add an exception or a reason from outside the text.\n\nExample: 'Forms are issued only on weekdays, but returns are accepted daily.' Question: what can you do on Sunday? Sunday is not a weekday, so no form can be collected. 'Daily' covers Sunday, so a form can be returned. Answer: return a form only.",
+  "example": [
+   "Notice: 'Pickup is available after noon only.' Can you pick up your parcel at 10 a.m.?",
+   "Find the limiting words: 'after noon only'.",
+   "10 a.m. is before noon.",
+   "No – 'only' rules out any time before noon."
+  ]
+ },
+ "hi": {
+  "title": "विवरण के लिए पढ़ना (Reading for detail): नियम, शर्तें और अपवाद",
+  "idea": "Detail question यह पूछता है कि पाठ असल में क्या कहता है – यह नहीं कि आमतौर पर क्या होता है या क्या उचित लगता है। सूचना, नियम, समय-सारणी और छोटे गद्यांश सटीक शब्दों में लिखे होते हैं, और सही विकल्प वही है जिसे वे शब्द साबित करें। अगर किसी विकल्प के लिए ऐसी बात चाहिए जो पाठ में कहीं नहीं लिखी, तो वह गलत है, चाहे सुनने में ठीक लगे।\n\nछोटे शब्द अर्थ तय करते हैं। only, except, unless, before, after, all, some, most, must और may जैसे सीमित करने वाले शब्द बताते हैं कि किसे, कब और क्या करने की अनुमति है। 'Pickup is available after noon only' का अर्थ है कि सुबह pickup नहीं हो सकता। 'Returns are accepted daily' में रविवार भी शामिल है, भले दूसरी पंक्ति कहे कि फ़ॉर्म केवल weekdays पर मिलते हैं।\n\nतरीका: 1) पहले प्रश्न पढ़ें और देखें कि क्या पूछा है: कौन, कब, क्या, कितना। 2) पाठ में वह वाक्य खोजें जो उसके बारे में है। 3) सीमित करने वाले शब्दों को रेखांकित करें। 4) हर विकल्प जाँचें: लिखा है, उल्टा लिखा है, या लिखा ही नहीं? 5) केवल वह विकल्प चुनें जिसे पाठ साबित करे। जो विकल्प पाठ के बाहर से कोई अपवाद या कारण जोड़ें, उन्हें छोड़ दें।\n\nउदाहरण: 'Forms are issued only on weekdays, but returns are accepted daily.' प्रश्न: रविवार को आप क्या कर सकते हैं? रविवार weekday नहीं है, इसलिए फ़ॉर्म नहीं मिलेगा। 'Daily' में रविवार शामिल है, इसलिए फ़ॉर्म लौटाया जा सकता है। उत्तर: केवल फ़ॉर्म लौटाना।",
+  "example": [
+   "सूचना: 'Pickup is available after noon only.' क्या आप सुबह 10 बजे पार्सल ले सकते हैं?",
+   "सीमित करने वाले शब्द खोजें: 'after noon only'।",
+   "सुबह 10 बजे दोपहर से पहले है।",
+   "नहीं – 'only' दोपहर से पहले का हर समय बाहर कर देता है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-29-1",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Forms are issued only on weekdays, but returns are accepted daily. What can you do on Sunday?",
+    "options": [
+     "neither activity",
+     "collect a form only",
+     "return a form only",
+     "collect and return a form"
+    ],
+    "why": "Return a form only. Forms are issued 'only on weekdays', and Sunday is not a weekday, so you cannot collect one. Returns are accepted 'daily', which includes Sunday.",
+    "alternate": "Make a small table: Sunday – issue? no. Return? yes.",
+    "hint": "Is Sunday a weekday? Does 'daily' include Sunday?"
+   },
+   "hi": {
+    "stem": "Forms are issued only on weekdays, but returns are accepted daily. What can you do on Sunday?",
+    "options": [
+     "neither activity",
+     "collect a form only",
+     "return a form only",
+     "collect and return a form"
+    ],
+    "why": "केवल फ़ॉर्म लौटाना। फ़ॉर्म 'only on weekdays' मिलते हैं और रविवार weekday नहीं है, इसलिए फ़ॉर्म नहीं मिलेगा। लौटाना 'daily' होता है, जिसमें रविवार शामिल है।",
+    "alternate": "छोटी तालिका बनाएँ: रविवार – फ़ॉर्म मिलेगा? नहीं। लौटा सकते हैं? हाँ।",
+    "hint": "क्या रविवार weekday है? क्या 'daily' में रविवार आता है?"
+   }
+  },
+  {
+   "id": "english-29-2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "The hall is free for members. Visitors must buy a ticket. Who must pay according to this notice?",
+    "options": [
+     "visitors",
+     "everyone",
+     "nobody",
+     "members only"
+    ],
+    "why": "Visitors. The notice says the hall is free for members and that visitors must buy a ticket. No one else is asked to pay.",
+    "alternate": "Underline 'must buy a ticket' and see whose name comes before it.",
+    "hint": "Which group does the word 'must' apply to?"
+   },
+   "hi": {
+    "stem": "The hall is free for members. Visitors must buy a ticket. Who must pay according to this notice?",
+    "options": [
+     "visitors",
+     "everyone",
+     "nobody",
+     "members only"
+    ],
+    "why": "Visitors। सूचना कहती है कि members के लिए हॉल मुफ़्त है और visitors को टिकट खरीदना होगा। किसी और से पैसे नहीं माँगे गए।",
+    "alternate": "'must buy a ticket' रेखांकित करें और देखें उससे पहले किसका नाम है।",
+    "hint": "'must' शब्द किस समूह पर लागू होता है?"
+   }
+  },
+  {
+   "id": "english-29-3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Notice: 'The library opens at 9 a.m. and closes at 5 p.m. on all days except Monday.' On which day is the library closed?",
+    "options": [
+     "Sunday",
+     "Saturday",
+     "Friday",
+     "Monday"
+    ],
+    "why": "'all days except Monday' means the library is open every day but Monday. So it is closed on Monday.",
+    "alternate": "'except' removes exactly what follows it – here, Monday.",
+    "hint": "Look for the word 'except'."
+   },
+   "hi": {
+    "stem": "Notice: 'The library opens at 9 a.m. and closes at 5 p.m. on all days except Monday.' On which day is the library closed?",
+    "options": [
+     "Sunday",
+     "Saturday",
+     "Friday",
+     "Monday"
+    ],
+    "why": "'all days except Monday' का अर्थ है सोमवार को छोड़कर हर दिन खुला। इसलिए सोमवार को बंद है।",
+    "alternate": "'except' ठीक उसी को हटाता है जो उसके बाद लिखा है – यहाँ Monday।",
+    "hint": "'except' शब्द खोजें।"
+   }
+  },
+  {
+   "id": "english-29-4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Notice: 'Students may use calculators in the physics test, but not in the mathematics test.' Which statement is true?",
+    "options": [
+     "Calculators are banned in all tests.",
+     "Calculators are allowed in the physics test.",
+     "Calculators are allowed in the mathematics test only.",
+     "Calculators are allowed in every test."
+    ],
+    "why": "The notice allows calculators in physics ('may use') and forbids them in mathematics ('but not'). Only 'allowed in the physics test' matches.",
+    "alternate": "Mark each test: physics – yes, mathematics – no. Then check each option.",
+    "hint": "Which test comes after 'but not'?"
+   },
+   "hi": {
+    "stem": "Notice: 'Students may use calculators in the physics test, but not in the mathematics test.' Which statement is true?",
+    "options": [
+     "Calculators are banned in all tests.",
+     "Calculators are allowed in the physics test.",
+     "Calculators are allowed in the mathematics test only.",
+     "Calculators are allowed in every test."
+    ],
+    "why": "सूचना physics में calculator की अनुमति देती है ('may use') और mathematics में मना करती है ('but not')। केवल 'allowed in the physics test' मेल खाता है।",
+    "alternate": "हर परीक्षा पर निशान लगाएँ: physics – हाँ, mathematics – नहीं। फिर विकल्प जाँचें।",
+    "hint": "'but not' के बाद कौन-सी परीक्षा है?"
+   }
+  },
+  {
+   "id": "english-29-5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Notice: 'Refunds are given within 7 days of purchase if the bill is shown.' Meena bought a shirt 5 days ago and has lost the bill. What follows from the notice?",
+    "options": [
+     "She will get a refund because it is within 7 days.",
+     "She can get a refund after 7 days.",
+     "She will get half the refund.",
+     "She will not get a refund under this rule."
+    ],
+    "why": "The rule has two conditions: within 7 days AND the bill shown. Meena meets the first (5 days) but not the second (no bill). So the rule does not give her a refund.",
+    "alternate": "Tick each condition: time – yes; bill – no. One 'no' is enough to fail.",
+    "hint": "How many conditions does the notice set?"
+   },
+   "hi": {
+    "stem": "Notice: 'Refunds are given within 7 days of purchase if the bill is shown.' Meena bought a shirt 5 days ago and has lost the bill. What follows from the notice?",
+    "options": [
+     "She will get a refund because it is within 7 days.",
+     "She can get a refund after 7 days.",
+     "She will get half the refund.",
+     "She will not get a refund under this rule."
+    ],
+    "why": "नियम में दो शर्तें हैं: 7 दिन के अंदर और बिल दिखाना। मीना पहली शर्त पूरी करती है (5 दिन) पर दूसरी नहीं (बिल नहीं)। इसलिए इस नियम से उसे refund नहीं मिलेगा।",
+    "alternate": "हर शर्त पर निशान लगाएँ: समय – हाँ; बिल – नहीं। एक 'नहीं' ही काफ़ी है।",
+    "hint": "सूचना कितनी शर्तें रखती है?"
+   }
+  },
+  {
+   "id": "english-29-6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Passage: 'The canteen serves lunch from 1 p.m. to 2 p.m. Staff who work the night shift may collect a packed lunch from the office before 11 a.m.' Which statement is NOT supported by the passage?",
+    "options": [
+     "Lunch is served for one hour.",
+     "Day-shift staff can also collect a packed lunch.",
+     "Night-shift staff can collect a packed lunch before 11 a.m.",
+     "The canteen serves lunch at 1:30 p.m."
+    ],
+    "why": "The packed lunch is offered only to night-shift staff; day-shift staff are never mentioned for it. The other three are supported: 1 to 2 p.m. is one hour, and 1:30 falls inside it.",
+    "alternate": "Test each option against the text and mark it stated or not stated; the odd one out is the answer.",
+    "hint": "Who exactly may collect a packed lunch?"
+   },
+   "hi": {
+    "stem": "Passage: 'The canteen serves lunch from 1 p.m. to 2 p.m. Staff who work the night shift may collect a packed lunch from the office before 11 a.m.' Which statement is NOT supported by the passage?",
+    "options": [
+     "Lunch is served for one hour.",
+     "Day-shift staff can also collect a packed lunch.",
+     "Night-shift staff can collect a packed lunch before 11 a.m.",
+     "The canteen serves lunch at 1:30 p.m."
+    ],
+    "why": "packed lunch केवल night-shift staff के लिए है; day-shift staff का इसमें कहीं ज़िक्र नहीं। बाकी तीन पाठ से साबित होते हैं: 1 से 2 बजे एक घंटा है, और 1:30 उसी के अंदर है।",
+    "alternate": "हर विकल्प को पाठ से मिलाएँ और लिखा/नहीं लिखा का निशान लगाएँ; जो अलग निकले वही उत्तर है।",
+    "hint": "packed lunch ठीक-ठीक कौन ले सकता है?"
+   }
+  },
+  {
+   "id": "english-29-7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Notice: 'Adult ticket: ₹40. Children under 5 enter free. Senior citizens pay half the adult price.' A family of two adults and one 3-year-old child visits. How much do they pay?",
+    "options": [
+     "₹40",
+     "₹100",
+     "₹120",
+     "₹80"
+    ],
+    "why": "Two adults pay 2 × ₹40 = ₹80. The child is 3, which is under 5, so the child enters free. Total ₹80. The senior-citizen line does not apply to this family.",
+    "alternate": "Go person by person: adult ₹40, adult ₹40, child ₹0.",
+    "hint": "Is a 3-year-old 'under 5'?"
+   },
+   "hi": {
+    "stem": "Notice: 'Adult ticket: ₹40. Children under 5 enter free. Senior citizens pay half the adult price.' A family of two adults and one 3-year-old child visits. How much do they pay?",
+    "options": [
+     "₹40",
+     "₹100",
+     "₹120",
+     "₹80"
+    ],
+    "why": "दो वयस्क 2 × ₹40 = ₹80 देंगे। बच्चा 3 साल का है, जो 5 से कम है, इसलिए वह मुफ़्त। कुल ₹80। senior citizen वाली पंक्ति इस परिवार पर लागू नहीं।",
+    "alternate": "एक-एक व्यक्ति गिनें: वयस्क ₹40, वयस्क ₹40, बच्चा ₹0।",
+    "hint": "क्या 3 साल का बच्चा 'under 5' है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC reading comprehension and cloze passages often ask what is 'true according to the passage', what is 'not mentioned', or what a notice allows. Wrong options are built to sound reasonable but add an unstated rule. Reading for exact conditions also helps in real life: forms, exam instructions, bank notices and job advertisements.",
+   "examples": [
+    {
+     "text": "Pickup is available after noon only.",
+     "note": "'only' limits the time: afternoon yes, morning no."
+    },
+    {
+     "text": "The hall is free for members. Visitors must buy a ticket.",
+     "note": "Two groups, two rules: only visitors pay; members do not."
+    },
+    {
+     "text": "The shop is open daily except Tuesday.",
+     "note": "'daily' covers every day; 'except' removes just one day – Tuesday."
+    },
+    {
+     "text": "Applicants must be under 30 on 1 January.",
+     "note": "'must' means compulsory; 'under 30' means less than 30, so a person who is exactly 30 does not qualify."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Most students passed the test.",
+     "note": "'most' is not 'all'. An option saying 'every student passed' is not supported."
+    },
+    {
+     "text": "The bridge was closed for repairs.",
+     "note": "Do not add a reason from your own mind, such as 'because it was old'. If the text does not say it, it is 'not stated'."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC के reading comprehension और cloze passage में अक्सर पूछा जाता है कि 'गद्यांश के अनुसार क्या सही है', 'क्या नहीं बताया गया' या कोई सूचना क्या अनुमति देती है। गलत विकल्प सुनने में ठीक लगते हैं, पर कोई अनकहा नियम जोड़ देते हैं। सटीक शर्तें पढ़ना असल जीवन में भी काम आता है: फ़ॉर्म, परीक्षा के निर्देश, बैंक की सूचना और नौकरी के विज्ञापन।",
+   "examples": [
+    {
+     "text": "Pickup is available after noon only.",
+     "note": "'only' समय को सीमित करता है: दोपहर के बाद हाँ, सुबह नहीं।"
+    },
+    {
+     "text": "The hall is free for members. Visitors must buy a ticket.",
+     "note": "दो समूह, दो नियम: केवल visitors पैसे देते हैं; members नहीं।"
+    },
+    {
+     "text": "The shop is open daily except Tuesday.",
+     "note": "'daily' में हर दिन है; 'except' केवल एक दिन हटाता है – मंगलवार।"
+    },
+    {
+     "text": "Applicants must be under 30 on 1 January.",
+     "note": "'must' का अर्थ अनिवार्य; 'under 30' का अर्थ 30 से कम, इसलिए ठीक 30 साल का व्यक्ति योग्य नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Most students passed the test.",
+     "note": "'most' का अर्थ 'all' नहीं है। 'हर छात्र पास हुआ' वाला विकल्प पाठ से साबित नहीं होता।"
+    },
+    {
+     "text": "The bridge was closed for repairs.",
+     "note": "अपने मन से कारण न जोड़ें, जैसे 'क्योंकि पुल पुराना था'। जो पाठ में नहीं लिखा, वह 'not stated' है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Five steps for any detail question",
+    "steps": [
+     "Read the question: who, when, what or how much?",
+     "Find the line in the text about it.",
+     "Underline limiting words: only, except, unless, before, after, must.",
+     "Test each option: stated, contradicted or not stated?",
+     "Choose the option the text proves – nothing added."
+    ]
+   },
+   "hi": {
+    "caption": "हर detail question के लिए पाँच कदम",
+    "steps": [
+     "प्रश्न पढ़ें: कौन, कब, क्या या कितना?",
+     "पाठ में उससे जुड़ी पंक्ति खोजें।",
+     "सीमित करने वाले शब्द रेखांकित करें: only, except, unless, before, after, must।",
+     "हर विकल्प जाँचें: लिखा है, उल्टा लिखा है या लिखा ही नहीं?",
+     "वह विकल्प चुनें जिसे पाठ साबित करे – अपनी ओर से कुछ न जोड़ें।"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Notice: 'Pickup is available after noon only.' Can you pick up your parcel at 10 a.m.?",
+    "steps": [
+     "Find the limiting words: 'after noon only'.",
+     "10 a.m. is before noon."
+    ],
+    "answer": "No – 'only' rules out any time before noon."
+   },
+   "hi": {
+    "problem": "सूचना: 'Pickup is available after noon only.' क्या आप सुबह 10 बजे पार्सल ले सकते हैं?",
+    "steps": [
+     "सीमित करने वाले शब्द खोजें: 'after noon only'।",
+     "सुबह 10 बजे दोपहर से पहले है।"
+    ],
+    "answer": "नहीं – 'only' दोपहर से पहले का हर समय बाहर कर देता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Text: 'All visitors must sign the register at the gate.' Statement: 'Visitors must show an ID card.' True, false or not stated?",
+    "steps": [
+     "What must visitors do? Sign the register.",
+     "An ID card is never mentioned.",
+     "Do not add a rule that seems normal."
+    ],
+    "answer": "Not stated – the text is silent about ID cards."
+   },
+   "hi": {
+    "problem": "पाठ: 'All visitors must sign the register at the gate.' कथन: 'Visitors must show an ID card.' सही, गलत या नहीं बताया?",
+    "steps": [
+     "visitors को क्या करना है? रजिस्टर में हस्ताक्षर।",
+     "ID card का कहीं ज़िक्र नहीं है।",
+     "कोई सामान्य लगने वाला नियम अपनी ओर से न जोड़ें।"
+    ],
+    "answer": "नहीं बताया (Not stated) – पाठ ID card पर चुप है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Rule: 'Students who score above 60 and attend 75% of classes get a certificate.' Ravi scored 80 but attended 70% of classes. Does he get a certificate?",
+    "steps": [
+     "Two conditions are joined by 'and', so both are needed.",
+     "Score: 80 is above 60 – yes.",
+     "Attendance: 70% is less than 75% – no."
+    ],
+    "answer": "No – one condition fails, so no certificate."
+   },
+   "hi": {
+    "problem": "नियम: 'Students who score above 60 and attend 75% of classes get a certificate.' रवि के 80 अंक आए पर उसकी उपस्थिति 70% रही। क्या उसे प्रमाणपत्र मिलेगा?",
+    "steps": [
+     "दो शर्तें 'and' से जुड़ी हैं, इसलिए दोनों ज़रूरी हैं।",
+     "अंक: 80, 60 से ज़्यादा है – हाँ।",
+     "उपस्थिति: 70%, 75% से कम है – नहीं।"
+    ],
+    "answer": "नहीं – एक शर्त पूरी नहीं हुई, इसलिए प्रमाणपत्र नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Notice: 'The match will start at 4 p.m. unless it rains.' It did not rain. When did the match start?",
+    "steps": [
+     "'unless it rains' = if it does not rain.",
+     "It did not rain, so the normal plan holds."
+    ],
+    "answer": "At 4 p.m."
+   },
+   "hi": {
+    "problem": "सूचना: 'The match will start at 4 p.m. unless it rains.' बारिश नहीं हुई। मैच कब शुरू हुआ?",
+    "steps": [
+     "'unless it rains' = अगर बारिश न हो।",
+     "बारिश नहीं हुई, इसलिए सामान्य योजना लागू।"
+    ],
+    "answer": "शाम 4 बजे।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Passage: 'Mohan reached the station at 8:10. The train was due at 8:00 but was 20 minutes late.' Did Mohan catch the train?",
+    "steps": [
+     "Train's real time: 8:00 + 20 minutes = 8:20.",
+     "Mohan arrived at 8:10, before 8:20."
+    ],
+    "answer": "Yes – he was 10 minutes early for the late train."
+   },
+   "hi": {
+    "problem": "गद्यांश: 'Mohan reached the station at 8:10. The train was due at 8:00 but was 20 minutes late.' क्या मोहन को ट्रेन मिली?",
+    "steps": [
+     "ट्रेन का असली समय: 8:00 + 20 मिनट = 8:20।",
+     "मोहन 8:10 पर पहुँचा, यानी 8:20 से पहले।"
+    ],
+    "answer": "हाँ – देर से आई ट्रेन से वह 10 मिनट पहले पहुँच गया।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Notice: 'The office is closed on Sundays and public holidays.' Is it open on a Saturday that is not a holiday?",
+    "steps": [
+     "List the closed days: Sundays, public holidays.",
+     "Saturday is not in the list."
+    ],
+    "answer": "Yes – only the listed days are closed."
+   },
+   "hi": {
+    "problem": "सूचना: 'The office is closed on Sundays and public holidays.' क्या ऐसे शनिवार को दफ़्तर खुला है जो छुट्टी का दिन नहीं है?",
+    "steps": [
+     "बंद रहने वाले दिन गिनें: रविवार, सार्वजनिक छुट्टियाँ।",
+     "शनिवार इस सूची में नहीं है।"
+    ],
+    "answer": "हाँ – केवल सूची वाले दिन बंद हैं।"
+   }
+  }
+ ]
+}

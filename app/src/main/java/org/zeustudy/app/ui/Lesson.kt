@@ -43,17 +43,30 @@ import org.zeustudy.app.data.Question
 import org.zeustudy.app.data.Store
 import org.zeustudy.app.data.epochDay
 import org.zeustudy.app.data.objects
+import org.zeustudy.app.data.paragraphs
 import org.zeustudy.app.domain.Learning
+import org.zeustudy.app.domain.LessonFlow
 import org.zeustudy.app.domain.Origin
 import java.util.UUID
 
-/** Stages present in this lesson, in teaching order. Optional parts are skipped when a lesson does not have them. */
+/**
+ * Stages present in this lesson, in teaching order. Optional parts are skipped when a lesson does not have them.
+ * Format v2 (a unit with `concept`): teach the concept, then worked examples, then "Your turn"; tricks come after the
+ * student has tried it. Older units keep "One idea" → tricks → worked example → solve.
+ */
 fun stagesFor(u: LessonUnit): List<String> = buildList {
     if (u.video.isNotEmpty()) add("video")
-    add("idea")
-    if (u.tricks.isNotEmpty()) add("tricks")
-    add("worked")
-    add("solve")
+    if (u.concept != null) {
+        add("concept")
+        if (u.worked.isNotEmpty()) add("worked")
+        add("solve")
+        if (u.tricks.isNotEmpty()) add("tricks")
+    } else {
+        add("idea")
+        if (u.tricks.isNotEmpty()) add("tricks")
+        add("worked")
+        add("solve")
+    }
     if (u.cards.size >= 3 || u.pairs.size >= 3 || u.truths.size >= 3) add("play")
     if (u.activity != null) add("place")
     if (u.questions.size >= 4) add("quiz")
@@ -68,6 +81,16 @@ private fun questionSlots(l: Learning, u: LessonUnit, count: Int, exclude: Set<S
         if (used.add(q.id)) out.put(JSONObject().put("q", q.id))
     }
     return out
+}
+
+/** "Your turn" slots: format v2 picks 3 to 5 questions easy → hard by level; older units keep two picked questions. */
+private fun solveSlots(l: Learning, u: LessonUnit): JSONArray {
+    if (u.concept == null) return questionSlots(l, u, minOf(2, u.questions.size), emptySet())
+    val count = LessonFlow.solveCount(u.questions.size)
+    val seen = l.store.seenQuestions(u.id)
+    val ladder = LessonFlow.ladder(u.questions, count, seen = { seen[it.id] ?: 0L })
+        ?: return questionSlots(l, u, count, emptySet())
+    return JSONArray().apply { ladder.forEach { put(JSONObject().put("q", it.id)) } }
 }
 
 @Composable
@@ -91,15 +114,25 @@ fun LessonScreen(model: AppModel, unitId: String, originName: String, exit: () -
     @Suppress("UNUSED_VARIABLE") val t = tick
     val data = run.data
     fun save(change: JSONObject.() -> Unit) { data.change(); store.saveRun(r = run); tick++; model.touch() }
-    val stage = data.optString("stage", stages.first()).takeIf { it in stages } ?: stages.first()
+    val stage = LessonFlow.resolveStage(data.optString("stage").ifEmpty { null }, stages)
+    val screens = remember(unit) { LessonFlow.conceptScreens(unit) }
+    val cstep = data.optInt("cstep", 0).coerceIn(0, (screens.size - 1).coerceAtLeast(0))
+    val cpara = data.optInt("cpara", 1)
+    val wex = data.optInt("wex", 0).coerceIn(0, (unit.worked.size - 1).coerceAtLeast(0))
+    fun wshown(i: Int) = data.optJSONObject("wsteps")?.optInt("$i", 0) ?: 0
     val revealed = data.optInt("revealed", 1)   // plain value so the worked example redraws on each step (strong skipping)
     fun next() {
         val i = stages.indexOf(stage)
         val n = stages.getOrNull(i + 1) ?: "end"
         if (stages.indexOf(n) > stages.indexOf("solve") && store.states()[unit.id]?.finished == null) l.finishLesson(unit)
         if (n == "end") { l.checkBadges(); model.changed() }
-        save { put("stage", n) }
+        save {
+            if (n == "solve" && optJSONObject("solve") == null) put("solve", JSONObject().put("slots", solveSlots(l, unit)).put("cursor", 0))
+            put("stage", n)
+        }
     }
+    // A run saved mid-way may sit on "solve" without slots (e.g. an older version, or a stage list that changed): add them.
+    LaunchedEffect(stage) { if (stage == "solve" && data.optJSONObject("solve") == null) save { put("solve", JSONObject().put("slots", solveSlots(l, unit)).put("cursor", 0)) } }
     var hindi by rememberSaveable { mutableStateOf(model.hindi) }
     var reporting by remember { mutableStateOf(false) }
 
@@ -115,9 +148,11 @@ fun LessonScreen(model: AppModel, unitId: String, originName: String, exit: () -
                 LangToggle { hindi = !hindi; model.touch() }
                 IconAction(Icons.flag, tr("समस्या बताएँ", "Report an issue")) { reporting = true }
             }
-            Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 8.dp),
+            val scroll = rememberScrollState()
+            LaunchedEffect(stage, cstep, wex) { scroll.scrollTo(0) }
+            Column(Modifier.weight(1f).verticalScroll(scroll).padding(horizontal = 20.dp, vertical = 8.dp),
                 verticalArrangement = Arrangement.spacedBy(14.dp)) {
-                Eyebrow(stage)
+                Eyebrow(stage, unit.concept != null)
                 when (stage) {
                     "video" -> VideoStage(model, unit, hindi)
                     "idea" -> ClayCard {
@@ -139,7 +174,9 @@ fun LessonScreen(model: AppModel, unitId: String, originName: String, exit: () -
                             } else Btn(tr("क्यों और कब नहीं", "Why, and when not"), kind = BtnKind.TEXT) { open = true; model.touch() }
                         }
                     }
-                    "worked" -> ClayCard {
+                    "concept" -> ConceptStage(unit, hindi, screens, cstep, cpara, l.catalog.chapter(unit.chapter)?.name?.pick(hindi).orEmpty())
+                    "worked" -> if (unit.concept != null) WorkedStage(unit.worked.map { it.pick(hindi) }, wex, ::wshown) { i -> save { put("wex", i) } }
+                    else ClayCard {
                         side.example.take(revealed.coerceAtLeast(1)).forEachIndexed { i, line ->
                             Row(verticalAlignment = Alignment.Top) {
                                 Box(Modifier.size(28.dp).clip(CircleShape).background(if (i == 0) z.greySoft else z.accentSoft), contentAlignment = Alignment.Center) {
@@ -166,15 +203,38 @@ fun LessonScreen(model: AppModel, unitId: String, originName: String, exit: () -
             Column(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 12.dp).navigationBarsPadding(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 when (stage) {
                     "video" -> {
-                        Btn(tr("आगे: विचार समझें", "Next: the idea"), Modifier.fillMaxWidth()) { next() }
+                        Btn(if (unit.concept != null) tr("आगे: अवधारणा समझें", "Next: understand the concept") else tr("आगे: विचार समझें", "Next: the idea"),
+                            Modifier.fillMaxWidth()) { next() }
                         if (!isOnline(ctx)) Muted(tr("वीडियो के लिए इंटरनेट चाहिए। बाकी पाठ बिना इंटरनेट चलेगा।", "The video needs internet. The rest of the lesson works offline."))
                     }
-                    "worked" -> {
-                        if (revealed < side.example.size) Btn(tr("अगला चरण", "Next step"), Modifier.fillMaxWidth()) { save { put("revealed", revealed + 1) } }
-                        else Btn(tr("खुद हल करें", "Solve it yourself"), Modifier.fillMaxWidth()) {
-                            save { put("solve", JSONObject().put("slots", questionSlots(l, unit, minOf(2, unit.questions.size), emptySet())).put("cursor", 0)) }
-                            next()
+                    "concept" -> if (screens.getOrNull(cstep) == "check") {
+                        Btn(tr("हाँ, समझ आ गया", "Yes, I understand"), Modifier.fillMaxWidth(), leading = Icons.check) { next() }
+                        Btn(tr("फिर से समझाएँ", "Explain again"), Modifier.fillMaxWidth(), BtnKind.SECONDARY, leading = Icons.review) {
+                            save { put("cstep", 0).put("cpara", 1).put("again", optInt("again", 0) + 1) }
                         }
+                    } else Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        if (cstep > 0) Btn(tr("पीछे", "Back"), Modifier.weight(1f), BtnKind.SECONDARY) { save { put("cstep", cstep - 1) } }
+                        val paras = paragraphs(side.idea).size
+                        Btn(tr("आगे", "Next"), Modifier.weight(2f)) {
+                            if (screens.getOrNull(cstep) == "understand" && cpara < paras) save { put("cpara", cpara + 1) }
+                            else save { put("cstep", cstep + 1) }
+                        }
+                    }
+                    "worked" -> if (unit.concept != null) {
+                        val w = unit.worked.getOrNull(wex)?.pick(hindi)
+                        val shown = wshown(wex)
+                        if (w != null && shown < w.reveals) Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Btn(tr("अगला चरण", "Next step") + " (${shown + 1}/${w.reveals})", Modifier.weight(2f)) {
+                                save { put("wsteps", (optJSONObject("wsteps") ?: JSONObject()).put("$wex", shown + 1)) }
+                            }
+                            Btn(tr("सब दिखाएँ", "Show all"), Modifier.weight(1f), BtnKind.TEXT) {
+                                save { put("wsteps", (optJSONObject("wsteps") ?: JSONObject()).put("$wex", w.reveals)) }
+                            }
+                        } else if (wex < unit.worked.lastIndex) Btn(tr("अगला उदाहरण", "Next example"), Modifier.fillMaxWidth()) { save { put("wex", wex + 1) } }
+                        else Btn(tr("अब खुद हल करें", "Your turn"), Modifier.fillMaxWidth()) { next() }
+                    } else {
+                        if (revealed < side.example.size) Btn(tr("अगला चरण", "Next step"), Modifier.fillMaxWidth()) { save { put("revealed", revealed + 1) } }
+                        else Btn(tr("खुद हल करें", "Solve it yourself"), Modifier.fillMaxWidth()) { next() }
                     }
                     "solve" -> if (roundDone(data, "solve")) Btn(tr("आगे", "Continue"), Modifier.fillMaxWidth()) {
                         if ("quiz" in stages) {
@@ -197,7 +257,7 @@ fun LessonScreen(model: AppModel, unitId: String, originName: String, exit: () -
                         }
                     }
                     else -> Btn(when (stage) { "idea" -> if ("tricks" in stages) tr("आसान ट्रिक देखें", "See the easy tricks") else tr("उदाहरण देखें", "See an example")
-                        "tricks" -> tr("उदाहरण देखें", "See an example"); "play", "place" -> tr("आगे", "Continue"); else -> tr("पाठ पूरा करें", "Finish lesson") },
+                        "tricks" -> if (unit.concept != null) tr("आगे", "Continue") else tr("उदाहरण देखें", "See an example"); "play", "place" -> tr("आगे", "Continue"); else -> tr("पाठ पूरा करें", "Finish lesson") },
                         Modifier.fillMaxWidth()) { next() }
                 }
             }
@@ -207,11 +267,12 @@ fun LessonScreen(model: AppModel, unitId: String, originName: String, exit: () -
 }
 
 @Composable
-private fun Eyebrow(stage: String) {
+private fun Eyebrow(stage: String, v2: Boolean) {
     val z = LocalZeu.current
     val label = when (stage) {
         "video" -> tr("वीडियो से समझें", "Watch"); "idea" -> tr("एक विचार", "One idea"); "tricks" -> tr("आसान ट्रिक", "Easy tricks")
-        "worked" -> tr("हल किया उदाहरण", "Worked example"); "solve" -> tr("खुद हल करें", "Your turn"); "play" -> tr("खेलकर याद करें", "Play to remember")
+        "concept" -> tr("अवधारणा समझें", "Understand the concept")
+        "worked" -> if (v2) tr("हल किए उदाहरण", "Worked examples") else tr("हल किया उदाहरण", "Worked example"); "solve" -> tr("खुद हल करें", "Your turn"); "play" -> tr("खेलकर याद करें", "Play to remember")
         "place" -> tr("सही जगह पर रखें", "Put it in place"); "quiz" -> tr("छोटा क्विज़", "Quick quiz"); "summary" -> tr("याद रखें", "Remember"); else -> ""
     }
     if (label.isNotEmpty()) Text(label, style = Type.eyebrow, color = z.accentInk)
@@ -283,7 +344,10 @@ private fun Round(model: AppModel, runId: String, unit: LessonUnit, data: JSONOb
         val improved = slot.optBoolean("improved")
         val correct = slot.optBoolean("correct")
         ClayCard(Modifier.bringIntoViewRequester(requester)) {
-            Muted("${i + 1} / ${slots.size}")
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Muted("${i + 1} / ${slots.size}", Modifier.weight(1f))
+                if (!quiz) LevelPill(q.level)
+            }
             QuestionBlock(q, picked, answered, { p -> slot.put("pick", p); saved() }) { model.touch() }
             if (!answered && hinted) HintBox(q.side(hindi).hint)
             if (answered) {

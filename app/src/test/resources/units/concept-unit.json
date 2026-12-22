@@ -1,0 +1,45 @@
+{
+  "id": "u-english-subject-agreement", "version": 2, "subject": "english", "chapter": "agreement", "order": 1,
+  "en": { "title": "Subject-verb agreement",
+          "idea": "A verb must agree with its subject in number.\n\nFind the main noun first; ignore the words between it and the verb.\n\n  \n\nA singular subject takes a singular verb.",
+          "example": ["The key to the lockers ___ missing.", "Main noun: key", "is"] },
+  "hi": { "title": "कर्ता-क्रिया मेल",
+          "idea": "क्रिया अपने कर्ता से वचन में मेल खाती है।\n\nपहले मुख्य संज्ञा खोजें।\n\nएकवचन कर्ता के साथ एकवचन क्रिया।",
+          "example": ["The key to the lockers ___ missing.", "मुख्य संज्ञा: key", "is"] },
+  "concept": {
+    "en": { "why": "Agreement errors are among the most common questions in SSC English. Spotting the real subject saves marks.",
+            "examples": [ { "text": "The key to the lockers is missing.", "note": "The main noun is 'key' (singular), so 'is'." },
+                          { "text": "The boys play.", "note": "Plural subject, plural verb." },
+                          { "text": "She writes daily.", "note": "Third person singular takes -s." } ],
+            "exceptions": [ { "text": "Each of the boys is here.", "note": "'Each' is singular." } ] },
+    "hi": { "why": "SSC अंग्रेज़ी में मेल की गलतियाँ सबसे आम सवालों में हैं।",
+            "examples": [ { "text": "The key to the lockers is missing.", "note": "मुख्य संज्ञा 'key' एकवचन है।" },
+                          { "text": "The boys play.", "note": "बहुवचन कर्ता, बहुवचन क्रिया।" },
+                          { "text": "She writes daily.", "note": "तृतीय पुरुष एकवचन में -s।" } ],
+            "exceptions": [ { "text": "Each of the boys is here.", "note": "'Each' एकवचन है।" } ] },
+    "picture": { "type": "parts",
+      "en": { "caption": "Tap each part", "parts": [ { "text": "The key", "tag": "subject" }, { "text": "to the lockers", "tag": "extra words" }, { "text": "is", "tag": "verb" } ] },
+      "hi": { "caption": "हर भाग दबाएँ", "parts": [ { "text": "The key", "tag": "कर्ता" }, { "text": "to the lockers", "tag": "बीच के शब्द" }, { "text": "is", "tag": "क्रिया" } ] } }
+  },
+  "worked": [
+    { "en": { "problem": "The list of items ___ on the desk.", "steps": ["Find the main noun: list", "List is singular"], "answer": "is" },
+      "hi": { "problem": "The list of items ___ on the desk.", "steps": ["मुख्य संज्ञा: list", "list एकवचन है"], "answer": "is" } },
+    { "en": { "problem": "Neither of them ___ ready.", "steps": ["'Neither' is singular"], "answer": "is" },
+      "hi": { "problem": "Neither of them ___ ready.", "steps": ["'Neither' एकवचन है"], "answer": "is" } },
+    { "en": { "problem": "", "steps": [], "answer": "x" }, "hi": { "problem": "", "steps": [], "answer": "x" } },
+    "not an object",
+    { "en": { "problem": "The dogs ___ loudly.", "steps": ["Dogs is plural"], "answer": "bark" },
+      "hi": { "problem": "The dogs ___ loudly.", "steps": ["dogs बहुवचन है"], "answer": "bark" } },
+    { "en": { "problem": "My friend and I ___ late.", "steps": ["Two subjects joined by 'and'", "Plural"], "answer": "are" },
+      "hi": { "problem": "My friend and I ___ late.", "steps": ["'and' से जुड़े दो कर्ता", "बहुवचन"], "answer": "are" } }
+  ],
+  "questions": [
+    { "id": "q1", "level": 1, "answer": 0, "en": { "stem": "s", "options": ["a","b"], "why": "w" }, "hi": { "stem": "s", "options": ["a","b"], "why": "w" } },
+    { "id": "q2", "level": 3, "answer": 0, "en": { "stem": "s", "options": ["a","b"], "why": "w" }, "hi": { "stem": "s", "options": ["a","b"], "why": "w" } },
+    { "id": "q3", "level": 2, "answer": 0, "en": { "stem": "s", "options": ["a","b"], "why": "w" }, "hi": { "stem": "s", "options": ["a","b"], "why": "w" } },
+    { "id": "q4", "level": 2, "answer": 0, "en": { "stem": "s", "options": ["a","b"], "why": "w" }, "hi": { "stem": "s", "options": ["a","b"], "why": "w" } },
+    { "id": "q5", "level": 9, "answer": 0, "en": { "stem": "s", "options": ["a","b"], "why": "w" }, "hi": { "stem": "s", "options": ["a","b"], "why": "w" } },
+    { "id": "q6", "level": 1, "answer": 0, "en": { "stem": "s", "options": ["a","b"], "why": "w" }, "hi": { "stem": "s", "options": ["a","b"], "why": "w" } },
+    { "id": "q7", "level": 3, "answer": 0, "en": { "stem": "s", "options": ["a","b"], "why": "w" }, "hi": { "stem": "s", "options": ["a","b"], "why": "w" } }
+  ]
+}

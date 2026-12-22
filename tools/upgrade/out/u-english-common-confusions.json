@@ -1,0 +1,451 @@
+{
+ "id": "u-english-common-confusions",
+ "subject": "english",
+ "chapter": "vocabulary",
+ "en": {
+  "title": "Commonly confused words: accept / except and more",
+  "idea": "Some English words sound almost the same but have different meanings and do different jobs in a sentence. A classic pair: accept (a verb) means to receive or agree to something willingly – 'I accept your offer.' except (usually a preposition) means leaving out or excluding – 'Everyone came except Ravi.'\n\nThe secret is to check the job the blank needs. 'accept' is an action, so it comes after a subject or after 'to': 'She accepted the gift', 'ready to accept'. 'except' comes just before the thing that is left out, usually after a group word like all, every or everyone: 'all except one'.\n\nOther pairs SSC often tests: affect (verb: to influence) / effect (noun: result); advice (noun) / advise (verb); lose (verb: fail to keep) / loose (adjective: not tight); principal (head of a school; main) / principle (rule or belief); stationary (not moving) / stationery (pens, paper).\n\nMethod: 1) Read the whole sentence. 2) Ask what the blank needs: an action (verb), a thing (noun), a describing word (adjective) or a 'leaving out' word. 3) Match the meaning. 4) Put the word back and read again. Memory tricks: except and exclude both start with 'ex'; stationEry has E for envelopes.\n\nExample: 'All the students ___ Meena passed.' Meena is left out of the group, so 'except'.",
+  "example": [
+   "She ___ the job offer happily. (accepted / excepted)",
+   "After 'She' we need an action.",
+   "She took the offer gladly – receive willingly.",
+   "accepted – she received the offer."
+  ]
+ },
+ "hi": {
+  "title": "अक्सर उलझाने वाले शब्द: accept / except आदि",
+  "idea": "अंग्रेज़ी के कुछ शब्द सुनने में लगभग एक जैसे होते हैं, पर उनके अर्थ और वाक्य में काम अलग होते हैं। एक प्रसिद्ध जोड़ी: accept (क्रिया) का अर्थ है किसी चीज़ को खुशी से लेना या मान लेना – 'I accept your offer.' except (आमतौर पर preposition) का अर्थ है छोड़कर, अलग रखकर – 'Everyone came except Ravi.'\n\nराज़ यह है कि खाली जगह को किस काम का शब्द चाहिए, यह देखें। 'accept' एक काम है, इसलिए यह कर्ता के बाद या 'to' के बाद आता है: 'She accepted the gift', 'ready to accept'। 'except' उस चीज़ से ठीक पहले आता है जिसे छोड़ा जा रहा है, अक्सर all, every या everyone जैसे समूह वाले शब्द के बाद: 'all except one'।\n\nSSC में पूछी जाने वाली दूसरी जोड़ियाँ: affect (क्रिया: असर डालना) / effect (संज्ञा: परिणाम); advice (संज्ञा: सलाह) / advise (क्रिया: सलाह देना); lose (क्रिया: खो देना) / loose (विशेषण: ढीला); principal (प्रधानाचार्य; मुख्य) / principle (नियम, सिद्धांत); stationary (स्थिर, न चलने वाला) / stationery (कलम, कागज़)।\n\nतरीका: 1) पूरा वाक्य पढ़ें। 2) पूछें कि खाली जगह को क्या चाहिए: काम (क्रिया), चीज़ (संज्ञा), गुण बताने वाला शब्द (विशेषण) या 'छोड़कर' वाला शब्द। 3) अर्थ मिलाएँ। 4) शब्द रखकर दोबारा पढ़ें। याद रखने की तरकीब: except और exclude दोनों 'ex' से शुरू; stationEry में E यानी envelopes।\n\nउदाहरण: 'All the students ___ Meena passed.' मीना को समूह से अलग रखा गया है, इसलिए 'except'।",
+  "example": [
+   "She ___ the job offer happily. (accepted / excepted)",
+   "'She' के बाद एक काम चाहिए।",
+   "उसने प्रस्ताव खुशी से लिया – स्वीकार करना।",
+   "accepted – उसने प्रस्ताव स्वीकार किया।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-27-1",
+   "answer": 1,
+   "en": {
+    "stem": "We ___ your invitation with pleasure.",
+    "options": [
+     "except",
+     "accept"
+    ],
+    "why": "We accept your invitation with pleasure. — 'accept' means to receive willingly; here 'We' are agreeing to come.",
+    "alternate": "Is someone agreeing to something, or is something being left out?",
+    "hint": "After 'We' an action is needed."
+   },
+   "hi": {
+    "stem": "We ___ your invitation with pleasure.",
+    "options": [
+     "except",
+     "accept"
+    ],
+    "why": "We accept your invitation with pleasure. — 'accept' का अर्थ खुशी से स्वीकार करना; यहाँ 'We' आने के लिए हाँ कह रहे हैं।",
+    "alternate": "कोई किसी बात के लिए हाँ कह रहा है, या कुछ छोड़ा जा रहा है?",
+    "hint": "'We' के बाद एक काम चाहिए।"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-27-2",
+   "answer": 1,
+   "en": {
+    "stem": "All counters ___ the last one are open.",
+    "options": [
+     "accept",
+     "except"
+    ],
+    "why": "All counters except the last one are open. — 'except' means leaving out; the last counter is not open.",
+    "alternate": "Read it as 'All counters, but not the last one, are open'.",
+    "hint": "After 'All counters', which word leaves one out?"
+   },
+   "hi": {
+    "stem": "All counters ___ the last one are open.",
+    "options": [
+     "accept",
+     "except"
+    ],
+    "why": "All counters except the last one are open. — 'except' का अर्थ छोड़कर; आखिरी काउंटर खुला नहीं है।",
+    "alternate": "ऐसे पढ़ें: 'सब काउंटर, आखिरी को छोड़कर, खुले हैं'।",
+    "hint": "'All counters' के बाद कौन-सा शब्द एक को अलग करता है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-27-3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Too much screen time can ___ your eyesight.",
+    "options": [
+     "affect",
+     "effect",
+     "effects",
+     "affection"
+    ],
+    "why": "After 'can' we need a verb meaning 'to influence or harm' → affect.",
+    "alternate": "'effect' is mostly a noun (a result); 'affection' means love.",
+    "hint": "What kind of word follows 'can'?"
+   },
+   "hi": {
+    "stem": "Too much screen time can ___ your eyesight.",
+    "options": [
+     "affect",
+     "effect",
+     "effects",
+     "affection"
+    ],
+    "why": "'can' के बाद 'असर डालना' वाली क्रिया चाहिए → affect।",
+    "alternate": "'effect' ज़्यादातर संज्ञा (परिणाम) है; 'affection' का अर्थ प्रेम।",
+    "hint": "'can' के बाद किस तरह का शब्द आता है?"
+   }
+  },
+  {
+   "id": "english-27-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The doctor ___ me to drink more water.",
+    "options": [
+     "adviced",
+     "advice",
+     "advised",
+     "advices"
+    ],
+    "why": "We need the past form of the verb 'advise' → advised. 'advice' is the noun; 'adviced' is not a word.",
+    "alternate": "Verb has s (advise), noun has c (advice).",
+    "hint": "Is the blank an action done by the doctor?"
+   },
+   "hi": {
+    "stem": "The doctor ___ me to drink more water.",
+    "options": [
+     "adviced",
+     "advice",
+     "advised",
+     "advices"
+    ],
+    "why": "क्रिया 'advise' का भूतकाल चाहिए → advised। 'advice' संज्ञा है; 'adviced' कोई शब्द नहीं।",
+    "alternate": "क्रिया में s (advise), संज्ञा में c (advice)।",
+    "hint": "क्या खाली जगह डॉक्टर का किया हुआ काम है?"
+   }
+  },
+  {
+   "id": "english-27-5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Hold the rope tightly; do not let it come ___.",
+    "options": [
+     "loose",
+     "lose",
+     "loss",
+     "lost"
+    ],
+    "why": "We need a describing word meaning 'not tight' → loose. 'lose' is a verb, 'loss' is a noun.",
+    "alternate": "The opposite of 'tightly' gives the meaning: not tight.",
+    "hint": "Loose has two o’s, like a loose knot."
+   },
+   "hi": {
+    "stem": "Hold the rope tightly; do not let it come ___.",
+    "options": [
+     "loose",
+     "lose",
+     "loss",
+     "lost"
+    ],
+    "why": "'ढीला' अर्थ वाला विशेषण चाहिए → loose। 'lose' क्रिया है, 'loss' संज्ञा।",
+    "alternate": "'tightly' का उल्टा अर्थ देता है: ढीला।",
+    "hint": "Loose में दो o हैं, जैसे ढीली गाँठ।"
+   }
+  },
+  {
+   "id": "english-27-6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Spot the error: (A) The principle of our college / (B) has accepted / (C) all the suggestions except one. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "The head of a college is the 'principal'; 'principle' means a rule. (B) 'accepted' and (C) 'except' are used correctly.",
+    "alternate": "Check each confusable word: principle, accepted, except.",
+    "hint": "Is the subject a person or a rule?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The principle of our college / (B) has accepted / (C) all the suggestions except one. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "कॉलेज का मुखिया 'principal' है; 'principle' का अर्थ नियम है। (B) में 'accepted' और (C) में 'except' सही हैं।",
+    "alternate": "हर उलझाने वाला शब्द जाँचें: principle, accepted, except।",
+    "hint": "कर्ता कोई व्यक्ति है या नियम?"
+   }
+  },
+  {
+   "id": "english-27-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "The office has run out of ___; please order pens, paper and files.",
+    "options": [
+     "stationery",
+     "stationary",
+     "stationeries",
+     "stationory"
+    ],
+    "why": "Writing materials are 'stationery' (with e). 'stationary' means not moving; the other two are not correct spellings.",
+    "alternate": "stationEry – E for envelopes; stationAry – A for 'at rest'.",
+    "hint": "The sentence talks about pens and paper, not about standing still."
+   },
+   "hi": {
+    "stem": "The office has run out of ___; please order pens, paper and files.",
+    "options": [
+     "stationery",
+     "stationary",
+     "stationeries",
+     "stationory"
+    ],
+    "why": "लिखने का सामान 'stationery' (e वाला) है। 'stationary' का अर्थ स्थिर; बाकी दो सही spelling नहीं हैं।",
+    "alternate": "stationEry – E यानी envelopes; stationAry – A यानी 'at rest' (रुका हुआ)।",
+    "hint": "वाक्य कलम-कागज़ की बात करता है, रुके रहने की नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "A wrong word of this kind changes the whole meaning: 'I except your offer' says you are leaving the offer out, not taking it. SSC tests these pairs in fill in the blanks, error spotting, spelling and 'choose the correctly used word' questions. The same pairs appear in letters, notices and office work, so learning them helps beyond the exam.",
+   "examples": [
+    {
+     "text": "I accept your invitation.",
+     "note": "accept = receive willingly; it is the action done by 'I'."
+    },
+    {
+     "text": "All the shops except the chemist were closed.",
+     "note": "except = leaving out; the chemist was not closed."
+    },
+    {
+     "text": "Noise affects my sleep.",
+     "note": "affect is a verb: noise influences my sleep."
+    },
+    {
+     "text": "The medicine had a quick effect.",
+     "note": "effect is a noun (result); it comes after 'a quick'."
+    },
+    {
+     "text": "Please buy some stationery for the office.",
+     "note": "stationery = writing materials such as pens, paper and envelopes."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The new manager effected many changes.",
+     "note": "'effect' can also be a formal verb meaning 'to bring about'. 'affected many changes' would mean 'influenced' them – a different meaning."
+    },
+    {
+     "text": "My advice is to rest. / I advise you to rest.",
+     "note": "advice (with c) is a noun and is uncountable: say 'some advice', not 'an advice'. advise (with s) is the verb."
+    }
+   ]
+  },
+  "hi": {
+   "why": "ऐसा गलत शब्द पूरा अर्थ बदल देता है: 'I except your offer' का अर्थ हुआ कि आप प्रस्ताव को छोड़ रहे हैं, ले नहीं रहे। SSC इन जोड़ियों को रिक्त स्थान, error spotting, spelling और 'सही प्रयुक्त शब्द चुनें' वाले प्रश्नों में पूछता है। यही जोड़ियाँ पत्र, सूचना और दफ़्तर के काम में भी आती हैं, इसलिए यह परीक्षा के बाद भी काम आता है।",
+   "examples": [
+    {
+     "text": "I accept your invitation.",
+     "note": "accept = खुशी से स्वीकार करना; यह 'I' का किया हुआ काम है।"
+    },
+    {
+     "text": "All the shops except the chemist were closed.",
+     "note": "except = छोड़कर; दवा की दुकान बंद नहीं थी।"
+    },
+    {
+     "text": "Noise affects my sleep.",
+     "note": "affect क्रिया है: शोर मेरी नींद पर असर डालता है।"
+    },
+    {
+     "text": "The medicine had a quick effect.",
+     "note": "effect संज्ञा (परिणाम) है; यह 'a quick' के बाद आया है।"
+    },
+    {
+     "text": "Please buy some stationery for the office.",
+     "note": "stationery = लिखने का सामान जैसे कलम, कागज़, लिफ़ाफ़े।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The new manager effected many changes.",
+     "note": "'effect' औपचारिक क्रिया के रूप में भी आता है, अर्थ 'लागू करना / करवाना'। 'affected many changes' का अर्थ होता 'असर डाला' – अलग अर्थ।"
+    },
+    {
+     "text": "My advice is to rest. / I advise you to rest.",
+     "note": "advice (c वाला) संज्ञा है और गिना नहीं जाता: 'some advice' कहें, 'an advice' नहीं। advise (s वाला) क्रिया है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Same sound, different job",
+    "left": {
+     "title": "accept (verb)",
+     "items": [
+      "= receive or agree willingly",
+      "comes after a subject: I / she accept(s)",
+      "accept an offer, a gift, an apology"
+     ]
+    },
+    "right": {
+     "title": "except (preposition)",
+     "items": [
+      "= leaving out, excluding",
+      "comes after all / every / everyone",
+      "all except one"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "आवाज़ एक जैसी, काम अलग",
+    "left": {
+     "title": "accept (क्रिया)",
+     "items": [
+      "= खुशी से लेना या मानना",
+      "कर्ता के बाद: I / she accept(s)",
+      "accept an offer, a gift, an apology"
+     ]
+    },
+    "right": {
+     "title": "except (preposition)",
+     "items": [
+      "= छोड़कर, अलग रखकर",
+      "all / every / everyone के बाद",
+      "all except one"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "She ___ the job offer happily. (accepted / excepted)",
+    "steps": [
+     "After 'She' we need an action.",
+     "She took the offer gladly – receive willingly."
+    ],
+    "answer": "accepted – she received the offer."
+   },
+   "hi": {
+    "problem": "She ___ the job offer happily. (accepted / excepted)",
+    "steps": [
+     "'She' के बाद एक काम चाहिए।",
+     "उसने प्रस्ताव खुशी से लिया – स्वीकार करना।"
+    ],
+    "answer": "accepted – उसने प्रस्ताव स्वीकार किया।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Everyone ___ the driver got off the bus. (accept / except)",
+    "steps": [
+     "'Everyone' is a group; the driver is left out.",
+     "A leaving-out word is needed."
+    ],
+    "answer": "except – the driver stayed on the bus."
+   },
+   "hi": {
+    "problem": "Everyone ___ the driver got off the bus. (accept / except)",
+    "steps": [
+     "'Everyone' एक समूह है; ड्राइवर को अलग रखा गया है।",
+     "'छोड़कर' वाला शब्द चाहिए।"
+    ],
+    "answer": "except – ड्राइवर बस में ही रहा।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The cold weather may ___ the crops. (affect / effect)",
+    "steps": [
+     "After 'may' we need a verb.",
+     "Meaning: influence or harm the crops."
+    ],
+    "answer": "affect – a verb meaning to influence."
+   },
+   "hi": {
+    "problem": "The cold weather may ___ the crops. (affect / effect)",
+    "steps": [
+     "'may' के बाद क्रिया चाहिए।",
+     "अर्थ: फ़सल पर असर डालना।"
+    ],
+    "answer": "affect – असर डालने वाली क्रिया।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: My new shoes are too lose for me.",
+    "steps": [
+     "After 'too' we need a describing word.",
+     "'lose' is a verb (to fail to keep).",
+     "The meaning 'not tight' = loose."
+    ],
+    "answer": "'lose' → 'loose'."
+   },
+   "hi": {
+    "problem": "गलती खोजें: My new shoes are too lose for me.",
+    "steps": [
+     "'too' के बाद गुण बताने वाला शब्द चाहिए।",
+     "'lose' क्रिया है (खो देना)।",
+     "'ढीला' का अर्थ = loose।"
+    ],
+    "answer": "'lose' → 'loose'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Choose the correct sentence: (a) He gave me a good advise. (b) He gave me a good advice. (c) He gave me some good advice.",
+    "steps": [
+     "After 'good' we need a noun → advice, not advise.",
+     "'advice' is uncountable, so no 'a'."
+    ],
+    "answer": "(c) He gave me some good advice."
+   },
+   "hi": {
+    "problem": "सही वाक्य चुनें: (a) He gave me a good advise. (b) He gave me a good advice. (c) He gave me some good advice.",
+    "steps": [
+     "'good' के बाद संज्ञा चाहिए → advice, advise नहीं।",
+     "'advice' गिनी नहीं जाती, इसलिए 'a' नहीं।"
+    ],
+    "answer": "(c) He gave me some good advice."
+   }
+  },
+  {
+   "en": {
+    "problem": "The ___ of the school is strict about the ___ of honesty. (principal / principle)",
+    "steps": [
+     "First blank: a person who heads a school → principal.",
+     "Second blank: a rule or value → principle."
+    ],
+    "answer": "principal … principle."
+   },
+   "hi": {
+    "problem": "The ___ of the school is strict about the ___ of honesty. (principal / principle)",
+    "steps": [
+     "पहली जगह: स्कूल का मुखिया → principal।",
+     "दूसरी जगह: नियम या मूल्य → principle।"
+    ],
+    "answer": "principal … principle।"
+   }
+  }
+ ]
+}

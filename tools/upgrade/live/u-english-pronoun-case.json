@@ -1,0 +1,81 @@
+{
+ "id": "u-english-pronoun-case",
+ "subject": "english",
+ "chapter": "pronouns",
+ "en": {
+  "title": "Pronoun case",
+  "idea": "A preposition takes an object pronoun, even inside a pair.",
+  "example": [
+   "The form is for her and me. → for me"
+  ]
+ },
+ "hi": {
+  "title": "सर्वनाम का रूप",
+  "idea": "Preposition के बाद object pronoun आता है, भले वहाँ दो व्यक्ति हों।",
+  "example": [
+   "The form is for her and me. → for me"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-10-1",
+   "answer": 3,
+   "en": {
+    "stem": "The officer gave directions to Ravi and ___.",
+    "options": [
+     "I",
+     "mine",
+     "my",
+     "me"
+    ],
+    "why": "The officer gave directions to Ravi and me. — A preposition takes an object pronoun, even inside a pair.",
+    "alternate": "Temporarily remove the other person. Check whether for I sounds grammatical.",
+    "hint": "A preposition takes an object pronoun, even inside a pair."
+   },
+   "hi": {
+    "stem": "The officer gave directions to Ravi and ___.",
+    "options": [
+     "I",
+     "mine",
+     "my",
+     "me"
+    ],
+    "why": "The officer gave directions to Ravi and me. — Preposition के बाद object pronoun आता है, भले वहाँ दो व्यक्ति हों।",
+    "alternate": "दूसरे व्यक्ति का नाम हटाकर देखें। for I की जगह for me बोलें।",
+    "hint": "Preposition के बाद object pronoun आता है, भले वहाँ दो व्यक्ति हों।"
+   }
+  },
+  {
+   "id": "english-10-2",
+   "answer": 1,
+   "en": {
+    "stem": "The discussion stayed between ___ and me.",
+    "options": [
+     "hers",
+     "her",
+     "herself",
+     "she"
+    ],
+    "why": "The discussion stayed between her and me. — A preposition takes an object pronoun, even inside a pair.",
+    "alternate": "Temporarily remove the other person. Check whether for I sounds grammatical.",
+    "hint": "A preposition takes an object pronoun, even inside a pair."
+   },
+   "hi": {
+    "stem": "The discussion stayed between ___ and me.",
+    "options": [
+     "hers",
+     "her",
+     "herself",
+     "she"
+    ],
+    "why": "The discussion stayed between her and me. — Preposition के बाद object pronoun आता है, भले वहाँ दो व्यक्ति हों।",
+    "alternate": "दूसरे व्यक्ति का नाम हटाकर देखें। for I की जगह for me बोलें।",
+    "hint": "Preposition के बाद object pronoun आता है, भले वहाँ दो व्यक्ति हों।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,477 @@
+{
+ "id": "u-english-contrast-clues",
+ "subject": "english",
+ "chapter": "vocabulary",
+ "en": {
+  "title": "Contrast clues: meaning from the opposite",
+  "idea": "A contrast clue helps you guess a hard word by showing its opposite. In 'Unlike the noisy hall, the study room was tranquil', the word 'unlike' tells you that the study room was the opposite of noisy. So tranquil must mean calm or quiet – even if you have never seen the word before.\n\nSignal words for contrast: unlike, but, however, although, though, whereas, while, instead of, rather than, on the other hand, in contrast, yet. When you see one, the two sides of the signal usually describe opposite things.\n\nMethod: 1) Find the hard word. 2) Find the contrast signal. 3) Find the known word on the other side of the signal (for example 'noisy'). 4) Think of its opposite ('quiet'). 5) Choose the option closest to that opposite, and read the sentence again with it. Also use any extra clue in the sentence to confirm.\n\nExample: 'Unlike his generous sister, he was stingy and refused to share.' Signal: unlike. Known word: generous (happy to give). Opposite: unwilling to give. The words 'refused to share' confirm it. So stingy = unwilling to give.",
+  "example": [
+   "The old phone was bulky, but the new one is compact. What does 'compact' mean?",
+   "Signal: 'but'.",
+   "Known word: 'bulky' (large and heavy).",
+   "Opposite: small.",
+   "small and neat."
+  ]
+ },
+ "hi": {
+  "title": "विरोध संकेत (Contrast clues): उल्टे शब्द से अर्थ",
+  "idea": "विरोध संकेत (contrast clue) कठिन शब्द का अर्थ उसके उल्टे शब्द से बताता है। 'Unlike the noisy hall, the study room was tranquil' में 'unlike' बताता है कि study room शोर वाले हॉल का उल्टा था। इसलिए tranquil का अर्थ शांत होना चाहिए – भले ही आपने यह शब्द पहले कभी न देखा हो।\n\nविरोध बताने वाले शब्द (signal words): unlike, but, however, although, though, whereas, while, instead of, rather than, on the other hand, in contrast, yet। जब इनमें से कोई दिखे, तो उसके दोनों तरफ़ की बातें आमतौर पर एक-दूसरे की उल्टी होती हैं।\n\nतरीका: 1) कठिन शब्द खोजें। 2) विरोध वाला शब्द खोजें। 3) उसके दूसरी तरफ़ वाला जाना-पहचाना शब्द खोजें (जैसे 'noisy')। 4) उसका उल्टा सोचें ('quiet')। 5) उस उल्टे अर्थ के सबसे करीब वाला विकल्प चुनें और उसे रखकर वाक्य दोबारा पढ़ें। वाक्य में कोई और संकेत हो तो उससे पक्का करें।\n\nउदाहरण: 'Unlike his generous sister, he was stingy and refused to share.' संकेत: unlike। जाना-पहचाना शब्द: generous (खुलकर देने वाला)। उल्टा: देने को तैयार नहीं। 'refused to share' इसे पक्का करता है। इसलिए stingy = unwilling to give (कंजूस)।",
+  "example": [
+   "The old phone was bulky, but the new one is compact. What does 'compact' mean?",
+   "संकेत: 'but'।",
+   "जाना-पहचाना शब्द: 'bulky' (बड़ा और भारी)।",
+   "उल्टा: छोटा।",
+   "small and neat (छोटा और सुगठित)।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-21-1",
+   "answer": 0,
+   "en": {
+    "stem": "Unlike the long draft, the final notice was concise. What does concise mean?",
+    "options": [
+     "brief",
+     "unclear",
+     "expensive",
+     "late"
+    ],
+    "why": "brief — 'Unlike' contrasts the final notice with the long draft, so concise means the opposite of long.",
+    "alternate": "Find 'unlike', take the known word 'long', and think of its opposite.",
+    "hint": "What is the opposite of long?"
+   },
+   "hi": {
+    "stem": "Unlike the long draft, the final notice was concise. What does concise mean?",
+    "options": [
+     "brief",
+     "unclear",
+     "expensive",
+     "late"
+    ],
+    "why": "brief — 'Unlike' अंतिम सूचना की तुलना लंबे draft से उल्टे रूप में करता है, इसलिए concise का अर्थ long का उल्टा है।",
+    "alternate": "'unlike' खोजें, जाना-पहचाना शब्द 'long' लें, और उसका उल्टा सोचें।",
+    "hint": "long का उल्टा क्या है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-21-2",
+   "answer": 1,
+   "en": {
+    "stem": "Unlike his generous sister, he was stingy and refused to share. What does stingy mean?",
+    "options": [
+     "full of energy",
+     "unwilling to give",
+     "eager to learn",
+     "quick to reply"
+    ],
+    "why": "unwilling to give — 'Unlike his generous sister' gives the opposite of generous, and 'refused to share' confirms it.",
+    "alternate": "Two clues: the contrast with generous, and the action of refusing to share.",
+    "hint": "What is the opposite of generous?"
+   },
+   "hi": {
+    "stem": "Unlike his generous sister, he was stingy and refused to share. What does stingy mean?",
+    "options": [
+     "full of energy",
+     "unwilling to give",
+     "eager to learn",
+     "quick to reply"
+    ],
+    "why": "unwilling to give — 'Unlike his generous sister' generous का उल्टा बताता है, और 'refused to share' इसे पक्का करता है।",
+    "alternate": "दो संकेत: generous से विरोध, और बाँटने से मना करना।",
+    "hint": "generous का उल्टा क्या है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-21-3",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "The weather in the hills was frigid, while the plains were very hot. What does frigid mean?",
+    "options": [
+     "very cold",
+     "pleasant",
+     "windy",
+     "very wet"
+    ],
+    "why": "'while' contrasts the hills with the very hot plains, so frigid is the opposite of very hot → very cold.",
+    "alternate": "Signal: while. Known side: very hot. Opposite: very cold.",
+    "hint": "What is said about the plains after 'while'?"
+   },
+   "hi": {
+    "stem": "The weather in the hills was frigid, while the plains were very hot. What does frigid mean?",
+    "options": [
+     "very cold",
+     "pleasant",
+     "windy",
+     "very wet"
+    ],
+    "why": "'while' पहाड़ों की तुलना बहुत गर्म मैदानों से उल्टे रूप में करता है, इसलिए frigid = very hot का उल्टा → very cold।",
+    "alternate": "संकेत: while। जाना-पहचाना हिस्सा: very hot। उल्टा: very cold।",
+    "hint": "'while' के बाद मैदानों के बारे में क्या कहा गया है?"
+   }
+  },
+  {
+   "id": "english-21-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Unlike the timid new player, the captain was audacious and took big risks. What does audacious mean?",
+    "options": [
+     "fearful",
+     "lazy",
+     "bold",
+     "polite"
+    ],
+    "why": "'Unlike the timid new player' gives the opposite of timid, and 'took big risks' confirms → bold.",
+    "alternate": "'fearful' means the same as timid – it is the trap.",
+    "hint": "Someone who takes big risks is …?"
+   },
+   "hi": {
+    "stem": "Unlike the timid new player, the captain was audacious and took big risks. What does audacious mean?",
+    "options": [
+     "fearful",
+     "lazy",
+     "bold",
+     "polite"
+    ],
+    "why": "'Unlike the timid new player' timid का उल्टा बताता है, और 'took big risks' इसे पक्का करता है → bold (साहसी)।",
+    "alternate": "'fearful' का अर्थ timid जैसा ही है – यही जाल है।",
+    "hint": "जो बड़े जोखिम लेता है वह …?"
+   }
+  },
+  {
+   "id": "english-21-5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "His first answer was vague, but his second answer was ___ and clear.",
+    "options": [
+     "precise",
+     "unclear",
+     "confusing",
+     "doubtful"
+    ],
+    "why": "'but' signals the opposite of vague, and 'and clear' supports it → precise (exact).",
+    "alternate": "'unclear', 'confusing' and 'doubtful' all mean the same as vague.",
+    "hint": "The blank sits next to 'clear'."
+   },
+   "hi": {
+    "stem": "His first answer was vague, but his second answer was ___ and clear.",
+    "options": [
+     "precise",
+     "unclear",
+     "confusing",
+     "doubtful"
+    ],
+    "why": "'but' vague का उल्टा बताता है, और 'and clear' इसका साथ देता है → precise (सटीक)।",
+    "alternate": "'unclear', 'confusing' और 'doubtful' सब vague जैसे ही हैं।",
+    "hint": "खाली जगह 'clear' के साथ है।"
+   }
+  },
+  {
+   "id": "english-21-6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Although the officer seemed affable at first, he later became rude and cold. What does affable mean?",
+    "options": [
+     "strict",
+     "tired",
+     "friendly",
+     "dishonest"
+    ],
+    "why": "'Although' contrasts 'at first' with 'later became rude and cold', so affable is the opposite of rude and cold → friendly.",
+    "alternate": "'strict' fits 'rude and cold', not its opposite.",
+    "hint": "The known words are after 'became'."
+   },
+   "hi": {
+    "stem": "Although the officer seemed affable at first, he later became rude and cold. What does affable mean?",
+    "options": [
+     "strict",
+     "tired",
+     "friendly",
+     "dishonest"
+    ],
+    "why": "'Although' शुरू की हालत को बाद की 'rude and cold' से उल्टा दिखाता है, इसलिए affable = rude and cold का उल्टा → friendly।",
+    "alternate": "'strict' तो 'rude and cold' जैसा है, उसका उल्टा नहीं।",
+    "hint": "जाने-पहचाने शब्द 'became' के बाद हैं।"
+   }
+  },
+  {
+   "id": "english-21-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "The minister's speech was lucid, in contrast to his assistant's confusing report. What does lucid mean?",
+    "options": [
+     "clear and easy to understand",
+     "long and boring",
+     "loud",
+     "confusing"
+    ],
+    "why": "'in contrast to' sets lucid against confusing → clear and easy to understand.",
+    "alternate": "'confusing' is the word on the other side of the signal – the trap.",
+    "hint": "What is the opposite of 'confusing'?"
+   },
+   "hi": {
+    "stem": "The minister's speech was lucid, in contrast to his assistant's confusing report. What does lucid mean?",
+    "options": [
+     "clear and easy to understand",
+     "long and boring",
+     "loud",
+     "confusing"
+    ],
+    "why": "'in contrast to' lucid को confusing के उल्टा रखता है → clear and easy to understand।",
+    "alternate": "'confusing' संकेत के दूसरी तरफ़ वाला शब्द है – यही जाल है।",
+    "hint": "'confusing' का उल्टा क्या है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC vocabulary-in-context, synonym, antonym and cloze questions often place a hard word next to a 'but', 'unlike' or 'whereas'. Spotting the signal turns a word you do not know into an easy opposite of a word you do know. Contrast signals also help in reading passages, where a 'however' often marks the author's real point.",
+   "examples": [
+    {
+     "text": "Unlike the long draft, the final notice was concise.",
+     "note": "'unlike' + long → concise = brief."
+    },
+    {
+     "text": "The first test was easy, but the second was arduous.",
+     "note": "'but' + easy → arduous = very difficult."
+    },
+    {
+     "text": "Although he is usually talkative, today he was taciturn.",
+     "note": "'although' + talkative → taciturn = silent, saying little."
+    },
+    {
+     "text": "Ravi is diligent, whereas his brother is lazy.",
+     "note": "'whereas' + lazy → diligent = hardworking."
+    },
+    {
+     "text": "Instead of praising him, the boss rebuked him.",
+     "note": "'instead of' + praising → rebuked = scolded."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The room was small but cosy.",
+     "note": "Not every 'but' gives an exact opposite. Here 'but' turns a minus (small) into a plus (cosy = warm and comfortable), not into 'big'. Check that both sides describe the same quality."
+    },
+    {
+     "text": "Like his brother, he is generous.",
+     "note": "'like', 'similarly', 'also' and 'too' signal similarity, not contrast. Do not take the opposite here."
+    },
+    {
+     "text": "He was not timid; he spoke boldly.",
+     "note": "'not' with a semicolon can show contrast without any signal word: timid is the opposite of bold, so timid = shy, fearful."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC के vocabulary-in-context, synonym, antonym और cloze प्रश्नों में कठिन शब्द अक्सर 'but', 'unlike' या 'whereas' के पास रखा जाता है। संकेत पहचान लें तो अनजान शब्द, किसी जाने-पहचाने शब्द का आसान उल्टा बन जाता है। Reading passage में भी 'however' अक्सर लेखक की असली बात बताता है।",
+   "examples": [
+    {
+     "text": "Unlike the long draft, the final notice was concise.",
+     "note": "'unlike' + long → concise = छोटा, संक्षिप्त।"
+    },
+    {
+     "text": "The first test was easy, but the second was arduous.",
+     "note": "'but' + easy → arduous = बहुत कठिन।"
+    },
+    {
+     "text": "Although he is usually talkative, today he was taciturn.",
+     "note": "'although' + talkative → taciturn = चुप, कम बोलने वाला।"
+    },
+    {
+     "text": "Ravi is diligent, whereas his brother is lazy.",
+     "note": "'whereas' + lazy → diligent = मेहनती।"
+    },
+    {
+     "text": "Instead of praising him, the boss rebuked him.",
+     "note": "'instead of' + praising → rebuked = डाँटा।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The room was small but cosy.",
+     "note": "हर 'but' ठीक उल्टा अर्थ नहीं देता। यहाँ 'but' एक कमी (small) को एक खूबी (cosy = आरामदायक) में बदलता है, 'big' में नहीं। जाँचें कि दोनों तरफ़ एक ही गुण की बात है।"
+    },
+    {
+     "text": "Like his brother, he is generous.",
+     "note": "'like', 'similarly', 'also' और 'too' समानता बताते हैं, विरोध नहीं। यहाँ उल्टा अर्थ न लें।"
+    },
+    {
+     "text": "He was not timid; he spoke boldly.",
+     "note": "'not' और semicolon बिना signal word के भी विरोध दिखा सकते हैं: timid, bold का उल्टा है, इसलिए timid = डरपोक, संकोची।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "The signal word flips the meaning",
+    "parts": [
+     {
+      "text": "Unlike",
+      "tag": "contrast signal"
+     },
+     {
+      "text": "the noisy hall,",
+      "tag": "known word: noisy"
+     },
+     {
+      "text": "the study room",
+      "tag": "the thing described"
+     },
+     {
+      "text": "was tranquil.",
+      "tag": "hard word = opposite of noisy → calm"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "संकेत वाला शब्द अर्थ उलट देता है",
+    "parts": [
+     {
+      "text": "Unlike",
+      "tag": "विरोध संकेत"
+     },
+     {
+      "text": "the noisy hall,",
+      "tag": "जाना-पहचाना शब्द: noisy"
+     },
+     {
+      "text": "the study room",
+      "tag": "जिसके बारे में बात है"
+     },
+     {
+      "text": "was tranquil.",
+      "tag": "कठिन शब्द = noisy का उल्टा → शांत"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "The old phone was bulky, but the new one is compact. What does 'compact' mean?",
+    "steps": [
+     "Signal: 'but'.",
+     "Known word: 'bulky' (large and heavy).",
+     "Opposite: small."
+    ],
+    "answer": "small and neat."
+   },
+   "hi": {
+    "problem": "The old phone was bulky, but the new one is compact. What does 'compact' mean?",
+    "steps": [
+     "संकेत: 'but'।",
+     "जाना-पहचाना शब्द: 'bulky' (बड़ा और भारी)।",
+     "उल्टा: छोटा।"
+    ],
+    "answer": "small and neat (छोटा और सुगठित)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Although the task looked simple, it was actually intricate. What does 'intricate' mean?",
+    "steps": [
+     "Signal: 'although'.",
+     "Known word: 'simple'."
+    ],
+    "answer": "complicated, with many parts."
+   },
+   "hi": {
+    "problem": "Although the task looked simple, it was actually intricate. What does 'intricate' mean?",
+    "steps": [
+     "संकेत: 'although'।",
+     "जाना-पहचाना शब्द: 'simple'।"
+    ],
+    "answer": "complicated (उलझा हुआ, कई हिस्सों वाला)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Meena is gregarious, whereas her sister prefers to be alone. What does 'gregarious' mean?",
+    "steps": [
+     "Signal: 'whereas'.",
+     "This time the known part comes after the signal: 'prefers to be alone'.",
+     "Opposite: enjoys being with people."
+    ],
+    "answer": "sociable, fond of company."
+   },
+   "hi": {
+    "problem": "Meena is gregarious, whereas her sister prefers to be alone. What does 'gregarious' mean?",
+    "steps": [
+     "संकेत: 'whereas'।",
+     "इस बार जाना-पहचाना हिस्सा संकेत के बाद है: 'prefers to be alone'।",
+     "उल्टा: लोगों के साथ रहना पसंद।"
+    ],
+    "answer": "sociable (मिलनसार)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Like his father, Arun is frugal; both save every rupee. What does 'frugal' mean?",
+    "steps": [
+     "Signal: 'Like' – similarity, not contrast.",
+     "Extra clue: 'both save every rupee'."
+    ],
+    "answer": "careful with money – same meaning, not opposite."
+   },
+   "hi": {
+    "problem": "Like his father, Arun is frugal; both save every rupee. What does 'frugal' mean?",
+    "steps": [
+     "संकेत: 'Like' – समानता, विरोध नहीं।",
+     "अतिरिक्त संकेत: 'both save every rupee'।"
+    ],
+    "answer": "careful with money (पैसे बचाने वाला) – उल्टा नहीं, वही अर्थ।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Instead of accepting the offer, she declined it. What does 'declined' mean here?",
+    "steps": [
+     "Signal: 'instead of'.",
+     "Known word: 'accepting'.",
+     "Opposite of accepting: refusing."
+    ],
+    "answer": "refused."
+   },
+   "hi": {
+    "problem": "Instead of accepting the offer, she declined it. What does 'declined' mean here?",
+    "steps": [
+     "संकेत: 'instead of'।",
+     "जाना-पहचाना शब्द: 'accepting'।",
+     "accepting का उल्टा: मना करना।"
+    ],
+    "answer": "refused (मना कर दिया)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Fill in the blank: The first speaker was dull, but the second was ___. (boring / lively / tired / slow)",
+    "steps": [
+     "Signal: 'but' → the blank is the opposite of 'dull'.",
+     "'boring', 'tired' and 'slow' are close to dull, not opposite."
+    ],
+    "answer": "lively."
+   },
+   "hi": {
+    "problem": "Fill in the blank: The first speaker was dull, but the second was ___. (boring / lively / tired / slow)",
+    "steps": [
+     "संकेत: 'but' → खाली जगह 'dull' का उल्टा है।",
+     "'boring', 'tired' और 'slow' dull जैसे ही हैं, उल्टे नहीं।"
+    ],
+    "answer": "lively (जोशीला)।"
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "u-english-context-clues",
+ "subject": "english",
+ "chapter": "vocabulary",
+ "en": {
+  "title": "Context clues",
+  "idea": "An example or consequence can define an unfamiliar word. Prefer the answer supported by the sentence.",
+  "example": [
+   "The fragile cup cracked after a slight tap. → easily damaged"
+  ]
+ },
+ "hi": {
+  "title": "संदर्भ से अर्थ",
+  "idea": "उदाहरण या परिणाम से अनजान शब्द का अर्थ मिल सकता है। वही उत्तर चुनें जिसका आधार वाक्य में हो।",
+  "example": [
+   "The fragile cup cracked after a slight tap. → easily damaged"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-22-1",
+   "answer": 0,
+   "en": {
+    "stem": "The clerk was meticulous and checked every digit twice. What does meticulous mean?",
+    "options": [
+     "very careful",
+     "forgetful",
+     "impatient",
+     "informal"
+    ],
+    "why": "very careful — An example or consequence can define an unfamiliar word. Prefer the answer supported by the sentence.",
+    "alternate": "Find the observable action and ask which meaning explains it.",
+    "hint": "An example or consequence can define an unfamiliar word. Prefer the answer supported by the sentence."
+   },
+   "hi": {
+    "stem": "The clerk was meticulous and checked every digit twice. What does meticulous mean?",
+    "options": [
+     "very careful",
+     "forgetful",
+     "impatient",
+     "informal"
+    ],
+    "why": "very careful — उदाहरण या परिणाम से अनजान शब्द का अर्थ मिल सकता है। वही उत्तर चुनें जिसका आधार वाक्य में हो।",
+    "alternate": "जो काम साफ़ दिखाई देता है उसे पहचानें और सोचें कि कौन-सा अर्थ उसे समझाता है।",
+    "hint": "उदाहरण या परिणाम से अनजान शब्द का अर्थ मिल सकता है। वही उत्तर चुनें जिसका आधार वाक्य में हो।"
+   }
+  },
+  {
+   "id": "english-22-2",
+   "answer": 0,
+   "en": {
+    "stem": "The tank was depleted. No water remained. What does depleted mean here?",
+    "options": [
+     "emptied",
+     "overflowing",
+     "painted",
+     "repaired"
+    ],
+    "why": "emptied — An example or consequence can define an unfamiliar word. Prefer the answer supported by the sentence.",
+    "alternate": "Find the observable action and ask which meaning explains it.",
+    "hint": "An example or consequence can define an unfamiliar word. Prefer the answer supported by the sentence."
+   },
+   "hi": {
+    "stem": "The tank was depleted. No water remained. What does depleted mean here?",
+    "options": [
+     "emptied",
+     "overflowing",
+     "painted",
+     "repaired"
+    ],
+    "why": "emptied — उदाहरण या परिणाम से अनजान शब्द का अर्थ मिल सकता है। वही उत्तर चुनें जिसका आधार वाक्य में हो।",
+    "alternate": "जो काम साफ़ दिखाई देता है उसे पहचानें और सोचें कि कौन-सा अर्थ उसे समझाता है।",
+    "hint": "उदाहरण या परिणाम से अनजान शब्द का अर्थ मिल सकता है। वही उत्तर चुनें जिसका आधार वाक्य में हो।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

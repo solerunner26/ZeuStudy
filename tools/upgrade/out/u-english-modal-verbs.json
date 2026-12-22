@@ -1,0 +1,469 @@
+{
+ "id": "u-english-modal-verbs",
+ "subject": "english",
+ "chapter": "modals_voice",
+ "en": {
+  "title": "Modal verbs: can, must, may, should + base verb",
+  "idea": "Modal verbs are special helping verbs that add a meaning to the main verb: can, could, may, might, must, shall, should, will, would. 'can' shows ability (She can swim), 'may' shows permission or possibility (May I come in? It may rain), 'must' shows necessity (You must wear a helmet), 'should' gives advice (You should rest).\n\nModals follow strict rules. 1) The verb right after a modal is always in base form – no to, no -s, no -ed, no -ing: 'She can swim', not 'can swims' or 'can to swim'. 2) A modal never changes with the subject: 'he can', never 'he cans'. 3) Two modals cannot stand together: 'will can' is wrong; say 'will be able to'. 4) Negatives and questions are made with the modal itself: 'cannot', 'should not', 'Can you…?'\n\nMethod: 1) Find the modal. 2) Put the next verb in base form. 3) If the subject receives the action (passive), use modal + be + V3: 'must be kept'. 4) If you guess about the past, use modal + have + V3: 'must have kept'.\n\nOne verb, three patterns: 'Each applicant must keep a receipt.' (active) – 'Receipts must be kept.' (passive) – 'He must have kept the receipt.' (past guess). In every case the word after 'must' (keep, be, have) is a base form.",
+  "example": [
+   "He can ___ a truck. (drives / drive)",
+   "Modal: 'can'.",
+   "After a modal, base verb – even though 'he' is singular.",
+   "drive – 'He can drive a truck.'"
+  ]
+ },
+ "hi": {
+  "title": "Modal verbs: can, must, may, should + मूल क्रिया",
+  "idea": "Modal verbs खास सहायक क्रियाएँ हैं जो मुख्य क्रिया में एक अर्थ जोड़ती हैं: can, could, may, might, must, shall, should, will, would। 'can' क्षमता बताता है (She can swim), 'may' अनुमति या संभावना (May I come in? It may rain), 'must' ज़रूरत (You must wear a helmet), 'should' सलाह (You should rest)।\n\nModal के नियम पक्के हैं। 1) modal के ठीक बाद वाली क्रिया हमेशा मूल रूप में होती है – न to, न -s, न -ed, न -ing: 'She can swim', 'can swims' या 'can to swim' नहीं। 2) modal कर्ता के साथ कभी नहीं बदलता: 'he can', कभी 'he cans' नहीं। 3) दो modal साथ नहीं आ सकते: 'will can' गलत है; 'will be able to' कहें। 4) नकारात्मक और प्रश्न modal से ही बनते हैं: 'cannot', 'should not', 'Can you…?'\n\nतरीका: 1) modal खोजें। 2) अगली क्रिया मूल रूप में रखें। 3) अगर कर्ता पर काम हो रहा है (passive), तो modal + be + V3: 'must be kept'। 4) अगर अतीत के बारे में अंदाज़ा है, तो modal + have + V3: 'must have kept'।\n\nएक क्रिया, तीन बनावट: 'Each applicant must keep a receipt.' (active) – 'Receipts must be kept.' (passive) – 'He must have kept the receipt.' (अतीत का अंदाज़ा)। हर बार 'must' के बाद वाला शब्द (keep, be, have) मूल रूप है।",
+  "example": [
+   "He can ___ a truck. (drives / drive)",
+   "Modal: 'can'।",
+   "modal के बाद मूल क्रिया – भले ही 'he' एकवचन है।",
+   "drive – 'He can drive a truck.'"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-08-1",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Each applicant must ___ a receipt.",
+    "options": [
+     "keeping",
+     "keeps",
+     "kept",
+     "keep"
+    ],
+    "why": "After the modal 'must', the verb is in base form: 'Each applicant must keep a receipt.' No -s even though the subject is singular.",
+    "alternate": "The modal carries the grammar; the next verb takes no ending.",
+    "hint": "What form follows must?"
+   },
+   "hi": {
+    "stem": "Each applicant must ___ a receipt.",
+    "options": [
+     "keeping",
+     "keeps",
+     "kept",
+     "keep"
+    ],
+    "why": "modal 'must' के बाद क्रिया मूल रूप में: 'Each applicant must keep a receipt.' कर्ता एकवचन है, फिर भी -s नहीं।",
+    "alternate": "व्याकरण का भार modal उठाता है; अगली क्रिया में कोई अंत नहीं जुड़ता।",
+    "hint": "must के बाद कौन-सा रूप आता है?"
+   }
+  },
+  {
+   "id": "english-08-2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "The branch may ___ early today.",
+    "options": [
+     "close",
+     "closing",
+     "closes",
+     "closed"
+    ],
+    "why": "After 'may', the verb is in base form: 'The branch may close early today.'",
+    "alternate": "Read each option after 'may': only 'may close' is a correct pair.",
+    "hint": "may + base verb."
+   },
+   "hi": {
+    "stem": "The branch may ___ early today.",
+    "options": [
+     "close",
+     "closing",
+     "closes",
+     "closed"
+    ],
+    "why": "'may' के बाद क्रिया मूल रूप में: 'The branch may close early today.'",
+    "alternate": "हर विकल्प 'may' के बाद पढ़ें: सिर्फ़ 'may close' सही जोड़ी है।",
+    "hint": "may + मूल क्रिया।"
+   }
+  },
+  {
+   "id": "english-08-3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "My brother can ___ very fast.",
+    "options": [
+     "runs",
+     "running",
+     "run",
+     "to run"
+    ],
+    "why": "After 'can', use the base verb: 'My brother can run very fast.'",
+    "alternate": "Even with he/she, 'can + run' never gets -s.",
+    "hint": "can + ?"
+   },
+   "hi": {
+    "stem": "My brother can ___ very fast.",
+    "options": [
+     "runs",
+     "running",
+     "run",
+     "to run"
+    ],
+    "why": "'can' के बाद मूल क्रिया: 'My brother can run very fast.'",
+    "alternate": "he/she के साथ भी 'can + run' में -s नहीं लगता।",
+    "hint": "can + ?"
+   }
+  },
+  {
+   "id": "english-08-4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "You ought ___ your parents.",
+    "options": [
+     "to respect",
+     "respect",
+     "respecting",
+     "respects"
+    ],
+    "why": "'ought' is the exception that takes 'to': 'You ought to respect your parents.'",
+    "alternate": "'ought to' means the same as 'should': 'You should respect…'.",
+    "hint": "Which modal-like word always comes with 'to'?"
+   },
+   "hi": {
+    "stem": "You ought ___ your parents.",
+    "options": [
+     "to respect",
+     "respect",
+     "respecting",
+     "respects"
+    ],
+    "why": "'ought' वह अपवाद है जिसके बाद 'to' आता है: 'You ought to respect your parents.'",
+    "alternate": "'ought to' का अर्थ 'should' जैसा है: 'You should respect…'।",
+    "hint": "कौन-सा modal जैसा शब्द हमेशा 'to' के साथ आता है?"
+   }
+  },
+  {
+   "id": "english-08-5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "This medicine should ___ after meals.",
+    "options": [
+     "take",
+     "taken",
+     "be taken",
+     "taking"
+    ],
+    "why": "The medicine does not take anything; people take it. So the passive is needed: should + be + V3 = 'should be taken'.",
+    "alternate": "Ask: who does the action? Not the subject → passive.",
+    "hint": "Does the subject do the action or receive it?"
+   },
+   "hi": {
+    "stem": "This medicine should ___ after meals.",
+    "options": [
+     "take",
+     "taken",
+     "be taken",
+     "taking"
+    ],
+    "why": "दवा कुछ नहीं लेती; लोग उसे लेते हैं। इसलिए passive चाहिए: should + be + V3 = 'should be taken'।",
+    "alternate": "पूछें: काम कौन करता है? कर्ता नहीं → passive।",
+    "hint": "कर्ता काम करता है या उस पर काम होता है?"
+   }
+  },
+  {
+   "id": "english-08-6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Spot the error: (A) If you work hard, / (B) you will can pass / (C) the examination easily. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "Two modals ('will' and 'can') cannot come together. Correct: 'you will be able to pass'. The error is in (B).",
+    "alternate": "For future ability, use 'will be able to'.",
+    "hint": "Count the modals in part (B)."
+   },
+   "hi": {
+    "stem": "Spot the error: (A) If you work hard, / (B) you will can pass / (C) the examination easily. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "दो modal ('will' और 'can') साथ नहीं आ सकते। सही: 'you will be able to pass'। गलती (B) में है।",
+    "alternate": "भविष्य की क्षमता के लिए 'will be able to'।",
+    "hint": "हिस्सा (B) में modal गिनें।"
+   }
+  },
+  {
+   "id": "english-08-7",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "The ground is wet. It ___ last night.",
+    "options": [
+     "must rain",
+     "must rained",
+     "must have rained",
+     "must be rain"
+    ],
+    "why": "'last night' shows a guess about the past, which needs modal + have + V3: 'It must have rained last night.'",
+    "alternate": "'must rain' is about now or always; add 'have + V3' to look back.",
+    "hint": "Is the guess about now or about the past?"
+   },
+   "hi": {
+    "stem": "The ground is wet. It ___ last night.",
+    "options": [
+     "must rain",
+     "must rained",
+     "must have rained",
+     "must be rain"
+    ],
+    "why": "'last night' अतीत के बारे में अंदाज़ा दिखाता है, जिसके लिए modal + have + V3 चाहिए: 'It must have rained last night.'",
+    "alternate": "'must rain' अभी या हमेशा की बात है; पीछे देखने के लिए 'have + V3' जोड़ें।",
+    "hint": "अंदाज़ा अभी का है या अतीत का?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Modals are in almost every instruction, rule and request: 'Candidates must carry an ID', 'You may leave now'. SSC tests them in fill-in-the-blanks, error spotting ('can drives', 'will can'), passive forms ('should be taken') and meaning-based choices (must vs may). One rule – base verb after a modal – solves most of these questions.",
+   "examples": [
+    {
+     "text": "She can speak three languages.",
+     "note": "Ability. 'can' + base verb 'speak' (not 'speaks')."
+    },
+    {
+     "text": "You should drink more water.",
+     "note": "Advice. 'should' + base verb 'drink'."
+    },
+    {
+     "text": "May I come in?",
+     "note": "Permission. The question starts with the modal itself; no 'do'."
+    },
+    {
+     "text": "The forms must be submitted today.",
+     "note": "Passive: modal + be + V3, because the forms receive the action."
+    },
+    {
+     "text": "He might have missed the bus.",
+     "note": "A guess about the past: modal + have + V3."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "You ought to respect your elders.",
+     "note": "'ought' is the one modal-like verb that takes 'to': 'ought to + base verb'."
+    },
+    {
+     "text": "Wrong: She will can finish it. Right: She will be able to finish it.",
+     "note": "Two modals cannot come together; use 'be able to' for future ability."
+    },
+    {
+     "text": "He needs to go. / He need not go.",
+     "note": "'need' is a normal verb with 'to' ('needs to go'), but in the negative it can act like a modal: 'need not go' (no -s, no 'to')."
+    }
+   ]
+  },
+  "hi": {
+   "why": "लगभग हर निर्देश, नियम और अनुरोध में modal होते हैं: 'Candidates must carry an ID', 'You may leave now'। SSC इन्हें रिक्त स्थान, error spotting ('can drives', 'will can'), passive रूप ('should be taken') और अर्थ वाले चुनाव (must या may) में पूछता है। एक नियम – modal के बाद मूल क्रिया – ज़्यादातर प्रश्न हल कर देता है।",
+   "examples": [
+    {
+     "text": "She can speak three languages.",
+     "note": "क्षमता। 'can' + मूल क्रिया 'speak' ('speaks' नहीं)।"
+    },
+    {
+     "text": "You should drink more water.",
+     "note": "सलाह। 'should' + मूल क्रिया 'drink'।"
+    },
+    {
+     "text": "May I come in?",
+     "note": "अनुमति। प्रश्न modal से ही शुरू होता है; 'do' नहीं लगता।"
+    },
+    {
+     "text": "The forms must be submitted today.",
+     "note": "Passive: modal + be + V3, क्योंकि काम forms पर हो रहा है।"
+    },
+    {
+     "text": "He might have missed the bus.",
+     "note": "अतीत के बारे में अंदाज़ा: modal + have + V3।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "You ought to respect your elders.",
+     "note": "'ought' ही ऐसा modal जैसा शब्द है जिसके बाद 'to' आता है: 'ought to + मूल क्रिया'।"
+    },
+    {
+     "text": "Wrong: She will can finish it. Right: She will be able to finish it.",
+     "note": "दो modal साथ नहीं आ सकते; भविष्य की क्षमता के लिए 'be able to' लगाएँ।"
+    },
+    {
+     "text": "He needs to go. / He need not go.",
+     "note": "'need' सामान्य क्रिया की तरह 'to' लेता है ('needs to go'), पर नकारात्मक में modal जैसा भी चलता है: 'need not go' (न -s, न 'to')।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "The modal stays the same; the next verb stays plain",
+    "parts": [
+     {
+      "text": "Each applicant",
+      "tag": "subject (singular)"
+     },
+     {
+      "text": "must",
+      "tag": "modal – no -s even with a singular subject"
+     },
+     {
+      "text": "keep",
+      "tag": "base verb – no to, -s, -ed, -ing"
+     },
+     {
+      "text": "a receipt.",
+      "tag": "object"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "modal वैसा ही रहता है; अगली क्रिया सादी रहती है",
+    "parts": [
+     {
+      "text": "Each applicant",
+      "tag": "कर्ता (एकवचन)"
+     },
+     {
+      "text": "must",
+      "tag": "modal – एकवचन कर्ता के साथ भी -s नहीं"
+     },
+     {
+      "text": "keep",
+      "tag": "मूल क्रिया – न to, -s, -ed, -ing"
+     },
+     {
+      "text": "a receipt.",
+      "tag": "object"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "He can ___ a truck. (drives / drive)",
+    "steps": [
+     "Modal: 'can'.",
+     "After a modal, base verb – even though 'he' is singular."
+    ],
+    "answer": "drive – 'He can drive a truck.'"
+   },
+   "hi": {
+    "problem": "He can ___ a truck. (drives / drive)",
+    "steps": [
+     "Modal: 'can'।",
+     "modal के बाद मूल क्रिया – भले ही 'he' एकवचन है।"
+    ],
+    "answer": "drive – 'He can drive a truck.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "You should ___ a doctor. (to see / see)",
+    "steps": [
+     "Modal: 'should'.",
+     "No 'to' after should, can, must, may, will."
+    ],
+    "answer": "see – 'You should see a doctor.'"
+   },
+   "hi": {
+    "problem": "You should ___ a doctor. (to see / see)",
+    "steps": [
+     "Modal: 'should'।",
+     "should, can, must, may, will के बाद 'to' नहीं।"
+    ],
+    "answer": "see – 'You should see a doctor.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "The fees must ___ by Friday. (pay / be paid)",
+    "steps": [
+     "Fees do not pay; someone pays them. The subject receives the action.",
+     "Passive with a modal: modal + be + V3."
+    ],
+    "answer": "be paid – 'The fees must be paid by Friday.'"
+   },
+   "hi": {
+    "problem": "The fees must ___ by Friday. (pay / be paid)",
+    "steps": [
+     "फ़ीस खुद नहीं भरती; कोई उसे भरता है। काम कर्ता पर हो रहा है।",
+     "modal के साथ passive: modal + be + V3।"
+    ],
+    "answer": "be paid – 'The fees must be paid by Friday.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: She will can finish the work tomorrow.",
+    "steps": [
+     "Two modals 'will' and 'can' stand together.",
+     "Replace 'can' with 'be able to'."
+    ],
+    "answer": "'She will be able to finish the work tomorrow.'"
+   },
+   "hi": {
+    "problem": "गलती खोजें: She will can finish the work tomorrow.",
+    "steps": [
+     "दो modal 'will' और 'can' साथ हैं।",
+     "'can' की जगह 'be able to' लगाएँ।"
+    ],
+    "answer": "'She will be able to finish the work tomorrow.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "You ___ wear a helmet while riding; it is the law. (must / may)",
+    "steps": [
+     "'it is the law' – no choice, a rule.",
+     "Necessity / rule → must. 'may' would only give permission."
+    ],
+    "answer": "must"
+   },
+   "hi": {
+    "problem": "You ___ wear a helmet while riding; it is the law. (must / may)",
+    "steps": [
+     "'it is the law' – कोई विकल्प नहीं, नियम है।",
+     "ज़रूरत / नियम → must। 'may' सिर्फ़ अनुमति देता।"
+    ],
+    "answer": "must"
+   }
+  },
+  {
+   "en": {
+    "problem": "The road is wet. It ___ last night. (must rain / must have rained)",
+    "steps": [
+     "'last night' – a guess about the past.",
+     "Past guess: must + have + V3."
+    ],
+    "answer": "must have rained"
+   },
+   "hi": {
+    "problem": "The road is wet. It ___ last night. (must rain / must have rained)",
+    "steps": [
+     "'last night' – अतीत के बारे में अंदाज़ा।",
+     "अतीत का अंदाज़ा: must + have + V3।"
+    ],
+    "answer": "must have rained"
+   }
+  }
+ ]
+}

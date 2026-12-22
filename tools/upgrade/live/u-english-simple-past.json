@@ -1,0 +1,81 @@
+{
+ "id": "u-english-simple-past",
+ "subject": "english",
+ "chapter": "tenses",
+ "en": {
+  "title": "Simple past",
+  "idea": "A finished past time normally calls for the simple past, not the present perfect.",
+  "example": [
+   "We closed the desk yesterday. → closed"
+  ]
+ },
+ "hi": {
+  "title": "समाप्त समय",
+  "idea": "जब घटना का पिछला समय साफ़ तौर पर समाप्त हो चुका हो, तो सामान्यतः simple past लगाएँ।",
+  "example": [
+   "We closed the desk yesterday. → closed"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-05-1",
+   "answer": 0,
+   "en": {
+    "stem": "Last Friday our team ___ a new branch.",
+    "options": [
+     "opened",
+     "has opened",
+     "opens",
+     "opening"
+    ],
+    "why": "Last Friday our team opened a new branch. — A finished past time normally calls for the simple past, not the present perfect.",
+    "alternate": "Underline the finished time marker and check the irregular past form.",
+    "hint": "A finished past time normally calls for the simple past, not the present perfect."
+   },
+   "hi": {
+    "stem": "Last Friday our team ___ a new branch.",
+    "options": [
+     "opened",
+     "has opened",
+     "opens",
+     "opening"
+    ],
+    "why": "Last Friday our team opened a new branch. — जब घटना का पिछला समय साफ़ तौर पर समाप्त हो चुका हो, तो सामान्यतः simple past लगाएँ।",
+    "alternate": "बीते हुए समय को रेखांकित करें और अनियमित क्रिया का भूतकाल पहचानें।",
+    "hint": "जब घटना का पिछला समय साफ़ तौर पर समाप्त हो चुका हो, तो सामान्यतः simple past लगाएँ।"
+   }
+  },
+  {
+   "id": "english-05-2",
+   "answer": 1,
+   "en": {
+    "stem": "Rita ___ the parcel yesterday morning.",
+    "options": [
+     "taking",
+     "took",
+     "takes",
+     "has taken"
+    ],
+    "why": "Rita took the parcel yesterday morning. — A finished past time normally calls for the simple past, not the present perfect.",
+    "alternate": "Underline the finished time marker and check the irregular past form.",
+    "hint": "A finished past time normally calls for the simple past, not the present perfect."
+   },
+   "hi": {
+    "stem": "Rita ___ the parcel yesterday morning.",
+    "options": [
+     "taking",
+     "took",
+     "takes",
+     "has taken"
+    ],
+    "why": "Rita took the parcel yesterday morning. — जब घटना का पिछला समय साफ़ तौर पर समाप्त हो चुका हो, तो सामान्यतः simple past लगाएँ।",
+    "alternate": "बीते हुए समय को रेखांकित करें और अनियमित क्रिया का भूतकाल पहचानें।",
+    "hint": "जब घटना का पिछला समय साफ़ तौर पर समाप्त हो चुका हो, तो सामान्यतः simple past लगाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

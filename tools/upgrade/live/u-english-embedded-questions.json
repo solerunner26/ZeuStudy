@@ -1,0 +1,81 @@
+{
+ "id": "u-english-embedded-questions",
+ "subject": "english",
+ "chapter": "sentence",
+ "en": {
+  "title": "Embedded questions",
+  "idea": "Inside a statement or indirect question use subject before verb instead of direct-question inversion.",
+  "example": [
+   "Where is the desk? → I know where the desk is."
+  ]
+ },
+ "hi": {
+  "title": "वाक्य के अंदर सवाल",
+  "idea": "किसी वाक्य के अंदर आए प्रश्न में पहले कर्ता और फिर क्रिया रखें।",
+  "example": [
+   "Where is the desk? → I know where the desk is."
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-25-1",
+   "answer": 1,
+   "en": {
+    "stem": "Can you tell me where ___?",
+    "options": [
+     "is the counter",
+     "the counter is",
+     "counter the is",
+     "the is counter"
+    ],
+    "why": "Can you tell me where the counter is? — Inside a statement or indirect question use subject before verb instead of direct-question inversion.",
+    "alternate": "The outer sentence already carries the question. Restore ordinary order inside.",
+    "hint": "Inside a statement or indirect question use subject before verb instead of direct-question inversion."
+   },
+   "hi": {
+    "stem": "Can you tell me where ___?",
+    "options": [
+     "is the counter",
+     "the counter is",
+     "counter the is",
+     "the is counter"
+    ],
+    "why": "Can you tell me where the counter is? — किसी वाक्य के अंदर आए प्रश्न में पहले कर्ता और फिर क्रिया रखें।",
+    "alternate": "बाहरी वाक्य प्रश्न का काम कर रहा है। अंदर के हिस्से में कथन का क्रम रखें।",
+    "hint": "किसी वाक्य के अंदर आए प्रश्न में पहले कर्ता और फिर क्रिया रखें।"
+   }
+  },
+  {
+   "id": "english-25-2",
+   "answer": 0,
+   "en": {
+    "stem": "Do you know when ___?",
+    "options": [
+     "the bus leaves",
+     "the bus does leaves",
+     "does the bus leave",
+     "leaves the bus does"
+    ],
+    "why": "Do you know when the bus leaves? — Inside a statement or indirect question use subject before verb instead of direct-question inversion.",
+    "alternate": "The outer sentence already carries the question. Restore ordinary order inside.",
+    "hint": "Inside a statement or indirect question use subject before verb instead of direct-question inversion."
+   },
+   "hi": {
+    "stem": "Do you know when ___?",
+    "options": [
+     "the bus leaves",
+     "the bus does leaves",
+     "does the bus leave",
+     "leaves the bus does"
+    ],
+    "why": "Do you know when the bus leaves? — किसी वाक्य के अंदर आए प्रश्न में पहले कर्ता और फिर क्रिया रखें।",
+    "alternate": "बाहरी वाक्य प्रश्न का काम कर रहा है। अंदर के हिस्से में कथन का क्रम रखें।",
+    "hint": "किसी वाक्य के अंदर आए प्रश्न में पहले कर्ता और फिर क्रिया रखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

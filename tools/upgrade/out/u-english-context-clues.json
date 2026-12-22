@@ -1,0 +1,447 @@
+{
+ "id": "u-english-context-clues",
+ "subject": "english",
+ "chapter": "vocabulary",
+ "en": {
+  "title": "Context clues: guessing the meaning of a new word",
+  "idea": "In SSC passages and vocabulary questions you will meet words you have never seen. You do not need a dictionary: the words around the hard word (its context) usually give clues to its meaning. Good readers guess meanings from these clues all the time.\n\nCommon types of clue: Definition – the sentence explains the word ('Arid, or very dry, land has few trees'). Example – examples show the meaning ('Reptiles, such as snakes and lizards, …'). Result – what happens because of the word ('The cup was fragile; it cracked at a light tap'). Synonym – a word with a similar meaning sits nearby ('She was elated, overjoyed at the news'). Contrast clues have their own lesson.\n\nMethod: 1) Cover the hard word with your finger. 2) Read the whole sentence and the one after it. 3) Find the clue: an explanation, an example, a result or a similar word. 4) Think of your own simple word that fits the gap. 5) Choose the option closest to your word, then put it back into the sentence to check.\n\nExample: 'The clerk was meticulous and checked every digit twice.' The clue is the action: checked every digit twice. Only a very careful person does that, so meticulous = very careful. A forgetful or impatient clerk would not check twice.",
+  "example": [
+   "The tank was depleted. No water remained. What does 'depleted' mean?",
+   "Clue sentence: 'No water remained.'",
+   "Nothing is left → a result clue.",
+   "emptied / used up."
+  ]
+ },
+ "hi": {
+  "title": "संदर्भ संकेत (Context clues): नए शब्द का अर्थ अनुमान से",
+  "idea": "SSC के passages और शब्द-अर्थ वाले प्रश्नों में ऐसे शब्द आते हैं जो आपने पहले कभी नहीं देखे। शब्दकोश की ज़रूरत नहीं: कठिन शब्द के आसपास के शब्द (उसका संदर्भ, context) अक्सर उसके अर्थ का संकेत देते हैं। अच्छे पाठक हमेशा इन्हीं संकेतों से अर्थ का अनुमान लगाते हैं।\n\nसंकेत के मुख्य प्रकार: परिभाषा (Definition) – वाक्य खुद शब्द को समझा देता है ('Arid, or very dry, land has few trees')। उदाहरण (Example) – उदाहरण अर्थ दिखाते हैं ('Reptiles, such as snakes and lizards, …')। परिणाम (Result) – उस गुण की वजह से क्या हुआ ('The cup was fragile; it cracked at a light tap')। समानार्थी (Synonym) – पास में मिलते-जुलते अर्थ वाला शब्द ('She was elated, overjoyed at the news')। विरोध वाले संकेत (contrast clues) का अलग पाठ है।\n\nतरीका: 1) कठिन शब्द को उँगली से ढकें। 2) पूरा वाक्य और उसके बाद वाला वाक्य पढ़ें। 3) संकेत खोजें: समझाने वाला हिस्सा, उदाहरण, परिणाम या मिलता-जुलता शब्द। 4) खाली जगह में अपना कोई सरल शब्द सोचें। 5) अपने शब्द के सबसे करीब वाला विकल्प चुनें और उसे वाक्य में रखकर जाँचें।\n\nउदाहरण: 'The clerk was meticulous and checked every digit twice.' संकेत काम में है: हर अंक दो बार जाँचा। ऐसा बहुत सावधान व्यक्ति ही करता है, इसलिए meticulous = very careful (बहुत सावधान)। भुलक्कड़ या बेसब्र क्लर्क दो बार नहीं जाँचता।",
+  "example": [
+   "The tank was depleted. No water remained. What does 'depleted' mean?",
+   "संकेत वाला वाक्य: 'No water remained.'",
+   "कुछ नहीं बचा → परिणाम संकेत।",
+   "emptied / used up (खाली हो गया)।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-22-1",
+   "answer": 0,
+   "en": {
+    "stem": "The clerk was meticulous and checked every digit twice. What does meticulous mean?",
+    "options": [
+     "very careful",
+     "forgetful",
+     "impatient",
+     "informal"
+    ],
+    "why": "very careful — Checking every digit twice is what a very careful person does.",
+    "alternate": "Replace 'meticulous' with each option: only 'very careful' explains checking twice.",
+    "hint": "Look at what the clerk did."
+   },
+   "hi": {
+    "stem": "The clerk was meticulous and checked every digit twice. What does meticulous mean?",
+    "options": [
+     "very careful",
+     "forgetful",
+     "impatient",
+     "informal"
+    ],
+    "why": "very careful — हर अंक दो बार जाँचना बहुत सावधान व्यक्ति का काम है।",
+    "alternate": "'meticulous' की जगह हर विकल्प रखें: दो बार जाँचने को सिर्फ़ 'very careful' समझाता है।",
+    "hint": "क्लर्क ने क्या किया, यह देखें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-22-2",
+   "answer": 0,
+   "en": {
+    "stem": "The tank was depleted. No water remained. What does depleted mean here?",
+    "options": [
+     "emptied",
+     "overflowing",
+     "painted",
+     "repaired"
+    ],
+    "why": "emptied — The next sentence says no water remained.",
+    "alternate": "'overflowing' is the opposite; 'painted' and 'repaired' have no clue in the sentence.",
+    "hint": "Read the sentence after the word."
+   },
+   "hi": {
+    "stem": "The tank was depleted. No water remained. What does depleted mean here?",
+    "options": [
+     "emptied",
+     "overflowing",
+     "painted",
+     "repaired"
+    ],
+    "why": "emptied — अगला वाक्य बताता है कि पानी नहीं बचा।",
+    "alternate": "'overflowing' उल्टा अर्थ है; 'painted' और 'repaired' का वाक्य में कोई संकेत नहीं।",
+    "hint": "शब्द के बाद वाला वाक्य पढ़ें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-22-3",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "The old bridge was precarious; it shook whenever a truck passed. What does precarious mean?",
+    "options": [
+     "unsafe",
+     "beautiful",
+     "newly built",
+     "crowded"
+    ],
+    "why": "A bridge that shakes when a truck passes is not safe → unsafe.",
+    "alternate": "'old' and 'shook' both point to danger; 'newly built' contradicts 'old'.",
+    "hint": "What happened whenever a truck passed?"
+   },
+   "hi": {
+    "stem": "The old bridge was precarious; it shook whenever a truck passed. What does precarious mean?",
+    "options": [
+     "unsafe",
+     "beautiful",
+     "newly built",
+     "crowded"
+    ],
+    "why": "जो पुल ट्रक गुज़रने पर हिलता है वह सुरक्षित नहीं → unsafe।",
+    "alternate": "'old' और 'shook' दोनों खतरे की ओर इशारा करते हैं; 'newly built' 'old' के उल्टा है।",
+    "hint": "ट्रक गुज़रने पर हर बार क्या होता था?"
+   }
+  },
+  {
+   "id": "english-22-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Nocturnal animals, such as owls and bats, hunt at night. What does nocturnal mean?",
+    "options": [
+     "living in water",
+     "very large",
+     "active at night",
+     "eating plants"
+    ],
+    "why": "The sentence says these animals hunt at night, and owls and bats are night animals → active at night.",
+    "alternate": "Example clue (owls, bats) plus the phrase \"at night\".",
+    "hint": "When do these animals hunt?"
+   },
+   "hi": {
+    "stem": "Nocturnal animals, such as owls and bats, hunt at night. What does nocturnal mean?",
+    "options": [
+     "living in water",
+     "very large",
+     "active at night",
+     "eating plants"
+    ],
+    "why": "वाक्य कहता है कि ये जानवर रात में शिकार करते हैं, और उल्लू व चमगादड़ रात के जीव हैं → active at night।",
+    "alternate": "उदाहरण संकेत (उल्लू, चमगादड़) और \"at night\" शब्द।",
+    "hint": "ये जानवर कब शिकार करते हैं?"
+   }
+  },
+  {
+   "id": "english-22-5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "After the long fever, Ravi felt feeble and could not even lift his bag. What does feeble mean?",
+    "options": [
+     "weak",
+     "angry",
+     "hungry",
+     "proud"
+    ],
+    "why": "He could not lift even his bag after a fever → weak.",
+    "alternate": "Cause (long fever) and result (could not lift a bag) both point to weakness.",
+    "hint": "What could he not do?"
+   },
+   "hi": {
+    "stem": "After the long fever, Ravi felt feeble and could not even lift his bag. What does feeble mean?",
+    "options": [
+     "weak",
+     "angry",
+     "hungry",
+     "proud"
+    ],
+    "why": "बुखार के बाद वह अपना बैग भी नहीं उठा पाया → weak (कमज़ोर)।",
+    "alternate": "कारण (लंबा बुखार) और परिणाम (बैग न उठा पाना) दोनों कमज़ोरी बताते हैं।",
+    "hint": "वह क्या नहीं कर पाया?"
+   }
+  },
+  {
+   "id": "english-22-6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "The manager was known for his frugal habits: he reused envelopes and never bought anything he did not need. What does frugal mean?",
+    "options": [
+     "careless",
+     "wasteful",
+     "careful with money",
+     "generous"
+    ],
+    "why": "Reusing envelopes and buying only what is needed show someone who saves → careful with money.",
+    "alternate": "'wasteful' is the opposite; 'generous' means giving freely, which the examples do not show.",
+    "hint": "The colon is followed by examples of his habits."
+   },
+   "hi": {
+    "stem": "The manager was known for his frugal habits: he reused envelopes and never bought anything he did not need. What does frugal mean?",
+    "options": [
+     "careless",
+     "wasteful",
+     "careful with money",
+     "generous"
+    ],
+    "why": "लिफ़ाफ़े दोबारा इस्तेमाल करना और ज़रूरत भर ही खरीदना बचत करने वाले को दिखाता है → careful with money।",
+    "alternate": "'wasteful' उल्टा अर्थ है; 'generous' का अर्थ खुलकर देना, जो उदाहरणों में नहीं दिखता।",
+    "hint": "colon के बाद उसकी आदतों के उदाहरण हैं।"
+   }
+  },
+  {
+   "id": "english-22-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "The witness's statement was ambiguous; some people thought he meant the red car, others thought he meant the blue one. What does ambiguous mean?",
+    "options": [
+     "open to more than one meaning",
+     "false",
+     "very detailed",
+     "told in anger"
+    ],
+    "why": "People understood the statement in two different ways → open to more than one meaning.",
+    "alternate": "Nothing says the statement was untrue, so 'false' is a guess beyond the sentence.",
+    "hint": "How many ways did people understand him?"
+   },
+   "hi": {
+    "stem": "The witness's statement was ambiguous; some people thought he meant the red car, others thought he meant the blue one. What does ambiguous mean?",
+    "options": [
+     "open to more than one meaning",
+     "false",
+     "very detailed",
+     "told in anger"
+    ],
+    "why": "लोगों ने बयान को दो अलग तरह से समझा → open to more than one meaning (एक से ज़्यादा अर्थ वाला)।",
+    "alternate": "कहीं नहीं लिखा कि बयान झूठा था, इसलिए 'false' वाक्य से बाहर का अनुमान है।",
+    "hint": "लोगों ने उसे कितने तरह से समझा?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Nobody can memorise every English word, but SSC asks for meanings in reading passages, cloze tests and synonym questions. Context clues let you answer even when the word is new to you, and they stop you from choosing an option just because it 'sounds' right. The same skill makes newspapers and notices easier to read.",
+   "examples": [
+    {
+     "text": "The fragile cup cracked after a slight tap.",
+     "note": "Result clue: it broke from a light touch → fragile = easily broken."
+    },
+    {
+     "text": "Arid regions, which get very little rain, have few trees.",
+     "note": "Definition clue: 'which get very little rain' → arid = very dry."
+    },
+    {
+     "text": "Perishable goods, such as milk, fruit and fish, must be kept cold.",
+     "note": "Example clue: milk, fruit and fish spoil fast → perishable = goes bad quickly."
+    },
+    {
+     "text": "The child was so famished that he ate three plates of rice.",
+     "note": "Result clue: he ate a lot → famished = very hungry."
+    },
+    {
+     "text": "She was elated, overjoyed at her result.",
+     "note": "Synonym clue: 'overjoyed' sits next to it → elated = very happy."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "He sat on the bank of the river.",
+     "note": "Many words have more than one meaning (bank = a place for money, or the side of a river). The context decides which meaning is meant here."
+    },
+    {
+     "text": "The dog was lethargic after the long walk.",
+     "note": "Context may give only the general idea (tired, slow), not the exact dictionary meaning. Choose the closest option, not a 'perfect' one."
+    },
+    {
+     "text": "The lawyer gave a cogent argument, and the judge agreed at once.",
+     "note": "Trap: do not choose a meaning only because it is a nice word. Pick what the sentence supports: the judge agreed, so cogent = convincing."
+    }
+   ]
+  },
+  "hi": {
+   "why": "कोई भी अंग्रेज़ी के सारे शब्द याद नहीं कर सकता, पर SSC reading passage, cloze test और synonym प्रश्नों में अर्थ पूछता है। संदर्भ संकेत से आप नए शब्द का भी उत्तर दे पाते हैं, और सिर्फ़ 'सही सुनाई देने' वाला विकल्प चुनने से बचते हैं। यही कौशल अखबार और सूचनाएँ पढ़ना भी आसान बनाता है।",
+   "examples": [
+    {
+     "text": "The fragile cup cracked after a slight tap.",
+     "note": "परिणाम संकेत: हल्के से छूने पर टूटा → fragile = आसानी से टूटने वाला।"
+    },
+    {
+     "text": "Arid regions, which get very little rain, have few trees.",
+     "note": "परिभाषा संकेत: 'which get very little rain' → arid = बहुत सूखा।"
+    },
+    {
+     "text": "Perishable goods, such as milk, fruit and fish, must be kept cold.",
+     "note": "उदाहरण संकेत: दूध, फल, मछली जल्दी खराब होते हैं → perishable = जल्दी खराब होने वाला।"
+    },
+    {
+     "text": "The child was so famished that he ate three plates of rice.",
+     "note": "परिणाम संकेत: उसने बहुत खाया → famished = बहुत भूखा।"
+    },
+    {
+     "text": "She was elated, overjoyed at her result.",
+     "note": "समानार्थी संकेत: पास में 'overjoyed' है → elated = बहुत खुश।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "He sat on the bank of the river.",
+     "note": "कई शब्दों के एक से ज़्यादा अर्थ होते हैं (bank = पैसे वाली जगह, या नदी का किनारा)। यहाँ कौन-सा अर्थ है, यह संदर्भ तय करता है।"
+    },
+    {
+     "text": "The dog was lethargic after the long walk.",
+     "note": "संदर्भ कभी-कभी सिर्फ़ मोटा अर्थ (थका, सुस्त) देता है, शब्दकोश वाला ठीक अर्थ नहीं। सबसे करीब वाला विकल्प चुनें, 'एकदम सटीक' नहीं।"
+    },
+    {
+     "text": "The lawyer gave a cogent argument, and the judge agreed at once.",
+     "note": "जाल: कोई विकल्प सिर्फ़ इसलिए न चुनें कि शब्द अच्छा लगता है। वह चुनें जिसका आधार वाक्य में हो: जज तुरंत सहमत हुए, इसलिए cogent = convincing (विश्वसनीय, मनाने वाला)।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Five steps to a word’s meaning",
+    "steps": [
+     "Cover the hard word",
+     "Read the sentence around it",
+     "Find the clue: definition, example, result or synonym",
+     "Put your own simple word in the gap",
+     "Pick the closest option and re-read"
+    ]
+   },
+   "hi": {
+    "caption": "शब्द का अर्थ पाने के पाँच कदम",
+    "steps": [
+     "कठिन शब्द ढकें",
+     "आसपास का वाक्य पढ़ें",
+     "संकेत खोजें: परिभाषा, उदाहरण, परिणाम या समानार्थी",
+     "खाली जगह में अपना सरल शब्द रखें",
+     "सबसे करीब वाला विकल्प चुनें और दोबारा पढ़ें"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "The tank was depleted. No water remained. What does 'depleted' mean?",
+    "steps": [
+     "Clue sentence: 'No water remained.'",
+     "Nothing is left → a result clue."
+    ],
+    "answer": "emptied / used up."
+   },
+   "hi": {
+    "problem": "The tank was depleted. No water remained. What does 'depleted' mean?",
+    "steps": [
+     "संकेत वाला वाक्य: 'No water remained.'",
+     "कुछ नहीं बचा → परिणाम संकेत।"
+    ],
+    "answer": "emptied / used up (खाली हो गया)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Citrus fruits, such as lemons and oranges, are sour and juicy. What are 'citrus' fruits?",
+    "steps": [
+     "'such as' gives examples: lemons, oranges.",
+     "What do they share? Sour, juicy fruits."
+    ],
+    "answer": "The lemon-and-orange family of sour, juicy fruits."
+   },
+   "hi": {
+    "problem": "Citrus fruits, such as lemons and oranges, are sour and juicy. What are 'citrus' fruits?",
+    "steps": [
+     "'such as' उदाहरण देता है: नींबू, संतरा।",
+     "इनमें क्या समान है? खट्टे, रसीले फल।"
+    ],
+    "answer": "नींबू-संतरे जैसे खट्टे, रसीले फलों का परिवार।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The patient was given a sedative, a drug that makes a person calm or sleepy. What is a 'sedative'?",
+    "steps": [
+     "After the comma the sentence explains the word – a definition clue."
+    ],
+    "answer": "A medicine that calms a person or brings sleep."
+   },
+   "hi": {
+    "problem": "The patient was given a sedative, a drug that makes a person calm or sleepy. What is a 'sedative'?",
+    "steps": [
+     "comma के बाद वाक्य खुद शब्द समझाता है – परिभाषा संकेत।"
+    ],
+    "answer": "ऐसी दवा जो शांत करे या नींद लाए।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Ravi is very candid; he is always frank and honest with everyone. What does 'candid' mean?",
+    "steps": [
+     "After the semicolon: 'frank and honest'.",
+     "These are synonyms that explain the word."
+    ],
+    "answer": "open and honest."
+   },
+   "hi": {
+    "problem": "Ravi is very candid; he is always frank and honest with everyone. What does 'candid' mean?",
+    "steps": [
+     "semicolon के बाद: 'frank and honest'।",
+     "ये समानार्थी शब्द हैं जो अर्थ बताते हैं।"
+    ],
+    "answer": "open and honest (साफ़ और ईमानदार)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The pilot had to abort the take-off because of a fault in the engine. What does 'abort' mean?",
+    "steps": [
+     "Reason: a fault in the engine.",
+     "With a fault, the take-off cannot go on."
+    ],
+    "answer": "stop / cancel."
+   },
+   "hi": {
+    "problem": "The pilot had to abort the take-off because of a fault in the engine. What does 'abort' mean?",
+    "steps": [
+     "कारण: इंजन में खराबी।",
+     "खराबी में उड़ान आगे नहीं हो सकती।"
+    ],
+    "answer": "stop / cancel (रोकना, रद्द करना)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The speech was so verbose that the audience grew bored. 'verbose' means: brief / using too many words / loud / funny",
+    "steps": [
+     "Result: the audience grew bored.",
+     "'brief' is the opposite of boring length; 'funny' would not bore.",
+     "'loud' has no support in the sentence."
+    ],
+    "answer": "using too many words."
+   },
+   "hi": {
+    "problem": "The speech was so verbose that the audience grew bored. 'verbose' means: brief / using too many words / loud / funny",
+    "steps": [
+     "परिणाम: श्रोता ऊब गए।",
+     "'brief' ऊब का उल्टा है; 'funny' से कोई नहीं ऊबता।",
+     "'loud' का वाक्य में कोई आधार नहीं।"
+    ],
+    "answer": "using too many words (ज़रूरत से ज़्यादा शब्द)।"
+   }
+  }
+ ]
+}

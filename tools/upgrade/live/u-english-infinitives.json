@@ -1,0 +1,81 @@
+{
+ "id": "u-english-infinitives",
+ "subject": "english",
+ "chapter": "verbals",
+ "en": {
+  "title": "Infinitives",
+  "idea": "Decide and agree can introduce a planned action with to plus a base verb.",
+  "example": [
+   "We agreed to wait. → to + wait"
+  ]
+ },
+ "hi": {
+  "title": "to और मूल क्रिया",
+  "idea": "Decide और agree के बाद तय किया हुआ काम बताने के लिए to और मूल क्रिया लगाएँ।",
+  "example": [
+   "We agreed to wait. → to + wait"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-16-1",
+   "answer": 1,
+   "en": {
+    "stem": "They decided ___ the meeting.",
+    "options": [
+     "postpones",
+     "to postpone",
+     "to postponed",
+     "to postponing"
+    ],
+    "why": "They decided to postpone the meeting. — Decide and agree can introduce a planned action with to plus a base verb.",
+    "alternate": "Keep the tense on the first verb. The action after to stays in its base form.",
+    "hint": "Decide and agree can introduce a planned action with to plus a base verb."
+   },
+   "hi": {
+    "stem": "They decided ___ the meeting.",
+    "options": [
+     "postpones",
+     "to postpone",
+     "to postponed",
+     "to postponing"
+    ],
+    "why": "They decided to postpone the meeting. — Decide और agree के बाद तय किया हुआ काम बताने के लिए to और मूल क्रिया लगाएँ।",
+    "alternate": "काल पहली क्रिया पर रहता है। to के बाद अगली क्रिया अपने मूल रूप में रहती है।",
+    "hint": "Decide और agree के बाद तय किया हुआ काम बताने के लिए to और मूल क्रिया लगाएँ।"
+   }
+  },
+  {
+   "id": "english-16-2",
+   "answer": 3,
+   "en": {
+    "stem": "I agreed ___ the forms myself.",
+    "options": [
+     "to delivering",
+     "to delivered",
+     "delivers",
+     "to deliver"
+    ],
+    "why": "I agreed to deliver the forms myself. — Decide and agree can introduce a planned action with to plus a base verb.",
+    "alternate": "Keep the tense on the first verb. The action after to stays in its base form.",
+    "hint": "Decide and agree can introduce a planned action with to plus a base verb."
+   },
+   "hi": {
+    "stem": "I agreed ___ the forms myself.",
+    "options": [
+     "to delivering",
+     "to delivered",
+     "delivers",
+     "to deliver"
+    ],
+    "why": "I agreed to deliver the forms myself. — Decide और agree के बाद तय किया हुआ काम बताने के लिए to और मूल क्रिया लगाएँ।",
+    "alternate": "काल पहली क्रिया पर रहता है। to के बाद अगली क्रिया अपने मूल रूप में रहती है।",
+    "hint": "Decide और agree के बाद तय किया हुआ काम बताने के लिए to और मूल क्रिया लगाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

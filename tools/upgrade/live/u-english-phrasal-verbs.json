@@ -1,0 +1,81 @@
+{
+ "id": "u-english-phrasal-verbs",
+ "subject": "english",
+ "chapter": "prepositions",
+ "en": {
+  "title": "Phrasal verbs",
+  "idea": "A verb and particle together can form a meaning that is not literal. Check the outcome in context.",
+  "example": [
+   "The match was called off. → cancelled"
+  ]
+ },
+ "hi": {
+  "title": "मुहावरेदार क्रियाएँ",
+  "idea": "क्रिया और छोटे शब्द का मिला हुआ अर्थ शाब्दिक अर्थ से अलग हो सकता है। संदर्भ में नतीजा जाँचें।",
+  "example": [
+   "The match was called off. → cancelled"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-26-1",
+   "answer": 2,
+   "en": {
+    "stem": "They put off the hearing until next week. What does put off mean?",
+    "options": [
+     "started",
+     "attended",
+     "postponed",
+     "recorded"
+    ],
+    "why": "postponed — A verb and particle together can form a meaning that is not literal. Check the outcome in context.",
+    "alternate": "Replace the whole phrase with one verb, keeping the facts unchanged.",
+    "hint": "A verb and particle together can form a meaning that is not literal. Check the outcome in context."
+   },
+   "hi": {
+    "stem": "They put off the hearing until next week. What does put off mean?",
+    "options": [
+     "started",
+     "attended",
+     "postponed",
+     "recorded"
+    ],
+    "why": "postponed — क्रिया और छोटे शब्द का मिला हुआ अर्थ शाब्दिक अर्थ से अलग हो सकता है। संदर्भ में नतीजा जाँचें।",
+    "alternate": "पूरे वाक्यांश की जगह ऐसी क्रिया रखें जिससे तथ्य न बदलें।",
+    "hint": "क्रिया और छोटे शब्द का मिला हुआ अर्थ शाब्दिक अर्थ से अलग हो सकता है। संदर्भ में नतीजा जाँचें।"
+   }
+  },
+  {
+   "id": "english-26-2",
+   "answer": 1,
+   "en": {
+    "stem": "Please look into the complaint and find its cause. What does look into mean?",
+    "options": [
+     "ignore",
+     "investigate",
+     "announce",
+     "withdraw"
+    ],
+    "why": "investigate — A verb and particle together can form a meaning that is not literal. Check the outcome in context.",
+    "alternate": "Replace the whole phrase with one verb, keeping the facts unchanged.",
+    "hint": "A verb and particle together can form a meaning that is not literal. Check the outcome in context."
+   },
+   "hi": {
+    "stem": "Please look into the complaint and find its cause. What does look into mean?",
+    "options": [
+     "ignore",
+     "investigate",
+     "announce",
+     "withdraw"
+    ],
+    "why": "investigate — क्रिया और छोटे शब्द का मिला हुआ अर्थ शाब्दिक अर्थ से अलग हो सकता है। संदर्भ में नतीजा जाँचें।",
+    "alternate": "पूरे वाक्यांश की जगह ऐसी क्रिया रखें जिससे तथ्य न बदलें।",
+    "hint": "क्रिया और छोटे शब्द का मिला हुआ अर्थ शाब्दिक अर्थ से अलग हो सकता है। संदर्भ में नतीजा जाँचें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

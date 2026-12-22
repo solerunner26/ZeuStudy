@@ -359,7 +359,7 @@ function publishBar() {
 }
 
 function contentShell(sub, ...content) {
-  const seg = h('div', { class: 'seg' }, [['create', 'Create'], ['lessons', 'Lessons'], ['queue', 'Needs review'], ['syllabus', 'Syllabus'], ['sources', 'PDFs & jobs']]
+  const seg = h('div', { class: 'seg' }, [['create', 'Create'], ['upgrade', 'Upgrades'], ['lessons', 'Lessons'], ['queue', 'Needs review'], ['syllabus', 'Syllabus'], ['sources', 'PDFs & jobs']]
     .map(([id, t]) => h('a', { href: '#content/' + id, class: sub === id ? 'on' : '' }, t)));
   shell('content', h('div', { class: 'top' }, h('h1', {}, 'Content')), seg, h('div', { class: 'stack' }, publishBar(), ...content));
 }
@@ -556,7 +556,7 @@ async function renderUnit(id) {
   const vid = { hi: h('input', { value: unit.video?.hi ? 'https://youtu.be/' + unit.video.hi.id : '', placeholder: 'YouTube link (Hindi)' }),
     en: h('input', { value: unit.video?.en ? 'https://youtu.be/' + unit.video.en.id : '', placeholder: 'YouTube link (English)' }) };
   const vidTitle = { hi: h('input', { value: unit.video?.hi?.title || '', placeholder: 'Video title' }), en: h('input', { value: unit.video?.en?.title || '', placeholder: 'Video title' }) };
-  const extrasKeys = ['tricks', 'summary', 'cards', 'pairs', 'truths'];
+  const extrasKeys = ['concept', 'worked', 'tricks', 'summary', 'cards', 'pairs', 'truths'];
   const extras = h('textarea', { rows: 12, spellcheck: 'false', style: 'font-family:ui-monospace,Consolas,monospace;font-size:12px' },
     JSON.stringify(Object.fromEntries(extrasKeys.filter((k) => unit[k] != null).map((k) => [k, unit[k]])), null, 1));
   const buildBase = build;
@@ -645,6 +645,7 @@ async function route() {
     else if (page === 'content') {
       if (!state.me) state.me = await api('me');
       if (arg === 'create') await (await import('/admin/maker.js')).renderMaker({ h, api, act, toast, state, contentShell });
+      else if (arg === 'upgrade') await (await import('/admin/upgrade.js')).renderUpgrade({ h, api, act, toast, contentShell });
       else if (arg === 'syllabus') await renderSyllabus();
       else if (arg === 'sources') await renderSources();
       else if (arg === 'queue') await renderLessons({ status: 'held', queue: true });

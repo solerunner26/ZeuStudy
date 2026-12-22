@@ -1,0 +1,465 @@
+{
+ "id": "u-english-pronoun-case",
+ "subject": "english",
+ "chapter": "pronouns",
+ "en": {
+  "title": "Pronoun case: I or me, he or him",
+  "idea": "Personal pronouns change their form according to the job they do in a sentence. The subject form does the action and usually comes before the verb: I, we, he, she, they, who. The object form receives the action, or comes after a preposition such as to, for, with, from or between: me, us, him, her, them, whom. 'You' and 'it' stay the same in both jobs.\n\nAlone, nobody says 'He gave it to I'. The trap is the pair: in 'He gave it to Ravi and I' the extra name hides the mistake. The pair does not change the rule. Each pronoun keeps the form it would have if it stood alone. In the same way, 'between you and I' is wrong; 'between' is a preposition, so it is 'between you and me'.\n\nHow to choose: 1) Find the pronoun's job: is it doing the verb, or does it come after a verb or a preposition? 2) Cover the other person ('Ravi and'). 3) Read the short sentence aloud: 'to me' or 'to I'? 4) Keep that same form when you put the pair back.\n\nExample: 'The officer gave directions to Ravi and ___.' Cover 'Ravi and': 'gave directions to ___' → 'to me'. So the answer is 'to Ravi and me'. Now the subject side: 'Ravi and ___ went to the office.' Cover 'Ravi and': '___ went' → 'I went'. So 'Ravi and I went'.",
+  "example": [
+   "The teacher gave the books to Anil and ___. (I / me)",
+   "'to' is a preposition, so the blank needs the object form.",
+   "Cover 'Anil and': 'gave the books to ___'.",
+   "'to me' sounds right; 'to I' does not.",
+   "me – after 'to' use the object form."
+  ]
+ },
+ "hi": {
+  "title": "सर्वनाम का रूप (Pronoun case): I या me, he या him",
+  "idea": "Personal pronoun (व्यक्तिवाचक सर्वनाम) वाक्य में अपने काम के हिसाब से रूप बदलते हैं। Subject form (कर्ता रूप) काम करता है और आमतौर पर क्रिया से पहले आता है: I, we, he, she, they, who। Object form (कर्म रूप) काम को झेलता है, या to, for, with, from, between जैसे preposition के बाद आता है: me, us, him, her, them, whom। 'You' और 'it' दोनों जगह एक जैसे रहते हैं।\n\nअकेले में कोई नहीं कहता 'He gave it to I'। जाल जोड़ी में है: 'He gave it to Ravi and I' में बीच का नाम गलती को छिपा देता है। जोड़ी से नियम नहीं बदलता। हर सर्वनाम वही रूप रखता है जो वह अकेले होने पर रखता। इसी तरह 'between you and I' गलत है; 'between' एक preposition है, इसलिए 'between you and me' सही है।\n\nसही रूप कैसे चुनें: 1) सर्वनाम का काम देखें: क्या वह क्रिया कर रहा है, या किसी क्रिया या preposition के बाद आया है? 2) दूसरे व्यक्ति को ढक दें ('Ravi and')। 3) छोटा वाक्य बोलकर पढ़ें: 'to me' या 'to I'? 4) जोड़ी वापस लगाते समय वही रूप रखें।\n\nउदाहरण: 'The officer gave directions to Ravi and ___.' 'Ravi and' ढकें: 'gave directions to ___' → 'to me'। इसलिए उत्तर 'to Ravi and me'। अब कर्ता वाली तरफ़: 'Ravi and ___ went to the office.' 'Ravi and' ढकें: '___ went' → 'I went'। इसलिए 'Ravi and I went'।",
+  "example": [
+   "The teacher gave the books to Anil and ___. (I / me)",
+   "'to' एक preposition है, इसलिए खाली जगह में कर्म रूप चाहिए।",
+   "'Anil and' ढकें: 'gave the books to ___'।",
+   "'to me' सही लगता है; 'to I' नहीं।",
+   "me – 'to' के बाद कर्म रूप।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-10-1",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "The officer gave directions to Ravi and ___.",
+    "options": [
+     "I",
+     "mine",
+     "my",
+     "me"
+    ],
+    "why": "The officer gave directions to Ravi and me. 'to' is a preposition, so the pronoun after it takes the object form 'me', even inside a pair.",
+    "alternate": "Cover 'Ravi and' and read: 'gave directions to me' – 'to I' sounds wrong at once.",
+    "hint": "What comes before the pair – a verb, a preposition, or nothing?"
+   },
+   "hi": {
+    "stem": "The officer gave directions to Ravi and ___.",
+    "options": [
+     "I",
+     "mine",
+     "my",
+     "me"
+    ],
+    "why": "The officer gave directions to Ravi and me. 'to' एक preposition है, इसलिए उसके बाद का सर्वनाम कर्म रूप 'me' लेता है, जोड़ी में भी।",
+    "alternate": "'Ravi and' ढककर पढ़ें: 'gave directions to me' – 'to I' तुरंत गलत लगता है।",
+    "hint": "जोड़ी से पहले क्या है – क्रिया, preposition या कुछ नहीं?"
+   }
+  },
+  {
+   "id": "english-10-2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "The discussion stayed between ___ and me.",
+    "options": [
+     "hers",
+     "her",
+     "herself",
+     "she"
+    ],
+    "why": "The discussion stayed between her and me. 'between' is a preposition, so both pronouns after it take the object form: her and me.",
+    "alternate": "Test each alone: 'between her' (not 'between she').",
+    "hint": "Which form follows a preposition like 'between'?"
+   },
+   "hi": {
+    "stem": "The discussion stayed between ___ and me.",
+    "options": [
+     "hers",
+     "her",
+     "herself",
+     "she"
+    ],
+    "why": "The discussion stayed between her and me. 'between' एक preposition है, इसलिए उसके बाद दोनों सर्वनाम कर्म रूप में: her और me।",
+    "alternate": "हर एक को अकेले जाँचें: 'between her' (न कि 'between she')।",
+    "hint": "'between' जैसे preposition के बाद कौन-सा रूप आता है?"
+   }
+  },
+  {
+   "id": "english-10-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "My brother and ___ will visit the fort on Sunday.",
+    "options": [
+     "me",
+     "I",
+     "myself",
+     "mine"
+    ],
+    "why": "The pair 'my brother and ___' does the action 'will visit', so it is the subject: 'I will visit'.",
+    "alternate": "Cover 'My brother and': '___ will visit the fort' → 'I will visit'.",
+    "hint": "Is the pair doing the action or receiving it?"
+   },
+   "hi": {
+    "stem": "My brother and ___ will visit the fort on Sunday.",
+    "options": [
+     "me",
+     "I",
+     "myself",
+     "mine"
+    ],
+    "why": "जोड़ी 'my brother and ___' 'will visit' का काम कर रही है, इसलिए यह कर्ता है: 'I will visit'।",
+    "alternate": "'My brother and' ढकें: '___ will visit the fort' → 'I will visit'।",
+    "hint": "जोड़ी काम कर रही है या काम झेल रही है?"
+   }
+  },
+  {
+   "id": "english-10-4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The manager asked Sunita and ___ to stay back after the meeting.",
+    "options": [
+     "I",
+     "myself",
+     "mine",
+     "me"
+    ],
+    "why": "The pair comes after the verb 'asked' – the manager asked them. So the object form: 'asked me'. 'myself' is used only when the subject is also 'I'.",
+    "alternate": "Cover 'Sunita and': 'The manager asked me to stay back.'",
+    "hint": "Who did the asking? Then who received it?"
+   },
+   "hi": {
+    "stem": "The manager asked Sunita and ___ to stay back after the meeting.",
+    "options": [
+     "I",
+     "myself",
+     "mine",
+     "me"
+    ],
+    "why": "जोड़ी क्रिया 'asked' के बाद है – मैनेजर ने उनसे कहा। इसलिए कर्म रूप: 'asked me'। 'myself' तभी आता है जब कर्ता भी 'I' हो।",
+    "alternate": "'Sunita and' ढकें: 'The manager asked me to stay back.'",
+    "hint": "पूछा किसने? फिर पूछा किससे गया?"
+   }
+  },
+  {
+   "id": "english-10-5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Spot the error: (A) The principal invited / (B) my sister and I / (C) to the annual function. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'my sister and I' comes after the verb 'invited', so it is the object. It should be 'my sister and me'. Part (B) has the error.",
+    "alternate": "Cover 'my sister and': 'The principal invited I' is clearly wrong.",
+    "hint": "Read part (B) without 'my sister and'."
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The principal invited / (B) my sister and I / (C) to the annual function. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'my sister and I' क्रिया 'invited' के बाद है, इसलिए यह कर्म है। सही होगा 'my sister and me'। गलती भाग (B) में है।",
+    "alternate": "'my sister and' ढकें: 'The principal invited I' साफ़ गलत है।",
+    "hint": "भाग (B) को 'my sister and' के बिना पढ़ें।"
+   }
+  },
+  {
+   "id": "english-10-6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Improve the underlined part: 'Let you and I finish the report before lunch.'",
+    "options": [
+     "Let you and me finish",
+     "Let I and you finish",
+     "Let you and myself finish",
+     "No improvement"
+    ],
+    "why": "'let' is always followed by the object form: let me, let us, let him. So 'Let you and me finish'. 'myself' needs 'I' as the subject of the same verb.",
+    "alternate": "Cover 'you and': 'Let me finish' is right, 'Let I finish' is wrong.",
+    "hint": "Which form follows 'let': 'let I' or 'let me'?"
+   },
+   "hi": {
+    "stem": "Improve the underlined part: 'Let you and I finish the report before lunch.'",
+    "options": [
+     "Let you and me finish",
+     "Let I and you finish",
+     "Let you and myself finish",
+     "No improvement"
+    ],
+    "why": "'let' के बाद हमेशा कर्म रूप आता है: let me, let us, let him। इसलिए 'Let you and me finish'। 'myself' के लिए उसी क्रिया का कर्ता 'I' होना चाहिए।",
+    "alternate": "'you and' ढकें: 'Let me finish' सही, 'Let I finish' गलत।",
+    "hint": "'let' के बाद कौन-सा रूप: 'let I' या 'let me'?"
+   }
+  },
+  {
+   "id": "english-10-7",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Spot the error: (A) The prize money / (B) was divided equally / (C) between he and his partner. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'between' is a preposition, so the pronoun must be the object form 'him': 'between him and his partner'. Part (C) has the error.",
+    "alternate": "Remove 'and his partner': 'divided between he' is wrong; 'between him' is right.",
+    "hint": "Look at the pronoun right after 'between'."
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The prize money / (B) was divided equally / (C) between he and his partner. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'between' एक preposition है, इसलिए सर्वनाम कर्म रूप 'him' होना चाहिए: 'between him and his partner'। गलती भाग (C) में है।",
+    "alternate": "'and his partner' हटाएँ: 'divided between he' गलत है; 'between him' सही।",
+    "hint": "'between' के ठीक बाद वाला सर्वनाम देखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Pronoun case is one of the most common error-spotting and sentence-improvement points in SSC papers. Examiners hide the wrong pronoun inside a pair ('Ravi and I/me') or after 'between', 'let' or a verb, where it 'sounds' right. The same rule keeps your letters, emails and interview answers correct.",
+   "examples": [
+    {
+     "text": "Ravi and I passed the test.",
+     "note": "The pair does the action 'passed', so subject form: 'I passed'."
+    },
+    {
+     "text": "The letter is for Ravi and me.",
+     "note": "After the preposition 'for' use the object form: 'for me'."
+    },
+    {
+     "text": "They invited her and me.",
+     "note": "Both pronouns come after the verb 'invited', so both are object forms."
+    },
+    {
+     "text": "Between you and me, the plan is weak.",
+     "note": "'between' is a preposition → 'me', never 'between you and I'."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "She is taller than I (am).",
+     "note": "After 'than' or 'as' in a comparison, exam grammar uses the subject form because a verb is understood: 'than I am'. In casual speech 'than me' is heard, but SSC expects 'than I'."
+    },
+    {
+     "text": "Let you and me finish the work.",
+     "note": "'let' is always followed by the object form: let me, let us, let him. So 'Let you and I' is wrong."
+    },
+    {
+     "text": "This is my pen. / This pen is mine.",
+     "note": "Do not confuse case with possession: 'my' needs a noun after it; 'mine' stands alone. Neither replaces 'me'."
+    }
+   ]
+  },
+  "hi": {
+   "why": "Pronoun case SSC पेपरों में error-spotting और sentence-improvement का बहुत आम बिंदु है। परीक्षक गलत सर्वनाम को जोड़ी ('Ravi and I/me') में या 'between', 'let' या किसी क्रिया के बाद छिपा देते हैं, जहाँ वह सुनने में सही लगता है। यही नियम आपके पत्र, ईमेल और इंटरव्यू के उत्तर भी सही रखता है।",
+   "examples": [
+    {
+     "text": "Ravi and I passed the test.",
+     "note": "जोड़ी 'passed' का काम कर रही है, इसलिए कर्ता रूप: 'I passed'।"
+    },
+    {
+     "text": "The letter is for Ravi and me.",
+     "note": "preposition 'for' के बाद कर्म रूप: 'for me'।"
+    },
+    {
+     "text": "They invited her and me.",
+     "note": "दोनों सर्वनाम क्रिया 'invited' के बाद हैं, इसलिए दोनों कर्म रूप में।"
+    },
+    {
+     "text": "Between you and me, the plan is weak.",
+     "note": "'between' एक preposition है → 'me', कभी 'between you and I' नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "She is taller than I (am).",
+     "note": "तुलना में 'than' या 'as' के बाद परीक्षा व्याकरण कर्ता रूप लेता है, क्योंकि पीछे क्रिया छिपी है: 'than I am'। बोलचाल में 'than me' सुनाई देता है, पर SSC में 'than I' अपेक्षित है।"
+    },
+    {
+     "text": "Let you and me finish the work.",
+     "note": "'let' के बाद हमेशा कर्म रूप आता है: let me, let us, let him। इसलिए 'Let you and I' गलत है।"
+    },
+    {
+     "text": "This is my pen. / This pen is mine.",
+     "note": "रूप (case) और स्वामित्व को न मिलाएँ: 'my' के बाद संज्ञा चाहिए; 'mine' अकेला आता है। इनमें से कोई 'me' की जगह नहीं लेता।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Same person, two forms: the job decides",
+    "left": {
+     "title": "Subject form (does the verb)",
+     "items": [
+      "I · we · he · she · they · who",
+      "Ravi and I went home.",
+      "He and she are cousins."
+     ]
+    },
+    "right": {
+     "title": "Object form (after verb or preposition)",
+     "items": [
+      "me · us · him · her · them · whom",
+      "Give it to Ravi and me.",
+      "The teacher praised him and her."
+     ]
+    }
+   },
+   "hi": {
+    "caption": "एक ही व्यक्ति, दो रूप: काम तय करता है",
+    "left": {
+     "title": "कर्ता रूप (क्रिया करता है)",
+     "items": [
+      "I · we · he · she · they · who",
+      "Ravi and I went home.",
+      "He and she are cousins."
+     ]
+    },
+    "right": {
+     "title": "कर्म रूप (क्रिया या preposition के बाद)",
+     "items": [
+      "me · us · him · her · them · whom",
+      "Give it to Ravi and me.",
+      "The teacher praised him and her."
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "The teacher gave the books to Anil and ___. (I / me)",
+    "steps": [
+     "'to' is a preposition, so the blank needs the object form.",
+     "Cover 'Anil and': 'gave the books to ___'.",
+     "'to me' sounds right; 'to I' does not."
+    ],
+    "answer": "me – after 'to' use the object form."
+   },
+   "hi": {
+    "problem": "The teacher gave the books to Anil and ___. (I / me)",
+    "steps": [
+     "'to' एक preposition है, इसलिए खाली जगह में कर्म रूप चाहिए।",
+     "'Anil and' ढकें: 'gave the books to ___'।",
+     "'to me' सही लगता है; 'to I' नहीं।"
+    ],
+    "answer": "me – 'to' के बाद कर्म रूप।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Seema and ___ are in the same class. (I / me)",
+    "steps": [
+     "Who are in the same class? Seema and ___ – the pair is the subject.",
+     "Cover 'Seema and': '___ am in the same class'.",
+     "'I am' is right; 'me am' is wrong."
+    ],
+    "answer": "I – 'Seema and I are in the same class.'"
+   },
+   "hi": {
+    "problem": "Seema and ___ are in the same class. (I / me)",
+    "steps": [
+     "एक ही कक्षा में कौन हैं? Seema और ___ – जोड़ी कर्ता है।",
+     "'Seema and' ढकें: '___ am in the same class'।",
+     "'I am' सही है; 'me am' गलत।"
+    ],
+    "answer": "I – 'Seema and I are in the same class.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: The secret is between you and I.",
+    "steps": [
+     "Find the word before the pair: 'between'.",
+     "'between' is a preposition → object form."
+    ],
+    "answer": "Error in 'I' → 'between you and me'."
+   },
+   "hi": {
+    "problem": "गलती खोजें: The secret is between you and I.",
+    "steps": [
+     "जोड़ी से पहले का शब्द देखें: 'between'।",
+     "'between' एक preposition है → कर्म रूप।"
+    ],
+    "answer": "गलती 'I' में → 'between you and me'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Improve the sentence: Him and his friend went to the market.",
+    "steps": [
+     "The pair does the action 'went', so it is the subject.",
+     "Cover 'and his friend': 'Him went' is wrong.",
+     "Subject form of 'him' is 'he'."
+    ],
+    "answer": "He and his friend went to the market."
+   },
+   "hi": {
+    "problem": "वाक्य सुधारें: Him and his friend went to the market.",
+    "steps": [
+     "जोड़ी 'went' का काम कर रही है, इसलिए वह कर्ता है।",
+     "'and his friend' ढकें: 'Him went' गलत है।",
+     "'him' का कर्ता रूप 'he' है।"
+    ],
+    "answer": "He and his friend went to the market."
+   }
+  },
+  {
+   "en": {
+    "problem": "The coach praised ___ and our captain. (we / us)",
+    "steps": [
+     "Who received the praise? The blank – it comes after the verb 'praised'.",
+     "Cover 'and our captain': 'praised us'."
+    ],
+    "answer": "us – the object of 'praised'."
+   },
+   "hi": {
+    "problem": "The coach praised ___ and our captain. (we / us)",
+    "steps": [
+     "तारीफ़ किसे मिली? खाली जगह को – यह क्रिया 'praised' के बाद है।",
+     "'and our captain' ढकें: 'praised us'।"
+    ],
+    "answer": "us – 'praised' का कर्म।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Correct the sentence: Let you and I start the work now.",
+    "steps": [
+     "'let' is always followed by the object form (let me, let us).",
+     "Cover 'you and': 'Let I start' is wrong."
+    ],
+    "answer": "Let you and me start the work now."
+   },
+   "hi": {
+    "problem": "वाक्य ठीक करें: Let you and I start the work now.",
+    "steps": [
+     "'let' के बाद हमेशा कर्म रूप आता है (let me, let us)।",
+     "'you and' ढकें: 'Let I start' गलत है।"
+    ],
+    "answer": "Let you and me start the work now."
+   }
+  }
+ ]
+}

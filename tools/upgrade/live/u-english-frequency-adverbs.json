@@ -1,0 +1,81 @@
+{
+ "id": "u-english-frequency-adverbs",
+ "subject": "english",
+ "chapter": "comparison",
+ "en": {
+  "title": "Frequency adverbs",
+  "idea": "In neutral statements, place usually before an ordinary main verb but after a lone form of be.",
+  "example": [
+   "They usually walk. → They are usually early."
+  ]
+ },
+ "hi": {
+  "title": "बारंबारता",
+  "idea": "सामान्य कथन में usually मुख्य क्रिया से पहले और अकेली be क्रिया के बाद आता है।",
+  "example": [
+   "They usually walk. → They are usually early."
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-14-1",
+   "answer": 2,
+   "en": {
+    "stem": "Choose the neutral word order.",
+    "options": [
+     "Usually meet we on Fridays.",
+     "We on usually meet Fridays.",
+     "We usually meet on Fridays.",
+     "We meet on usually Fridays."
+    ],
+    "why": "We usually meet on Fridays. — In neutral statements, place usually before an ordinary main verb but after a lone form of be.",
+    "alternate": "Find the finite verb. Read the entire option as a sentence.",
+    "hint": "In neutral statements, place usually before an ordinary main verb but after a lone form of be."
+   },
+   "hi": {
+    "stem": "Choose the neutral word order.",
+    "options": [
+     "Usually meet we on Fridays.",
+     "We on usually meet Fridays.",
+     "We usually meet on Fridays.",
+     "We meet on usually Fridays."
+    ],
+    "why": "We usually meet on Fridays. — सामान्य कथन में usually मुख्य क्रिया से पहले और अकेली be क्रिया के बाद आता है।",
+    "alternate": "वाक्य में काल बताने वाली क्रिया पहचानें और पूरे विकल्प को पढ़ें।",
+    "hint": "सामान्य कथन में usually मुख्य क्रिया से पहले और अकेली be क्रिया के बाद आता है।"
+   }
+  },
+  {
+   "id": "english-14-2",
+   "answer": 1,
+   "en": {
+    "stem": "Choose the neutral statement.",
+    "options": [
+     "He usually punctual is.",
+     "He is usually punctual.",
+     "Is usually he punctual.",
+     "Usually punctual he."
+    ],
+    "why": "He is usually punctual. — In neutral statements, place usually before an ordinary main verb but after a lone form of be.",
+    "alternate": "Find the finite verb. Read the entire option as a sentence.",
+    "hint": "In neutral statements, place usually before an ordinary main verb but after a lone form of be."
+   },
+   "hi": {
+    "stem": "Choose the neutral statement.",
+    "options": [
+     "He usually punctual is.",
+     "He is usually punctual.",
+     "Is usually he punctual.",
+     "Usually punctual he."
+    ],
+    "why": "He is usually punctual. — सामान्य कथन में usually मुख्य क्रिया से पहले और अकेली be क्रिया के बाद आता है।",
+    "alternate": "वाक्य में काल बताने वाली क्रिया पहचानें और पूरे विकल्प को पढ़ें।",
+    "hint": "सामान्य कथन में usually मुख्य क्रिया से पहले और अकेली be क्रिया के बाद आता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

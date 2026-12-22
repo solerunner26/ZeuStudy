@@ -1,0 +1,498 @@
+{
+ "id": "u-english-each-and-every",
+ "subject": "english",
+ "chapter": "agreement",
+ "en": {
+  "title": "Each and every: singular verb",
+  "idea": "'Each' and 'every' look at the members of a group one at a time. 'Every student' means the first student, the second student, the third … each taken singly. Because the focus is on one at a time, they take a singular noun and a singular verb: 'Every seat has a number.' 'Each boy was given a book.'\n\nA small difference in meaning: 'each' points to every single member, often of a small, known group, and can be used for just two: 'She wore a ring on each hand.' 'every' is used for three or more, all of them together, like a rule: 'Every hand went up.' 'each' can stand alone ('Each of them', 'They each got a prize'); 'every' always needs a noun.\n\nPatterns to remember: Each / Every + singular noun + singular verb (Each student has …). Each of + plural noun + singular verb (Each of the students has …). Every one of + plural noun + singular verb (Every one of the windows is broken). A pronoun later in the sentence is singular too: 'Every girl must bring her own lunch.'\n\nMethod: 1) Spot each / every / each of / every one of. 2) Ignore the plural noun that comes after 'of'. 3) Use a singular verb: is, was, has, does, or a verb with -s. 4) Make later pronouns match (his, her, its).\n\nExample: 'Each of these accounts ___ a unique code.' The subject is 'Each'; cover 'of these accounts' → 'Each ___ a code' → has.",
+  "example": [
+   "Every child ___ a gift. (get / gets)",
+   "'Every child' = one child at a time.",
+   "Singular subject → verb with -s.",
+   "gets."
+  ]
+ },
+ "hi": {
+  "title": "Each और every के साथ एकवचन क्रिया",
+  "idea": "'Each' और 'every' किसी समूह के सदस्यों को एक-एक करके देखते हैं। 'Every student' का अर्थ है पहला छात्र, दूसरा छात्र, तीसरा … हर एक अलग से। ध्यान एक-एक पर होता है, इसलिए इनके साथ एकवचन संज्ञा और एकवचन क्रिया आती है: 'Every seat has a number.' 'Each boy was given a book.'\n\nअर्थ में छोटा अंतर: 'each' हर एक सदस्य पर अलग से ध्यान देता है, अक्सर छोटे, जाने-पहचाने समूह में, और सिर्फ़ दो के लिए भी आ सकता है: 'She wore a ring on each hand.' 'every' तीन या ज़्यादा के लिए, सबको एक नियम की तरह साथ लेकर: 'Every hand went up.' 'each' अकेले भी आ सकता है ('Each of them', 'They each got a prize'); 'every' के बाद हमेशा संज्ञा चाहिए।\n\nयाद रखने वाले ढाँचे: Each / Every + एकवचन संज्ञा + एकवचन क्रिया (Each student has …)। Each of + बहुवचन संज्ञा + एकवचन क्रिया (Each of the students has …)। Every one of + बहुवचन संज्ञा + एकवचन क्रिया (Every one of the windows is broken)। वाक्य में आगे आने वाला सर्वनाम भी एकवचन: 'Every girl must bring her own lunch.'\n\nतरीका: 1) each / every / each of / every one of पहचानें। 2) 'of' के बाद वाली बहुवचन संज्ञा को अनदेखा करें। 3) एकवचन क्रिया लगाएँ: is, was, has, does या -s वाली क्रिया। 4) आगे के सर्वनाम (his, her, its) मिलाएँ।\n\nउदाहरण: 'Each of these accounts ___ a unique code.' कर्ता 'Each' है; 'of these accounts' ढकें → 'Each ___ a code' → has।",
+  "example": [
+   "Every child ___ a gift. (get / gets)",
+   "'Every child' = एक-एक बच्चा।",
+   "एकवचन कर्ता → -s वाली क्रिया।",
+   "gets।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-02-1",
+   "answer": 1,
+   "en": {
+    "stem": "Each of these accounts ___ a unique code.",
+    "options": [
+     "having",
+     "has",
+     "have",
+     "are"
+    ],
+    "why": "Each of these accounts has a unique code. — The subject is 'Each' (one at a time); 'of these accounts' does not change the verb.",
+    "alternate": "Cover 'of these accounts': 'Each has a code.'",
+    "hint": "Is the real subject 'Each' or 'accounts'?"
+   },
+   "hi": {
+    "stem": "Each of these accounts ___ a unique code.",
+    "options": [
+     "having",
+     "has",
+     "have",
+     "are"
+    ],
+    "why": "Each of these accounts has a unique code. — कर्ता 'Each' (एक-एक) है; 'of these accounts' क्रिया नहीं बदलता।",
+    "alternate": "'of these accounts' ढकें: 'Each has a code.'",
+    "hint": "असली कर्ता 'Each' है या 'accounts'?"
+   },
+   "level": 2
+  },
+  {
+   "id": "english-02-2",
+   "answer": 2,
+   "en": {
+    "stem": "Every visitor ___ to sign in at reception.",
+    "options": [
+     "needing",
+     "are needing",
+     "needs",
+     "need"
+    ],
+    "why": "Every visitor needs to sign in at reception. — 'Every visitor' is singular, so the verb takes -s.",
+    "alternate": "Replace 'Every visitor' with 'He': 'He needs to sign in.'",
+    "hint": "'Every' + one noun → singular verb."
+   },
+   "hi": {
+    "stem": "Every visitor ___ to sign in at reception.",
+    "options": [
+     "needing",
+     "are needing",
+     "needs",
+     "need"
+    ],
+    "why": "Every visitor needs to sign in at reception. — 'Every visitor' एकवचन है, इसलिए क्रिया में -s।",
+    "alternate": "'Every visitor' की जगह 'He' रखें: 'He needs to sign in.'",
+    "hint": "'Every' + एक संज्ञा → एकवचन क्रिया।"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-02-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Every student ___ a roll number.",
+    "options": [
+     "have",
+     "has",
+     "having",
+     "are having"
+    ],
+    "why": "'Every student' is singular → has.",
+    "alternate": "Say it with 'he': 'He has a roll number.'",
+    "hint": "Every + singular noun takes …?"
+   },
+   "hi": {
+    "stem": "Every student ___ a roll number.",
+    "options": [
+     "have",
+     "has",
+     "having",
+     "are having"
+    ],
+    "why": "'Every student' एकवचन है → has।",
+    "alternate": "'he' से बोलें: 'He has a roll number.'",
+    "hint": "Every + एकवचन संज्ञा के साथ …?"
+   }
+  },
+  {
+   "id": "english-02-4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Every one of the windows ___ cleaned yesterday.",
+    "options": [
+     "were",
+     "have been",
+     "are",
+     "was"
+    ],
+    "why": "'Every one of' is singular, and 'yesterday' needs the past → was.",
+    "alternate": "Cover 'of the windows': 'Every one was cleaned yesterday.'",
+    "hint": "Two checks: singular or plural? past or present?"
+   },
+   "hi": {
+    "stem": "Every one of the windows ___ cleaned yesterday.",
+    "options": [
+     "were",
+     "have been",
+     "are",
+     "was"
+    ],
+    "why": "'Every one of' एकवचन है, और 'yesterday' के लिए भूतकाल → was।",
+    "alternate": "'of the windows' ढकें: 'Every one was cleaned yesterday.'",
+    "hint": "दो जाँच: एकवचन या बहुवचन? भूत या वर्तमान?"
+   }
+  },
+  {
+   "id": "english-02-5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "She carried a bag in ___ hand.",
+    "options": [
+     "every",
+     "each",
+     "all",
+     "both"
+    ],
+    "why": "There are only two hands, so 'each'. 'every' is for three or more; 'all' and 'both' would need 'hands'.",
+    "alternate": "Notice 'hand' is singular – only each or every can come before it.",
+    "hint": "How many hands does a person have?"
+   },
+   "hi": {
+    "stem": "She carried a bag in ___ hand.",
+    "options": [
+     "every",
+     "each",
+     "all",
+     "both"
+    ],
+    "why": "हाथ सिर्फ़ दो हैं, इसलिए 'each'। 'every' तीन या ज़्यादा के लिए; 'all' और 'both' के बाद 'hands' चाहिए।",
+    "alternate": "ध्यान दें 'hand' एकवचन है – इससे पहले सिर्फ़ each या every आ सकता है।",
+    "hint": "इंसान के कितने हाथ होते हैं?"
+   }
+  },
+  {
+   "id": "english-02-6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Spot the error: (A) Each of the candidates / (B) have been asked / (C) to bring an identity card. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "The subject is 'Each' (singular), so (B) should be 'has been asked'.",
+    "alternate": "Cover 'of the candidates': 'Each has been asked'.",
+    "hint": "Don't let 'candidates' decide the verb."
+   },
+   "hi": {
+    "stem": "Spot the error: (A) Each of the candidates / (B) have been asked / (C) to bring an identity card. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "कर्ता 'Each' (एकवचन) है, इसलिए (B) में 'has been asked' होना चाहिए।",
+    "alternate": "'of the candidates' ढकें: 'Each has been asked'।",
+    "hint": "'candidates' को क्रिया तय न करने दें।"
+   }
+  },
+  {
+   "id": "english-02-7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "The students each ___ a different project.",
+    "options": [
+     "has",
+     "have",
+     "is having",
+     "was having"
+    ],
+    "why": "'each' comes after the plural subject 'The students', so the verb agrees with 'students' → have.",
+    "alternate": "Remove 'each': 'The students have a different project.'",
+    "hint": "Where is 'each' – before or after the subject?"
+   },
+   "hi": {
+    "stem": "The students each ___ a different project.",
+    "options": [
+     "has",
+     "have",
+     "is having",
+     "was having"
+    ],
+    "why": "'each' बहुवचन कर्ता 'The students' के बाद आया है, इसलिए क्रिया 'students' से मिलती है → have।",
+    "alternate": "'each' हटाएँ: 'The students have a different project.'",
+    "hint": "'each' कहाँ है – कर्ता से पहले या बाद में?"
+   }
+  },
+  {
+   "id": "english-02-8",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "Every boy and every girl were present.",
+     "Every boys and girls was present.",
+     "Every boy and girl are present.",
+     "Every boy and every girl was present."
+    ],
+    "why": "When each subject joined by 'and' has 'every' before it, the verb stays singular → was. 'Every' cannot come before a plural noun.",
+    "alternate": "Think: every single boy and every single girl, one at a time.",
+    "hint": "Does 'and' make it plural when 'every' is used?"
+   },
+   "hi": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "Every boy and every girl were present.",
+     "Every boys and girls was present.",
+     "Every boy and girl are present.",
+     "Every boy and every girl was present."
+    ],
+    "why": "जब 'and' से जुड़े हर कर्ता से पहले 'every' हो, तो क्रिया एकवचन रहती है → was। 'Every' बहुवचन संज्ञा से पहले नहीं आता।",
+    "alternate": "सोचें: हर एक लड़का और हर एक लड़की, एक-एक करके।",
+    "hint": "'every' होने पर क्या 'and' इसे बहुवचन बनाता है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Error-spotting questions in SSC very often put 'each of the' or 'every one of the' before a plural noun, so the ear wants a plural verb. Knowing that each and every are always singular gives you a quick, sure answer. The rule also appears in fill in the blanks and sentence improvement, and it keeps notices like 'Every candidate must carry his admit card' correct.",
+   "examples": [
+    {
+     "text": "Every seat has a number.",
+     "note": "every + singular noun (seat) + singular verb (has)."
+    },
+    {
+     "text": "Each of the players was given a medal.",
+     "note": "'Each of' + plural noun, but the verb is singular: was."
+    },
+    {
+     "text": "Every one of the windows is broken.",
+     "note": "'Every one of' works like 'each of' → is."
+    },
+    {
+     "text": "Every girl must bring her own lunch.",
+     "note": "The later pronoun is singular too: 'her', matching 'every girl'."
+    },
+    {
+     "text": "She wore a bangle on each wrist.",
+     "note": "Only two wrists → 'each', not 'every'."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The boys each have a bicycle.",
+     "note": "When 'each' comes AFTER a plural subject, the verb follows that plural subject → have."
+    },
+    {
+     "text": "Every boy and every girl was present.",
+     "note": "Two subjects joined by 'and', but each has 'every' (or 'each') before it → still singular."
+    },
+    {
+     "text": "The bus comes every two hours.",
+     "note": "'every' + number + plural noun is used for repeated time gaps. This is a fixed pattern."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC के error-spotting प्रश्नों में अक्सर बहुवचन संज्ञा से पहले 'each of the' या 'every one of the' रखा जाता है, ताकि कान बहुवचन क्रिया चाहे। each और every हमेशा एकवचन हैं, यह पता हो तो उत्तर तुरंत और पक्का मिलता है। यह नियम रिक्त स्थान और sentence improvement में भी आता है, और 'Every candidate must carry his admit card' जैसी सूचनाएँ सही रखता है।",
+   "examples": [
+    {
+     "text": "Every seat has a number.",
+     "note": "every + एकवचन संज्ञा (seat) + एकवचन क्रिया (has)।"
+    },
+    {
+     "text": "Each of the players was given a medal.",
+     "note": "'Each of' + बहुवचन संज्ञा, फिर भी क्रिया एकवचन: was।"
+    },
+    {
+     "text": "Every one of the windows is broken.",
+     "note": "'Every one of' भी 'each of' की तरह → is।"
+    },
+    {
+     "text": "Every girl must bring her own lunch.",
+     "note": "आगे का सर्वनाम भी एकवचन: 'her', 'every girl' से मेल।"
+    },
+    {
+     "text": "She wore a bangle on each wrist.",
+     "note": "कलाइयाँ सिर्फ़ दो → 'each', 'every' नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The boys each have a bicycle.",
+     "note": "जब 'each' बहुवचन कर्ता के बाद आता है, तो क्रिया उसी बहुवचन कर्ता से मिलती है → have।"
+    },
+    {
+     "text": "Every boy and every girl was present.",
+     "note": "दो कर्ता 'and' से जुड़े हैं, पर दोनों से पहले 'every' (या 'each') है → फिर भी एकवचन।"
+    },
+    {
+     "text": "The bus comes every two hours.",
+     "note": "'every' + संख्या + बहुवचन संज्ञा बार-बार के अंतराल के लिए आता है। यह तय ढाँचा है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Each = one at a time, so the verb is singular",
+    "parts": [
+     {
+      "text": "Each of",
+      "tag": "real subject (one at a time)"
+     },
+     {
+      "text": "the students",
+      "tag": "plural – ignore for the verb"
+     },
+     {
+      "text": "has",
+      "tag": "singular verb"
+     },
+     {
+      "text": "a locker.",
+      "tag": "rest of the sentence"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "Each = एक-एक करके, इसलिए क्रिया एकवचन",
+    "parts": [
+     {
+      "text": "Each of",
+      "tag": "असली कर्ता (एक-एक)"
+     },
+     {
+      "text": "the students",
+      "tag": "बहुवचन – क्रिया के लिए अनदेखा"
+     },
+     {
+      "text": "has",
+      "tag": "एकवचन क्रिया"
+     },
+     {
+      "text": "a locker.",
+      "tag": "वाक्य का बाकी हिस्सा"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Every child ___ a gift. (get / gets)",
+    "steps": [
+     "'Every child' = one child at a time.",
+     "Singular subject → verb with -s."
+    ],
+    "answer": "gets."
+   },
+   "hi": {
+    "problem": "Every child ___ a gift. (get / gets)",
+    "steps": [
+     "'Every child' = एक-एक बच्चा।",
+     "एकवचन कर्ता → -s वाली क्रिया।"
+    ],
+    "answer": "gets।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Each of the boxes ___ heavy. (is / are)",
+    "steps": [
+     "Cover 'of the boxes'.",
+     "'Each ___ heavy' – one at a time."
+    ],
+    "answer": "is – the subject is 'Each'."
+   },
+   "hi": {
+    "problem": "Each of the boxes ___ heavy. (is / are)",
+    "steps": [
+     "'of the boxes' ढकें।",
+     "'Each ___ heavy' – एक-एक।"
+    ],
+    "answer": "is – कर्ता 'Each' है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Every girl in the class has done ___ homework. (her / their)",
+    "steps": [
+     "'Every girl' is singular.",
+     "The pronoun must match: one girl → her."
+    ],
+    "answer": "her."
+   },
+   "hi": {
+    "problem": "Every girl in the class has done ___ homework. (her / their)",
+    "steps": [
+     "'Every girl' एकवचन है।",
+     "सर्वनाम मिलना चाहिए: एक लड़की → her।"
+    ],
+    "answer": "her।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: Each of the employees have received a bonus.",
+    "steps": [
+     "Verb: 'have received'.",
+     "Subject: 'Each' – singular."
+    ],
+    "answer": "'have' → 'has'."
+   },
+   "hi": {
+    "problem": "गलती खोजें: Each of the employees have received a bonus.",
+    "steps": [
+     "क्रिया: 'have received'।",
+     "कर्ता: 'Each' – एकवचन।"
+    ],
+    "answer": "'have' → 'has'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The workers each ___ a helmet. (has / have)",
+    "steps": [
+     "Here 'each' comes after the subject 'The workers'.",
+     "The verb follows the plural subject."
+    ],
+    "answer": "have."
+   },
+   "hi": {
+    "problem": "The workers each ___ a helmet. (has / have)",
+    "steps": [
+     "यहाँ 'each' कर्ता 'The workers' के बाद है।",
+     "क्रिया बहुवचन कर्ता से मिलती है।"
+    ],
+    "answer": "have।"
+   }
+  },
+  {
+   "en": {
+    "problem": "He had a bag in ___ hand. (each / every)",
+    "steps": [
+     "A person has only two hands.",
+     "For two, use 'each'."
+    ],
+    "answer": "each."
+   },
+   "hi": {
+    "problem": "He had a bag in ___ hand. (each / every)",
+    "steps": [
+     "इंसान के सिर्फ़ दो हाथ होते हैं।",
+     "दो के लिए 'each'।"
+    ],
+    "answer": "each।"
+   }
+  }
+ ]
+}

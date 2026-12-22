@@ -1,0 +1,81 @@
+{
+ "id": "u-english-cause-and-effect",
+ "subject": "english",
+ "chapter": "sentence",
+ "en": {
+  "title": "Cause and effect",
+  "idea": "Because introduces a reason. So introduces a result.",
+  "example": [
+   "We left because it was late. ↔ It was late, so we left."
+  ]
+ },
+ "hi": {
+  "title": "कारण और परिणाम",
+  "idea": "Because के बाद कारण आता है। So के बाद नतीजा आता है।",
+  "example": [
+   "We left because it was late. ↔ It was late, so we left."
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-23-1",
+   "answer": 3,
+   "en": {
+    "stem": "Choose the connector that explicitly gives the reason: We stayed indoors ___ it was raining.",
+    "options": [
+     "although",
+     "so",
+     "yet",
+     "because"
+    ],
+    "why": "Choose the connector that explicitly gives the reason: We stayed indoors because it was raining. — Because introduces a reason. So introduces a result.",
+    "alternate": "Ask why the action happened. Does the next clause answer why or what happened next?",
+    "hint": "Because introduces a reason. So introduces a result."
+   },
+   "hi": {
+    "stem": "Choose the connector that explicitly gives the reason: We stayed indoors ___ it was raining.",
+    "options": [
+     "although",
+     "so",
+     "yet",
+     "because"
+    ],
+    "why": "Choose the connector that explicitly gives the reason: We stayed indoors because it was raining. — Because के बाद कारण आता है। So के बाद नतीजा आता है।",
+    "alternate": "पूछें कि काम क्यों हुआ। अगला हिस्सा कारण बताता है या उसके बाद का नतीजा?",
+    "hint": "Because के बाद कारण आता है। So के बाद नतीजा आता है।"
+   }
+  },
+  {
+   "id": "english-23-2",
+   "answer": 1,
+   "en": {
+    "stem": "Choose the connector that explicitly gives the result: The bridge was closed, ___ we turned back.",
+    "options": [
+     "because",
+     "so",
+     "unless",
+     "whereas"
+    ],
+    "why": "Choose the connector that explicitly gives the result: The bridge was closed, so we turned back. — Because introduces a reason. So introduces a result.",
+    "alternate": "Ask why the action happened. Does the next clause answer why or what happened next?",
+    "hint": "Because introduces a reason. So introduces a result."
+   },
+   "hi": {
+    "stem": "Choose the connector that explicitly gives the result: The bridge was closed, ___ we turned back.",
+    "options": [
+     "because",
+     "so",
+     "unless",
+     "whereas"
+    ],
+    "why": "Choose the connector that explicitly gives the result: The bridge was closed, so we turned back. — Because के बाद कारण आता है। So के बाद नतीजा आता है।",
+    "alternate": "पूछें कि काम क्यों हुआ। अगला हिस्सा कारण बताता है या उसके बाद का नतीजा?",
+    "hint": "Because के बाद कारण आता है। So के बाद नतीजा आता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

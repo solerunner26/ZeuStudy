@@ -23,6 +23,19 @@ Save genuinely different, checked explanations where useful. “I’m stuck” m
 
 Mastery is evidence across varied questions, reasoning, application and delayed recall, not one or two correct answers or a guessed definition. Distinguish independent attempts from hinted attempts. Use progressive difficulty and relevant mixed practice or exam-pattern mocks; tag questions by concept and skill. Diagnose only what the evidence supports and offer targeted help. Space retrieval: extend review intervals when students recall independently, shorten them when they struggle, and do not erase progress for one miss.
 
+### C4.1 What “teaching a concept” means (Amendment A1)
+A concept is taught, not stated. One line, one rule or one definition is never a lesson: a student studying alone must be able to understand the idea, see it work and use it without a teacher. Every concept lesson follows this order, in both Hindi and English with the same meaning:
+
+1. **Why it matters.** What the concept is for, where it is used, and how the exam tests it, so the student knows why to learn it.
+2. **Understand it.** A real explanation from the basics: what it is, how it works, a step-by-step method to apply it, and a small illustration. Assume no unapproved prerequisite.
+3. **Examples, then exceptions.** Three to five examples, each with a short reason it works. Then the exceptions and common traps that matter, if any, each explained. Never invent a rule or an exception.
+4. **A picture, when one helps.** A diagram that shows the idea: a sentence or formula split into labelled parts, a method as steps, or right against wrong side by side. Images or interactions are added only when they make the idea clearer, and must exercise the thinking, not only ask for a gesture.
+5. **The student’s consent.** The student confirms “I understand” before moving on, or chooses to see the explanation again. Consent moves the lesson forward; it is not counted as mastery (C4).
+6. **Worked examples.** Four to seven worked examples, each a different use of the concept (for example fill the blank, spot the error, improve the sentence, a word problem), easy to hard, each with short steps revealed one at a time and a clear answer. Present them so they hold attention, without distracting from the thinking; respect the phone’s reduce-motion setting.
+7. **Your turn.** At least three to five practice questions of the same kind, ordered from easy to hard, each with a hint, an explanation and another way to solve it. A lesson holds at least five questions in total, with at least one easy and one hard.
+
+Only after this come games, quick quizzes, summaries and review. A generator, reviewer or upgrade that produces less than this does not pass the content gate; existing lessons below this standard are upgraded and approved by the owner before they replace the live version. The machine-checked form of this rule is the “concept-first” lesson format (docs/LESSON-FORMAT.md).
+
 ### C5. Authority, separation of duties and publishing
 Karan approves changes to the Constitution, syllabus, delegated authority and budget. Hermes or an equivalent research role may discover sources and compare teaching methods. The generator drafts. An independent reviewer checks the output from the underlying evidence, without relying on the generator’s verdict. A non-model release gate alone moves verified content into the approved publication channel. No role can approve its own draft, bypass a hard check or silently change policy. These are separate responsibilities and permissions, not necessarily separate vendors or permanently running agents.
 
@@ -39,3 +52,14 @@ On failure or deadlock, stop the affected item, retry within a cap, then escalat
 Require scheduled automated health checks for stale sources, links, rules, blocked jobs and spend, plus event-triggered checks for official changes and credible reports. **Suggested starting cadence:** health every 48 hours, weekly exception summary, monthly rule review. These are configuration defaults, not constitutional law. An automated check can recommend retirement, not retire constitutional rules by itself. Record who owns each rule, when it was last reviewed and when it is due.
 
 Amendments specify reason, evidence, scope, dependencies, migration, acceptance tests, owner approval, effective version and rollback. Keep the current rules in force until the replacement is approved and active. Preserve stable concept IDs or explicitly migrate progress. Allow reviewers to recuse or hand off, and allow isolated proposals or forks using only authorized data. On shutdown: stop new jobs and publications, preserve or export authorized content and records, retire credentials, apply approved privacy retention/deletion rules, and clearly tell students what remains available.
+
+### Amendment record
+**A1 — Definition of a concept lesson (adds C4.1).** Effective from content format 2 and app 1.3.0, 22 December 2026.
+- **Reason and evidence:** the owner reviewed the live English lessons and found that each “One idea” page taught a concept in a single line, with one example and two questions, which a self-studying student cannot learn from.
+- **Scope:** every concept lesson in every subject, whether written by hand, generated or upgraded. Games, quizzes and mocks are unchanged.
+- **Dependencies:** the server content gate (`checkConcept` in `cloud/src/content.js`), the generation prompt (`cloud/public/admin/weekpack.js`), and the app’s lesson screens (app 1.3.0).
+- **Migration:** lesson ids and question ids stay the same, so student progress carries over. Lessons without the new parts keep working on old and new apps until their upgrade is approved. Upgrades are loaded through Content → Upgrades, tried on the owner’s phone, and published only on owner approval.
+- **Acceptance tests:** the server unit tests for the format; every upgraded lesson passes the content gate (`tools/upgrade/check.mjs`); the app’s lesson flow tests; the owner checks the lessons on a phone.
+- **Owner approval:** approved by the owner (Admin), 22 December 2026.
+- **Rollback:** withdraw or restore the previous lesson version from the portal; the app falls back to the old flow for any lesson without the new parts.
+

@@ -1,0 +1,81 @@
+{
+ "id": "u-english-time-prepositions",
+ "subject": "english",
+ "chapter": "prepositions",
+ "en": {
+  "title": "Time prepositions",
+  "idea": "Use at with exact clock times, on with named days and in with months.",
+  "example": [
+   "at noon • on Friday • in June"
+  ]
+ },
+ "hi": {
+  "title": "समय के साथ preposition",
+  "idea": "घड़ी के निश्चित समय के साथ at, दिन के साथ on और महीने के साथ in लगाएँ।",
+  "example": [
+   "at noon • on Friday • in June"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-17-1",
+   "answer": 2,
+   "en": {
+    "stem": "The counter opens ___ nine o'clock each day.",
+    "options": [
+     "on",
+     "into",
+     "at",
+     "in"
+    ],
+    "why": "The counter opens at nine o'clock each day. — Use at with exact clock times, on with named days and in with months.",
+    "alternate": "Read the whole time expression. A named day can narrow a general part of the day.",
+    "hint": "Use at with exact clock times, on with named days and in with months."
+   },
+   "hi": {
+    "stem": "The counter opens ___ nine o'clock each day.",
+    "options": [
+     "on",
+     "into",
+     "at",
+     "in"
+    ],
+    "why": "The counter opens at nine o'clock each day. — घड़ी के निश्चित समय के साथ at, दिन के साथ on और महीने के साथ in लगाएँ।",
+    "alternate": "समय का पूरा हिस्सा पढ़ें। दिन का नाम जुड़ने पर चयन बदल सकता है।",
+    "hint": "घड़ी के निश्चित समय के साथ at, दिन के साथ on और महीने के साथ in लगाएँ।"
+   }
+  },
+  {
+   "id": "english-17-2",
+   "answer": 2,
+   "en": {
+    "stem": "The workshop starts ___ Tuesday morning.",
+    "options": [
+     "at",
+     "in",
+     "on",
+     "into"
+    ],
+    "why": "The workshop starts on Tuesday morning. — Use at with exact clock times, on with named days and in with months.",
+    "alternate": "Read the whole time expression. A named day can narrow a general part of the day.",
+    "hint": "Use at with exact clock times, on with named days and in with months."
+   },
+   "hi": {
+    "stem": "The workshop starts ___ Tuesday morning.",
+    "options": [
+     "at",
+     "in",
+     "on",
+     "into"
+    ],
+    "why": "The workshop starts on Tuesday morning. — घड़ी के निश्चित समय के साथ at, दिन के साथ on और महीने के साथ in लगाएँ।",
+    "alternate": "समय का पूरा हिस्सा पढ़ें। दिन का नाम जुड़ने पर चयन बदल सकता है।",
+    "hint": "घड़ी के निश्चित समय के साथ at, दिन के साथ on और महीने के साथ in लगाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

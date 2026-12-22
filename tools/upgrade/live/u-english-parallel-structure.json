@@ -1,0 +1,81 @@
+{
+ "id": "u-english-parallel-structure",
+ "subject": "english",
+ "chapter": "sentence",
+ "en": {
+  "title": "Parallel structure",
+  "idea": "In a list of actions, keep matching grammatical forms.",
+  "example": [
+   "We enjoy walking, reading and cooking. → three ing forms"
+  ]
+ },
+ "hi": {
+  "title": "एक समान बनावट",
+  "idea": "कामों की सूची में एक जैसा व्याकरणिक रूप रखें।",
+  "example": [
+   "We enjoy walking, reading and cooking. → three ing forms"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-24-1",
+   "answer": 1,
+   "en": {
+    "stem": "Her duties include filing papers, taking calls and ___ visitors.",
+    "options": [
+     "to greet",
+     "greeting",
+     "greeted",
+     "greets"
+    ],
+    "why": "Her duties include filing papers, taking calls and greeting visitors. — In a list of actions, keep matching grammatical forms.",
+    "alternate": "Remove the middle list item and compare the remaining two forms.",
+    "hint": "In a list of actions, keep matching grammatical forms."
+   },
+   "hi": {
+    "stem": "Her duties include filing papers, taking calls and ___ visitors.",
+    "options": [
+     "to greet",
+     "greeting",
+     "greeted",
+     "greets"
+    ],
+    "why": "Her duties include filing papers, taking calls and greeting visitors. — कामों की सूची में एक जैसा व्याकरणिक रूप रखें।",
+    "alternate": "सूची का बीच वाला हिस्सा हटाकर बाकी दोनों के रूप मिलाएँ।",
+    "hint": "कामों की सूची में एक जैसा व्याकरणिक रूप रखें।"
+   }
+  },
+  {
+   "id": "english-24-2",
+   "answer": 0,
+   "en": {
+    "stem": "We must plan the route, check the fare and ___ tickets.",
+    "options": [
+     "book",
+     "to book",
+     "booked",
+     "booking"
+    ],
+    "why": "We must plan the route, check the fare and book tickets. — In a list of actions, keep matching grammatical forms.",
+    "alternate": "Remove the middle list item and compare the remaining two forms.",
+    "hint": "In a list of actions, keep matching grammatical forms."
+   },
+   "hi": {
+    "stem": "We must plan the route, check the fare and ___ tickets.",
+    "options": [
+     "book",
+     "to book",
+     "booked",
+     "booking"
+    ],
+    "why": "We must plan the route, check the fare and book tickets. — कामों की सूची में एक जैसा व्याकरणिक रूप रखें।",
+    "alternate": "सूची का बीच वाला हिस्सा हटाकर बाकी दोनों के रूप मिलाएँ।",
+    "hint": "कामों की सूची में एक जैसा व्याकरणिक रूप रखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

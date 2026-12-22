@@ -1,0 +1,473 @@
+{
+ "id": "u-english-since-and-for",
+ "subject": "english",
+ "chapter": "tenses",
+ "en": {
+  "title": "Since and for: starting point or length of time",
+  "idea": "'Since' and 'for' both help to say how long something has continued, usually up to now. They are mostly used with the present perfect (has/have + V3: 'I have lived') or the present perfect continuous (has/have been + -ing: 'We have been waiting').\n\n'since' is followed by a starting point – the moment when the action began: since Monday, since April, since 2015, since morning, since 5 o'clock, since I joined. 'for' is followed by a length of time – how long it has lasted: for three days, for an hour, for 10 years, for a long time.\n\nMethod: 1) Look at the time words after the blank. 2) Ask: does it answer 'from when?' (a point on the calendar or clock) → since. 3) Does it answer 'how long?' (an amount of minutes, days, years) → for. 4) Check the verb: with an action that continues up to now, use has/have + V3, not the simple present. 'I am here since Monday' is wrong; 'I have been here since Monday' is right.\n\nExample: 'I have lived here ___ April.' April is a point in time – the start → since. 'We have been waiting ___ nearly an hour.' An hour is a length of time → for. A quick check: you can say 'from April', but you cannot say 'from an hour'.",
+  "example": [
+   "I have known Ravi ___ childhood. (since / for)",
+   "Ask: from when, or how long?",
+   "'childhood' is when it started – a starting point.",
+   "since – 'since childhood'."
+  ]
+ },
+ "hi": {
+  "title": "Since और for: शुरुआत का समय या समय की लंबाई",
+  "idea": "'Since' और 'for' दोनों यह बताने में मदद करते हैं कि कोई काम कितने समय से चल रहा है, आमतौर पर अभी तक। ये ज़्यादातर present perfect (has/have + V3: 'I have lived') या present perfect continuous (has/have been + -ing: 'We have been waiting') के साथ आते हैं।\n\n'since' के बाद शुरुआत का समय आता है – वह पल जब काम शुरू हुआ: since Monday, since April, since 2015, since morning, since 5 o'clock, since I joined। 'for' के बाद समय की लंबाई आती है – काम कितनी देर चला: for three days, for an hour, for 10 years, for a long time।\n\nतरीका: 1) खाली जगह के बाद के समय शब्द देखें। 2) पूछें: क्या यह 'कब से?' का उत्तर है (कैलेंडर या घड़ी का एक बिंदु) → since। 3) क्या यह 'कितनी देर से?' का उत्तर है (मिनट, दिन, साल की मात्रा) → for। 4) क्रिया जाँचें: जो काम अभी तक चल रहा है, उसके लिए has/have + V3 लगाएँ, simple present नहीं। 'I am here since Monday' गलत है; 'I have been here since Monday' सही है।\n\nउदाहरण: 'I have lived here ___ April.' April समय का एक बिंदु है – शुरुआत → since। 'We have been waiting ___ nearly an hour.' एक घंटा समय की लंबाई है → for। जल्दी जाँच: 'from April' कह सकते हैं, पर 'from an hour' नहीं।",
+  "example": [
+   "I have known Ravi ___ childhood. (since / for)",
+   "पूछें: कब से, या कितनी देर से?",
+   "'childhood' बताता है कब शुरू हुआ – शुरुआत का बिंदु।",
+   "since – 'since childhood'।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-06-1",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "I have lived here ___ April.",
+    "options": [
+     "for",
+     "by",
+     "since",
+     "during"
+    ],
+    "why": "I have lived here since April. April is a point in time when the living began, so 'since'. 'for' needs a length such as 'for two months'.",
+    "alternate": "Ask 'from when?' – from April → since.",
+    "hint": "Is April a starting point or a length of time?"
+   },
+   "hi": {
+    "stem": "I have lived here ___ April.",
+    "options": [
+     "for",
+     "by",
+     "since",
+     "during"
+    ],
+    "why": "I have lived here since April। April वह समय-बिंदु है जब रहना शुरू हुआ, इसलिए 'since'। 'for' को 'for two months' जैसी लंबाई चाहिए।",
+    "alternate": "पूछें 'कब से?' – April से → since।",
+    "hint": "April शुरुआत का बिंदु है या समय की लंबाई?"
+   }
+  },
+  {
+   "id": "english-06-2",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "We have been waiting ___ nearly an hour.",
+    "options": [
+     "since",
+     "from",
+     "for",
+     "at"
+    ],
+    "why": "We have been waiting for nearly an hour. 'nearly an hour' is a length of time, so 'for'. 'since' needs a starting point, such as 'since 10 o'clock'.",
+    "alternate": "Ask 'how long?' – nearly an hour → for.",
+    "hint": "Does 'an hour' tell when it started or how long it lasted?"
+   },
+   "hi": {
+    "stem": "We have been waiting ___ nearly an hour.",
+    "options": [
+     "since",
+     "from",
+     "for",
+     "at"
+    ],
+    "why": "We have been waiting for nearly an hour। 'nearly an hour' समय की लंबाई है, इसलिए 'for'। 'since' को 'since 10 o'clock' जैसा शुरुआत का समय चाहिए।",
+    "alternate": "पूछें 'कितनी देर से?' – लगभग एक घंटे से → for।",
+    "hint": "'an hour' बताता है कब शुरू हुआ या कितनी देर चला?"
+   }
+  },
+  {
+   "id": "english-06-3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "She has been ill ___ three days.",
+    "options": [
+     "since",
+     "from",
+     "for",
+     "by"
+    ],
+    "why": "'three days' is a length of time → 'for'.",
+    "alternate": "You cannot say 'from three days', so it is not a starting point.",
+    "hint": "How long, or from when?"
+   },
+   "hi": {
+    "stem": "She has been ill ___ three days.",
+    "options": [
+     "since",
+     "from",
+     "for",
+     "by"
+    ],
+    "why": "'three days' समय की लंबाई है → 'for'।",
+    "alternate": "'from three days' नहीं कह सकते, इसलिए यह शुरुआत का बिंदु नहीं है।",
+    "hint": "कितनी देर से, या कब से?"
+   }
+  },
+  {
+   "id": "english-06-4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "He has worked in this bank ___ 2015.",
+    "options": [
+     "since",
+     "for",
+     "from",
+     "during"
+    ],
+    "why": "2015 is the year he started – a starting point. With the present perfect 'has worked', a starting point takes 'since'.",
+    "alternate": "Ask 'from when?' – from 2015 → since.",
+    "hint": "Is 2015 a point in time or a length of time?"
+   },
+   "hi": {
+    "stem": "He has worked in this bank ___ 2015.",
+    "options": [
+     "since",
+     "for",
+     "from",
+     "during"
+    ],
+    "why": "2015 वह साल है जब उसने शुरू किया – शुरुआत का बिंदु। present perfect 'has worked' के साथ शुरुआत का बिंदु 'since' लेता है।",
+    "alternate": "पूछें 'कब से?' – 2015 से → since।",
+    "hint": "2015 समय का बिंदु है या समय की लंबाई?"
+   }
+  },
+  {
+   "id": "english-06-5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "They have known each other ___ they were in school.",
+    "options": [
+     "for",
+     "from",
+     "since",
+     "during"
+    ],
+    "why": "The clause 'they were in school' marks when their friendship began – a starting point. A clause of starting time takes 'since'.",
+    "alternate": "'for' must be followed by a length (for years), not a whole clause like this.",
+    "hint": "Does the clause say when it began?"
+   },
+   "hi": {
+    "stem": "They have known each other ___ they were in school.",
+    "options": [
+     "for",
+     "from",
+     "since",
+     "during"
+    ],
+    "why": "clause 'they were in school' बताता है कि दोस्ती कब शुरू हुई – शुरुआत का बिंदु। शुरुआत बताने वाला clause 'since' लेता है।",
+    "alternate": "'for' के बाद लंबाई आती है (for years), ऐसा पूरा clause नहीं।",
+    "hint": "क्या clause बताता है कि कब शुरू हुआ?"
+   }
+  },
+  {
+   "id": "english-06-6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Spot the error: (A) I am living / (B) in this town / (C) since 2018. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'since 2018' shows an action from 2018 up to now, which needs the present perfect continuous: 'I have been living'. 'since 2018' itself is correct. Part (A) has the error.",
+    "alternate": "When you see since/for with 'up to now' meaning, check that the verb is has/have + V3 or has/have been + -ing.",
+    "hint": "Which tense goes with 'since' for an action that is still going on?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) I am living / (B) in this town / (C) since 2018. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'since 2018' दिखाता है कि काम 2018 से अब तक चल रहा है, जिसके लिए present perfect continuous चाहिए: 'I have been living'। 'since 2018' खुद सही है। गलती भाग (A) में है।",
+    "alternate": "जब since/for 'अब तक' के अर्थ में दिखे, देखें कि क्रिया has/have + V3 या has/have been + -ing है।",
+    "hint": "अभी तक चल रहे काम के साथ 'since' कौन-सा tense लेता है?"
+   }
+  },
+  {
+   "id": "english-06-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Improve the underlined part: 'He has been working here since five years.'",
+    "options": [
+     "for five years",
+     "from five years",
+     "before five years",
+     "No improvement"
+    ],
+    "why": "'five years' is a length of time, so it takes 'for', not 'since'. 'from' and 'before' also do not express how long an action has continued.",
+    "alternate": "Ask 'how long has he been working?' – five years → for.",
+    "hint": "Is 'five years' a starting point?"
+   },
+   "hi": {
+    "stem": "Improve the underlined part: 'He has been working here since five years.'",
+    "options": [
+     "for five years",
+     "from five years",
+     "before five years",
+     "No improvement"
+    ],
+    "why": "'five years' समय की लंबाई है, इसलिए 'since' नहीं 'for' लगेगा। 'from' और 'before' भी यह नहीं बताते कि काम कितनी देर से चल रहा है।",
+    "alternate": "पूछें 'वह कितनी देर से काम कर रहा है?' – पाँच साल → for।",
+    "hint": "क्या 'five years' शुरुआत का बिंदु है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Since/for is a favourite SSC fill-in-the-blank and error-spotting point, often joined with a tense error ('I am living here since 2018'). Hindi speakers are especially likely to slip, because 'se' is used for both ('Monday se', 'do din se'). Getting it right also helps you write applications and letters correctly.",
+   "examples": [
+    {
+     "text": "I have lived here since April.",
+     "note": "April is a starting point → since."
+    },
+    {
+     "text": "We have been waiting for nearly an hour.",
+     "note": "An hour is a length of time → for."
+    },
+    {
+     "text": "He has worked in this bank since 2015.",
+     "note": "A year named as the start → since."
+    },
+    {
+     "text": "She has been ill for three days.",
+     "note": "Three days is how long → for."
+    },
+    {
+     "text": "They have been friends since they were in school.",
+     "note": "'since' can be followed by a clause; the clause is in the simple past."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "I lived in Delhi for 5 years, and then I moved.",
+     "note": "'for' also works with the simple past for a finished period. 'since' needs a link to now, so it does not fit here."
+    },
+    {
+     "text": "I have been here since Monday. (not 'I am here since Monday')",
+     "note": "Hindi 'Main Monday se yahan hoon' tempts a simple present. With since/for up to now, use the present perfect."
+    },
+    {
+     "text": "It is 5 years since he left.",
+     "note": "Pattern 'It is + length of time + since + simple past' is correct, even though a length of time comes before 'since'."
+    }
+   ]
+  },
+  "hi": {
+   "why": "Since/for SSC के fill-in-the-blank और error-spotting का पसंदीदा बिंदु है, अक्सर tense की गलती के साथ ('I am living here since 2018')। हिंदी बोलने वाले ख़ासकर फिसलते हैं, क्योंकि हिंदी में दोनों के लिए 'से' आता है ('Monday से', 'दो दिन से')। इसे सही करने से आवेदन और पत्र भी सही लिखे जाते हैं।",
+   "examples": [
+    {
+     "text": "I have lived here since April.",
+     "note": "April शुरुआत का बिंदु है → since।"
+    },
+    {
+     "text": "We have been waiting for nearly an hour.",
+     "note": "एक घंटा समय की लंबाई है → for।"
+    },
+    {
+     "text": "He has worked in this bank since 2015.",
+     "note": "शुरुआत के रूप में बताया गया साल → since।"
+    },
+    {
+     "text": "She has been ill for three days.",
+     "note": "तीन दिन बताता है कितनी देर → for।"
+    },
+    {
+     "text": "They have been friends since they were in school.",
+     "note": "'since' के बाद पूरा clause भी आ सकता है; वह clause simple past में होता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "I lived in Delhi for 5 years, and then I moved.",
+     "note": "'for' खत्म हो चुकी अवधि के लिए simple past के साथ भी आता है। 'since' को अभी से जुड़ाव चाहिए, इसलिए यहाँ नहीं बैठता।"
+    },
+    {
+     "text": "I have been here since Monday. (not 'I am here since Monday')",
+     "note": "हिंदी 'मैं Monday से यहाँ हूँ' simple present की ओर खींचता है। अभी तक चलने वाले since/for के साथ present perfect लगाएँ।"
+    },
+    {
+     "text": "It is 5 years since he left.",
+     "note": "'It is + समय की लंबाई + since + simple past' वाला ढाँचा सही है, भले 'since' से पहले समय की लंबाई आई हो।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "since = from when?   for = how long?",
+    "left": {
+     "title": "since + starting point",
+     "items": [
+      "since Monday",
+      "since April",
+      "since 2015",
+      "since 5 o'clock",
+      "since I joined"
+     ]
+    },
+    "right": {
+     "title": "for + length of time",
+     "items": [
+      "for 3 days",
+      "for an hour",
+      "for 10 years",
+      "for two weeks",
+      "for a long time"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "since = कब से?   for = कितनी देर से?",
+    "left": {
+     "title": "since + शुरुआत का समय",
+     "items": [
+      "since Monday",
+      "since April",
+      "since 2015",
+      "since 5 o'clock",
+      "since I joined"
+     ]
+    },
+    "right": {
+     "title": "for + समय की लंबाई",
+     "items": [
+      "for 3 days",
+      "for an hour",
+      "for 10 years",
+      "for two weeks",
+      "for a long time"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "I have known Ravi ___ childhood. (since / for)",
+    "steps": [
+     "Ask: from when, or how long?",
+     "'childhood' is when it started – a starting point."
+    ],
+    "answer": "since – 'since childhood'."
+   },
+   "hi": {
+    "problem": "I have known Ravi ___ childhood. (since / for)",
+    "steps": [
+     "पूछें: कब से, या कितनी देर से?",
+     "'childhood' बताता है कब शुरू हुआ – शुरुआत का बिंदु।"
+    ],
+    "answer": "since – 'since childhood'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The shop has been closed ___ two weeks. (since / for)",
+    "steps": [
+     "'two weeks' is an amount of time.",
+     "It answers 'how long?'."
+    ],
+    "answer": "for – 'for two weeks'."
+   },
+   "hi": {
+    "problem": "The shop has been closed ___ two weeks. (since / for)",
+    "steps": [
+     "'two weeks' समय की एक मात्रा है।",
+     "यह 'कितनी देर से?' का उत्तर है।"
+    ],
+    "answer": "for – 'for two weeks'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: She is teaching here since 2012.",
+    "steps": [
+     "'since 2012' shows an action continuing from 2012 up to now.",
+     "Such an action needs the present perfect (continuous), not 'is teaching'."
+    ],
+    "answer": "'is teaching' → 'has been teaching': She has been teaching here since 2012."
+   },
+   "hi": {
+    "problem": "गलती खोजें: She is teaching here since 2012.",
+    "steps": [
+     "'since 2012' दिखाता है कि काम 2012 से अब तक चल रहा है।",
+     "ऐसे काम के लिए present perfect (continuous) चाहिए, 'is teaching' नहीं।"
+    ],
+    "answer": "'is teaching' → 'has been teaching': She has been teaching here since 2012."
+   }
+  },
+  {
+   "en": {
+    "problem": "It has rained every day since we ___ (arrive) here.",
+    "steps": [
+     "The clause after 'since' gives the starting point.",
+     "The starting point is a finished moment → simple past."
+    ],
+    "answer": "arrived – 'since we arrived here'."
+   },
+   "hi": {
+    "problem": "It has rained every day since we ___ (arrive) here.",
+    "steps": [
+     "'since' के बाद वाला clause शुरुआत का समय बताता है।",
+     "शुरुआत एक खत्म हो चुका पल है → simple past।"
+    ],
+    "answer": "arrived – 'since we arrived here'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "It is now 4 p.m. 'We have been waiting since 1 p.m.' Rewrite the sentence with 'for'.",
+    "steps": [
+     "From 1 p.m. to 4 p.m. = 3 hours.",
+     "'for' needs the length, not the starting time."
+    ],
+    "answer": "We have been waiting for 3 hours."
+   },
+   "hi": {
+    "problem": "अभी शाम के 4 बजे हैं। 'We have been waiting since 1 p.m.' इस वाक्य को 'for' से दोबारा लिखें।",
+    "steps": [
+     "दोपहर 1 बजे से शाम 4 बजे तक = 3 घंटे।",
+     "'for' को शुरुआत का समय नहीं, लंबाई चाहिए।"
+    ],
+    "answer": "We have been waiting for 3 hours."
+   }
+  },
+  {
+   "en": {
+    "problem": "He worked in Mumbai ___ 5 years and then moved to Pune. (since / for)",
+    "steps": [
+     "'5 years' is a length of time.",
+     "The action is finished (simple past 'worked'); 'for' still works, 'since' would not."
+    ],
+    "answer": "for – 'for 5 years'."
+   },
+   "hi": {
+    "problem": "He worked in Mumbai ___ 5 years and then moved to Pune. (since / for)",
+    "steps": [
+     "'5 years' समय की लंबाई है।",
+     "काम खत्म हो चुका है (simple past 'worked'); 'for' फिर भी चलता है, 'since' नहीं।"
+    ],
+    "answer": "for – 'for 5 years'।"
+   }
+  }
+ ]
+}

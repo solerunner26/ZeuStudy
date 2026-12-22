@@ -1,0 +1,465 @@
+{
+ "id": "u-english-simple-past",
+ "subject": "english",
+ "chapter": "tenses",
+ "en": {
+  "title": "Simple past tense: finished actions at a finished time",
+  "idea": "The simple past tells about an action that happened and finished at a definite time in the past: 'We closed the desk yesterday.' Regular verbs add -ed (open → opened, stop → stopped). Irregular verbs have their own past forms (take → took, go → went, write → wrote), which you must learn. The same form is used for every subject: I went, she went, they went.\n\nIn negatives and questions, 'did' carries the past, so the main verb goes back to its base form: 'She did not write', 'Did you go?' – never 'did not wrote' or 'Did you went?'\n\nTime words are your signal. Yesterday, last week, last year, ago, in 2019, on Monday (past) and when I was young all name a finished time, and they call for the simple past. The present perfect (has/have + V3, e.g. 'has opened') links the past to now, so it cannot be used with a finished-time word: 'I have seen him yesterday' is wrong; 'I saw him yesterday' is right.\n\nMethod: 1) Look for a time word. 2) If it names a finished past time, use the simple past. 3) Write the correct past form (V2) – check irregular verbs. 4) After did / did not, use the base form. Example: 'Rita ___ the parcel yesterday morning.' 'yesterday morning' is finished → simple past; take → took.",
+  "example": [
+   "They ___ (play) cricket last evening.",
+   "'last evening' is a finished time → simple past.",
+   "'play' is regular → add -ed.",
+   "played"
+  ]
+ },
+ "hi": {
+  "title": "Simple past tense: बीते समय में पूरा हुआ काम",
+  "idea": "Simple past ऐसे काम के बारे में बताता है जो बीते समय में किसी तय समय पर हुआ और खत्म हो गया: 'We closed the desk yesterday.' Regular क्रियाओं में -ed लगता है (open → opened, stop → stopped)। Irregular क्रियाओं के अपने past रूप होते हैं (take → took, go → went, write → wrote), जिन्हें याद करना पड़ता है। हर कर्ता के साथ एक ही रूप आता है: I went, she went, they went।\n\nनकारात्मक वाक्य और प्रश्न में past का भार 'did' उठाता है, इसलिए मुख्य क्रिया base form में लौट आती है: 'She did not write', 'Did you go?' – कभी 'did not wrote' या 'Did you went?' नहीं।\n\nसमय बताने वाले शब्द आपका संकेत हैं। Yesterday, last week, last year, ago, in 2019, on Monday (बीता हुआ) और when I was young – ये सब खत्म हो चुके समय को बताते हैं, और इनके साथ simple past आता है। Present perfect (has/have + V3, जैसे 'has opened') बीते समय को अभी से जोड़ता है, इसलिए खत्म हो चुके समय वाले शब्द के साथ नहीं आ सकता: 'I have seen him yesterday' गलत है; 'I saw him yesterday' सही है।\n\nतरीका: 1) समय बताने वाला शब्द खोजें। 2) अगर वह खत्म हो चुका बीता समय बताता है, तो simple past लगाएँ। 3) सही past रूप (V2) लिखें – irregular क्रियाएँ जाँचें। 4) did / did not के बाद base form लगाएँ। उदाहरण: 'Rita ___ the parcel yesterday morning.' 'yesterday morning' खत्म हो चुका है → simple past; take → took।",
+  "example": [
+   "They ___ (play) cricket last evening.",
+   "'last evening' खत्म हो चुका समय है → simple past।",
+   "'play' regular है → -ed जोड़ें।",
+   "played"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-05-1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Last Friday our team ___ a new branch.",
+    "options": [
+     "opened",
+     "has opened",
+     "opens",
+     "opening"
+    ],
+    "why": "Last Friday our team opened a new branch. 'Last Friday' is a finished past time, so the simple past 'opened' is needed, not the present perfect 'has opened'.",
+    "alternate": "Underline the time word first: 'Last Friday' → simple past.",
+    "hint": "Is 'Last Friday' finished or still going on?"
+   },
+   "hi": {
+    "stem": "Last Friday our team ___ a new branch.",
+    "options": [
+     "opened",
+     "has opened",
+     "opens",
+     "opening"
+    ],
+    "why": "Last Friday our team opened a new branch। 'Last Friday' खत्म हो चुका समय है, इसलिए simple past 'opened' चाहिए, present perfect 'has opened' नहीं।",
+    "alternate": "पहले समय वाला शब्द रेखांकित करें: 'Last Friday' → simple past।",
+    "hint": "'Last Friday' खत्म हो चुका है या अभी चल रहा है?"
+   }
+  },
+  {
+   "id": "english-05-2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Rita ___ the parcel yesterday morning.",
+    "options": [
+     "taking",
+     "took",
+     "takes",
+     "has taken"
+    ],
+    "why": "Rita took the parcel yesterday morning. 'yesterday morning' is finished → simple past. 'take' is irregular: take – took – taken.",
+    "alternate": "Say the three forms aloud: take, took, taken. The simple past is the second.",
+    "hint": "What is the past form of 'take'?"
+   },
+   "hi": {
+    "stem": "Rita ___ the parcel yesterday morning.",
+    "options": [
+     "taking",
+     "took",
+     "takes",
+     "has taken"
+    ],
+    "why": "Rita took the parcel yesterday morning। 'yesterday morning' खत्म हो चुका है → simple past। 'take' irregular है: take – took – taken।",
+    "alternate": "तीनों रूप बोलें: take, took, taken। simple past दूसरा रूप है।",
+    "hint": "'take' का past रूप क्या है?"
+   }
+  },
+  {
+   "id": "english-05-3",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "My father ___ to Jaipur two years ago.",
+    "options": [
+     "goes",
+     "has gone",
+     "went",
+     "going"
+    ],
+    "why": "'two years ago' is a finished time → simple past. 'go' is irregular: go – went – gone.",
+    "alternate": "'ago' always points to a finished time.",
+    "hint": "Which word tells you the time?"
+   },
+   "hi": {
+    "stem": "My father ___ to Jaipur two years ago.",
+    "options": [
+     "goes",
+     "has gone",
+     "went",
+     "going"
+    ],
+    "why": "'two years ago' खत्म हो चुका समय है → simple past। 'go' irregular है: go – went – gone।",
+    "alternate": "'ago' हमेशा खत्म हो चुके समय की ओर इशारा करता है।",
+    "hint": "कौन-सा शब्द समय बताता है?"
+   }
+  },
+  {
+   "id": "english-05-4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "She did not ___ the letter on time.",
+    "options": [
+     "write",
+     "wrote",
+     "written",
+     "writes"
+    ],
+    "why": "After 'did' or 'did not', the main verb is always in base form: 'did not write'. 'did' already shows the past.",
+    "alternate": "Compare: 'She wrote' (positive) → 'She did not write' (negative).",
+    "hint": "What form comes after 'did not'?"
+   },
+   "hi": {
+    "stem": "She did not ___ the letter on time.",
+    "options": [
+     "write",
+     "wrote",
+     "written",
+     "writes"
+    ],
+    "why": "'did' या 'did not' के बाद मुख्य क्रिया हमेशा base form में: 'did not write'। past पहले ही 'did' दिखा देता है।",
+    "alternate": "तुलना करें: 'She wrote' (सकारात्मक) → 'She did not write' (नकारात्मक)।",
+    "hint": "'did not' के बाद कौन-सा रूप आता है?"
+   }
+  },
+  {
+   "id": "english-05-5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "I have met him in 2019.",
+     "I meet him in 2019.",
+     "I met him in 2019.",
+     "I had meet him in 2019."
+    ],
+    "why": "'in 2019' is a finished time → simple past 'met'. The present perfect cannot take a finished year, 'meet' is present, and 'had meet' uses the wrong verb form.",
+    "alternate": "Spot the time word 'in 2019' first, then find the simple past.",
+    "hint": "Is 2019 a finished time?"
+   },
+   "hi": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "I have met him in 2019.",
+     "I meet him in 2019.",
+     "I met him in 2019.",
+     "I had meet him in 2019."
+    ],
+    "why": "'in 2019' खत्म हो चुका समय है → simple past 'met'। present perfect खत्म हुए साल के साथ नहीं आता, 'meet' present है, और 'had meet' में क्रिया का रूप गलत है।",
+    "alternate": "पहले समय शब्द 'in 2019' देखें, फिर simple past खोजें।",
+    "hint": "क्या 2019 खत्म हो चुका समय है?"
+   }
+  },
+  {
+   "id": "english-05-6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Spot the error: (A) The minister has inaugurated / (B) the new hospital / (C) last Sunday. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'last Sunday' is a finished time, so the present perfect 'has inaugurated' is wrong. It should be 'The minister inaugurated'. Part (A) has the error.",
+    "alternate": "Find the time word at the end, then check the verb at the start.",
+    "hint": "Can 'has + V3' go with 'last Sunday'?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The minister has inaugurated / (B) the new hospital / (C) last Sunday. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'last Sunday' खत्म हो चुका समय है, इसलिए present perfect 'has inaugurated' गलत है। सही होगा 'The minister inaugurated'। गलती भाग (A) में है।",
+    "alternate": "अंत में समय शब्द खोजें, फिर शुरू की क्रिया जाँचें।",
+    "hint": "क्या 'has + V3' 'last Sunday' के साथ आ सकता है?"
+   }
+  },
+  {
+   "id": "english-05-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Improve the underlined part: 'When I was a child, I have lived in a small village.'",
+    "options": [
+     "I lived",
+     "I am living",
+     "I have been living",
+     "No improvement"
+    ],
+    "why": "'When I was a child' names a finished period of the past, so the simple past is needed: 'I lived in a small village'. The present perfect and present forms link to now, which does not fit.",
+    "alternate": "'was' in the first part already shows a finished past time.",
+    "hint": "Is childhood still going on?"
+   },
+   "hi": {
+    "stem": "Improve the underlined part: 'When I was a child, I have lived in a small village.'",
+    "options": [
+     "I lived",
+     "I am living",
+     "I have been living",
+     "No improvement"
+    ],
+    "why": "'When I was a child' बीते समय की एक खत्म हो चुकी अवधि बताता है, इसलिए simple past चाहिए: 'I lived in a small village'। present perfect और present रूप अभी से जुड़ते हैं, जो यहाँ नहीं बैठता।",
+    "alternate": "पहले हिस्से का 'was' पहले से खत्म हुआ बीता समय दिखाता है।",
+    "hint": "क्या बचपन अभी चल रहा है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Tense errors are among the most frequent in SSC error spotting and sentence improvement, and the favourite trap is the present perfect with a finished time ('has opened last Friday'). Questions also test irregular forms and 'did + base form'. You use the simple past every time you report what happened – in letters, reports and interviews.",
+   "examples": [
+    {
+     "text": "We closed the desk yesterday.",
+     "note": "'yesterday' is a finished time → simple past 'closed' (open/close + -ed)."
+    },
+    {
+     "text": "Last Friday our team opened a new branch.",
+     "note": "'Last Friday' is finished, so not 'has opened'."
+    },
+    {
+     "text": "My father went to Jaipur 2 years ago.",
+     "note": "'ago' → simple past; go is irregular → went."
+    },
+    {
+     "text": "She did not write the letter on time.",
+     "note": "'did not' carries the past, so the verb stays in base form 'write'."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "I have just finished my work.",
+     "note": "With just, already, yet, ever or never and no finished-time word, exam English uses the present perfect, not the simple past."
+    },
+    {
+     "text": "He put the book on the table yesterday.",
+     "note": "Some verbs look the same in present and past: put, cut, hit, read, let. The time word shows it is past."
+    },
+    {
+     "text": "I have lived here since 2015.",
+     "note": "An action that started in the past and continues now takes the present perfect with since/for, not the simple past."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC के error spotting और sentence improvement में tense की गलतियाँ सबसे ज़्यादा आती हैं, और सबसे पसंदीदा जाल है खत्म हो चुके समय के साथ present perfect ('has opened last Friday')। प्रश्न irregular रूप और 'did + base form' भी जाँचते हैं। जब भी आप बताते हैं कि क्या हुआ – पत्र, रिपोर्ट या इंटरव्यू में – आप simple past ही लगाते हैं।",
+   "examples": [
+    {
+     "text": "We closed the desk yesterday.",
+     "note": "'yesterday' खत्म हो चुका समय है → simple past 'closed'।"
+    },
+    {
+     "text": "Last Friday our team opened a new branch.",
+     "note": "'Last Friday' खत्म हो चुका है, इसलिए 'has opened' नहीं।"
+    },
+    {
+     "text": "My father went to Jaipur 2 years ago.",
+     "note": "'ago' → simple past; go irregular है → went।"
+    },
+    {
+     "text": "She did not write the letter on time.",
+     "note": "'did not' past बताता है, इसलिए क्रिया base form 'write' में रहती है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "I have just finished my work.",
+     "note": "just, already, yet, ever या never के साथ, जब कोई खत्म हुआ समय न बताया हो, परीक्षा की अंग्रेज़ी present perfect लेती है, simple past नहीं।"
+    },
+    {
+     "text": "He put the book on the table yesterday.",
+     "note": "कुछ क्रियाएँ present और past में एक जैसी दिखती हैं: put, cut, hit, read, let। समय वाला शब्द बताता है कि यह past है।"
+    },
+    {
+     "text": "I have lived here since 2015.",
+     "note": "जो काम बीते समय में शुरू होकर अभी तक चल रहा है, वह since/for के साथ present perfect लेता है, simple past नहीं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Finished time → simple past. No finished time → present perfect",
+    "left": {
+     "title": "Simple past (finished time)",
+     "items": [
+      "I saw him yesterday.",
+      "She left 2 hours ago.",
+      "We met in 2019.",
+      "Did you go last week?"
+     ]
+    },
+    "right": {
+     "title": "Present perfect (linked to now)",
+     "items": [
+      "I have already seen him.",
+      "She has just left.",
+      "We have met before.",
+      "Have you ever gone there?"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "खत्म हुआ समय → simple past। कोई खत्म हुआ समय नहीं → present perfect",
+    "left": {
+     "title": "Simple past (खत्म हुआ समय)",
+     "items": [
+      "I saw him yesterday.",
+      "She left 2 hours ago.",
+      "We met in 2019.",
+      "Did you go last week?"
+     ]
+    },
+    "right": {
+     "title": "Present perfect (अभी से जुड़ा)",
+     "items": [
+      "I have already seen him.",
+      "She has just left.",
+      "We have met before.",
+      "Have you ever gone there?"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "They ___ (play) cricket last evening.",
+    "steps": [
+     "'last evening' is a finished time → simple past.",
+     "'play' is regular → add -ed."
+    ],
+    "answer": "played"
+   },
+   "hi": {
+    "problem": "They ___ (play) cricket last evening.",
+    "steps": [
+     "'last evening' खत्म हो चुका समय है → simple past।",
+     "'play' regular है → -ed जोड़ें।"
+    ],
+    "answer": "played"
+   }
+  },
+  {
+   "en": {
+    "problem": "He ___ (write) a letter to the bank yesterday.",
+    "steps": [
+     "'yesterday' → simple past.",
+     "'write' is irregular: write – wrote – written.",
+     "The simple past uses the second form."
+    ],
+    "answer": "wrote"
+   },
+   "hi": {
+    "problem": "He ___ (write) a letter to the bank yesterday.",
+    "steps": [
+     "'yesterday' → simple past।",
+     "'write' irregular है: write – wrote – written।",
+     "simple past में दूसरा रूप आता है।"
+    ],
+    "answer": "wrote"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: I have seen that film last week.",
+    "steps": [
+     "Time word: 'last week' – finished.",
+     "The present perfect cannot take a finished-time word."
+    ],
+    "answer": "'have seen' → 'saw': I saw that film last week."
+   },
+   "hi": {
+    "problem": "गलती खोजें: I have seen that film last week.",
+    "steps": [
+     "समय शब्द: 'last week' – खत्म हो चुका।",
+     "present perfect खत्म हुए समय वाले शब्द के साथ नहीं आता।"
+    ],
+    "answer": "'have seen' → 'saw': I saw that film last week."
+   }
+  },
+  {
+   "en": {
+    "problem": "Correct the question: Did she went to the office yesterday?",
+    "steps": [
+     "'Did' already shows the past.",
+     "After did, the main verb is in base form."
+    ],
+    "answer": "Did she go to the office yesterday?"
+   },
+   "hi": {
+    "problem": "प्रश्न ठीक करें: Did she went to the office yesterday?",
+    "steps": [
+     "'Did' पहले से past दिखाता है।",
+     "did के बाद मुख्य क्रिया base form में आती है।"
+    ],
+    "answer": "Did she go to the office yesterday?"
+   }
+  },
+  {
+   "en": {
+    "problem": "Choose: I ___ my keys. I cannot open the door now. (lost / have lost)",
+    "steps": [
+     "No finished-time word is given.",
+     "The result matters now – the door cannot be opened.",
+     "Past linked to now → present perfect."
+    ],
+    "answer": "have lost – the simple past needs a finished time."
+   },
+   "hi": {
+    "problem": "चुनें: I ___ my keys. I cannot open the door now. (lost / have lost)",
+    "steps": [
+     "कोई खत्म हुआ समय नहीं बताया गया।",
+     "परिणाम अभी मायने रखता है – दरवाज़ा नहीं खुल रहा।",
+     "अभी से जुड़ा past → present perfect।"
+    ],
+    "answer": "have lost – simple past के लिए खत्म हुआ समय चाहिए।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The bus ___ (stop) near the gate 10 minutes ago.",
+    "steps": [
+     "'ago' → simple past.",
+     "'stop' ends in one vowel + one consonant, so double the 'p' before -ed."
+    ],
+    "answer": "stopped"
+   },
+   "hi": {
+    "problem": "The bus ___ (stop) near the gate 10 minutes ago.",
+    "steps": [
+     "'ago' → simple past।",
+     "'stop' के अंत में एक स्वर + एक व्यंजन है, इसलिए -ed से पहले 'p' दोगुना करें।"
+    ],
+    "answer": "stopped"
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "u-english-past-perfect",
+ "subject": "english",
+ "chapter": "tenses",
+ "en": {
+  "title": "Past perfect",
+  "idea": "The past perfect marks an event completed before another point in the past. Use had plus a past participle.",
+  "example": [
+   "By noon yesterday, the train had left. → leave / left / left"
+  ]
+ },
+ "hi": {
+  "title": "पहले घट चुकी घटना",
+  "idea": "अतीत के किसी बिंदु से पहले पूरी घटना के लिए had और क्रिया का तीसरा रूप लगाएँ।",
+  "example": [
+   "By noon yesterday, the train had left. → leave / left / left"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-07-1",
+   "answer": 2,
+   "en": {
+    "stem": "By the time we arrived yesterday, the bus had already ___.",
+    "options": [
+     "going",
+     "go",
+     "gone",
+     "went"
+    ],
+    "why": "By the time we arrived yesterday, the bus had already gone. — The past perfect marks an event completed before another point in the past. Use had plus a past participle.",
+    "alternate": "Place both events on a timeline. The earlier completed event gets had in this pattern.",
+    "hint": "The past perfect marks an event completed before another point in the past. Use had plus a past participle."
+   },
+   "hi": {
+    "stem": "By the time we arrived yesterday, the bus had already ___.",
+    "options": [
+     "going",
+     "go",
+     "gone",
+     "went"
+    ],
+    "why": "By the time we arrived yesterday, the bus had already gone. — अतीत के किसी बिंदु से पहले पूरी घटना के लिए had और क्रिया का तीसरा रूप लगाएँ।",
+    "alternate": "समयरेखा पर दोनों घटनाएँ रखें। इस ढाँचे में पहले पूरी घटना के साथ had लगेगा।",
+    "hint": "अतीत के किसी बिंदु से पहले पूरी घटना के लिए had और क्रिया का तीसरा रूप लगाएँ।"
+   }
+  },
+  {
+   "id": "english-07-2",
+   "answer": 3,
+   "en": {
+    "stem": "Before the audit began, we had ___ every entry twice.",
+    "options": [
+     "check",
+     "checking",
+     "checks",
+     "checked"
+    ],
+    "why": "Before the audit began, we had checked every entry twice. — The past perfect marks an event completed before another point in the past. Use had plus a past participle.",
+    "alternate": "Place both events on a timeline. The earlier completed event gets had in this pattern.",
+    "hint": "The past perfect marks an event completed before another point in the past. Use had plus a past participle."
+   },
+   "hi": {
+    "stem": "Before the audit began, we had ___ every entry twice.",
+    "options": [
+     "check",
+     "checking",
+     "checks",
+     "checked"
+    ],
+    "why": "Before the audit began, we had checked every entry twice. — अतीत के किसी बिंदु से पहले पूरी घटना के लिए had और क्रिया का तीसरा रूप लगाएँ।",
+    "alternate": "समयरेखा पर दोनों घटनाएँ रखें। इस ढाँचे में पहले पूरी घटना के साथ had लगेगा।",
+    "hint": "अतीत के किसी बिंदु से पहले पूरी घटना के लिए had और क्रिया का तीसरा रूप लगाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

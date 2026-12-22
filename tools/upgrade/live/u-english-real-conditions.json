@@ -1,0 +1,81 @@
+{
+ "id": "u-english-real-conditions",
+ "subject": "english",
+ "chapter": "conditionals",
+ "en": {
+  "title": "Real conditions",
+  "idea": "For a likely future result, the ordinary if clause takes a present form while the result can use will.",
+  "example": [
+   "If it rains, we will wait. → rains + will wait"
+  ]
+ },
+ "hi": {
+  "title": "संभव शर्तें",
+  "idea": "भविष्य के संभावित परिणाम वाली सामान्य शर्त में if के बाद वर्तमान काल और परिणाम में will लग सकता है।",
+  "example": [
+   "If it rains, we will wait. → rains + will wait"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-19-1",
+   "answer": 3,
+   "en": {
+    "stem": "If the bus ___ on time tomorrow, we will reach early.",
+    "options": [
+     "has arrive",
+     "arriving",
+     "arrive",
+     "arrives"
+    ],
+    "why": "If the bus arrives on time tomorrow, we will reach early. — For a likely future result, the ordinary if clause takes a present form while the result can use will.",
+    "alternate": "Separate the condition from the result before choosing the verb.",
+    "hint": "For a likely future result, the ordinary if clause takes a present form while the result can use will."
+   },
+   "hi": {
+    "stem": "If the bus ___ on time tomorrow, we will reach early.",
+    "options": [
+     "has arrive",
+     "arriving",
+     "arrive",
+     "arrives"
+    ],
+    "why": "If the bus arrives on time tomorrow, we will reach early. — भविष्य के संभावित परिणाम वाली सामान्य शर्त में if के बाद वर्तमान काल और परिणाम में will लग सकता है।",
+    "alternate": "क्रिया चुनने से पहले शर्त और नतीजे को अलग कर लें।",
+    "hint": "भविष्य के संभावित परिणाम वाली सामान्य शर्त में if के बाद वर्तमान काल और परिणाम में will लग सकता है।"
+   }
+  },
+  {
+   "id": "english-19-2",
+   "answer": 3,
+   "en": {
+    "stem": "If you save the draft now, you will ___ it later.",
+    "options": [
+     "finds",
+     "finding",
+     "found",
+     "find"
+    ],
+    "why": "If you save the draft now, you will find it later. — For a likely future result, the ordinary if clause takes a present form while the result can use will.",
+    "alternate": "Separate the condition from the result before choosing the verb.",
+    "hint": "For a likely future result, the ordinary if clause takes a present form while the result can use will."
+   },
+   "hi": {
+    "stem": "If you save the draft now, you will ___ it later.",
+    "options": [
+     "finds",
+     "finding",
+     "found",
+     "find"
+    ],
+    "why": "If you save the draft now, you will find it later. — भविष्य के संभावित परिणाम वाली सामान्य शर्त में if के बाद वर्तमान काल और परिणाम में will लग सकता है।",
+    "alternate": "क्रिया चुनने से पहले शर्त और नतीजे को अलग कर लें।",
+    "hint": "भविष्य के संभावित परिणाम वाली सामान्य शर्त में if के बाद वर्तमान काल और परिणाम में will लग सकता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

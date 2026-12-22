@@ -1,0 +1,504 @@
+{
+ "id": "u-english-agreement-after-alternatives",
+ "subject": "english",
+ "chapter": "agreement",
+ "en": {
+  "title": "Verb agreement with either … or / neither … nor",
+  "idea": "Sometimes a sentence gives a choice between two subjects: 'Either Ravi or Sita', 'Neither the bus nor the trains'. Words like either … or, neither … nor, or and not only … but also do not add the two subjects together the way 'and' does. Only one of them is really meant, so the verb is not automatically plural.\n\nThe rule (called the rule of proximity, or 'nearness'): the verb agrees with the subject that is nearer to it. If the nearer subject is singular, use a singular verb (is, was, has, plays). If it is plural, use a plural verb (are, were, have, play). The same works for persons: 'Either you or he is wrong', but 'Either he or you are wrong'.\n\nMethod: 1) Spot the pair: either … or, neither … nor, or, not only … but also. 2) Find the subject after the second word (or / nor / but also). 3) Ask: is it one or many? Is it I, you or he? 4) Make the verb agree with that subject only. Style tip: put the plural subject second, so the sentence sounds natural.\n\nExample: 'Neither the teacher nor the students ___ ready.' The nearer subject is 'the students' (many), so 'are'. Turn it around: 'Neither the students nor the teacher ___ ready.' Now the nearer subject is 'the teacher' (one), so 'is'.",
+  "example": [
+   "Either Raju or his brothers ___ the shop today. (opens / open)",
+   "Pair: either … or.",
+   "Nearer subject: 'his brothers' – many.",
+   "A plural subject takes the plain verb.",
+   "open – the verb follows 'brothers'."
+  ]
+ },
+ "hi": {
+  "title": "either … or / neither … nor के बाद क्रिया का मेल",
+  "idea": "कभी-कभी वाक्य दो कर्ताओं (subjects) में से एक को चुनने की बात करता है: 'Either Ravi or Sita', 'Neither the bus nor the trains'। either … or, neither … nor, or और not only … but also जैसे शब्द दोनों कर्ताओं को 'and' की तरह जोड़ते नहीं हैं। असल में बात एक ही की होती है, इसलिए क्रिया अपने-आप बहुवचन नहीं बनती।\n\nनियम (इसे rule of proximity यानी 'निकटता का नियम' कहते हैं): क्रिया उस कर्ता से मिलती है जो उसके ज़्यादा पास है। पास वाला कर्ता एकवचन हो तो एकवचन क्रिया (is, was, has, plays)। बहुवचन हो तो बहुवचन क्रिया (are, were, have, play)। पुरुष (person) के लिए भी यही: 'Either you or he is wrong', पर 'Either he or you are wrong'।\n\nतरीका: 1) जोड़ी पहचानें: either … or, neither … nor, or, not only … but also। 2) दूसरे शब्द (or / nor / but also) के बाद वाला कर्ता खोजें। 3) पूछें: एक है या कई? I, you या he? 4) क्रिया सिर्फ़ उसी कर्ता से मिलाएँ। लिखने की सलाह: बहुवचन कर्ता को दूसरे स्थान पर रखें, वाक्य स्वाभाविक लगेगा।\n\nउदाहरण: 'Neither the teacher nor the students ___ ready.' पास वाला कर्ता 'the students' (कई) है, इसलिए 'are'। उलटकर देखें: 'Neither the students nor the teacher ___ ready.' अब पास वाला कर्ता 'the teacher' (एक) है, इसलिए 'is'।",
+  "example": [
+   "Either Raju or his brothers ___ the shop today. (opens / open)",
+   "जोड़ी: either … or।",
+   "पास वाला कर्ता: 'his brothers' – कई।",
+   "बहुवचन कर्ता के साथ सादी क्रिया।",
+   "open – क्रिया 'brothers' के अनुसार।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-18-1",
+   "answer": 3,
+   "en": {
+    "stem": "Either the manager or her deputies ___ available now.",
+    "options": [
+     "be",
+     "am",
+     "is",
+     "are"
+    ],
+    "why": "Either the manager or her deputies are available now. — The nearer subject 'her deputies' is plural, so the verb is 'are'.",
+    "alternate": "Read only the last subject with the verb: 'her deputies are available'.",
+    "hint": "With either … or, look at the subject closest to the blank."
+   },
+   "hi": {
+    "stem": "Either the manager or her deputies ___ available now.",
+    "options": [
+     "be",
+     "am",
+     "is",
+     "are"
+    ],
+    "why": "Either the manager or her deputies are available now. — पास वाला कर्ता 'her deputies' बहुवचन है, इसलिए क्रिया 'are'।",
+    "alternate": "सिर्फ़ आखिरी कर्ता और क्रिया पढ़ें: 'her deputies are available'।",
+    "hint": "either … or में खाली जगह के सबसे पास वाला कर्ता देखें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-18-2",
+   "answer": 2,
+   "en": {
+    "stem": "Either the clerks or the cashier ___ the key.",
+    "options": [
+     "have",
+     "having",
+     "has",
+     "were"
+    ],
+    "why": "Either the clerks or the cashier has the key. — The nearer subject 'the cashier' is one person, so 'has'.",
+    "alternate": "Read only the last subject with the verb: 'the cashier has the key'.",
+    "hint": "Is the subject nearest to the blank one person or many?"
+   },
+   "hi": {
+    "stem": "Either the clerks or the cashier ___ the key.",
+    "options": [
+     "have",
+     "having",
+     "has",
+     "were"
+    ],
+    "why": "Either the clerks or the cashier has the key. — पास वाला कर्ता 'the cashier' एक व्यक्ति है, इसलिए 'has'।",
+    "alternate": "सिर्फ़ आखिरी कर्ता और क्रिया पढ़ें: 'the cashier has the key'।",
+    "hint": "खाली जगह के सबसे पास वाला कर्ता एक है या कई?"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-18-3",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Neither the teacher nor the students ___ aware of the change.",
+    "options": [
+     "was",
+     "were",
+     "is",
+     "has been"
+    ],
+    "why": "The nearer subject 'the students' is plural → were. The other options are singular.",
+    "alternate": "Say only the near part: 'The students were aware.'",
+    "hint": "Which subject comes right after 'nor'?"
+   },
+   "hi": {
+    "stem": "Neither the teacher nor the students ___ aware of the change.",
+    "options": [
+     "was",
+     "were",
+     "is",
+     "has been"
+    ],
+    "why": "पास वाला कर्ता 'the students' बहुवचन है → were। बाकी विकल्प एकवचन हैं।",
+    "alternate": "सिर्फ़ पास वाला हिस्सा बोलें: 'The students were aware.'",
+    "hint": "'nor' के ठीक बाद कौन-सा कर्ता है?"
+   }
+  },
+  {
+   "id": "english-18-4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Either you or your brother ___ to attend the meeting.",
+    "options": [
+     "have",
+     "are",
+     "were",
+     "has"
+    ],
+    "why": "The nearer subject is 'your brother' (he) → has. 'you' is farther, so it does not decide the verb.",
+    "alternate": "Replace 'your brother' with 'he': 'he has to attend'.",
+    "hint": "Person and number both follow the nearer subject."
+   },
+   "hi": {
+    "stem": "Either you or your brother ___ to attend the meeting.",
+    "options": [
+     "have",
+     "are",
+     "were",
+     "has"
+    ],
+    "why": "पास वाला कर्ता 'your brother' (he) है → has। 'you' दूर है, इसलिए क्रिया तय नहीं करता।",
+    "alternate": "'your brother' की जगह 'he' रखें: 'he has to attend'।",
+    "hint": "पुरुष और वचन दोनों पास वाले कर्ता से तय होते हैं।"
+   }
+  },
+  {
+   "id": "english-18-5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Not only the students but also their teacher ___ invited to the function.",
+    "options": [
+     "were",
+     "was",
+     "have been",
+     "are"
+    ],
+    "why": "With 'not only … but also' the verb follows the subject after 'but also': 'their teacher' (one) → was.",
+    "alternate": "Read: 'their teacher was invited'.",
+    "hint": "Look at the subject after 'but also'."
+   },
+   "hi": {
+    "stem": "Not only the students but also their teacher ___ invited to the function.",
+    "options": [
+     "were",
+     "was",
+     "have been",
+     "are"
+    ],
+    "why": "'not only … but also' में क्रिया 'but also' के बाद वाले कर्ता से मिलती है: 'their teacher' (एक) → was।",
+    "alternate": "पढ़ें: 'their teacher was invited'।",
+    "hint": "'but also' के बाद वाला कर्ता देखें।"
+   }
+  },
+  {
+   "id": "english-18-6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Spot the error: (A) Neither the principal / (B) nor the teachers / (C) was present at the meeting. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "The nearer subject 'the teachers' is plural, so (C) should read 'were present at the meeting'.",
+    "alternate": "Join (B) and (C): 'the teachers was present' – clearly wrong.",
+    "hint": "Find the verb, then the subject right before it."
+   },
+   "hi": {
+    "stem": "Spot the error: (A) Neither the principal / (B) nor the teachers / (C) was present at the meeting. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "पास वाला कर्ता 'the teachers' बहुवचन है, इसलिए (C) में 'were present at the meeting' होना चाहिए।",
+    "alternate": "(B) और (C) जोड़ें: 'the teachers was present' – साफ़ गलत।",
+    "hint": "क्रिया खोजें, फिर उसके ठीक पहले वाला कर्ता।"
+   }
+  },
+  {
+   "id": "english-18-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Improve the part in capitals: Either the manager or his assistants HAS SIGNED the letter.",
+    "options": [
+     "have signed",
+     "has been signing",
+     "was signed",
+     "No improvement"
+    ],
+    "why": "The nearer subject 'his assistants' is plural → 'have signed'. 'was signed' wrongly makes it passive.",
+    "alternate": "Read: 'his assistants have signed the letter'.",
+    "hint": "Who is nearer to the verb: 'the manager' or 'his assistants'?"
+   },
+   "hi": {
+    "stem": "Improve the part in capitals: Either the manager or his assistants HAS SIGNED the letter.",
+    "options": [
+     "have signed",
+     "has been signing",
+     "was signed",
+     "No improvement"
+    ],
+    "why": "पास वाला कर्ता 'his assistants' बहुवचन है → 'have signed'। 'was signed' वाक्य को गलत तरह से passive बना देता है।",
+    "alternate": "पढ़ें: 'his assistants have signed the letter'।",
+    "hint": "क्रिया के पास कौन है: 'the manager' या 'his assistants'?"
+   }
+  },
+  {
+   "id": "english-18-8",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "Either of the boys have taken the book.",
+     "Either of the boy has taken the book.",
+     "Either of the boys are taking the book.",
+     "Either of the boys has taken the book."
+    ],
+    "why": "'Either of' + plural noun ('the boys') takes a singular verb ('has'). 'of the boy' is wrong because 'either of' needs a plural noun.",
+    "alternate": "Read it as 'One of the two boys has taken the book.'",
+    "hint": "There is no 'or' here. What does 'either of' mean?"
+   },
+   "hi": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "Either of the boys have taken the book.",
+     "Either of the boy has taken the book.",
+     "Either of the boys are taking the book.",
+     "Either of the boys has taken the book."
+    ],
+    "why": "'Either of' + बहुवचन संज्ञा ('the boys') के साथ एकवचन क्रिया ('has')। 'of the boy' गलत है, क्योंकि 'either of' के बाद बहुवचन संज्ञा आती है।",
+    "alternate": "इसे ऐसे पढ़ें: 'One of the two boys has taken the book.'",
+    "hint": "यहाँ 'or' नहीं है। 'either of' का अर्थ क्या है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC error-spotting and fill-in-the-blank questions love either … or and neither … nor, because most students make the verb plural just because they see two nouns. The rule is short and fixed: look at the nearer subject. Learn it once and these become sure marks in fill in the blanks, error spotting and sentence improvement. It also keeps your formal letters and reports correct.",
+   "examples": [
+    {
+     "text": "Either my aunt or my cousins are coming.",
+     "note": "Nearer subject 'my cousins' is plural → are."
+    },
+    {
+     "text": "Either my cousins or my aunt is coming.",
+     "note": "Same idea, order reversed. Nearer subject 'my aunt' is one person → is."
+    },
+    {
+     "text": "Neither the manager nor his assistants were present.",
+     "note": "'his assistants' is nearer and plural → were."
+    },
+    {
+     "text": "Not only the students but also the principal was present.",
+     "note": "After 'but also' comes 'the principal' (one) → was."
+    },
+    {
+     "text": "Neither you nor he is to blame.",
+     "note": "Person also follows the nearer subject: 'he is', not 'you are'."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Either of the two roads leads to the station.",
+     "note": "No 'or' here. 'Either of' / 'Neither of' + plural noun takes a singular verb in exam English, because it means 'one of the two'."
+    },
+    {
+     "text": "Both Ravi and Sita are late.",
+     "note": "'both … and' really joins the subjects, like 'and', so the verb is always plural. Do not mix it up with either … or."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC के error-spotting और रिक्त स्थान वाले प्रश्नों में either … or और neither … nor बहुत आते हैं, क्योंकि ज़्यादातर छात्र दो संज्ञाएँ देखकर क्रिया बहुवचन कर देते हैं। नियम छोटा और पक्का है: पास वाला कर्ता देखें। एक बार समझ लें तो रिक्त स्थान, error spotting और sentence improvement में ये पक्के अंक बन जाते हैं। आपके औपचारिक पत्र और रिपोर्ट भी सही रहते हैं।",
+   "examples": [
+    {
+     "text": "Either my aunt or my cousins are coming.",
+     "note": "पास वाला कर्ता 'my cousins' बहुवचन है → are।"
+    },
+    {
+     "text": "Either my cousins or my aunt is coming.",
+     "note": "वही बात, क्रम उलटा। पास वाला कर्ता 'my aunt' एक व्यक्ति है → is।"
+    },
+    {
+     "text": "Neither the manager nor his assistants were present.",
+     "note": "'his assistants' पास है और बहुवचन है → were।"
+    },
+    {
+     "text": "Not only the students but also the principal was present.",
+     "note": "'but also' के बाद 'the principal' (एक) है → was।"
+    },
+    {
+     "text": "Neither you nor he is to blame.",
+     "note": "पुरुष (person) भी पास वाले कर्ता से तय होता है: 'he is', 'you are' नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Either of the two roads leads to the station.",
+     "note": "यहाँ 'or' नहीं है। 'Either of' / 'Neither of' + बहुवचन संज्ञा के साथ परीक्षा की अंग्रेज़ी में एकवचन क्रिया आती है, क्योंकि अर्थ है 'दोनों में से एक'।"
+    },
+    {
+     "text": "Both Ravi and Sita are late.",
+     "note": "'both … and' सच में कर्ताओं को 'and' की तरह जोड़ता है, इसलिए क्रिया हमेशा बहुवचन। इसे either … or से न मिलाएँ।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Skip the first subject; the verb follows the nearer one",
+    "parts": [
+     {
+      "text": "Neither the teacher",
+      "tag": "first subject – not used for the verb"
+     },
+     {
+      "text": "nor",
+      "tag": "alternative word"
+     },
+     {
+      "text": "the students",
+      "tag": "nearer subject (many)"
+     },
+     {
+      "text": "are",
+      "tag": "verb agrees with nearer subject"
+     },
+     {
+      "text": "ready.",
+      "tag": "rest of the sentence"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "पहला कर्ता छोड़ें; क्रिया पास वाले कर्ता से मिलती है",
+    "parts": [
+     {
+      "text": "Neither the teacher",
+      "tag": "पहला कर्ता – क्रिया के लिए नहीं"
+     },
+     {
+      "text": "nor",
+      "tag": "विकल्प वाला शब्द"
+     },
+     {
+      "text": "the students",
+      "tag": "पास वाला कर्ता (कई)"
+     },
+     {
+      "text": "are",
+      "tag": "क्रिया पास वाले कर्ता से मिली"
+     },
+     {
+      "text": "ready.",
+      "tag": "वाक्य का बाकी हिस्सा"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Either Raju or his brothers ___ the shop today. (opens / open)",
+    "steps": [
+     "Pair: either … or.",
+     "Nearer subject: 'his brothers' – many.",
+     "A plural subject takes the plain verb."
+    ],
+    "answer": "open – the verb follows 'brothers'."
+   },
+   "hi": {
+    "problem": "Either Raju or his brothers ___ the shop today. (opens / open)",
+    "steps": [
+     "जोड़ी: either … or।",
+     "पास वाला कर्ता: 'his brothers' – कई।",
+     "बहुवचन कर्ता के साथ सादी क्रिया।"
+    ],
+    "answer": "open – क्रिया 'brothers' के अनुसार।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Neither the players nor the coach ___ happy with the result. (was / were)",
+    "steps": [
+     "Nearer subject: 'the coach' – one person.",
+     "One person in the past → was."
+    ],
+    "answer": "was – 'coach' is nearer to the verb."
+   },
+   "hi": {
+    "problem": "Neither the players nor the coach ___ happy with the result. (was / were)",
+    "steps": [
+     "पास वाला कर्ता: 'the coach' – एक व्यक्ति।",
+     "एक व्यक्ति, भूतकाल → was।"
+    ],
+    "answer": "was – 'coach' क्रिया के ज़्यादा पास है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Either you or he ___ to apologise. (has / have)",
+    "steps": [
+     "Nearer subject: 'he'.",
+     "We say 'he has', not 'he have'."
+    ],
+    "answer": "has – person and number follow 'he'."
+   },
+   "hi": {
+    "problem": "Either you or he ___ to apologise. (has / have)",
+    "steps": [
+     "पास वाला कर्ता: 'he'।",
+     "हम 'he has' कहते हैं, 'he have' नहीं।"
+    ],
+    "answer": "has – पुरुष और वचन 'he' से तय।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: Neither the clerk nor the officers was in the office.",
+    "steps": [
+     "Verb: 'was'.",
+     "Nearer subject: 'the officers' – plural.",
+     "'The officers was' is wrong."
+    ],
+    "answer": "Error in 'was' → 'were'."
+   },
+   "hi": {
+    "problem": "गलती खोजें: Neither the clerk nor the officers was in the office.",
+    "steps": [
+     "क्रिया: 'was'।",
+     "पास वाला कर्ता: 'the officers' – बहुवचन।",
+     "'The officers was' गलत है।"
+    ],
+    "answer": "गलती 'was' में → 'were'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Not only the actors but also the director ___ praised. (was / were)",
+    "steps": [
+     "'not only … but also' follows the same nearer-subject rule.",
+     "Nearer subject: 'the director' – one."
+    ],
+    "answer": "was – the director is one person."
+   },
+   "hi": {
+    "problem": "Not only the actors but also the director ___ praised. (was / were)",
+    "steps": [
+     "'not only … but also' में भी पास वाले कर्ता का नियम।",
+     "पास वाला कर्ता: 'the director' – एक।"
+    ],
+    "answer": "was – director एक व्यक्ति है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Improve the sentence: Either of the two answers are correct.",
+    "steps": [
+     "There is no 'or' here; 'either of' means 'one of the two'.",
+     "'Either' itself is the subject – singular."
+    ],
+    "answer": "Either of the two answers is correct."
+   },
+   "hi": {
+    "problem": "वाक्य सुधारें: Either of the two answers are correct.",
+    "steps": [
+     "यहाँ 'or' नहीं है; 'either of' का अर्थ 'दोनों में से एक'।",
+     "'Either' खुद कर्ता है – एकवचन।"
+    ],
+    "answer": "Either of the two answers is correct. (are → is)"
+   }
+  }
+ ]
+}

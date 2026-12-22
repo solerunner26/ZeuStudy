@@ -1,0 +1,10 @@
+{
+  "id": "u-broken", "subject": "english", "chapter": "agreement",
+  "en": { "title": "Broken", "idea": "One line idea.", "example": ["Q?", "Step", "A"] },
+  "hi": { "title": "टूटा", "idea": "एक पंक्ति।", "example": ["Q?", "चरण", "A"] },
+  "concept": { "en": { "why": "", "examples": "nope" }, "hi": 5, "picture": { "type": "spiral" } },
+  "worked": "not a list",
+  "questions": [
+    { "id": "q1", "answer": 0, "en": { "stem": "s", "options": ["a","b"], "why": "w" }, "hi": { "stem": "s", "options": ["a","b"], "why": "w" } }
+  ]
+}

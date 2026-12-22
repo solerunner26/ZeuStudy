@@ -1,0 +1,455 @@
+{
+ "id": "u-english-passive-voice",
+ "subject": "english",
+ "chapter": "modals_voice",
+ "en": {
+  "title": "Passive voice: be + past participle (V3)",
+  "idea": "In an active sentence the doer is the subject: 'The clerk stamped the slip.' In a passive sentence the thing that receives the action becomes the subject: 'The slip was stamped (by the clerk).' The meaning is the same; only the focus changes. We use the passive when the doer is unknown ('My bag was stolen'), unimportant, or obvious, and in formal and official writing ('Applications are invited').\n\nFormula: new subject + a form of 'be' + past participle (V3) + (by + doer). The form of 'be' shows the tense: is/are (present simple), was/were (past simple), is/are being (present continuous), has/have been (present perfect), will be (future), modal + be (must be, should be).\n\nMethod: 1) Find the object of the active sentence. 2) Make it the subject. 3) Pick the form of 'be' that keeps the same tense, and make it agree with the new subject. 4) Put the main verb in V3. 5) Add 'by + doer' only if it is useful; change pronouns: he → him, they → them.\n\nIllustration: 'They are painting the house.' Object: the house → subject. Tense: present continuous → 'is being'. V3 of paint: painted. Result: 'The house is being painted (by them).'",
+  "example": [
+   "The cake ___ by my mother. (was baked / was bake)",
+   "The cake receives the action → passive.",
+   "was + V3: baked.",
+   "was baked"
+  ]
+ },
+ "hi": {
+  "title": "कर्मवाच्य (Passive voice): be + क्रिया का तीसरा रूप (V3)",
+  "idea": "Active वाक्य में काम करने वाला कर्ता होता है: 'The clerk stamped the slip.' Passive वाक्य में जिस पर काम होता है, वह कर्ता बन जाता है: 'The slip was stamped (by the clerk).' अर्थ वही रहता है; सिर्फ़ ध्यान बदलता है। Passive तब लगाते हैं जब करने वाला पता न हो ('My bag was stolen'), ज़रूरी न हो या साफ़ हो, और औपचारिक व सरकारी लेखन में ('Applications are invited')।\n\nसूत्र: नया कर्ता + 'be' का एक रूप + क्रिया का तीसरा रूप (V3) + (by + करने वाला)। 'be' का रूप काल बताता है: is/are (present simple), was/were (past simple), is/are being (present continuous), has/have been (present perfect), will be (future), modal + be (must be, should be)।\n\nतरीका: 1) Active वाक्य का object खोजें। 2) उसे कर्ता बनाएँ। 3) वही काल रखने वाला 'be' का रूप चुनें, और उसे नए कर्ता से मिलाएँ। 4) मुख्य क्रिया V3 में रखें। 5) 'by + करने वाला' तभी जोड़ें जब काम का हो; सर्वनाम बदलें: he → him, they → them।\n\nउदाहरण: 'They are painting the house.' Object: the house → कर्ता। काल: present continuous → 'is being'। paint का V3: painted। नतीजा: 'The house is being painted (by them).'",
+  "example": [
+   "The cake ___ by my mother. (was baked / was bake)",
+   "काम cake पर हुआ → passive।",
+   "was + V3: baked।",
+   "was baked"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-09-1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "The letter was ___ by the manager.",
+    "options": [
+     "writing",
+     "written",
+     "write",
+     "wrote"
+    ],
+    "why": "The letter receives the action, so the passive needs was + V3. V3 of 'write' is 'written': 'The letter was written by the manager.'",
+    "alternate": "write – wrote – written: 'wrote' is V2 and cannot follow 'was'.",
+    "hint": "was + which form of 'write'?"
+   },
+   "hi": {
+    "stem": "The letter was ___ by the manager.",
+    "options": [
+     "writing",
+     "written",
+     "write",
+     "wrote"
+    ],
+    "why": "काम letter पर हुआ, इसलिए passive में was + V3 चाहिए। 'write' का V3 'written' है: 'The letter was written by the manager.'",
+    "alternate": "write – wrote – written: 'wrote' V2 है और 'was' के बाद नहीं आता।",
+    "hint": "was + 'write' का कौन-सा रूप?"
+   }
+  },
+  {
+   "id": "english-09-2",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "All parcels are ___ by security staff.",
+    "options": [
+     "inspect",
+     "inspecting",
+     "inspected",
+     "inspects"
+    ],
+    "why": "Parcels receive the action, so present passive: are + V3 = 'are inspected'.",
+    "alternate": "Active version: 'Security staff inspect all parcels.' Turn it around with are + V3.",
+    "hint": "Who does the inspecting – the parcels?"
+   },
+   "hi": {
+    "stem": "All parcels are ___ by security staff.",
+    "options": [
+     "inspect",
+     "inspecting",
+     "inspected",
+     "inspects"
+    ],
+    "why": "काम parcels पर होता है, इसलिए present passive: are + V3 = 'are inspected'।",
+    "alternate": "Active रूप: 'Security staff inspect all parcels.' इसे are + V3 से उलटें।",
+    "hint": "जाँच कौन करता है – parcels?"
+   }
+  },
+  {
+   "id": "english-09-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "This temple ___ in the 12th century.",
+    "options": [
+     "built",
+     "was built",
+     "was build",
+     "is building"
+    ],
+    "why": "The temple did not build anything; people built it, in the past. So past passive: was + V3 = 'was built'.",
+    "alternate": "build – built – built: after 'was', V3.",
+    "hint": "Did the temple build, or was it built?"
+   },
+   "hi": {
+    "stem": "This temple ___ in the 12th century.",
+    "options": [
+     "built",
+     "was built",
+     "was build",
+     "is building"
+    ],
+    "why": "मंदिर ने कुछ नहीं बनाया; लोगों ने उसे अतीत में बनाया। इसलिए past passive: was + V3 = 'was built'।",
+    "alternate": "build – built – built: 'was' के बाद V3।",
+    "hint": "मंदिर ने बनाया या मंदिर बनाया गया?"
+   }
+  },
+  {
+   "id": "english-09-4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Change into passive: They are repairing the road.",
+    "options": [
+     "The road is repaired by them.",
+     "The road was being repaired by them.",
+     "The road has been repaired by them.",
+     "The road is being repaired by them."
+    ],
+    "why": "'are repairing' is present continuous, which becomes is/are being + V3: 'The road is being repaired by them.'",
+    "alternate": "Keep the tense: still happening now → 'being' must stay.",
+    "hint": "What is the tense of 'are repairing'?"
+   },
+   "hi": {
+    "stem": "Change into passive: They are repairing the road.",
+    "options": [
+     "The road is repaired by them.",
+     "The road was being repaired by them.",
+     "The road has been repaired by them.",
+     "The road is being repaired by them."
+    ],
+    "why": "'are repairing' present continuous है, जो is/are being + V3 बनता है: 'The road is being repaired by them.'",
+    "alternate": "काल वही रखें: अभी चल रहा है → 'being' रहना चाहिए।",
+    "hint": "'are repairing' का काल क्या है?"
+   }
+  },
+  {
+   "id": "english-09-5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Change into passive: Someone has stolen my purse.",
+    "options": [
+     "My purse was stolen.",
+     "My purse has been stolen.",
+     "My purse had been stolen.",
+     "My purse is being stolen."
+    ],
+    "why": "'has stolen' is present perfect → has been + V3: 'My purse has been stolen.' 'by someone' is dropped because it tells nothing.",
+    "alternate": "'was stolen' changes the tense to past simple – not allowed in conversion.",
+    "hint": "Keep 'has' and add 'been'."
+   },
+   "hi": {
+    "stem": "Change into passive: Someone has stolen my purse.",
+    "options": [
+     "My purse was stolen.",
+     "My purse has been stolen.",
+     "My purse had been stolen.",
+     "My purse is being stolen."
+    ],
+    "why": "'has stolen' present perfect है → has been + V3: 'My purse has been stolen.' 'by someone' कुछ नहीं बताता, इसलिए हटा दिया।",
+    "alternate": "'was stolen' काल को past simple बना देता है – बदलते समय काल नहीं बदलना।",
+    "hint": "'has' रखें और 'been' जोड़ें।"
+   }
+  },
+  {
+   "id": "english-09-6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Change into passive: Open the door.",
+    "options": [
+     "The door is opened.",
+     "The door should open.",
+     "Let the door open.",
+     "Let the door be opened."
+    ],
+    "why": "A command becomes passive with Let + object + be + V3: 'Let the door be opened.'",
+    "alternate": "'Let the door open' has no 'be + V3', so it is not passive.",
+    "hint": "Imperative → Let + … + be + V3."
+   },
+   "hi": {
+    "stem": "Change into passive: Open the door.",
+    "options": [
+     "The door is opened.",
+     "The door should open.",
+     "Let the door open.",
+     "Let the door be opened."
+    ],
+    "why": "आदेश का passive Let + object + be + V3 से बनता है: 'Let the door be opened.'",
+    "alternate": "'Let the door open' में 'be + V3' नहीं है, इसलिए यह passive नहीं।",
+    "hint": "Imperative → Let + … + be + V3।"
+   }
+  },
+  {
+   "id": "english-09-7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Spot the error: (A) The accident / (B) was happened / (C) near the railway crossing. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'happen' has no object, so it cannot be passive. Correct: 'The accident happened near the railway crossing.' The error is in (B).",
+    "alternate": "Ask 'Who happened the accident?' – it makes no sense, so no passive.",
+    "hint": "Can 'happen' take an object?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The accident / (B) was happened / (C) near the railway crossing. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'happen' का object नहीं होता, इसलिए इसका passive नहीं बनता। सही: 'The accident happened near the railway crossing.' गलती (B) में है।",
+    "alternate": "पूछें 'accident किसने happen किया?' – कोई अर्थ नहीं बनता, इसलिए passive नहीं।",
+    "hint": "क्या 'happen' के साथ object आ सकता है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Notices, news reports, rules and official letters use the passive all the time: 'Smoking is prohibited', 'The results have been declared'. SSC has direct active–passive conversion questions in almost every paper, plus fill-in-the-blanks ('was written') and error spotting ('was happened'). If you can keep the tense in the form of 'be' and use V3, you can solve them.",
+   "examples": [
+    {
+     "text": "The letter was written by the manager.",
+     "note": "Past simple → was + V3 (written)."
+    },
+    {
+     "text": "English is spoken all over the world.",
+     "note": "Present simple → is + V3. The doer (people) is obvious, so 'by…' is left out."
+    },
+    {
+     "text": "The bridge is being repaired.",
+     "note": "Present continuous → is being + V3."
+    },
+    {
+     "text": "The results have been announced.",
+     "note": "Present perfect → have been + V3 (plural subject 'results')."
+    },
+    {
+     "text": "The work will be finished tomorrow.",
+     "note": "Future → will be + V3."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Wrong: The accident was happened. Right: The accident happened.",
+     "note": "Verbs with no object (happen, die, arrive, sleep, occur) cannot be made passive."
+    },
+    {
+     "text": "They praised me. → I was praised by them.",
+     "note": "Pronouns change form: me → I as subject; they → them after 'by'."
+    },
+    {
+     "text": "Open the door. → Let the door be opened.",
+     "note": "Commands become passive with 'Let + object + be + V3'."
+    }
+   ]
+  },
+  "hi": {
+   "why": "सूचनाएँ, समाचार, नियम और सरकारी पत्र हर समय passive इस्तेमाल करते हैं: 'Smoking is prohibited', 'The results have been declared'। SSC के लगभग हर पेपर में active से passive बदलने के सीधे प्रश्न होते हैं, साथ में रिक्त स्थान ('was written') और error spotting ('was happened')। 'be' के रूप में काल बनाए रखना और V3 लगाना आ जाए, तो ये हल हो जाते हैं।",
+   "examples": [
+    {
+     "text": "The letter was written by the manager.",
+     "note": "Past simple → was + V3 (written)।"
+    },
+    {
+     "text": "English is spoken all over the world.",
+     "note": "Present simple → is + V3। करने वाले (लोग) साफ़ हैं, इसलिए 'by…' छोड़ दिया।"
+    },
+    {
+     "text": "The bridge is being repaired.",
+     "note": "Present continuous → is being + V3।"
+    },
+    {
+     "text": "The results have been announced.",
+     "note": "Present perfect → have been + V3 (बहुवचन कर्ता 'results')।"
+    },
+    {
+     "text": "The work will be finished tomorrow.",
+     "note": "Future → will be + V3।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Wrong: The accident was happened. Right: The accident happened.",
+     "note": "जिन क्रियाओं का object नहीं होता (happen, die, arrive, sleep, occur), उनका passive नहीं बनता।"
+    },
+    {
+     "text": "They praised me. → I was praised by them.",
+     "note": "सर्वनाम का रूप बदलता है: कर्ता बनकर me → I; 'by' के बाद they → them।"
+    },
+    {
+     "text": "Open the door. → Let the door be opened.",
+     "note": "आदेश वाले वाक्यों का passive 'Let + object + be + V3' से बनता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Active to passive, step by step",
+    "steps": [
+     "Active: The clerk stamped the slip.",
+     "Object 'the slip' becomes the new subject.",
+     "'stamped' is past simple → use 'was' (one slip).",
+     "Main verb in V3: stamped.",
+     "Old subject after 'by': by the clerk.",
+     "Passive: The slip was stamped by the clerk."
+    ]
+   },
+   "hi": {
+    "caption": "कदम-दर-कदम active से passive",
+    "steps": [
+     "Active: The clerk stamped the slip.",
+     "Object 'the slip' नया कर्ता बनता है।",
+     "'stamped' past simple है → 'was' लगाएँ (एक slip)।",
+     "मुख्य क्रिया V3 में: stamped।",
+     "पुराना कर्ता 'by' के बाद: by the clerk।",
+     "Passive: The slip was stamped by the clerk."
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "The cake ___ by my mother. (was baked / was bake)",
+    "steps": [
+     "The cake receives the action → passive.",
+     "was + V3: baked."
+    ],
+    "answer": "was baked"
+   },
+   "hi": {
+    "problem": "The cake ___ by my mother. (was baked / was bake)",
+    "steps": [
+     "काम cake पर हुआ → passive।",
+     "was + V3: baked।"
+    ],
+    "answer": "was baked"
+   }
+  },
+  {
+   "en": {
+    "problem": "Change into passive: The peon opens the gate every day.",
+    "steps": [
+     "Object 'the gate' → subject.",
+     "'opens' is present simple → 'is' (one gate).",
+     "V3 of open: opened."
+    ],
+    "answer": "'The gate is opened by the peon every day.'"
+   },
+   "hi": {
+    "problem": "Passive में बदलिए: The peon opens the gate every day.",
+    "steps": [
+     "Object 'the gate' → कर्ता।",
+     "'opens' present simple है → 'is' (एक gate)।",
+     "open का V3: opened।"
+    ],
+    "answer": "'The gate is opened by the peon every day.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Change into passive: They are painting the house.",
+    "steps": [
+     "Object 'the house' → subject.",
+     "Present continuous → 'is being'.",
+     "'by them' can be dropped – it adds nothing."
+    ],
+    "answer": "'The house is being painted.'"
+   },
+   "hi": {
+    "problem": "Passive में बदलिए: They are painting the house.",
+    "steps": [
+     "Object 'the house' → कर्ता।",
+     "Present continuous → 'is being'।",
+     "'by them' हटाया जा सकता है – वह कुछ नहीं जोड़ता।"
+    ],
+    "answer": "'The house is being painted.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Change into passive: Someone has stolen my bag.",
+    "steps": [
+     "Object 'my bag' → subject.",
+     "Present perfect → 'has been' + V3.",
+     "'by someone' tells nothing, so leave it out."
+    ],
+    "answer": "'My bag has been stolen.'"
+   },
+   "hi": {
+    "problem": "Passive में बदलिए: Someone has stolen my bag.",
+    "steps": [
+     "Object 'my bag' → कर्ता।",
+     "Present perfect → 'has been' + V3।",
+     "'by someone' कुछ नहीं बताता, इसलिए छोड़ दें।"
+    ],
+    "answer": "'My bag has been stolen.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: The accident was happened near the station.",
+    "steps": [
+     "'happen' has no object – nothing 'is happened' by someone.",
+     "So it cannot be passive."
+    ],
+    "answer": "'The accident happened near the station.'"
+   },
+   "hi": {
+    "problem": "गलती खोजें: The accident was happened near the station.",
+    "steps": [
+     "'happen' का कोई object नहीं – किसी के द्वारा कुछ 'happened' नहीं किया जाता।",
+     "इसलिए इसका passive नहीं बनता।"
+    ],
+    "answer": "'The accident happened near the station.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Change into passive: Shut the window.",
+    "steps": [
+     "It is a command (imperative).",
+     "Pattern: Let + object + be + V3."
+    ],
+    "answer": "'Let the window be shut.'"
+   },
+   "hi": {
+    "problem": "Passive में बदलिए: Shut the window.",
+    "steps": [
+     "यह आदेश (imperative) है।",
+     "बनावट: Let + object + be + V3।"
+    ],
+    "answer": "'Let the window be shut.'"
+   }
+  }
+ ]
+}

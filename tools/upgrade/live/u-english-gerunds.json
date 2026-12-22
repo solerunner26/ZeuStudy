@@ -1,0 +1,81 @@
+{
+ "id": "u-english-gerunds",
+ "subject": "english",
+ "chapter": "verbals",
+ "en": {
+  "title": "Gerunds",
+  "idea": "Enjoy and avoid take a following verb in the ing form.",
+  "example": [
+   "We enjoy reading. → enjoy + reading"
+  ]
+ },
+ "hi": {
+  "title": "ing वाले क्रियारूप",
+  "idea": "Enjoy और avoid के बाद अगली क्रिया का ing रूप आता है।",
+  "example": [
+   "We enjoy reading. → enjoy + reading"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-15-1",
+   "answer": 0,
+   "en": {
+    "stem": "She enjoys ___ complex puzzles.",
+    "options": [
+     "solving",
+     "solves",
+     "solve",
+     "to solve"
+    ],
+    "why": "She enjoys solving complex puzzles. — Enjoy and avoid take a following verb in the ing form.",
+    "alternate": "Treat the activity as the object of the first verb.",
+    "hint": "Enjoy and avoid take a following verb in the ing form."
+   },
+   "hi": {
+    "stem": "She enjoys ___ complex puzzles.",
+    "options": [
+     "solving",
+     "solves",
+     "solve",
+     "to solve"
+    ],
+    "why": "She enjoys solving complex puzzles. — Enjoy और avoid के बाद अगली क्रिया का ing रूप आता है।",
+    "alternate": "दूसरी क्रिया को पहली क्रिया का कर्म मानें। जैसे पढ़ने के काम का आनंद लेना।",
+    "hint": "Enjoy और avoid के बाद अगली क्रिया का ing रूप आता है।"
+   }
+  },
+  {
+   "id": "english-15-2",
+   "answer": 1,
+   "en": {
+    "stem": "They avoid ___ during rush hour.",
+    "options": [
+     "travel",
+     "travelling",
+     "to travel",
+     "travelled"
+    ],
+    "why": "They avoid travelling during rush hour. — Enjoy and avoid take a following verb in the ing form.",
+    "alternate": "Treat the activity as the object of the first verb.",
+    "hint": "Enjoy and avoid take a following verb in the ing form."
+   },
+   "hi": {
+    "stem": "They avoid ___ during rush hour.",
+    "options": [
+     "travel",
+     "travelling",
+     "to travel",
+     "travelled"
+    ],
+    "why": "They avoid travelling during rush hour. — Enjoy और avoid के बाद अगली क्रिया का ing रूप आता है।",
+    "alternate": "दूसरी क्रिया को पहली क्रिया का कर्म मानें। जैसे पढ़ने के काम का आनंद लेना।",
+    "hint": "Enjoy और avoid के बाद अगली क्रिया का ing रूप आता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

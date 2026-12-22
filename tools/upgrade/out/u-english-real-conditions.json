@@ -1,0 +1,475 @@
+{
+ "id": "u-english-real-conditions",
+ "subject": "english",
+ "chapter": "conditionals",
+ "en": {
+  "title": "Real conditions: If + present, will + verb",
+  "idea": "A conditional sentence has two parts: the if-clause, which gives the condition, and the main clause, which gives the result. A real condition (also called the first conditional) is about something that can really happen in the future: 'If it rains, we will wait.' Rain is possible; waiting is the likely result.\n\nThe pattern is fixed: If + simple present, will + base verb. Even though the condition is in the future, the if-clause uses the simple present: 'If the bus arrives tomorrow…', not 'If the bus will arrive…'. The result uses will (or can, may, must, should) + the base verb, with no -s, -ed or -ing. The result can also be an order: 'If you see Ravi, tell him to call me.'\n\nMethod: 1) Split the sentence at 'if' (or unless, when, as soon as). 2) In the condition part, use the simple present and match the subject: he/she/it or a singular noun takes -s (arrives); I/you/we/they take the plain verb (arrive). 3) In the result part, use will + base verb (will find). 4) The parts can swap places: 'We will wait if it rains' – then no comma is needed.\n\nExample: 'If the bus ___ on time tomorrow, we will reach early.' The blank is in the condition part → simple present. The subject 'the bus' is singular → 'arrives'.",
+  "example": [
+   "If it ___ (rain) today, we will stay at home.",
+   "The blank is in the if-clause → simple present.",
+   "Subject 'it' is singular → add -s.",
+   "rains – 'If it rains today, we will stay at home.'"
+  ]
+ },
+ "hi": {
+  "title": "वास्तविक शर्त (Real conditions): If + present, will + verb",
+  "idea": "Conditional वाक्य के दो हिस्से होते हैं: if-clause, जो शर्त बताता है, और main clause, जो परिणाम बताता है। Real condition (इसे first conditional भी कहते हैं) ऐसी बात के बारे में है जो भविष्य में सच में हो सकती है: 'If it rains, we will wait.' बारिश हो सकती है; इंतज़ार करना उसका संभावित परिणाम है।\n\nढाँचा तय है: If + simple present, will + base verb। शर्त भविष्य की होने पर भी if-clause में simple present आता है: 'If the bus arrives tomorrow…', न कि 'If the bus will arrive…'। परिणाम वाले हिस्से में will (या can, may, must, should) + base verb आता है, बिना -s, -ed या -ing के। परिणाम एक आदेश भी हो सकता है: 'If you see Ravi, tell him to call me.'\n\nतरीका: 1) वाक्य को 'if' (या unless, when, as soon as) पर दो हिस्सों में बाँटें। 2) शर्त वाले हिस्से में simple present लगाएँ और कर्ता से मिलाएँ: he/she/it या एकवचन संज्ञा के साथ -s (arrives); I/you/we/they के साथ सादी क्रिया (arrive)। 3) परिणाम वाले हिस्से में will + base verb (will find)। 4) दोनों हिस्से जगह बदल सकते हैं: 'We will wait if it rains' – तब comma की ज़रूरत नहीं।\n\nउदाहरण: 'If the bus ___ on time tomorrow, we will reach early.' खाली जगह शर्त वाले हिस्से में है → simple present। कर्ता 'the bus' एकवचन है → 'arrives'।",
+  "example": [
+   "If it ___ (rain) today, we will stay at home.",
+   "खाली जगह if-clause में है → simple present।",
+   "कर्ता 'it' एकवचन है → -s जोड़ें।",
+   "rains – 'If it rains today, we will stay at home.'"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-19-1",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "If the bus ___ on time tomorrow, we will reach early.",
+    "options": [
+     "has arrive",
+     "arriving",
+     "arrive",
+     "arrives"
+    ],
+    "why": "If the bus arrives on time tomorrow, we will reach early. The blank is in the if-clause, so it takes the simple present; 'the bus' is singular, so 'arrives'.",
+    "alternate": "Split the sentence at the comma: condition (present) | result (will + verb).",
+    "hint": "Which part of the sentence is the blank in – condition or result?"
+   },
+   "hi": {
+    "stem": "If the bus ___ on time tomorrow, we will reach early.",
+    "options": [
+     "has arrive",
+     "arriving",
+     "arrive",
+     "arrives"
+    ],
+    "why": "If the bus arrives on time tomorrow, we will reach early। खाली जगह if-clause में है, इसलिए simple present; 'the bus' एकवचन है, इसलिए 'arrives'।",
+    "alternate": "comma पर वाक्य बाँटें: शर्त (present) | परिणाम (will + verb)।",
+    "hint": "खाली जगह किस हिस्से में है – शर्त या परिणाम?"
+   }
+  },
+  {
+   "id": "english-19-2",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "If you save the draft now, you will ___ it later.",
+    "options": [
+     "finds",
+     "finding",
+     "found",
+     "find"
+    ],
+    "why": "If you save the draft now, you will find it later. After 'will' always use the base verb: 'will find'.",
+    "alternate": "Cover everything before 'will': 'you will ___ it later' → 'find'.",
+    "hint": "What form of the verb comes after 'will'?"
+   },
+   "hi": {
+    "stem": "If you save the draft now, you will ___ it later.",
+    "options": [
+     "finds",
+     "finding",
+     "found",
+     "find"
+    ],
+    "why": "If you save the draft now, you will find it later। 'will' के बाद हमेशा base verb आता है: 'will find'।",
+    "alternate": "'will' से पहले सब ढकें: 'you will ___ it later' → 'find'।",
+    "hint": "'will' के बाद क्रिया का कौन-सा रूप आता है?"
+   }
+  },
+  {
+   "id": "english-19-3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "If she ___ hard, she will pass the exam.",
+    "options": [
+     "study",
+     "will study",
+     "studied",
+     "studies"
+    ],
+    "why": "The blank is in the if-clause → simple present. 'she' takes -s: 'studies'. 'will study' puts will in the condition; 'studied' belongs to a different (unreal) pattern with 'would'.",
+    "alternate": "Say the condition alone: 'If she studies hard…'.",
+    "hint": "Condition part + subject 'she' → which present form?"
+   },
+   "hi": {
+    "stem": "If she ___ hard, she will pass the exam.",
+    "options": [
+     "study",
+     "will study",
+     "studied",
+     "studies"
+    ],
+    "why": "खाली जगह if-clause में है → simple present। 'she' के साथ -s: 'studies'। 'will study' शर्त में will डालता है; 'studied' 'would' वाले दूसरे (काल्पनिक) ढाँचे का है।",
+    "alternate": "केवल शर्त बोलें: 'If she studies hard…'।",
+    "hint": "शर्त वाला हिस्सा + कर्ता 'she' → present का कौन-सा रूप?"
+   }
+  },
+  {
+   "id": "english-19-4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "If it rains this evening, the match ___ cancelled.",
+    "options": [
+     "would be",
+     "will be",
+     "is being",
+     "was"
+    ],
+    "why": "The condition 'If it rains' is in the present, so the result takes 'will': 'the match will be cancelled'. 'would be' needs a past-tense condition ('If it rained').",
+    "alternate": "Present in the if-clause pairs with will; past pairs with would.",
+    "hint": "What tense is 'rains'? Which helper goes with it?"
+   },
+   "hi": {
+    "stem": "If it rains this evening, the match ___ cancelled.",
+    "options": [
+     "would be",
+     "will be",
+     "is being",
+     "was"
+    ],
+    "why": "शर्त 'If it rains' present में है, इसलिए परिणाम में 'will': 'the match will be cancelled'। 'would be' के लिए शर्त past में चाहिए ('If it rained')।",
+    "alternate": "if-clause में present के साथ will; past के साथ would।",
+    "hint": "'rains' किस tense में है? उसके साथ कौन-सा सहायक आता है?"
+   }
+  },
+  {
+   "id": "english-19-5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "___ you leave right now, you will miss the train.",
+    "options": [
+     "If",
+     "Until",
+     "Although",
+     "Unless"
+    ],
+    "why": "The meaning is: if you do not leave now, you will miss the train. 'if not' = 'unless'. 'If you leave right now, you will miss the train' makes no sense.",
+    "alternate": "Try each word and ask whether the result logically follows.",
+    "hint": "Which word means 'if not'?"
+   },
+   "hi": {
+    "stem": "___ you leave right now, you will miss the train.",
+    "options": [
+     "If",
+     "Until",
+     "Although",
+     "Unless"
+    ],
+    "why": "अर्थ है: अगर आप अभी नहीं निकले, तो ट्रेन छूट जाएगी। 'if not' = 'unless'। 'If you leave right now, you will miss the train' का कोई अर्थ नहीं बनता।",
+    "alternate": "हर शब्द लगाकर देखें कि परिणाम तर्क से बनता है या नहीं।",
+    "hint": "कौन-सा शब्द 'if not' का अर्थ देता है?"
+   }
+  },
+  {
+   "id": "english-19-6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Spot the error: (A) If the parcel will reach / (B) us by Friday, / (C) we will send you a message. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "An ordinary future condition takes the present, not 'will': 'If the parcel reaches us by Friday'. Part (A) has the error; (C) correctly uses 'will' in the result.",
+    "alternate": "Count the 'will's: only the result part should have one.",
+    "hint": "Which part is the condition?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) If the parcel will reach / (B) us by Friday, / (C) we will send you a message. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "सामान्य भविष्य की शर्त में 'will' नहीं, present आता है: 'If the parcel reaches us by Friday'। गलती भाग (A) में है; (C) में परिणाम के लिए 'will' सही है।",
+    "alternate": "'will' गिनें: केवल परिणाम वाले हिस्से में होना चाहिए।",
+    "hint": "शर्त वाला हिस्सा कौन-सा है?"
+   }
+  },
+  {
+   "id": "english-19-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Improve the underlined part: 'Unless you do not apply before 15 March, you will lose the seat.'",
+    "options": [
+     "If you do not apply",
+     "Unless you will not apply",
+     "Unless you not apply",
+     "No improvement"
+    ],
+    "why": "'Unless' already means 'if not', so 'Unless you do not apply' becomes a double negative. Use 'If you do not apply' (or 'Unless you apply').",
+    "alternate": "Replace 'unless' with 'if not' and see the two 'not's.",
+    "hint": "Can 'unless' and 'not' go together?"
+   },
+   "hi": {
+    "stem": "Improve the underlined part: 'Unless you do not apply before 15 March, you will lose the seat.'",
+    "options": [
+     "If you do not apply",
+     "Unless you will not apply",
+     "Unless you not apply",
+     "No improvement"
+    ],
+    "why": "'Unless' का अर्थ पहले से 'if not' है, इसलिए 'Unless you do not apply' दोहरा नकार बन जाता है। 'If you do not apply' (या 'Unless you apply') लगाएँ।",
+    "alternate": "'unless' की जगह 'if not' रखें, दो 'not' दिख जाएँगे।",
+    "hint": "क्या 'unless' और 'not' साथ आ सकते हैं?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Real conditions are everywhere: plans, warnings, promises and instructions ('If you submit late, you will lose marks'). SSC tests them in fill-in-the-blank, error spotting and sentence improvement – most often by putting 'will' wrongly inside the if-clause, or by mixing 'unless' with 'not'.",
+   "examples": [
+    {
+     "text": "If it rains, we will wait.",
+     "note": "Condition: 'rains' (simple present). Result: 'will wait' (will + base verb)."
+    },
+    {
+     "text": "If you save the draft now, you will find it later.",
+     "note": "'you' takes 'save' with no -s; the result is 'will find', not 'will finds'."
+    },
+    {
+     "text": "She will pass if she studies hard.",
+     "note": "Result first, condition second – no comma. 'she' → 'studies'."
+    },
+    {
+     "text": "If you see Ravi, tell him to call me.",
+     "note": "The result can be an order (imperative) instead of 'will'."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Unless you hurry, you will miss the bus.",
+     "note": "'unless' already means 'if not'. Do not add another 'not': 'Unless you do not hurry' is wrong."
+    },
+    {
+     "text": "I will call you when I reach home.",
+     "note": "Time words like when, as soon as, before, after and until work like 'if': present tense after them, not 'will reach'."
+    },
+    {
+     "text": "If you will wait a moment, I will check the file.",
+     "note": "'will' in the if-clause is allowed only when it means 'are willing to' (a polite request). For an ordinary future condition, use the present."
+    }
+   ]
+  },
+  "hi": {
+   "why": "Real condition हर जगह हैं: योजना, चेतावनी, वादे और निर्देश ('If you submit late, you will lose marks')। SSC इन्हें fill-in-the-blank, error spotting और sentence improvement में पूछता है – ज़्यादातर if-clause के अंदर गलत 'will' रखकर, या 'unless' के साथ 'not' मिलाकर।",
+   "examples": [
+    {
+     "text": "If it rains, we will wait.",
+     "note": "शर्त: 'rains' (simple present)। परिणाम: 'will wait' (will + base verb)।"
+    },
+    {
+     "text": "If you save the draft now, you will find it later.",
+     "note": "'you' के साथ बिना -s के 'save'; परिणाम 'will find' है, 'will finds' नहीं।"
+    },
+    {
+     "text": "She will pass if she studies hard.",
+     "note": "पहले परिणाम, बाद में शर्त – comma नहीं। 'she' → 'studies'।"
+    },
+    {
+     "text": "If you see Ravi, tell him to call me.",
+     "note": "परिणाम 'will' की जगह एक आदेश (imperative) भी हो सकता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Unless you hurry, you will miss the bus.",
+     "note": "'unless' का अर्थ पहले से 'if not' है। दूसरा 'not' न जोड़ें: 'Unless you do not hurry' गलत है।"
+    },
+    {
+     "text": "I will call you when I reach home.",
+     "note": "when, as soon as, before, after, until जैसे समय वाले शब्द 'if' की तरह चलते हैं: इनके बाद present tense, 'will reach' नहीं।"
+    },
+    {
+     "text": "If you will wait a moment, I will check the file.",
+     "note": "if-clause में 'will' तभी चलता है जब उसका अर्थ 'तैयार हों' हो (विनम्र अनुरोध)। सामान्य भविष्य की शर्त में present ही लगाएँ।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Condition in the present, result with will",
+    "parts": [
+     {
+      "text": "If the bus",
+      "tag": "if + subject"
+     },
+     {
+      "text": "arrives",
+      "tag": "simple present (condition)"
+     },
+     {
+      "text": "on time,",
+      "tag": "rest of the condition"
+     },
+     {
+      "text": "we",
+      "tag": "subject of the result"
+     },
+     {
+      "text": "will reach early.",
+      "tag": "will + base verb (result)"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "शर्त present में, परिणाम will के साथ",
+    "parts": [
+     {
+      "text": "If the bus",
+      "tag": "if + कर्ता"
+     },
+     {
+      "text": "arrives",
+      "tag": "simple present (शर्त)"
+     },
+     {
+      "text": "on time,",
+      "tag": "शर्त का बाकी हिस्सा"
+     },
+     {
+      "text": "we",
+      "tag": "परिणाम का कर्ता"
+     },
+     {
+      "text": "will reach early.",
+      "tag": "will + base verb (परिणाम)"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "If it ___ (rain) today, we will stay at home.",
+    "steps": [
+     "The blank is in the if-clause → simple present.",
+     "Subject 'it' is singular → add -s."
+    ],
+    "answer": "rains – 'If it rains today, we will stay at home.'"
+   },
+   "hi": {
+    "problem": "If it ___ (rain) today, we will stay at home.",
+    "steps": [
+     "खाली जगह if-clause में है → simple present।",
+     "कर्ता 'it' एकवचन है → -s जोड़ें।"
+    ],
+    "answer": "rains – 'If it rains today, we will stay at home.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "If you call me, I ___ (come) at once.",
+    "steps": [
+     "The blank is in the result part.",
+     "Result → will + base verb."
+    ],
+    "answer": "will come"
+   },
+   "hi": {
+    "problem": "If you call me, I ___ (come) at once.",
+    "steps": [
+     "खाली जगह परिणाम वाले हिस्से में है।",
+     "परिणाम → will + base verb।"
+    ],
+    "answer": "will come"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: If he will practise daily, he will win the match.",
+    "steps": [
+     "There are two 'will's – one is inside the if-clause.",
+     "For an ordinary future condition the if-clause takes the present.",
+     "'he' → 'practises'."
+    ],
+    "answer": "'If he will practise' → 'If he practises daily, he will win the match.'"
+   },
+   "hi": {
+    "problem": "गलती खोजें: If he will practise daily, he will win the match.",
+    "steps": [
+     "दो 'will' हैं – एक if-clause के अंदर है।",
+     "सामान्य भविष्य की शर्त में if-clause में present आता है।",
+     "'he' → 'practises'।"
+    ],
+    "answer": "'If he will practise' → 'If he practises daily, he will win the match.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Rewrite using 'unless': If you do not hurry, you will be late.",
+    "steps": [
+     "'unless' = 'if not'.",
+     "Replace 'If … not' with 'Unless' and drop the 'not'."
+    ],
+    "answer": "Unless you hurry, you will be late."
+   },
+   "hi": {
+    "problem": "'unless' लगाकर दोबारा लिखें: If you do not hurry, you will be late.",
+    "steps": [
+     "'unless' = 'if not'।",
+     "'If … not' की जगह 'Unless' लगाएँ और 'not' हटा दें।"
+    ],
+    "answer": "Unless you hurry, you will be late."
+   }
+  },
+  {
+   "en": {
+    "problem": "Join into one sentence: The weather may be fine. We will go for a picnic.",
+    "steps": [
+     "Which part is the condition? 'the weather is fine'.",
+     "Put the result first or second; the condition stays in the present.",
+     "Result first → no comma."
+    ],
+    "answer": "We will go for a picnic if the weather is fine."
+   },
+   "hi": {
+    "problem": "एक वाक्य में जोड़ें: The weather may be fine. We will go for a picnic.",
+    "steps": [
+     "शर्त कौन-सी है? 'the weather is fine'।",
+     "परिणाम पहले या बाद में रखें; शर्त present में ही रहेगी।",
+     "परिणाम पहले → comma नहीं।"
+    ],
+    "answer": "We will go for a picnic if the weather is fine."
+   }
+  },
+  {
+   "en": {
+    "problem": "I will phone you as soon as I ___ (reach) Delhi.",
+    "steps": [
+     "'as soon as' introduces a future condition, just like 'if'.",
+     "So use the present, not 'will reach'.",
+     "Subject 'I' → plain verb."
+    ],
+    "answer": "reach – 'as soon as I reach Delhi'."
+   },
+   "hi": {
+    "problem": "I will phone you as soon as I ___ (reach) Delhi.",
+    "steps": [
+     "'as soon as' भी 'if' की तरह भविष्य की शर्त लाता है।",
+     "इसलिए present लगाएँ, 'will reach' नहीं।",
+     "कर्ता 'I' → सादी क्रिया।"
+    ],
+    "answer": "reach – 'as soon as I reach Delhi'।"
+   }
+  }
+ ]
+}

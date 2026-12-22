@@ -96,3 +96,31 @@ test('KV stands in for R2', async () => {
   assert.equal((await PACKS.head('a')).customMetadata.content, 'c');
   assert.equal(await new Response((await PACKS.get('a')).body).text(), 'hi');
 });
+
+test('lesson format v2: the concept is taught before practice (docs/LESSON-FORMAT.md)', () => {
+  const u = build(seven()).units[0];
+  assert.ok(u.concept.en.why.length >= 80 && u.concept.hi.why.length >= 80);
+  assert.equal(u.concept.en.examples.length, 3); assert.equal(u.concept.hi.examples[0].text, 'ताजमहल आगरा में सफ़ेद संगमरमर का मक़बरा है।');
+  assert.equal(u.concept.picture.type, 'compare'); assert.equal(u.concept.picture.hi.left.title, 'मक़बरा');
+  assert.equal(u.worked.length, 4); assert.equal(u.worked[1].hi.steps.length, 2);
+  assert.equal(u.en.example[0], u.worked[0].en.problem, 'older apps still get the first worked example');
+  assert.ok(u.questions.every((q) => [1, 2, 3].includes(q.level)));
+  assert.match(faults((d) => { delete d.why; }), /why: English and Hindi/);
+  assert.match(faults((d) => { d.worked = d.worked.slice(0, 2); }), /4 to 7 worked examples/);
+  assert.match(faults((d) => { d.examples = d.examples.slice(0, 1); }), /examples: 3 to 5/);
+  assert.match(faults((d) => { d.worked[1].steps[0][1] = 'दिल्ली के 5 स्मारक सोचिए।'; }), /worked example 2: the numbers differ/);
+  assert.match(faults((d) => { delete d.questions[3].level; }), /question 4: "level"/);
+  assert.match(faults((d) => { d.questions.forEach((q) => { q.level = 2; }); }), /easy \(level 1\) and hard/);
+  assert.match(faults((d) => { d.picture.type = 'cloud'; }), /picture type/);
+  // The server gate refuses broken v2 units even when they did not come from a pack.
+  const bad = structuredClone(u); bad.worked = bad.worked.slice(0, 1);
+  assert.match(checkUnit(bad).join(' | '), /worked: 4 to 7/);
+  const noWhy = structuredClone(u); noWhy.concept.hi.why = '';
+  assert.match(checkUnit(noWhy).join(' | '), /concept.why/);
+  const parts = structuredClone(u);
+  parts.concept.picture = { type: 'parts', en: { caption: 'Parts', parts: [{ text: 'The key', tag: 'subject' }, { text: 'is', tag: 'verb' }] },
+    hi: { caption: 'भाग', parts: [{ text: 'चाबी', tag: 'कर्ता' }] } };
+  assert.match(checkUnit(parts).join(' | '), /part counts differ/);
+  const old = structuredClone(u); delete old.concept; delete old.worked; old.questions.forEach((q) => delete q.level);
+  assert.deepEqual(checkUnit(old), [], 'older units without a concept are still accepted');
+});

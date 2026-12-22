@@ -1,0 +1,81 @@
+{
+ "id": "u-english-each-and-every",
+ "subject": "english",
+ "chapter": "agreement",
+ "en": {
+  "title": "Each and every",
+  "idea": "Each or every before a singular count noun takes a singular verb.",
+  "example": [
+   "Every seat has a number. → seat + has"
+  ]
+ },
+ "hi": {
+  "title": "Each और every",
+  "idea": "एकवचन संज्ञा से पहले each या every आने पर क्रिया भी एकवचन होती है।",
+  "example": [
+   "Every seat has a number. → seat + has"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-02-1",
+   "answer": 1,
+   "en": {
+    "stem": "Each of these accounts ___ a unique code.",
+    "options": [
+     "having",
+     "has",
+     "have",
+     "are"
+    ],
+    "why": "Each of these accounts has a unique code. — Each or every before a singular count noun takes a singular verb.",
+    "alternate": "Even in each of the files, each controls the verb. Think one at a time.",
+    "hint": "Each or every before a singular count noun takes a singular verb."
+   },
+   "hi": {
+    "stem": "Each of these accounts ___ a unique code.",
+    "options": [
+     "having",
+     "has",
+     "have",
+     "are"
+    ],
+    "why": "Each of these accounts has a unique code. — एकवचन संज्ञा से पहले each या every आने पर क्रिया भी एकवचन होती है।",
+    "alternate": "each of the files में भी each मुख्य है। एक बार में एक फ़ाइल सोचें।",
+    "hint": "एकवचन संज्ञा से पहले each या every आने पर क्रिया भी एकवचन होती है।"
+   }
+  },
+  {
+   "id": "english-02-2",
+   "answer": 2,
+   "en": {
+    "stem": "Every visitor ___ to sign in at reception.",
+    "options": [
+     "needing",
+     "are needing",
+     "needs",
+     "need"
+    ],
+    "why": "Every visitor needs to sign in at reception. — Each or every before a singular count noun takes a singular verb.",
+    "alternate": "Even in each of the files, each controls the verb. Think one at a time.",
+    "hint": "Each or every before a singular count noun takes a singular verb."
+   },
+   "hi": {
+    "stem": "Every visitor ___ to sign in at reception.",
+    "options": [
+     "needing",
+     "are needing",
+     "needs",
+     "need"
+    ],
+    "why": "Every visitor needs to sign in at reception. — एकवचन संज्ञा से पहले each या every आने पर क्रिया भी एकवचन होती है।",
+    "alternate": "each of the files में भी each मुख्य है। एक बार में एक फ़ाइल सोचें।",
+    "hint": "एकवचन संज्ञा से पहले each या every आने पर क्रिया भी एकवचन होती है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

@@ -1,0 +1,447 @@
+{
+ "id": "u-english-comparative-forms",
+ "subject": "english",
+ "chapter": "comparison",
+ "en": {
+  "title": "Comparative degree: -er / more … than",
+  "idea": "When we compare two people or things, we use the comparative form of an adjective. It tells us which of the two has more of a quality: 'Delhi is bigger than Agra.' The word 'than' then introduces the second thing in the comparison.\n\nHow to make it: short, one-syllable words add -er: tall → taller, light → lighter, large → larger, big → bigger (the last letter doubles after a short vowel). Two-syllable words ending in -y change y to i: easy → easier, happy → happier. Longer words take 'more' in front: difficult → more difficult. Some forms are irregular: good → better, bad → worse, little → less, many/much → more.\n\nThe golden rule: use only ONE comparative marker. 'more lighter' and 'more better' are double comparatives and are wrong. 'than' needs a comparative before it ('taller than', not 'tall than'). And compare like with like: 'The climate of Shimla is cooler than that of Delhi' (climate with climate, not climate with a city).\n\nMethod: 1) See 'than'? You need a comparative. 2) Count the syllables of the adjective. 3) Choose -er OR more – never both. 4) Check the irregular list. 5) Make sure both sides are the same kind of thing.\n\nExample: 'This bag is ___ than my old one.' 'than' tells us to compare; 'light' is short, so 'lighter'.",
+  "example": [
+   "My brother is ___ than me. (tall / taller)",
+   "'than' is present → comparative needed.",
+   "'tall' is a short word → add -er.",
+   "taller."
+  ]
+ },
+ "hi": {
+  "title": "तुलनात्मक रूप (Comparative degree): -er / more … than",
+  "idea": "जब हम दो व्यक्तियों या चीज़ों की तुलना करते हैं, तो विशेषण का comparative (तुलनात्मक) रूप लगाते हैं। यह बताता है कि दोनों में से किसमें कोई गुण ज़्यादा है: 'Delhi is bigger than Agra.' इसके बाद 'than' तुलना की दूसरी चीज़ बताता है।\n\nकैसे बनाएँ: छोटे, एक-अक्षरी (one-syllable) शब्दों में -er लगता है: tall → taller, light → lighter, large → larger, big → bigger (छोटे स्वर के बाद आखिरी अक्षर दोहरा होता है)। -y पर खत्म होने वाले दो-अक्षरी शब्दों में y को i करते हैं: easy → easier, happy → happier। लंबे शब्दों से पहले 'more' लगता है: difficult → more difficult। कुछ रूप अनियमित हैं: good → better, bad → worse, little → less, many/much → more।\n\nसुनहरा नियम: तुलना का निशान सिर्फ़ एक बार। 'more lighter' और 'more better' दोहरी तुलना हैं और गलत हैं। 'than' से पहले comparative रूप चाहिए ('taller than', 'tall than' नहीं)। और एक जैसी चीज़ों की तुलना करें: 'The climate of Shimla is cooler than that of Delhi' (जलवायु की तुलना जलवायु से, शहर से नहीं)।\n\nतरीका: 1) 'than' दिखा? तो comparative चाहिए। 2) विशेषण के अक्षर (syllables) गिनें। 3) -er या more चुनें – दोनों कभी नहीं। 4) अनियमित सूची देखें। 5) जाँचें कि दोनों तरफ़ एक ही तरह की चीज़ है।\n\nउदाहरण: 'This bag is ___ than my old one.' 'than' तुलना बताता है; 'light' छोटा शब्द है, इसलिए 'lighter'।",
+  "example": [
+   "My brother is ___ than me. (tall / taller)",
+   "'than' है → comparative चाहिए।",
+   "'tall' छोटा शब्द है → -er लगाएँ।",
+   "taller।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-12-1",
+   "answer": 1,
+   "en": {
+    "stem": "This bag is ___ than my old one.",
+    "options": [
+     "light",
+     "lighter",
+     "more lighter",
+     "lightest"
+    ],
+    "why": "This bag is lighter than my old one. — 'than' needs a comparative; 'light' is short, so add -er.",
+    "alternate": "'more lighter' uses two markers; 'lightest' is for three or more.",
+    "hint": "The word 'than' tells you the form."
+   },
+   "hi": {
+    "stem": "This bag is ___ than my old one.",
+    "options": [
+     "light",
+     "lighter",
+     "more lighter",
+     "lightest"
+    ],
+    "why": "This bag is lighter than my old one. — 'than' के लिए comparative चाहिए; 'light' छोटा शब्द है, इसलिए -er।",
+    "alternate": "'more lighter' में दो निशान हैं; 'lightest' तीन या ज़्यादा के लिए है।",
+    "hint": "'than' शब्द रूप बताता है।"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-12-2",
+   "answer": 3,
+   "en": {
+    "stem": "Today's exercise was ___ than yesterday's.",
+    "options": [
+     "most difficult",
+     "more difficulter",
+     "difficulter",
+     "more difficult"
+    ],
+    "why": "Today's exercise was more difficult than yesterday's. — 'difficult' is a long word, so it takes 'more'.",
+    "alternate": "'difficulter' is not a word; 'more difficulter' doubles the marker.",
+    "hint": "Is \"difficult\" a short or a long word?"
+   },
+   "hi": {
+    "stem": "Today's exercise was ___ than yesterday's.",
+    "options": [
+     "most difficult",
+     "more difficulter",
+     "difficulter",
+     "more difficult"
+    ],
+    "why": "Today's exercise was more difficult than yesterday's. — 'difficult' लंबा शब्द है, इसलिए 'more'।",
+    "alternate": "'difficulter' कोई शब्द नहीं; 'more difficulter' में दो निशान हैं।",
+    "hint": "क्या \"difficult\" छोटा शब्द है या लंबा?"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-12-3",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Rahul's marks are ___ than Amit's.",
+    "options": [
+     "better",
+     "good",
+     "more better",
+     "best"
+    ],
+    "why": "'good' is irregular: good → better. 'more better' doubles the marker; 'best' is superlative.",
+    "alternate": "Learn the pair: good – better – best.",
+    "hint": "Which form of 'good' goes before 'than'?"
+   },
+   "hi": {
+    "stem": "Rahul's marks are ___ than Amit's.",
+    "options": [
+     "better",
+     "good",
+     "more better",
+     "best"
+    ],
+    "why": "'good' अनियमित है: good → better। 'more better' में दो निशान; 'best' superlative है।",
+    "alternate": "जोड़ी याद रखें: good – better – best।",
+    "hint": "'than' से पहले 'good' का कौन-सा रूप आता है?"
+   }
+  },
+  {
+   "id": "english-12-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "This new phone is superior ___ the old model.",
+    "options": [
+     "than",
+     "from",
+     "to",
+     "over"
+    ],
+    "why": "'superior' takes 'to', never 'than'. The same is true of inferior, senior, junior and prior.",
+    "alternate": "Remember: 'superior to', 'senior to', 'prior to'.",
+    "hint": "Words ending in -ior are special."
+   },
+   "hi": {
+    "stem": "This new phone is superior ___ the old model.",
+    "options": [
+     "than",
+     "from",
+     "to",
+     "over"
+    ],
+    "why": "'superior' के बाद 'to' आता है, 'than' कभी नहीं। inferior, senior, junior और prior के साथ भी यही।",
+    "alternate": "याद रखें: 'superior to', 'senior to', 'prior to'।",
+    "hint": "-ior पर खत्म होने वाले शब्द खास हैं।"
+   }
+  },
+  {
+   "id": "english-12-5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "She is wiser than her sister.",
+     "She is more wiser than her sister.",
+     "She is wise than her sister.",
+     "She is wisest than her sister."
+    ],
+    "why": "'wise' is short → wiser. 'more wiser' doubles the marker; 'wise than' lacks a comparative; 'wisest' is superlative.",
+    "alternate": "Check the word just before 'than'.",
+    "hint": "One marker only."
+   },
+   "hi": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "She is wiser than her sister.",
+     "She is more wiser than her sister.",
+     "She is wise than her sister.",
+     "She is wisest than her sister."
+    ],
+    "why": "'wise' छोटा शब्द → wiser। 'more wiser' में दो निशान; 'wise than' में comparative नहीं; 'wisest' superlative है।",
+    "alternate": "'than' से ठीक पहले वाला शब्द जाँचें।",
+    "hint": "सिर्फ़ एक निशान।"
+   }
+  },
+  {
+   "id": "english-12-6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Spot the error: (A) The climate of Bengaluru / (B) is more pleasant / (C) than Chennai. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "The climate of Bengaluru is being compared with a city. (C) should be 'than that of Chennai'. (B) 'more pleasant' is correct.",
+    "alternate": "Ask: climate compared with what?",
+    "hint": "Compare like with like."
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The climate of Bengaluru / (B) is more pleasant / (C) than Chennai. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "बेंगलुरु की जलवायु की तुलना एक शहर से की गई है। (C) में 'than that of Chennai' होना चाहिए। (B) 'more pleasant' सही है।",
+    "alternate": "पूछें: जलवायु की तुलना किससे?",
+    "hint": "एक जैसी चीज़ों की तुलना करें।"
+   }
+  },
+  {
+   "id": "english-12-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Of the two brothers, Raj is ___.",
+    "options": [
+     "the taller",
+     "the tallest",
+     "taller than",
+     "most tall"
+    ],
+    "why": "'Of the two' means only two people, so we use 'the' + comparative: 'the taller'. 'the tallest' is for three or more.",
+    "alternate": "Count the people being compared: two → comparative.",
+    "hint": "How many brothers are there?"
+   },
+   "hi": {
+    "stem": "Of the two brothers, Raj is ___.",
+    "options": [
+     "the taller",
+     "the tallest",
+     "taller than",
+     "most tall"
+    ],
+    "why": "'Of the two' यानी सिर्फ़ दो लोग, इसलिए 'the' + comparative: 'the taller'। 'the tallest' तीन या ज़्यादा के लिए।",
+    "alternate": "जिनकी तुलना हो रही है उन्हें गिनें: दो → comparative।",
+    "hint": "कितने भाई हैं?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Comparison appears in almost every SSC English paper. Error-spotting questions hide double comparatives ('more better'), 'than' after senior or superior, and unequal comparisons ('larger than Pune' instead of 'than that of Pune'). Fill in the blanks give you 'than' as the clue. Once you know the three ways of forming comparatives and the one-marker rule, these questions take seconds.",
+   "examples": [
+    {
+     "text": "This route is shorter than that one.",
+     "note": "'short' is a short word → shorter (not 'more shorter')."
+    },
+    {
+     "text": "Today's test was more difficult than yesterday's.",
+     "note": "'difficult' is a long word → more difficult."
+    },
+    {
+     "text": "Her handwriting is better than mine.",
+     "note": "Irregular: good → better. Never 'gooder' or 'more better'."
+    },
+    {
+     "text": "Today is hotter than yesterday.",
+     "note": "hot → hotter: the t doubles after a short vowel."
+    },
+    {
+     "text": "The climate of Shimla is cooler than that of Delhi.",
+     "note": "'that of Delhi' = the climate of Delhi; climate is compared with climate."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "He is senior to me.",
+     "note": "senior, junior, superior, inferior and prior take 'to', not 'than'. They are already comparative, so never 'more superior'."
+    },
+    {
+     "text": "Of the two sisters, Meena is the taller.",
+     "note": "With 'of the two', use 'the' + comparative, not the superlative 'tallest'."
+    },
+    {
+     "text": "She is cleverer than her brother. / She is more clever than her brother.",
+     "note": "Some two-syllable words (clever, simple, narrow, quiet) accept both forms. Both are correct – do not mark either as an error."
+    }
+   ]
+  },
+  "hi": {
+   "why": "तुलना लगभग हर SSC English पेपर में आती है। Error-spotting प्रश्नों में दोहरी तुलना ('more better'), senior या superior के बाद 'than', और बेमेल तुलना ('larger than Pune' की जगह 'than that of Pune') छिपाई जाती है। रिक्त स्थान में 'than' संकेत होता है। comparative बनाने के तीन तरीके और 'एक निशान' का नियम पता हो तो ये प्रश्न कुछ सेकंड में हो जाते हैं।",
+   "examples": [
+    {
+     "text": "This route is shorter than that one.",
+     "note": "'short' छोटा शब्द है → shorter ('more shorter' नहीं)।"
+    },
+    {
+     "text": "Today's test was more difficult than yesterday's.",
+     "note": "'difficult' लंबा शब्द है → more difficult।"
+    },
+    {
+     "text": "Her handwriting is better than mine.",
+     "note": "अनियमित: good → better। 'gooder' या 'more better' कभी नहीं।"
+    },
+    {
+     "text": "Today is hotter than yesterday.",
+     "note": "hot → hotter: छोटे स्वर के बाद t दोहरा हुआ।"
+    },
+    {
+     "text": "The climate of Shimla is cooler than that of Delhi.",
+     "note": "'that of Delhi' = दिल्ली की जलवायु; जलवायु की तुलना जलवायु से।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "He is senior to me.",
+     "note": "senior, junior, superior, inferior और prior के बाद 'to' आता है, 'than' नहीं। ये पहले से तुलनात्मक हैं, इसलिए 'more superior' कभी नहीं।"
+    },
+    {
+     "text": "Of the two sisters, Meena is the taller.",
+     "note": "'of the two' के साथ 'the' + comparative आता है, superlative 'tallest' नहीं।"
+    },
+    {
+     "text": "She is cleverer than her brother. / She is more clever than her brother.",
+     "note": "कुछ दो-अक्षरी शब्द (clever, simple, narrow, quiet) दोनों रूप लेते हैं। दोनों सही हैं – किसी को गलती न मानें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Choosing the comparative form",
+    "steps": [
+     "See 'than'? → you need a comparative",
+     "Short word (tall, light)? → add -er",
+     "Long word (difficult)? → put more before it",
+     "Irregular? good → better, bad → worse",
+     "Never both: not 'more lighter'"
+    ]
+   },
+   "hi": {
+    "caption": "Comparative रूप कैसे चुनें",
+    "steps": [
+     "'than' दिखा? → comparative चाहिए",
+     "छोटा शब्द (tall, light)? → -er लगाएँ",
+     "लंबा शब्द (difficult)? → पहले more लगाएँ",
+     "अनियमित? good → better, bad → worse",
+     "दोनों कभी नहीं: 'more lighter' गलत"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "My brother is ___ than me. (tall / taller)",
+    "steps": [
+     "'than' is present → comparative needed.",
+     "'tall' is a short word → add -er."
+    ],
+    "answer": "taller."
+   },
+   "hi": {
+    "problem": "My brother is ___ than me. (tall / taller)",
+    "steps": [
+     "'than' है → comparative चाहिए।",
+     "'tall' छोटा शब्द है → -er लगाएँ।"
+    ],
+    "answer": "taller।"
+   }
+  },
+  {
+   "en": {
+    "problem": "This chapter is ___ than the last one. (more easy / easier)",
+    "steps": [
+     "'easy' ends in -y.",
+     "Change y to i and add -er."
+    ],
+    "answer": "easier."
+   },
+   "hi": {
+    "problem": "This chapter is ___ than the last one. (more easy / easier)",
+    "steps": [
+     "'easy' -y पर खत्म होता है।",
+     "y को i करके -er लगाएँ।"
+    ],
+    "answer": "easier।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Gold is ___ than silver. (expensiver / more expensive)",
+    "steps": [
+     "'expensive' is a long word (three syllables).",
+     "Long words take 'more'."
+    ],
+    "answer": "more expensive."
+   },
+   "hi": {
+    "problem": "Gold is ___ than silver. (expensiver / more expensive)",
+    "steps": [
+     "'expensive' लंबा शब्द है (तीन syllables)।",
+     "लंबे शब्दों के साथ 'more'।"
+    ],
+    "answer": "more expensive।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: Your plan is more better than mine.",
+    "steps": [
+     "'better' is already comparative (good → better).",
+     "'more' adds a second marker – double comparative."
+    ],
+    "answer": "Remove 'more': Your plan is better than mine."
+   },
+   "hi": {
+    "problem": "गलती खोजें: Your plan is more better than mine.",
+    "steps": [
+     "'better' पहले से comparative है (good → better)।",
+     "'more' दूसरा निशान जोड़ता है – दोहरी तुलना।"
+    ],
+    "answer": "'more' हटाएँ: Your plan is better than mine."
+   }
+  },
+  {
+   "en": {
+    "problem": "Improve: Ramesh is senior than Suresh.",
+    "steps": [
+     "'senior' is a Latin-type comparative.",
+     "Such words take 'to', not 'than'."
+    ],
+    "answer": "Ramesh is senior to Suresh."
+   },
+   "hi": {
+    "problem": "सुधारें: Ramesh is senior than Suresh.",
+    "steps": [
+     "'senior' Latin से आया तुलनात्मक शब्द है।",
+     "ऐसे शब्दों के बाद 'to' आता है, 'than' नहीं।"
+    ],
+    "answer": "Ramesh is senior to Suresh."
+   }
+  },
+  {
+   "en": {
+    "problem": "Improve: The population of Mumbai is larger than Pune.",
+    "steps": [
+     "We are comparing population, not a city.",
+     "Add 'that of' to mean 'the population of'."
+    ],
+    "answer": "The population of Mumbai is larger than that of Pune."
+   },
+   "hi": {
+    "problem": "सुधारें: The population of Mumbai is larger than Pune.",
+    "steps": [
+     "तुलना जनसंख्या की है, शहर की नहीं।",
+     "'the population of' के लिए 'that of' जोड़ें।"
+    ],
+    "answer": "The population of Mumbai is larger than that of Pune."
+   }
+  }
+ ]
+}

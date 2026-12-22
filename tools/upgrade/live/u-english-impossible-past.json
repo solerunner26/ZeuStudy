@@ -1,0 +1,81 @@
+{
+ "id": "u-english-impossible-past",
+ "subject": "english",
+ "chapter": "conditionals",
+ "en": {
+  "title": "Impossible past",
+  "idea": "A past event that did not happen can use if + had + participle, then would have + participle.",
+  "example": [
+   "If I had left earlier, I would have caught the bus."
+  ]
+ },
+ "hi": {
+  "title": "बीते समय की अधूरी शर्त",
+  "idea": "बीती घटना जो हुई ही नहीं, उसके लिए if के बाद had और तीसरा रूप, फिर would have और तीसरा रूप लग सकता है।",
+  "example": [
+   "If I had left earlier, I would have caught the bus."
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-20-1",
+   "answer": 2,
+   "en": {
+    "stem": "If I had ___ the alarm, I would have woken up.",
+    "options": [
+     "hearing",
+     "hears",
+     "heard",
+     "hear"
+    ],
+    "why": "If I had heard the alarm, I would have woken up. — A past event that did not happen can use if + had + participle, then would have + participle.",
+    "alternate": "Keep both sides in the past. Imagine replaying a missed opportunity.",
+    "hint": "A past event that did not happen can use if + had + participle, then would have + participle."
+   },
+   "hi": {
+    "stem": "If I had ___ the alarm, I would have woken up.",
+    "options": [
+     "hearing",
+     "hears",
+     "heard",
+     "hear"
+    ],
+    "why": "If I had heard the alarm, I would have woken up. — बीती घटना जो हुई ही नहीं, उसके लिए if के बाद had और तीसरा रूप, फिर would have और तीसरा रूप लग सकता है।",
+    "alternate": "दोनों हिस्से अतीत में रखें। बीत चुके मौके को दोबारा सोचें।",
+    "hint": "बीती घटना जो हुई ही नहीं, उसके लिए if के बाद had और तीसरा रूप, फिर would have और तीसरा रूप लग सकता है।"
+   }
+  },
+  {
+   "id": "english-20-2",
+   "answer": 3,
+   "en": {
+    "stem": "If we had checked the map, we would have ___ the gate.",
+    "options": [
+     "finding",
+     "finds",
+     "find",
+     "found"
+    ],
+    "why": "If we had checked the map, we would have found the gate. — A past event that did not happen can use if + had + participle, then would have + participle.",
+    "alternate": "Keep both sides in the past. Imagine replaying a missed opportunity.",
+    "hint": "A past event that did not happen can use if + had + participle, then would have + participle."
+   },
+   "hi": {
+    "stem": "If we had checked the map, we would have ___ the gate.",
+    "options": [
+     "finding",
+     "finds",
+     "find",
+     "found"
+    ],
+    "why": "If we had checked the map, we would have found the gate. — बीती घटना जो हुई ही नहीं, उसके लिए if के बाद had और तीसरा रूप, फिर would have और तीसरा रूप लग सकता है।",
+    "alternate": "दोनों हिस्से अतीत में रखें। बीत चुके मौके को दोबारा सोचें।",
+    "hint": "बीती घटना जो हुई ही नहीं, उसके लिए if के बाद had और तीसरा रूप, फिर would have और तीसरा रूप लग सकता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

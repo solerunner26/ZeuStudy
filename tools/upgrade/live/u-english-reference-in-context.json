@@ -1,0 +1,81 @@
+{
+ "id": "u-english-reference-in-context",
+ "subject": "english",
+ "chapter": "reading",
+ "en": {
+  "title": "Reference in context",
+  "idea": "To trace a pronoun, match number and meaning with an earlier noun.",
+  "example": [
+   "A book lay beside two bags. It had a torn page. → the book"
+  ]
+ },
+ "hi": {
+  "title": "संदर्भ पहचानना",
+  "idea": "सर्वनाम किसके लिए आया है, यह जानने के लिए पहले की संज्ञा से वचन और अर्थ मिलाएँ।",
+  "example": [
+   "A book lay beside two bags. It had a torn page. → the book"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-28-1",
+   "answer": 3,
+   "en": {
+    "stem": "A clerk stamped the envelopes. They were then mailed. What does They refer to?",
+    "options": [
+     "the stamp",
+     "the clerk",
+     "the office",
+     "the envelopes"
+    ],
+    "why": "the envelopes — To trace a pronoun, match number and meaning with an earlier noun.",
+    "alternate": "Replace the pronoun with the noun. Check the action as well as the grammar.",
+    "hint": "To trace a pronoun, match number and meaning with an earlier noun."
+   },
+   "hi": {
+    "stem": "A clerk stamped the envelopes. They were then mailed. What does They refer to?",
+    "options": [
+     "the stamp",
+     "the clerk",
+     "the office",
+     "the envelopes"
+    ],
+    "why": "the envelopes — सर्वनाम किसके लिए आया है, यह जानने के लिए पहले की संज्ञा से वचन और अर्थ मिलाएँ।",
+    "alternate": "सर्वनाम की जगह संज्ञा रखकर क्रिया का अर्थ और व्याकरण दोनों जाँचें।",
+    "hint": "सर्वनाम किसके लिए आया है, यह जानने के लिए पहले की संज्ञा से वचन और अर्थ मिलाएँ।"
+   }
+  },
+  {
+   "id": "english-28-2",
+   "answer": 3,
+   "en": {
+    "stem": "A lamp stood near the chairs. It gave a soft light. What does It refer to?",
+    "options": [
+     "the light",
+     "the room",
+     "the chairs",
+     "the lamp"
+    ],
+    "why": "the lamp — To trace a pronoun, match number and meaning with an earlier noun.",
+    "alternate": "Replace the pronoun with the noun. Check the action as well as the grammar.",
+    "hint": "To trace a pronoun, match number and meaning with an earlier noun."
+   },
+   "hi": {
+    "stem": "A lamp stood near the chairs. It gave a soft light. What does It refer to?",
+    "options": [
+     "the light",
+     "the room",
+     "the chairs",
+     "the lamp"
+    ],
+    "why": "the lamp — सर्वनाम किसके लिए आया है, यह जानने के लिए पहले की संज्ञा से वचन और अर्थ मिलाएँ।",
+    "alternate": "सर्वनाम की जगह संज्ञा रखकर क्रिया का अर्थ और व्याकरण दोनों जाँचें।",
+    "hint": "सर्वनाम किसके लिए आया है, यह जानने के लिए पहले की संज्ञा से वचन और अर्थ मिलाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

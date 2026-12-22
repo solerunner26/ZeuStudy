@@ -1,0 +1,81 @@
+{
+ "id": "u-english-modal-verbs",
+ "subject": "english",
+ "chapter": "modals_voice",
+ "en": {
+  "title": "Modal verbs",
+  "idea": "Use the base verb after can, must, may and should.",
+  "example": [
+   "She can swim. → can + swim"
+  ]
+ },
+ "hi": {
+  "title": "सहायक क्रिया के बाद",
+  "idea": "Can, must, may और should के तुरंत बाद क्रिया का मूल रूप आता है।",
+  "example": [
+   "She can swim. → can + swim"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-08-1",
+   "answer": 3,
+   "en": {
+    "stem": "Each applicant must ___ a receipt.",
+    "options": [
+     "keeping",
+     "keeps",
+     "kept",
+     "keep"
+    ],
+    "why": "Each applicant must keep a receipt. — Use the base verb after can, must, may and should.",
+    "alternate": "The modal carries the grammar. Do not add an ending to the next verb.",
+    "hint": "Use the base verb after can, must, may and should."
+   },
+   "hi": {
+    "stem": "Each applicant must ___ a receipt.",
+    "options": [
+     "keeping",
+     "keeps",
+     "kept",
+     "keep"
+    ],
+    "why": "Each applicant must keep a receipt. — Can, must, may और should के तुरंत बाद क्रिया का मूल रूप आता है।",
+    "alternate": "Modal के बाद वाली क्रिया में कर्ता के कारण s या ed न जोड़ें।",
+    "hint": "Can, must, may और should के तुरंत बाद क्रिया का मूल रूप आता है।"
+   }
+  },
+  {
+   "id": "english-08-2",
+   "answer": 0,
+   "en": {
+    "stem": "The branch may ___ early today.",
+    "options": [
+     "close",
+     "closing",
+     "closes",
+     "closed"
+    ],
+    "why": "The branch may close early today. — Use the base verb after can, must, may and should.",
+    "alternate": "The modal carries the grammar. Do not add an ending to the next verb.",
+    "hint": "Use the base verb after can, must, may and should."
+   },
+   "hi": {
+    "stem": "The branch may ___ early today.",
+    "options": [
+     "close",
+     "closing",
+     "closes",
+     "closed"
+    ],
+    "why": "The branch may close early today. — Can, must, may और should के तुरंत बाद क्रिया का मूल रूप आता है।",
+    "alternate": "Modal के बाद वाली क्रिया में कर्ता के कारण s या ed न जोड़ें।",
+    "hint": "Can, must, may और should के तुरंत बाद क्रिया का मूल रूप आता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

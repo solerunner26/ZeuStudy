@@ -1,0 +1,465 @@
+{
+ "id": "u-english-impossible-past",
+ "subject": "english",
+ "chapter": "conditionals",
+ "en": {
+  "title": "Impossible past: if + had + V3, would have + V3 (third conditional)",
+  "idea": "Sometimes we imagine a different past: 'If I had left earlier, I would have caught the bus.' In reality I left late and missed the bus. The sentence talks about a past that did not happen and its imagined result. We use it for regret ('If only I had studied!'), for blame and for missed chances. This pattern is called the third conditional.\n\nIt has two parts. The if-part (the condition): if + had + past participle (V3): 'If I had left'. The result part: would have + V3: 'I would have caught'. You can use 'could have' or 'might have' instead of 'would have' when the result was only possible. The two parts can swap places: 'I would have caught the bus if I had left earlier.' (No comma when the if-part comes second.)\n\nMethod: 1) Check the time: is it about the past, and did it NOT happen? 2) In the if-part write had + V3. 3) In the result part write would / could / might + have + V3. 4) Never put 'would have' in the if-part.\n\nTurn a real fact into this pattern by flipping positive and negative. Fact: 'I did not know his address, so I did not visit him.' Imagined: 'If I had known his address, I would have visited him.'",
+  "example": [
+   "If you had told me, I ___ you. (would help / would have helped)",
+   "The if-part has 'had told' – an imagined past.",
+   "So the result part needs would have + V3.",
+   "would have helped"
+  ]
+ },
+ "hi": {
+  "title": "बीते समय की असंभव शर्त: if + had + V3, would have + V3 (third conditional)",
+  "idea": "कभी-कभी हम बीते समय को अलग तरह से सोचते हैं: 'If I had left earlier, I would have caught the bus.' असल में मैं देर से निकला और बस छूट गई। यह वाक्य उस अतीत की बात करता है जो हुआ ही नहीं, और उसके सोचे हुए नतीजे की। इसे पछतावे ('काश मैंने पढ़ाई की होती!'), दोष देने और चूके मौके बताने के लिए इस्तेमाल करते हैं। इस बनावट को third conditional कहते हैं।\n\nइसके दो हिस्से हैं। if वाला हिस्सा (शर्त): if + had + क्रिया का तीसरा रूप (V3): 'If I had left'। नतीजे वाला हिस्सा: would have + V3: 'I would have caught'। जब नतीजा सिर्फ़ संभव था, तो 'would have' की जगह 'could have' या 'might have' लगा सकते हैं। दोनों हिस्सों की जगह बदल सकती है: 'I would have caught the bus if I had left earlier.' (if वाला हिस्सा बाद में हो तो comma नहीं।)\n\nतरीका: 1) समय देखें: क्या बात अतीत की है, और क्या वह हुई ही नहीं? 2) if वाले हिस्से में had + V3 लिखें। 3) नतीजे वाले हिस्से में would / could / might + have + V3 लिखें। 4) if वाले हिस्से में कभी 'would have' न लगाएँ।\n\nअसली तथ्य को इस बनावट में बदलने के लिए हाँ को ना और ना को हाँ कर दें। तथ्य: 'I did not know his address, so I did not visit him.' कल्पना: 'If I had known his address, I would have visited him.'",
+  "example": [
+   "If you had told me, I ___ you. (would help / would have helped)",
+   "if वाले हिस्से में 'had told' है – सोचा हुआ अतीत।",
+   "इसलिए नतीजे वाले हिस्से में would have + V3।",
+   "would have helped"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-20-1",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "If I had ___ the alarm, I would have woken up.",
+    "options": [
+     "hearing",
+     "hears",
+     "heard",
+     "hear"
+    ],
+    "why": "The if-part of an imagined past needs had + V3, and V3 of 'hear' is 'heard': 'If I had heard the alarm, I would have woken up.' (Reality: I did not hear it.)",
+    "alternate": "After 'had' the verb is always in V3: had heard, had seen, had gone.",
+    "hint": "had + which form of 'hear'?"
+   },
+   "hi": {
+    "stem": "If I had ___ the alarm, I would have woken up.",
+    "options": [
+     "hearing",
+     "hears",
+     "heard",
+     "hear"
+    ],
+    "why": "सोचे हुए अतीत के if वाले हिस्से में had + V3 चाहिए, और 'hear' का V3 'heard' है: 'If I had heard the alarm, I would have woken up.' (असलियत: अलार्म सुनाई नहीं दिया।)",
+    "alternate": "'had' के बाद क्रिया हमेशा V3 में: had heard, had seen, had gone।",
+    "hint": "had + 'hear' का कौन-सा रूप?"
+   }
+  },
+  {
+   "id": "english-20-3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "If she ___ harder, she would have passed the exam.",
+    "options": [
+     "studies",
+     "has studied",
+     "would study",
+     "had studied"
+    ],
+    "why": "The result part 'would have passed' shows an imagined past, so the if-part needs had + V3: 'had studied'.",
+    "alternate": "Pair the halves: would have + V3 always goes with had + V3.",
+    "hint": "Look at the result part first."
+   },
+   "hi": {
+    "stem": "If she ___ harder, she would have passed the exam.",
+    "options": [
+     "studies",
+     "has studied",
+     "would study",
+     "had studied"
+    ],
+    "why": "नतीजे वाला हिस्सा 'would have passed' सोचा हुआ अतीत दिखाता है, इसलिए if वाले हिस्से में had + V3: 'had studied'।",
+    "alternate": "दोनों हिस्सों की जोड़ी: would have + V3 के साथ हमेशा had + V3।",
+    "hint": "पहले नतीजे वाला हिस्सा देखें।"
+   }
+  },
+  {
+   "id": "english-20-2",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "If we had checked the map, we would have ___ the gate.",
+    "options": [
+     "finding",
+     "finds",
+     "find",
+     "found"
+    ],
+    "why": "The result part is would have + V3, and V3 of 'find' is 'found': 'we would have found the gate.'",
+    "alternate": "find – found – found: the third form follows 'have'.",
+    "hint": "would have + which form of 'find'?"
+   },
+   "hi": {
+    "stem": "If we had checked the map, we would have ___ the gate.",
+    "options": [
+     "finding",
+     "finds",
+     "find",
+     "found"
+    ],
+    "why": "नतीजे वाला हिस्सा would have + V3 होता है, और 'find' का V3 'found' है: 'we would have found the gate.'",
+    "alternate": "find – found – found: 'have' के बाद तीसरा रूप।",
+    "hint": "would have + 'find' का कौन-सा रूप?"
+   }
+  },
+  {
+   "id": "english-20-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "We would have won the match if our captain ___ injured.",
+    "options": [
+     "was not",
+     "is not",
+     "had not been",
+     "would not be"
+    ],
+    "why": "The result 'would have won' is an imagined past, so the if-part needs had + V3: 'if our captain had not been injured'. (Reality: he was injured and we lost.)",
+    "alternate": "V3 of 'be' is 'been': had been / had not been.",
+    "hint": "The if-part needs 'had' + V3."
+   },
+   "hi": {
+    "stem": "We would have won the match if our captain ___ injured.",
+    "options": [
+     "was not",
+     "is not",
+     "had not been",
+     "would not be"
+    ],
+    "why": "नतीजा 'would have won' सोचा हुआ अतीत है, इसलिए if वाले हिस्से में had + V3: 'if our captain had not been injured'। (असलियत: वह घायल था और हम हारे।)",
+    "alternate": "'be' का V3 'been' है: had been / had not been।",
+    "hint": "if वाले हिस्से में 'had' + V3 चाहिए।"
+   }
+  },
+  {
+   "id": "english-20-5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Spot the error: (A) If he would have asked me, / (B) I would have / (C) lent him the money. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'would have' never goes in the if-part. Correct: 'If he had asked me, I would have lent him the money.' The error is in (A).",
+    "alternate": "Only one 'would have' per sentence – in the result part.",
+    "hint": "Check the verb after 'If'."
+   },
+   "hi": {
+    "stem": "Spot the error: (A) If he would have asked me, / (B) I would have / (C) lent him the money. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "if वाले हिस्से में 'would have' कभी नहीं आता। सही: 'If he had asked me, I would have lent him the money.' गलती (A) में है।",
+    "alternate": "एक वाक्य में एक ही 'would have' – नतीजे वाले हिस्से में।",
+    "hint": "'If' के बाद की क्रिया देखें।"
+   }
+  },
+  {
+   "id": "english-20-6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "___ the warning, the driver would have slowed down.",
+    "options": [
+     "If he saw",
+     "Did he see",
+     "Had he seen",
+     "He had seen"
+    ],
+    "why": "'Had he seen' is the inverted form of 'If he had seen' – the correct if-part for 'would have slowed down'.",
+    "alternate": "Put 'if' back: 'If he had seen the warning…' – that matches.",
+    "hint": "'if' can be dropped if 'had' moves before the subject."
+   },
+   "hi": {
+    "stem": "___ the warning, the driver would have slowed down.",
+    "options": [
+     "If he saw",
+     "Did he see",
+     "Had he seen",
+     "He had seen"
+    ],
+    "why": "'Had he seen', 'If he had seen' का उलटा रूप है – 'would have slowed down' के लिए सही if वाला हिस्सा।",
+    "alternate": "'if' वापस रखकर देखें: 'If he had seen the warning…' – यह मेल खाता है।",
+    "hint": "'had' कर्ता से पहले आ जाए तो 'if' हटाया जा सकता है।"
+   }
+  },
+  {
+   "id": "english-20-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "'If Ravi had left on time, he would not have missed the train.' What actually happened?",
+    "options": [
+     "Ravi left late and missed the train.",
+     "Ravi left on time and caught the train.",
+     "Ravi left late but caught the train.",
+     "Ravi left on time but missed the train."
+    ],
+    "why": "This pattern describes the opposite of reality. 'had left on time' → he left late; 'would not have missed' → he missed the train.",
+    "alternate": "Flip each half: positive becomes negative, negative becomes positive.",
+    "hint": "The sentence is about a past that did not happen."
+   },
+   "hi": {
+    "stem": "'If Ravi had left on time, he would not have missed the train.' What actually happened?",
+    "options": [
+     "Ravi left late and missed the train.",
+     "Ravi left on time and caught the train.",
+     "Ravi left late but caught the train.",
+     "Ravi left on time but missed the train."
+    ],
+    "why": "यह बनावट असलियत का उल्टा बताती है। 'had left on time' → वह देर से निकला; 'would not have missed' → उसकी ट्रेन छूट गई।",
+    "alternate": "हर हिस्से को उलटें: हाँ को ना, ना को हाँ।",
+    "hint": "वाक्य उस अतीत की बात करता है जो हुआ ही नहीं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "We often talk about missed chances and past mistakes, in speech, letters and essays. SSC tests this pattern in fill-in-the-blanks (had heard / would have found), error spotting ('If I would have known…' is wrong), sentence improvement and the inverted form 'Had I known…'. Once you see the two fixed halves, these questions take seconds.",
+   "examples": [
+    {
+     "text": "If I had left earlier, I would have caught the bus.",
+     "note": "Reality: I left late and missed the bus. had left (V3) + would have caught (V3)."
+    },
+    {
+     "text": "If she had studied, she would have passed.",
+     "note": "She did not study, and she did not pass."
+    },
+    {
+     "text": "We would have helped you if you had asked.",
+     "note": "The result part comes first here; no comma is needed."
+    },
+    {
+     "text": "If it had not rained, the match would not have been cancelled.",
+     "note": "Reality: it rained and the match was cancelled. Negatives work the same way."
+    },
+    {
+     "text": "If he had practised more, he might have won.",
+     "note": "'might have' = winning was only possible, not sure."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Had I known about the test, I would have studied.",
+     "note": "'if' can be dropped; then 'had' moves before the subject (inversion). It means 'If I had known…'."
+    },
+    {
+     "text": "Wrong: If I would have known, I would have come.",
+     "note": "'would have' never goes in the if-part. Correct: 'If I had known, I would have come.'"
+    },
+    {
+     "text": "If I knew his number, I would call him. / If I had known his number, I would have called him.",
+     "note": "The first imagines the present (now); the second imagines the past. Do not mix them up."
+    }
+   ]
+  },
+  "hi": {
+   "why": "चूके मौकों और पुरानी गलतियों की बात हम बोलचाल, पत्र और निबंध में अक्सर करते हैं। SSC इस बनावट को रिक्त स्थान (had heard / would have found), error spotting ('If I would have known…' गलत है), sentence improvement और उलटे रूप 'Had I known…' में पूछता है। दोनों तय हिस्से समझ आ जाएँ, तो ये प्रश्न कुछ सेकंड के हैं।",
+   "examples": [
+    {
+     "text": "If I had left earlier, I would have caught the bus.",
+     "note": "असलियत: मैं देर से निकला और बस छूट गई। had left (V3) + would have caught (V3)।"
+    },
+    {
+     "text": "If she had studied, she would have passed.",
+     "note": "उसने पढ़ाई नहीं की, और वह पास नहीं हुई।"
+    },
+    {
+     "text": "We would have helped you if you had asked.",
+     "note": "यहाँ नतीजे वाला हिस्सा पहले है; comma की ज़रूरत नहीं।"
+    },
+    {
+     "text": "If it had not rained, the match would not have been cancelled.",
+     "note": "असलियत: बारिश हुई और मैच रद्द हुआ। नकारात्मक में भी यही नियम।"
+    },
+    {
+     "text": "If he had practised more, he might have won.",
+     "note": "'might have' = जीतना सिर्फ़ संभव था, पक्का नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Had I known about the test, I would have studied.",
+     "note": "'if' हटाया जा सकता है; तब 'had' कर्ता से पहले आ जाता है (inversion)। अर्थ वही: 'If I had known…'।"
+    },
+    {
+     "text": "Wrong: If I would have known, I would have come.",
+     "note": "if वाले हिस्से में 'would have' कभी नहीं आता। सही: 'If I had known, I would have come.'"
+    },
+    {
+     "text": "If I knew his number, I would call him. / If I had known his number, I would have called him.",
+     "note": "पहला वाक्य वर्तमान (अभी) की कल्पना है; दूसरा अतीत की। दोनों को आपस में न मिलाएँ।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "What really happened vs the imagined past",
+    "left": {
+     "title": "What really happened",
+     "items": [
+      "I left late.",
+      "I missed the bus."
+     ]
+    },
+    "right": {
+     "title": "Imagined past (third conditional)",
+     "items": [
+      "If I had left earlier, … (if + had + V3)",
+      "… I would have caught the bus. (would have + V3)"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "जो सच में हुआ बनाम सोचा हुआ अतीत",
+    "left": {
+     "title": "जो सच में हुआ",
+     "items": [
+      "I left late. (मैं देर से निकला।)",
+      "I missed the bus. (मेरी बस छूट गई।)"
+     ]
+    },
+    "right": {
+     "title": "सोचा हुआ अतीत (third conditional)",
+     "items": [
+      "If I had left earlier, … (if + had + V3)",
+      "… I would have caught the bus. (would have + V3)"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "If you had told me, I ___ you. (would help / would have helped)",
+    "steps": [
+     "The if-part has 'had told' – an imagined past.",
+     "So the result part needs would have + V3."
+    ],
+    "answer": "would have helped"
+   },
+   "hi": {
+    "problem": "If you had told me, I ___ you. (would help / would have helped)",
+    "steps": [
+     "if वाले हिस्से में 'had told' है – सोचा हुआ अतीत।",
+     "इसलिए नतीजे वाले हिस्से में would have + V3।"
+    ],
+    "answer": "would have helped"
+   }
+  },
+  {
+   "en": {
+    "problem": "If they ___ on time, they would have reached by 9. (left / had left)",
+    "steps": [
+     "The result part has 'would have reached'.",
+     "So the if-part needs had + V3."
+    ],
+    "answer": "had left – 'If they had left on time, they would have reached by 9.'"
+   },
+   "hi": {
+    "problem": "If they ___ on time, they would have reached by 9. (left / had left)",
+    "steps": [
+     "नतीजे वाले हिस्से में 'would have reached' है।",
+     "इसलिए if वाले हिस्से में had + V3।"
+    ],
+    "answer": "had left – 'If they had left on time, they would have reached by 9.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Rewrite as one sentence with 'if': I did not know his address, so I did not visit him.",
+    "steps": [
+     "Both facts are negative and in the past.",
+     "Flip both to positive in the imagined past.",
+     "if + had known, would have + visited."
+    ],
+    "answer": "'If I had known his address, I would have visited him.'"
+   },
+   "hi": {
+    "problem": "'if' से एक वाक्य बनाइए: I did not know his address, so I did not visit him.",
+    "steps": [
+     "दोनों तथ्य नकारात्मक हैं और अतीत के।",
+     "सोची हुई कल्पना में दोनों को सकारात्मक कर दें।",
+     "if + had known, would have + visited।"
+    ],
+    "answer": "'If I had known his address, I would have visited him.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: If I would have seen the sign, I would have stopped.",
+    "steps": [
+     "Look at the if-part: 'would have seen'.",
+     "The if-part takes had + V3, never would have."
+    ],
+    "answer": "'If I had seen the sign, I would have stopped.'"
+   },
+   "hi": {
+    "problem": "गलती खोजें: If I would have seen the sign, I would have stopped.",
+    "steps": [
+     "if वाला हिस्सा देखें: 'would have seen'।",
+     "if वाले हिस्से में had + V3 आता है, would have कभी नहीं।"
+    ],
+    "answer": "'If I had seen the sign, I would have stopped.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Rewrite without 'if': If I had known, I would have come.",
+    "steps": [
+     "Drop 'if'.",
+     "Move 'had' before the subject 'I'."
+    ],
+    "answer": "'Had I known, I would have come.'"
+   },
+   "hi": {
+    "problem": "'if' के बिना लिखिए: If I had known, I would have come.",
+    "steps": [
+     "'if' हटाएँ।",
+     "'had' को कर्ता 'I' से पहले ले आएँ।"
+    ],
+    "answer": "'Had I known, I would have come.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "What actually happened? 'If he had not been careless, he would not have lost his job.'",
+    "steps": [
+     "This pattern describes the opposite of reality.",
+     "'had not been careless' → in reality he was careless.",
+     "'would not have lost' → in reality he lost his job."
+    ],
+    "answer": "He was careless and lost his job."
+   },
+   "hi": {
+    "problem": "असल में क्या हुआ? 'If he had not been careless, he would not have lost his job.'",
+    "steps": [
+     "यह बनावट असलियत का उल्टा बताती है।",
+     "'had not been careless' → असल में वह लापरवाह था।",
+     "'would not have lost' → असल में उसकी नौकरी गई।"
+    ],
+    "answer": "वह लापरवाह था और उसकी नौकरी चली गई।"
+   }
+  }
+ ]
+}

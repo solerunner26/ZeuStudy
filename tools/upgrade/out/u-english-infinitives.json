@@ -1,0 +1,469 @@
+{
+ "id": "u-english-infinitives",
+ "subject": "english",
+ "chapter": "verbals",
+ "en": {
+  "title": "Infinitives: to + base verb",
+  "idea": "An infinitive is 'to' + the base form of a verb: to go, to eat, to postpone. The base form is the verb with nothing added – no -s, no -ed, no -ing. Infinitives often talk about a plan, a wish, a purpose or a future action: 'We decided to wait.'\n\nWhere infinitives are used: 1) After verbs of plan and wish: decide, agree, want, hope, plan, promise, refuse, offer, need, learn, manage, afford, fail, expect. 'They decided to postpone the meeting.' 2) To show purpose (why): 'I went to the bank to deposit money.' 3) After many adjectives: 'happy to help', 'easy to understand'. 4) After question words: 'I don't know how to swim.'\n\nMethod: 1) Find the first verb (decide, agree, want…). 2) Check that it takes 'to + verb'. 3) Write 'to' + the base form. 4) The tense goes on the first verb only: 'She decided to go', never 'decided to went'.\n\nIllustration: 'I agreed ___ (deliver) the forms myself.' 'agreed' already shows the past, so the second verb stays plain: 'I agreed to deliver the forms myself.' Wrong forms: 'to delivered', 'to delivering', 'delivers'.",
+  "example": [
+   "We plan ___ Agra next month. (visit / to visit)",
+   "First verb: 'plan' – a verb of planning.",
+   "plan + to + base verb.",
+   "to visit – 'We plan to visit Agra next month.'"
+  ]
+ },
+ "hi": {
+  "title": "Infinitive: to + मूल क्रिया",
+  "idea": "Infinitive यानी 'to' + क्रिया का मूल रूप: to go, to eat, to postpone। मूल रूप वह क्रिया है जिसमें कुछ नहीं जुड़ा – न -s, न -ed, न -ing। Infinitive अक्सर योजना, इच्छा, उद्देश्य या आगे होने वाले काम की बात करता है: 'We decided to wait.'\n\nInfinitive कहाँ आता है: 1) योजना और इच्छा वाली क्रियाओं के बाद: decide, agree, want, hope, plan, promise, refuse, offer, need, learn, manage, afford, fail, expect। 'They decided to postpone the meeting.' 2) उद्देश्य (क्यों) बताने के लिए: 'I went to the bank to deposit money.' 3) कई विशेषणों के बाद: 'happy to help', 'easy to understand'। 4) प्रश्नवाचक शब्दों के बाद: 'I don't know how to swim.'\n\nतरीका: 1) पहली क्रिया खोजें (decide, agree, want…)। 2) देखें कि उसके बाद 'to + क्रिया' आता है। 3) 'to' + मूल रूप लिखें। 4) काल (tense) सिर्फ़ पहली क्रिया पर लगता है: 'She decided to go', कभी 'decided to went' नहीं।\n\nउदाहरण: 'I agreed ___ (deliver) the forms myself.' 'agreed' पहले ही भूतकाल दिखा रहा है, इसलिए दूसरी क्रिया सादी रहती है: 'I agreed to deliver the forms myself.' गलत रूप: 'to delivered', 'to delivering', 'delivers'।",
+  "example": [
+   "We plan ___ Agra next month. (visit / to visit)",
+   "पहली क्रिया: 'plan' – योजना वाली क्रिया।",
+   "plan + to + मूल क्रिया।",
+   "to visit – 'We plan to visit Agra next month.'"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-16-1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "They decided ___ the meeting.",
+    "options": [
+     "postpones",
+     "to postpone",
+     "to postponed",
+     "to postponing"
+    ],
+    "why": "'decide' takes to + base verb: 'They decided to postpone the meeting.' 'to postponed' and 'to postponing' add endings that do not belong after 'to'.",
+    "alternate": "The past tense is already in 'decided'; the second verb stays plain.",
+    "hint": "decide + to + ?"
+   },
+   "hi": {
+    "stem": "They decided ___ the meeting.",
+    "options": [
+     "postpones",
+     "to postpone",
+     "to postponed",
+     "to postponing"
+    ],
+    "why": "'decide' के बाद to + मूल क्रिया आती है: 'They decided to postpone the meeting.' 'to postponed' और 'to postponing' में ऐसे अंत जुड़े हैं जो 'to' के बाद नहीं आते।",
+    "alternate": "भूतकाल पहले ही 'decided' में है; दूसरी क्रिया सादी रहती है।",
+    "hint": "decide + to + ?"
+   }
+  },
+  {
+   "id": "english-16-2",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "I agreed ___ the forms myself.",
+    "options": [
+     "to delivering",
+     "to delivered",
+     "delivers",
+     "to deliver"
+    ],
+    "why": "'agree' takes to + base verb: 'I agreed to deliver the forms myself.'",
+    "alternate": "Keep the tense on 'agreed'. After 'to' use the base form.",
+    "hint": "What form comes after 'to' here?"
+   },
+   "hi": {
+    "stem": "I agreed ___ the forms myself.",
+    "options": [
+     "to delivering",
+     "to delivered",
+     "delivers",
+     "to deliver"
+    ],
+    "why": "'agree' के बाद to + मूल क्रिया आती है: 'I agreed to deliver the forms myself.'",
+    "alternate": "काल 'agreed' पर रखें। 'to' के बाद मूल रूप लगाएँ।",
+    "hint": "यहाँ 'to' के बाद कौन-सा रूप आता है?"
+   }
+  },
+  {
+   "id": "english-16-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "She wants ___ a doctor.",
+    "options": [
+     "become",
+     "to become",
+     "becoming",
+     "to became"
+    ],
+    "why": "'want' takes to + base verb: 'She wants to become a doctor.'",
+    "alternate": "A wish about the future → to + base verb.",
+    "hint": "want + to + ?"
+   },
+   "hi": {
+    "stem": "She wants ___ a doctor.",
+    "options": [
+     "become",
+     "to become",
+     "becoming",
+     "to became"
+    ],
+    "why": "'want' के बाद to + मूल क्रिया: 'She wants to become a doctor.'",
+    "alternate": "भविष्य की इच्छा → to + मूल क्रिया।",
+    "hint": "want + to + ?"
+   }
+  },
+  {
+   "id": "english-16-4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "He went to the post office ___ a parcel.",
+    "options": [
+     "send",
+     "sending",
+     "for send",
+     "to send"
+    ],
+    "why": "The blank tells the purpose (why he went), and purpose is shown with to + base verb: 'to send a parcel'.",
+    "alternate": "Ask 'Why did he go?' – 'To send a parcel.'",
+    "hint": "Purpose → ?"
+   },
+   "hi": {
+    "stem": "He went to the post office ___ a parcel.",
+    "options": [
+     "send",
+     "sending",
+     "for send",
+     "to send"
+    ],
+    "why": "खाली जगह उद्देश्य बताती है (वह क्यों गया), और उद्देश्य to + मूल क्रिया से: 'to send a parcel'।",
+    "alternate": "पूछें 'वह क्यों गया?' – 'To send a parcel.'",
+    "hint": "उद्देश्य → ?"
+   }
+  },
+  {
+   "id": "english-16-5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The guard did not let us ___ the building.",
+    "options": [
+     "to enter",
+     "enter",
+     "entering",
+     "entered"
+    ],
+    "why": "After 'let' (active), use the base verb without 'to': 'did not let us enter the building.'",
+    "alternate": "Same as 'Let me go' – never 'Let me to go'.",
+    "hint": "let + object + ?"
+   },
+   "hi": {
+    "stem": "The guard did not let us ___ the building.",
+    "options": [
+     "to enter",
+     "enter",
+     "entering",
+     "entered"
+    ],
+    "why": "'let' (active) के बाद 'to' के बिना मूल क्रिया: 'did not let us enter the building.'",
+    "alternate": "'Let me go' की तरह – कभी 'Let me to go' नहीं।",
+    "hint": "let + object + ?"
+   }
+  },
+  {
+   "id": "english-16-6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Spot the error: (A) The officer refused / (B) to accepting the bribe / (C) offered by the contractor. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'refuse' takes to + base verb: 'refused to accept the bribe'. 'to accepting' is wrong, so the error is in (B).",
+    "alternate": "Here 'to' is part of the infinitive (not a preposition like in 'look forward to'), so no -ing.",
+    "hint": "refuse + to + which form?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The officer refused / (B) to accepting the bribe / (C) offered by the contractor. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'refuse' के बाद to + मूल क्रिया: 'refused to accept the bribe'। 'to accepting' गलत है, इसलिए गलती (B) में।",
+    "alternate": "यहाँ 'to' infinitive का हिस्सा है ('look forward to' जैसा preposition नहीं), इसलिए -ing नहीं।",
+    "hint": "refuse + to + कौन-सा रूप?"
+   }
+  },
+  {
+   "id": "english-16-7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Please remember ___ the lights before you leave the office.",
+    "options": [
+     "switching off",
+     "to switch off",
+     "switch off",
+     "to switching off"
+    ],
+    "why": "'before you leave' shows a duty still to be done, so 'remember to switch off'. 'remember switching off' would mean recalling something already done.",
+    "alternate": "Future duty → remember to; past memory → remember -ing.",
+    "hint": "Is the action done already or still to do?"
+   },
+   "hi": {
+    "stem": "Please remember ___ the lights before you leave the office.",
+    "options": [
+     "switching off",
+     "to switch off",
+     "switch off",
+     "to switching off"
+    ],
+    "why": "'before you leave' बताता है कि काम अभी करना है, इसलिए 'remember to switch off'। 'remember switching off' का अर्थ होता: पहले किए काम को याद करना।",
+    "alternate": "आगे का काम → remember to; पुरानी याद → remember -ing।",
+    "hint": "काम हो चुका है या अभी करना है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Infinitives are part of almost every sentence about plans, decisions and purposes – in letters, applications and conversation. SSC asks them in fill-in-the-blanks, error spotting ('refused to accepting') and sentence improvement, often mixed with the -ing form, the 'make/let' rule and the 'remember to / remember -ing' meaning trap.",
+   "examples": [
+    {
+     "text": "They decided to postpone the meeting.",
+     "note": "decide + to + base verb. The past tense is only on 'decided'."
+    },
+    {
+     "text": "She hopes to become a teacher.",
+     "note": "hope + to + base verb: a wish for the future."
+    },
+    {
+     "text": "I went to the bank to deposit money.",
+     "note": "'to deposit' tells the purpose: why I went."
+    },
+    {
+     "text": "He refused to sign the paper.",
+     "note": "refuse + to + base verb, never 'refused signing' in this sense."
+    },
+    {
+     "text": "I don't know how to swim.",
+     "note": "question word (how, what, where) + to + base verb."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The teacher made him apologise. / They let us go.",
+     "note": "After make and let (active voice), use the base verb WITHOUT 'to'."
+    },
+    {
+     "text": "He was made to apologise.",
+     "note": "In the passive, 'make' takes 'to' again: 'was made to apologise'."
+    },
+    {
+     "text": "Remember to post the letter. / I remember posting the letter.",
+     "note": "'remember to' = a duty still to do; 'remember + -ing' = a memory of something already done. 'forget' works the same way."
+    }
+   ]
+  },
+  "hi": {
+   "why": "योजना, फ़ैसले और उद्देश्य वाले लगभग हर वाक्य में infinitive होता है – पत्र, आवेदन और बातचीत में। SSC इसे रिक्त स्थान, error spotting ('refused to accepting') और sentence improvement में पूछता है, अक्सर -ing रूप, 'make/let' नियम और 'remember to / remember -ing' के अर्थ वाले जाल के साथ।",
+   "examples": [
+    {
+     "text": "They decided to postpone the meeting.",
+     "note": "decide + to + मूल क्रिया। भूतकाल सिर्फ़ 'decided' पर है।"
+    },
+    {
+     "text": "She hopes to become a teacher.",
+     "note": "hope + to + मूल क्रिया: भविष्य की इच्छा।"
+    },
+    {
+     "text": "I went to the bank to deposit money.",
+     "note": "'to deposit' उद्देश्य बताता है: मैं क्यों गया।"
+    },
+    {
+     "text": "He refused to sign the paper.",
+     "note": "refuse + to + मूल क्रिया; इस अर्थ में 'refused signing' नहीं।"
+    },
+    {
+     "text": "I don't know how to swim.",
+     "note": "प्रश्नवाचक शब्द (how, what, where) + to + मूल क्रिया।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The teacher made him apologise. / They let us go.",
+     "note": "make और let (active voice) के बाद 'to' के बिना मूल क्रिया आती है।"
+    },
+    {
+     "text": "He was made to apologise.",
+     "note": "Passive में 'make' के बाद फिर से 'to' आता है: 'was made to apologise'।"
+    },
+    {
+     "text": "Remember to post the letter. / I remember posting the letter.",
+     "note": "'remember to' = आगे करना है वह काम; 'remember + -ing' = पहले किए काम की याद। 'forget' में भी यही।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "The first verb carries the tense; the infinitive stays plain",
+    "parts": [
+     {
+      "text": "They",
+      "tag": "subject"
+     },
+     {
+      "text": "decided",
+      "tag": "first verb – carries the past tense"
+     },
+     {
+      "text": "to postpone",
+      "tag": "to + base verb (no -s, -ed, -ing)"
+     },
+     {
+      "text": "the meeting.",
+      "tag": "object"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "काल पहली क्रिया पर; infinitive सादा रहता है",
+    "parts": [
+     {
+      "text": "They",
+      "tag": "कर्ता"
+     },
+     {
+      "text": "decided",
+      "tag": "पहली क्रिया – भूतकाल इसी पर"
+     },
+     {
+      "text": "to postpone",
+      "tag": "to + मूल क्रिया (न -s, -ed, -ing)"
+     },
+     {
+      "text": "the meeting.",
+      "tag": "object"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "We plan ___ Agra next month. (visit / to visit)",
+    "steps": [
+     "First verb: 'plan' – a verb of planning.",
+     "plan + to + base verb."
+    ],
+    "answer": "to visit – 'We plan to visit Agra next month.'"
+   },
+   "hi": {
+    "problem": "We plan ___ Agra next month. (visit / to visit)",
+    "steps": [
+     "पहली क्रिया: 'plan' – योजना वाली क्रिया।",
+     "plan + to + मूल क्रिया।"
+    ],
+    "answer": "to visit – 'We plan to visit Agra next month.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "She promised ___ me. (to help / to helped)",
+    "steps": [
+     "'promised' already carries the past tense.",
+     "After 'to', only the base form."
+    ],
+    "answer": "to help"
+   },
+   "hi": {
+    "problem": "She promised ___ me. (to help / to helped)",
+    "steps": [
+     "'promised' पहले ही भूतकाल दिखा रहा है।",
+     "'to' के बाद सिर्फ़ मूल रूप।"
+    ],
+    "answer": "to help"
+   }
+  },
+  {
+   "en": {
+    "problem": "Join with an infinitive: He went to the market. He wanted to buy fruit.",
+    "steps": [
+     "The second sentence gives the purpose of going.",
+     "Purpose = to + base verb."
+    ],
+    "answer": "'He went to the market to buy fruit.'"
+   },
+   "hi": {
+    "problem": "Infinitive से जोड़िए: He went to the market. He wanted to buy fruit.",
+    "steps": [
+     "दूसरा वाक्य जाने का उद्देश्य बताता है।",
+     "उद्देश्य = to + मूल क्रिया।"
+    ],
+    "answer": "'He went to the market to buy fruit.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: The manager agreed to signed the letter.",
+    "steps": [
+     "'agreed' already shows the past.",
+     "After 'to' the verb must be in base form."
+    ],
+    "answer": "'to signed' → 'to sign'"
+   },
+   "hi": {
+    "problem": "गलती खोजें: The manager agreed to signed the letter.",
+    "steps": [
+     "'agreed' पहले ही भूतकाल दिखा रहा है।",
+     "'to' के बाद क्रिया मूल रूप में होनी चाहिए।"
+    ],
+    "answer": "'to signed' → 'to sign'"
+   }
+  },
+  {
+   "en": {
+    "problem": "The teacher made us ___ the essay. (to rewrite / rewrite)",
+    "steps": [
+     "The verb before is 'made' (make), in the active voice.",
+     "make + object + base verb, without 'to'."
+    ],
+    "answer": "rewrite – 'The teacher made us rewrite the essay.'"
+   },
+   "hi": {
+    "problem": "The teacher made us ___ the essay. (to rewrite / rewrite)",
+    "steps": [
+     "पहले की क्रिया 'made' (make) है, active voice में।",
+     "make + object + मूल क्रिया, 'to' के बिना।"
+    ],
+    "answer": "rewrite – 'The teacher made us rewrite the essay.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Remember ___ the door when you leave. (to lock / locking)",
+    "steps": [
+     "'when you leave' – the locking is still to be done.",
+     "A future duty → remember + to."
+    ],
+    "answer": "to lock – 'Remember to lock the door when you leave.'"
+   },
+   "hi": {
+    "problem": "Remember ___ the door when you leave. (to lock / locking)",
+    "steps": [
+     "'when you leave' – ताला लगाना अभी करना है।",
+     "आगे का काम → remember + to।"
+    ],
+    "answer": "to lock – 'Remember to lock the door when you leave.'"
+   }
+  }
+ ]
+}

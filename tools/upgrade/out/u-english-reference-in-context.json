@@ -1,0 +1,469 @@
+{
+ "id": "u-english-reference-in-context",
+ "subject": "english",
+ "chapter": "reading",
+ "en": {
+  "title": "Reference in context: what does the pronoun stand for?",
+  "idea": "Writers use pronouns such as he, she, it, they, this, these, who and which so that they do not repeat the same noun again and again. The noun a pronoun stands for is called its referent. Reading questions often ask: 'What does it refer to?' or 'Who does they refer to?' To answer, you must trace the pronoun back to the right noun.\n\nUse two checks together. Grammar check: the pronoun and the noun must match in number (it, this = one; they, these = more than one) and in type (he/she for people, it for things or animals). Meaning check: put the noun in place of the pronoun and see whether the sentence makes sense. 'A book lay beside two bags. It had a torn page.' 'It' is singular, so not 'bags'; and a book can have a torn page.\n\nMethod: 1) Note the pronoun's number and whether it means a person or a thing. 2) List the nouns before it, usually in the same or the previous sentence. 3) Strike out nouns that do not match. 4) Replace the pronoun with each noun left and read the sentence. 5) Choose the one that fits both grammar and meaning – the nearest noun is not always the answer.\n\nExample: 'A clerk stamped the envelopes. They were then mailed.' 'They' is plural; 'clerk' is singular, so it must be 'envelopes'. Check: 'The envelopes were then mailed' – it makes sense.",
+  "example": [
+   "A book lay beside two bags. It had a torn page. What does 'It' refer to?",
+   "'It' means one thing.",
+   "Nouns before it: book (one), bags (many).",
+   "Check meaning: a book can have a torn page.",
+   "the book"
+  ]
+ },
+ "hi": {
+  "title": "संदर्भ पहचानना (Reference in context): सर्वनाम किसके लिए है?",
+  "idea": "लेखक he, she, it, they, this, these, who, which जैसे सर्वनाम इसलिए लगाते हैं ताकि एक ही संज्ञा बार-बार न दोहरानी पड़े। सर्वनाम जिस संज्ञा की जगह आता है, उसे उसका referent कहते हैं। Reading के प्रश्न अक्सर पूछते हैं: 'What does it refer to?' या 'Who does they refer to?' उत्तर देने के लिए सर्वनाम को पीछे जाकर सही संज्ञा से जोड़ना होता है।\n\nदो जाँच साथ में करें। व्याकरण जाँच: सर्वनाम और संज्ञा का वचन मिलना चाहिए (it, this = एक; they, these = एक से ज़्यादा) और प्रकार भी (he/she व्यक्तियों के लिए, it वस्तुओं या जानवरों के लिए)। अर्थ जाँच: सर्वनाम की जगह संज्ञा रखकर देखें कि वाक्य का अर्थ बनता है या नहीं। 'A book lay beside two bags. It had a torn page.' 'It' एकवचन है, इसलिए 'bags' नहीं; और किताब का पन्ना फटा हो सकता है।\n\nतरीका: 1) सर्वनाम का वचन देखें और यह कि वह व्यक्ति के लिए है या वस्तु के लिए। 2) उससे पहले आई संज्ञाओं की सूची बनाएँ, अक्सर उसी या पिछले वाक्य में। 3) जो संज्ञाएँ मेल नहीं खातीं, उन्हें काट दें। 4) बची हुई हर संज्ञा को सर्वनाम की जगह रखकर पढ़ें। 5) वह चुनें जो व्याकरण और अर्थ दोनों में ठीक बैठे – सबसे पास वाली संज्ञा हमेशा उत्तर नहीं होती।\n\nउदाहरण: 'A clerk stamped the envelopes. They were then mailed.' 'They' बहुवचन है; 'clerk' एकवचन है, इसलिए उत्तर 'envelopes' है। जाँच: 'The envelopes were then mailed' – अर्थ ठीक बनता है।",
+  "example": [
+   "A book lay beside two bags. It had a torn page. 'It' किसके लिए है?",
+   "'It' का अर्थ एक वस्तु।",
+   "पहले आई संज्ञाएँ: book (एक), bags (कई)।",
+   "अर्थ जाँचें: किताब का पन्ना फटा हो सकता है।",
+   "the book"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-28-1",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "A clerk stamped the envelopes. They were then mailed. What does They refer to?",
+    "options": [
+     "the stamp",
+     "the clerk",
+     "the office",
+     "the envelopes"
+    ],
+    "why": "The envelopes. 'They' is plural, and the clerk is one person. Envelopes are what get mailed.",
+    "alternate": "Replace 'They' with each noun: 'The envelopes were then mailed' makes sense.",
+    "hint": "Is 'They' one thing or many?"
+   },
+   "hi": {
+    "stem": "A clerk stamped the envelopes. They were then mailed. What does They refer to?",
+    "options": [
+     "the stamp",
+     "the clerk",
+     "the office",
+     "the envelopes"
+    ],
+    "why": "The envelopes। 'They' बहुवचन है, और clerk एक व्यक्ति है। डाक से लिफ़ाफ़े भेजे जाते हैं।",
+    "alternate": "'They' की जगह हर संज्ञा रखें: 'The envelopes were then mailed' अर्थपूर्ण है।",
+    "hint": "'They' एक वस्तु है या कई?"
+   }
+  },
+  {
+   "id": "english-28-2",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "A lamp stood near the chairs. It gave a soft light. What does It refer to?",
+    "options": [
+     "the light",
+     "the room",
+     "the chairs",
+     "the lamp"
+    ],
+    "why": "The lamp. 'It' is singular, so not 'the chairs'; and it is a lamp that gives a soft light. 'the light' is what it gave, not what gave it.",
+    "alternate": "Read 'The lamp gave a soft light' – it fits.",
+    "hint": "Which singular noun can give light?"
+   },
+   "hi": {
+    "stem": "A lamp stood near the chairs. It gave a soft light. What does It refer to?",
+    "options": [
+     "the light",
+     "the room",
+     "the chairs",
+     "the lamp"
+    ],
+    "why": "The lamp। 'It' एकवचन है, इसलिए 'the chairs' नहीं; और रोशनी लैंप देता है। 'the light' वह है जो दिया गया, देने वाला नहीं।",
+    "alternate": "'The lamp gave a soft light' पढ़ें – ठीक बैठता है।",
+    "hint": "कौन-सी एकवचन संज्ञा रोशनी दे सकती है?"
+   }
+  },
+  {
+   "id": "english-28-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Priya met her uncle at the station. He had come from Pune. Who does 'He' refer to?",
+    "options": [
+     "Priya",
+     "the uncle",
+     "the station",
+     "Pune"
+    ],
+    "why": "'He' is used for one male person. The only male person mentioned is the uncle.",
+    "alternate": "Replace: 'The uncle had come from Pune' – it makes sense.",
+    "hint": "'He' is for a male person. Who is male here?"
+   },
+   "hi": {
+    "stem": "Priya met her uncle at the station. He had come from Pune. Who does 'He' refer to?",
+    "options": [
+     "Priya",
+     "the uncle",
+     "the station",
+     "Pune"
+    ],
+    "why": "'He' एक पुरुष के लिए आता है। यहाँ बताया गया अकेला पुरुष uncle है।",
+    "alternate": "बदलकर पढ़ें: 'The uncle had come from Pune' – अर्थ ठीक है।",
+    "hint": "'He' पुरुष के लिए है। यहाँ पुरुष कौन है?"
+   }
+  },
+  {
+   "id": "english-28-4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The students thanked the teachers because they had helped them prepare for the exam. Who does 'they' refer to?",
+    "options": [
+     "the students",
+     "the exam",
+     "the parents",
+     "the teachers"
+    ],
+    "why": "Students thank people who helped them. So 'they' (the helpers) = the teachers, and 'them' = the students.",
+    "alternate": "Try 'the students had helped the students' – it makes no sense, so 'they' must be the teachers.",
+    "hint": "Who helps whom to prepare for an exam?"
+   },
+   "hi": {
+    "stem": "The students thanked the teachers because they had helped them prepare for the exam. Who does 'they' refer to?",
+    "options": [
+     "the students",
+     "the exam",
+     "the parents",
+     "the teachers"
+    ],
+    "why": "छात्र उन्हें धन्यवाद देते हैं जिन्होंने उनकी मदद की। इसलिए 'they' (मदद करने वाले) = the teachers, और 'them' = the students।",
+    "alternate": "'the students had helped the students' रखकर देखें – अर्थ नहीं बनता, इसलिए 'they' = teachers।",
+    "hint": "परीक्षा की तैयारी में कौन किसकी मदद करता है?"
+   }
+  },
+  {
+   "id": "english-28-5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The farmer sold the cows and kept the goat, because it gave more milk. What does 'it' refer to?",
+    "options": [
+     "the farmer",
+     "the goat",
+     "the cows",
+     "the milk"
+    ],
+    "why": "'it' is singular, so not 'the cows'. The farmer is a person ('he'). 'The milk gave more milk' is nonsense. 'The goat gave more milk' explains why it was kept.",
+    "alternate": "Strike out by number first, then test meaning.",
+    "hint": "Which singular animal was kept, and why?"
+   },
+   "hi": {
+    "stem": "The farmer sold the cows and kept the goat, because it gave more milk. What does 'it' refer to?",
+    "options": [
+     "the farmer",
+     "the goat",
+     "the cows",
+     "the milk"
+    ],
+    "why": "'it' एकवचन है, इसलिए 'the cows' नहीं। किसान व्यक्ति है ('he')। 'The milk gave more milk' बेमतलब है। 'The goat gave more milk' बताता है कि बकरी क्यों रखी गई।",
+    "alternate": "पहले वचन से काटें, फिर अर्थ जाँचें।",
+    "hint": "कौन-सा एक जानवर रखा गया, और क्यों?"
+   }
+  },
+  {
+   "id": "english-28-6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "The bridge was closed for three days. This forced buses to take a longer route. What does 'This' refer to?",
+    "options": [
+     "the bridge",
+     "the three days",
+     "the longer route",
+     "the closing of the bridge"
+    ],
+    "why": "A bridge itself does not force buses to go around; its being closed does. 'This' here stands for the whole event – the closing of the bridge.",
+    "alternate": "Ask: what forced the buses to change route?",
+    "hint": "Can 'This' stand for a whole event?"
+   },
+   "hi": {
+    "stem": "The bridge was closed for three days. This forced buses to take a longer route. What does 'This' refer to?",
+    "options": [
+     "the bridge",
+     "the three days",
+     "the longer route",
+     "the closing of the bridge"
+    ],
+    "why": "पुल खुद बसों को घुमकर जाने पर मजबूर नहीं करता; उसका बंद होना करता है। यहाँ 'This' पूरी घटना – पुल के बंद होने – के लिए है।",
+    "alternate": "पूछें: बसों को रास्ता बदलने पर किसने मजबूर किया?",
+    "hint": "क्या 'This' पूरी घटना के लिए आ सकता है?"
+   }
+  },
+  {
+   "id": "english-28-7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Ramesh lent his bicycle to Suresh. When he returned it a week later, its chain was broken. Who does 'he' refer to, and what does 'it' refer to?",
+    "options": [
+     "Ramesh; the chain",
+     "Suresh; the bicycle",
+     "Ramesh; the bicycle",
+     "Suresh; the chain"
+    ],
+    "why": "The borrower returns a borrowed thing, so 'he' = Suresh. What was lent and returned is the bicycle, so 'it' = the bicycle; 'its chain' is the bicycle's chain.",
+    "alternate": "Act it out: Ramesh gives, Suresh takes, Suresh gives back.",
+    "hint": "Who borrowed the bicycle?"
+   },
+   "hi": {
+    "stem": "Ramesh lent his bicycle to Suresh. When he returned it a week later, its chain was broken. Who does 'he' refer to, and what does 'it' refer to?",
+    "options": [
+     "Ramesh; the chain",
+     "Suresh; the bicycle",
+     "Ramesh; the bicycle",
+     "Suresh; the chain"
+    ],
+    "why": "उधार ली चीज़ उधार लेने वाला लौटाता है, इसलिए 'he' = Suresh। जो दिया और लौटाया गया वह साइकिल है, इसलिए 'it' = the bicycle; 'its chain' साइकिल की चेन है।",
+    "alternate": "मन में दृश्य बनाएँ: Ramesh देता है, Suresh लेता है, Suresh लौटाता है।",
+    "hint": "साइकिल किसने उधार ली?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC reading comprehension often asks what a pronoun in the passage refers to, and many passage questions silently depend on it: if you link 'they' to the wrong noun, you misread who did what. Tracing references also makes you a faster, surer reader of notices, news and official letters.",
+   "examples": [
+    {
+     "text": "A clerk stamped the envelopes. They were then mailed.",
+     "note": "'They' is plural → 'the envelopes'; the clerk is one person."
+    },
+    {
+     "text": "A lamp stood near the chairs. It gave a soft light.",
+     "note": "'It' is singular → 'the lamp'; and a lamp gives light."
+    },
+    {
+     "text": "Sita thanked Ravi because he had helped her.",
+     "note": "'he' → Ravi (male); 'her' → Sita (female)."
+    },
+    {
+     "text": "The roads were flooded. This delayed the buses.",
+     "note": "'This' stands for the whole fact that the roads were flooded, not for one noun."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The vase fell off the table and it broke.",
+     "note": "The nearest noun is 'table', but it is the vase that breaks when it falls. Meaning beats nearness."
+    },
+    {
+     "text": "The committee has announced its decision.",
+     "note": "A group noun such as committee, team or jury can take 'it/its' when it acts as one unit."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC के reading comprehension में अक्सर पूछा जाता है कि गद्यांश का कोई सर्वनाम किसके लिए है, और कई प्रश्न चुपचाप इसी पर टिके होते हैं: अगर 'they' को गलत संज्ञा से जोड़ा, तो आप गलत समझेंगे कि किसने क्या किया। संदर्भ पहचानना आपको सूचनाएँ, समाचार और सरकारी पत्र भी तेज़ी और भरोसे से पढ़ना सिखाता है।",
+   "examples": [
+    {
+     "text": "A clerk stamped the envelopes. They were then mailed.",
+     "note": "'They' बहुवचन है → 'the envelopes'; clerk एक व्यक्ति है।"
+    },
+    {
+     "text": "A lamp stood near the chairs. It gave a soft light.",
+     "note": "'It' एकवचन है → 'the lamp'; और रोशनी लैंप देता है।"
+    },
+    {
+     "text": "Sita thanked Ravi because he had helped her.",
+     "note": "'he' → Ravi (पुरुष); 'her' → Sita (स्त्री)।"
+    },
+    {
+     "text": "The roads were flooded. This delayed the buses.",
+     "note": "'This' किसी एक संज्ञा के लिए नहीं, पूरी घटना – सड़कों में पानी भरने – के लिए है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "The vase fell off the table and it broke.",
+     "note": "सबसे पास की संज्ञा 'table' है, पर गिरकर टूटता गुलदान (vase) है। नज़दीकी से ज़्यादा अर्थ मायने रखता है।"
+    },
+    {
+     "text": "The committee has announced its decision.",
+     "note": "committee, team, jury जैसी समूह-संज्ञा जब एक इकाई की तरह काम करे, तो 'it/its' ले सकती है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Match the pronoun to a noun by number and meaning",
+    "parts": [
+     {
+      "text": "A book",
+      "tag": "noun 1 – one thing"
+     },
+     {
+      "text": "lay beside",
+      "tag": "verb"
+     },
+     {
+      "text": "two bags.",
+      "tag": "noun 2 – many things"
+     },
+     {
+      "text": "It",
+      "tag": "pronoun – one thing → points back"
+     },
+     {
+      "text": "had a torn page.",
+      "tag": "meaning fits the book"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "सर्वनाम को वचन और अर्थ से संज्ञा से मिलाएँ",
+    "parts": [
+     {
+      "text": "A book",
+      "tag": "संज्ञा 1 – एक वस्तु"
+     },
+     {
+      "text": "lay beside",
+      "tag": "क्रिया"
+     },
+     {
+      "text": "two bags.",
+      "tag": "संज्ञा 2 – कई वस्तुएँ"
+     },
+     {
+      "text": "It",
+      "tag": "सर्वनाम – एक वस्तु → पीछे इशारा"
+     },
+     {
+      "text": "had a torn page.",
+      "tag": "अर्थ किताब पर बैठता है"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "A book lay beside two bags. It had a torn page. What does 'It' refer to?",
+    "steps": [
+     "'It' means one thing.",
+     "Nouns before it: book (one), bags (many).",
+     "Check meaning: a book can have a torn page."
+    ],
+    "answer": "the book"
+   },
+   "hi": {
+    "problem": "A book lay beside two bags. It had a torn page. 'It' किसके लिए है?",
+    "steps": [
+     "'It' का अर्थ एक वस्तु।",
+     "पहले आई संज्ञाएँ: book (एक), bags (कई)।",
+     "अर्थ जाँचें: किताब का पन्ना फटा हो सकता है।"
+    ],
+    "answer": "the book"
+   }
+  },
+  {
+   "en": {
+    "problem": "Anita called her brother because she needed help. Who is 'she'?",
+    "steps": [
+     "'she' means one female person.",
+     "People before it: Anita (female), brother (male)."
+    ],
+    "answer": "Anita"
+   },
+   "hi": {
+    "problem": "Anita called her brother because she needed help. 'she' कौन है?",
+    "steps": [
+     "'she' का अर्थ एक स्त्री।",
+     "पहले आए व्यक्ति: Anita (स्त्री), brother (पुरुष)।"
+    ],
+    "answer": "Anita"
+   }
+  },
+  {
+   "en": {
+    "problem": "The workers repaired the roads after they had been damaged by the rain. What does 'they' refer to?",
+    "steps": [
+     "'they' is plural: both 'workers' and 'roads' match.",
+     "Grammar cannot decide, so test meaning.",
+     "'The workers had been damaged by the rain' – no. 'The roads had been damaged by the rain' – yes."
+    ],
+    "answer": "the roads – when number matches twice, meaning decides."
+   },
+   "hi": {
+    "problem": "The workers repaired the roads after they had been damaged by the rain. 'they' किसके लिए है?",
+    "steps": [
+     "'they' बहुवचन है: 'workers' और 'roads' दोनों मेल खाते हैं।",
+     "व्याकरण से तय नहीं होता, इसलिए अर्थ जाँचें।",
+     "'The workers had been damaged by the rain' – नहीं। 'The roads had been damaged by the rain' – हाँ।"
+    ],
+    "answer": "the roads – जब वचन दो जगह मिले, तब अर्थ तय करता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The exam was postponed. This upset many students. What does 'This' refer to?",
+    "steps": [
+     "'This' can stand for a whole event, not just a noun.",
+     "What upset the students? The exam being put off."
+    ],
+    "answer": "the postponement of the exam"
+   },
+   "hi": {
+    "problem": "The exam was postponed. This upset many students. 'This' किसके लिए है?",
+    "steps": [
+     "'This' किसी संज्ञा के अलावा पूरी घटना के लिए भी आ सकता है।",
+     "छात्रों को किस बात ने परेशान किया? परीक्षा के टलने ने।"
+    ],
+    "answer": "परीक्षा का टलना (the postponement of the exam)"
+   }
+  },
+  {
+   "en": {
+    "problem": "Choose the right pronoun: The trees lost ___ leaves in winter. (its / their)",
+    "steps": [
+     "Who owns the leaves? 'The trees'.",
+     "'trees' is plural → plural pronoun."
+    ],
+    "answer": "their – 'The trees lost their leaves in winter.'"
+   },
+   "hi": {
+    "problem": "सही सर्वनाम चुनें: The trees lost ___ leaves in winter. (its / their)",
+    "steps": [
+     "पत्ते किसके हैं? 'The trees' के।",
+     "'trees' बहुवचन है → बहुवचन सर्वनाम।"
+    ],
+    "answer": "their – 'The trees lost their leaves in winter.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Passage: 'Ramesh lent his bicycle to Suresh. When he returned it a week later, its chain was broken.' Who returned what?",
+    "steps": [
+     "Who returns a borrowed thing? The borrower – Suresh. So 'he' = Suresh.",
+     "What was returned? The bicycle. So 'it' = the bicycle.",
+     "'its chain' – a bicycle has a chain, which confirms it."
+    ],
+    "answer": "Suresh returned the bicycle."
+   },
+   "hi": {
+    "problem": "गद्यांश: 'Ramesh lent his bicycle to Suresh. When he returned it a week later, its chain was broken.' किसने क्या लौटाया?",
+    "steps": [
+     "उधार ली चीज़ कौन लौटाता है? उधार लेने वाला – Suresh। इसलिए 'he' = Suresh।",
+     "क्या लौटाया गया? साइकिल। इसलिए 'it' = the bicycle।",
+     "'its chain' – साइकिल में चेन होती है, यह पुष्टि करता है।"
+    ],
+    "answer": "Suresh ने साइकिल लौटाई।"
+   }
+  }
+ ]
+}

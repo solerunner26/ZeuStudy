@@ -7,7 +7,7 @@ import { AiError } from './providers.js';
 export const MAX_TRIES = 3;          // one answer plus two repair requests per day
 export const STAGES = ['plan', ...Array.from({ length: DAYS }, (_, i) => `day${i + 1}`), 'final', 'done'];
 const LOG_CAP = 200;
-const PLAN_TOKENS = 4000, DAY_TOKENS = 16000;
+const PLAN_TOKENS = 4000, DAY_TOKENS = 24000;
 
 export const SYSTEM = `You write study material for Indian competitive-exam students. The PDF is not attached as a file.
 Its text is in the first message between <pdf> and </pdf>, page by page. Each page starts with [page N]; N is the page's

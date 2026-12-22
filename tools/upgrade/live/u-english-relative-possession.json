@@ -1,0 +1,81 @@
+{
+ "id": "u-english-relative-possession",
+ "subject": "english",
+ "chapter": "pronouns",
+ "en": {
+  "title": "Relative possession",
+  "idea": "Whose before a noun connects it to an owner in a relative clause.",
+  "example": [
+   "The girl whose bag was lost called us. → her bag"
+  ]
+ },
+ "hi": {
+  "title": "संबंध बताने वाला शब्द",
+  "idea": "Relative clause में संज्ञा से पहले whose आने पर उसके मालिक का पता चलता है।",
+  "example": [
+   "The girl whose bag was lost called us. → her bag"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-11-1",
+   "answer": 3,
+   "en": {
+    "stem": "The customer ___ card expired returned today.",
+    "options": [
+     "who",
+     "whom",
+     "which",
+     "whose"
+    ],
+    "why": "The customer whose card expired returned today. — Whose before a noun connects it to an owner in a relative clause.",
+    "alternate": "Replace the gap with his, her or their. If the meaning is possession, use whose to join.",
+    "hint": "Whose before a noun connects it to an owner in a relative clause."
+   },
+   "hi": {
+    "stem": "The customer ___ card expired returned today.",
+    "options": [
+     "who",
+     "whom",
+     "which",
+     "whose"
+    ],
+    "why": "The customer whose card expired returned today. — Relative clause में संज्ञा से पहले whose आने पर उसके मालिक का पता चलता है।",
+    "alternate": "खाली जगह पर his, her या their रखकर देखें। संबंध का अर्थ हो तो वाक्य जोड़ने के लिए whose लगाएँ।",
+    "hint": "Relative clause में संज्ञा से पहले whose आने पर उसके मालिक का पता चलता है।"
+   }
+  },
+  {
+   "id": "english-11-2",
+   "answer": 2,
+   "en": {
+    "stem": "We assisted a writer ___ notes had gone missing.",
+    "options": [
+     "who",
+     "that",
+     "whose",
+     "where"
+    ],
+    "why": "We assisted a writer whose notes had gone missing. — Whose before a noun connects it to an owner in a relative clause.",
+    "alternate": "Replace the gap with his, her or their. If the meaning is possession, use whose to join.",
+    "hint": "Whose before a noun connects it to an owner in a relative clause."
+   },
+   "hi": {
+    "stem": "We assisted a writer ___ notes had gone missing.",
+    "options": [
+     "who",
+     "that",
+     "whose",
+     "where"
+    ],
+    "why": "We assisted a writer whose notes had gone missing. — Relative clause में संज्ञा से पहले whose आने पर उसके मालिक का पता चलता है।",
+    "alternate": "खाली जगह पर his, her या their रखकर देखें। संबंध का अर्थ हो तो वाक्य जोड़ने के लिए whose लगाएँ।",
+    "hint": "Relative clause में संज्ञा से पहले whose आने पर उसके मालिक का पता चलता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

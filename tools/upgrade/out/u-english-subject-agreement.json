@@ -1,0 +1,430 @@
+{
+ "id": "u-english-subject-agreement",
+ "subject": "english",
+ "chapter": "agreement",
+ "en": {
+  "title": "Subject–verb agreement",
+  "idea": "Every sentence has a subject (who or what the sentence is about) and a verb (what the subject does or is). In the present tense the verb changes with the subject: one person or thing takes 'is', 'was', 'has' or a verb with -s (he plays); more than one takes 'are', 'were', 'have' or the plain verb (they play).\n\nThe trap: often other words sit between the subject and the verb, such as 'of the lockers' or 'with his friends'. The noun nearest to the verb is then not the subject. Your ear hears 'lockers … is' and wants 'are', but the verb must agree with the real subject.\n\nHow to find the real subject: 1) Find the verb. 2) Ask 'who or what ___?' before it. 3) Cover any phrase that starts with of, with, along with, as well as, in, on or like. 4) Read the short sentence that is left and choose the verb.\n\nExample: 'The key to the lockers ___ missing.' Cover 'to the lockers'. 'The key ___ missing.' One key, so 'is'.",
+  "example": [
+   "The bag of apples ___ heavy. (is / are)",
+   "Verb blank: ___ heavy.",
+   "Cover 'of apples'.",
+   "'The bag ___ heavy' – one bag.",
+   "is – the subject is 'bag'."
+  ]
+ },
+ "hi": {
+  "title": "कर्ता और क्रिया का मेल (Subject–verb agreement)",
+  "idea": "हर वाक्य में एक कर्ता (subject: वाक्य किसके बारे में है) और एक क्रिया (verb: कर्ता क्या करता है या क्या है) होती है। Present tense में क्रिया कर्ता के साथ बदलती है: एक व्यक्ति या वस्तु के साथ 'is', 'was', 'has' या -s वाली क्रिया (he plays); एक से ज़्यादा के साथ 'are', 'were', 'have' या सादी क्रिया (they play)।\n\nजाल यह है: अक्सर कर्ता और क्रिया के बीच दूसरे शब्द आ जाते हैं, जैसे 'of the lockers' या 'with his friends'। तब क्रिया के सबसे पास वाली संज्ञा कर्ता नहीं होती। कान 'lockers … is' सुनकर 'are' चाहता है, पर क्रिया असली कर्ता से मिलनी चाहिए।\n\nअसली कर्ता कैसे खोजें: 1) क्रिया खोजें। 2) उससे पहले 'कौन या क्या ___?' पूछें। 3) of, with, along with, as well as, in, on या like से शुरू होने वाला हिस्सा ढक दें। 4) बचा हुआ छोटा वाक्य पढ़कर क्रिया चुनें।\n\nउदाहरण: 'The key to the lockers ___ missing.' 'to the lockers' ढकें। 'The key ___ missing.' चाबी एक है, इसलिए 'is'।",
+  "example": [
+   "The bag of apples ___ heavy. (is / are)",
+   "क्रिया की जगह: ___ heavy।",
+   "'of apples' ढकें।",
+   "'The bag ___ heavy' – एक थैला।",
+   "is – कर्ता 'bag' है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-01-1",
+   "answer": 3,
+   "en": {
+    "stem": "The box of receipts ___ on my desk.",
+    "options": [
+     "am",
+     "are",
+     "be",
+     "is"
+    ],
+    "why": "The box of receipts is on my desk. — Match the verb to the main noun, even when another noun sits closer.",
+    "alternate": "Cover the phrase starting with of or with, then read the short sentence.",
+    "hint": "Match the verb to the main noun, even when another noun sits closer."
+   },
+   "hi": {
+    "stem": "The box of receipts ___ on my desk.",
+    "options": [
+     "am",
+     "are",
+     "be",
+     "is"
+    ],
+    "why": "The box of receipts is on my desk. — क्रिया का वचन मुख्य संज्ञा से मिलाएँ, पास की संज्ञा से नहीं।",
+    "alternate": "of या with से शुरू होने वाला हिस्सा हटाकर छोटा वाक्य पढ़ें।",
+    "hint": "क्रिया का वचन मुख्य संज्ञा से मिलाएँ, पास की संज्ञा से नहीं।"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-01-2",
+   "answer": 3,
+   "en": {
+    "stem": "The clerks with the blue folder ___ ready.",
+    "options": [
+     "am",
+     "is",
+     "being",
+     "are"
+    ],
+    "why": "The clerks with the blue folder are ready. — Match the verb to the main noun, even when another noun sits closer.",
+    "alternate": "Cover the phrase starting with of or with, then read the short sentence.",
+    "hint": "Match the verb to the main noun, even when another noun sits closer."
+   },
+   "hi": {
+    "stem": "The clerks with the blue folder ___ ready.",
+    "options": [
+     "am",
+     "is",
+     "being",
+     "are"
+    ],
+    "why": "The clerks with the blue folder are ready. — क्रिया का वचन मुख्य संज्ञा से मिलाएँ, पास की संज्ञा से नहीं।",
+    "alternate": "of या with से शुरू होने वाला हिस्सा हटाकर छोटा वाक्य पढ़ें।",
+    "hint": "क्रिया का वचन मुख्य संज्ञा से मिलाएँ, पास की संज्ञा से नहीं।"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-01-3",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "The teacher, along with her students, ___ visiting the museum.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "why": "'along with her students' is extra; the subject 'the teacher' is singular → is.",
+    "alternate": "Read it without the commas part: 'The teacher is visiting.'",
+    "hint": "Which word is the real subject?"
+   },
+   "hi": {
+    "stem": "The teacher, along with her students, ___ visiting the museum.",
+    "options": [
+     "is",
+     "are",
+     "were",
+     "have"
+    ],
+    "why": "'along with her students' अतिरिक्त है; कर्ता 'the teacher' एकवचन है → is।",
+    "alternate": "अल्पविराम वाला हिस्सा हटाकर पढ़ें: 'The teacher is visiting.'",
+    "hint": "असली कर्ता कौन-सा शब्द है?"
+   }
+  },
+  {
+   "id": "english-01-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "Neither the price nor the colours of this car ___ me.",
+    "options": [
+     "suits",
+     "is suiting",
+     "suit",
+     "has suited"
+    ],
+    "why": "With 'neither … nor', the verb agrees with the nearer subject 'colours' (plural) → suit.",
+    "alternate": "Say it with only the near part: 'The colours suit me.'",
+    "hint": "With neither/nor, look at the subject closest to the verb."
+   },
+   "hi": {
+    "stem": "Neither the price nor the colours of this car ___ me.",
+    "options": [
+     "suits",
+     "is suiting",
+     "suit",
+     "has suited"
+    ],
+    "why": "'neither … nor' में क्रिया पास वाले कर्ता 'colours' (बहुवचन) से मिलती है → suit।",
+    "alternate": "सिर्फ़ पास वाला हिस्सा बोलें: 'The colours suit me.'",
+    "hint": "neither/nor में क्रिया के सबसे पास वाला कर्ता देखें।"
+   }
+  },
+  {
+   "id": "english-01-5",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Spot the error: (A) The list of items / (B) that we need for the camp / (C) are on the table. / (D) No error",
+    "options": [
+     "(C)",
+     "(A)",
+     "(B)",
+     "(D)"
+    ],
+    "why": "The subject is 'the list' (one); 'of items that we need for the camp' is extra. So (C) should be 'is on the table'.",
+    "alternate": "Cover everything after 'The list': 'The list is on the table.'",
+    "hint": "Find the verb, then ask: what is on the table?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The list of items / (B) that we need for the camp / (C) are on the table. / (D) No error",
+    "options": [
+     "(C)",
+     "(A)",
+     "(B)",
+     "(D)"
+    ],
+    "why": "कर्ता 'the list' (एक) है; 'of items that we need for the camp' अतिरिक्त है। इसलिए (C) 'is on the table' होना चाहिए।",
+    "alternate": "'The list' के बाद सब ढकें: 'The list is on the table.'",
+    "hint": "क्रिया खोजें, फिर पूछें: मेज़ पर क्या है?"
+   }
+  },
+  {
+   "id": "english-01-6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "The number of applicants for the posts ___ increased this year.",
+    "options": [
+     "have",
+     "are",
+     "has",
+     "were"
+    ],
+    "why": "'The number of' is one number → singular verb 'has'.",
+    "alternate": "Compare: 'A number of applicants have applied' (many) but 'The number … has increased' (one number).",
+    "hint": "Is it 'a number of' or 'the number of'?"
+   },
+   "hi": {
+    "stem": "The number of applicants for the posts ___ increased this year.",
+    "options": [
+     "have",
+     "are",
+     "has",
+     "were"
+    ],
+    "why": "'The number of' एक संख्या है → एकवचन क्रिया 'has'।",
+    "alternate": "तुलना करें: 'A number of applicants have applied' (कई) पर 'The number … has increased' (एक संख्या)।",
+    "hint": "'a number of' है या 'the number of'?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Almost every SSC English paper has error-spotting and fill-in-the-blank questions built on this rule, usually with a long phrase between the subject and the verb to trick you. Once you can find the real subject, these become sure marks, and your own writing becomes correct too.",
+   "examples": [
+    {
+     "text": "The key to the lockers is missing.",
+     "note": "Cover 'to the lockers': 'The key is missing'. One key → is."
+    },
+    {
+     "text": "The boxes of chalk are in the store.",
+     "note": "Real subject 'boxes' is plural, so 'are', even though 'chalk' is closer."
+    },
+    {
+     "text": "The teacher, along with her students, is going on a trip.",
+     "note": "'along with her students' is extra; the subject is 'the teacher' → is."
+    },
+    {
+     "text": "The price of these shoes has gone up.",
+     "note": "It is the price (one) that has gone up, not the shoes."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Ram and Shyam are friends.",
+     "note": "Two subjects joined by 'and' make a plural subject → are. 'and' is not like 'with'."
+    },
+    {
+     "text": "A number of students are absent. / The number of students is small.",
+     "note": "'A number of' means many → plural. 'The number of' is one number → singular."
+    }
+   ]
+  },
+  "hi": {
+   "why": "लगभग हर SSC English पेपर में error-spotting और रिक्त स्थान वाले प्रश्न इसी नियम पर बनते हैं, और अक्सर कर्ता और क्रिया के बीच लंबा हिस्सा रखकर उलझाया जाता है। असली कर्ता पहचानना आ जाए तो ये पक्के अंक बन जाते हैं, और आपकी अपनी अंग्रेज़ी भी सही होती है।",
+   "examples": [
+    {
+     "text": "The key to the lockers is missing.",
+     "note": "'to the lockers' ढकें: 'The key is missing'। चाबी एक → is।"
+    },
+    {
+     "text": "The boxes of chalk are in the store.",
+     "note": "असली कर्ता 'boxes' बहुवचन है, इसलिए 'are', भले 'chalk' पास है।"
+    },
+    {
+     "text": "The teacher, along with her students, is going on a trip.",
+     "note": "'along with her students' अतिरिक्त है; कर्ता 'the teacher' → is।"
+    },
+    {
+     "text": "The price of these shoes has gone up.",
+     "note": "दाम (एक) बढ़ा है, जूते नहीं।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Ram and Shyam are friends.",
+     "note": "'and' से जुड़े दो कर्ता मिलकर बहुवचन बनाते हैं → are। 'and' और 'with' अलग हैं।"
+    },
+    {
+     "text": "A number of students are absent. / The number of students is small.",
+     "note": "'A number of' का अर्थ है कई → बहुवचन। 'The number of' एक संख्या है → एकवचन।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Cover the middle phrase; match the verb to the subject",
+    "parts": [
+     {
+      "text": "The key",
+      "tag": "subject (one)"
+     },
+     {
+      "text": "to the lockers",
+      "tag": "extra phrase – cover it"
+     },
+     {
+      "text": "is",
+      "tag": "verb (singular)"
+     },
+     {
+      "text": "missing.",
+      "tag": "rest of the sentence"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "बीच का हिस्सा ढकें; क्रिया कर्ता से मिलाएँ",
+    "parts": [
+     {
+      "text": "The key",
+      "tag": "कर्ता (एक)"
+     },
+     {
+      "text": "to the lockers",
+      "tag": "अतिरिक्त हिस्सा – ढक दें"
+     },
+     {
+      "text": "is",
+      "tag": "क्रिया (एकवचन)"
+     },
+     {
+      "text": "missing.",
+      "tag": "वाक्य का बाकी हिस्सा"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "The bag of apples ___ heavy. (is / are)",
+    "steps": [
+     "Verb blank: ___ heavy.",
+     "Cover 'of apples'.",
+     "'The bag ___ heavy' – one bag."
+    ],
+    "answer": "is – the subject is 'bag'."
+   },
+   "hi": {
+    "problem": "The bag of apples ___ heavy. (is / are)",
+    "steps": [
+     "क्रिया की जगह: ___ heavy।",
+     "'of apples' ढकें।",
+     "'The bag ___ heavy' – एक थैला।"
+    ],
+    "answer": "is – कर्ता 'bag' है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The players in the team ___ tired. (was / were)",
+    "steps": [
+     "Cover 'in the team'.",
+     "'The players ___ tired' – many players."
+    ],
+    "answer": "were – the subject is plural 'players'."
+   },
+   "hi": {
+    "problem": "The players in the team ___ tired. (was / were)",
+    "steps": [
+     "'in the team' ढकें।",
+     "'The players ___ tired' – कई खिलाड़ी।"
+    ],
+    "answer": "were – कर्ता बहुवचन 'players' है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The manager, as well as his clerks, ___ present. (is / are)",
+    "steps": [
+     "'as well as his clerks' is extra information.",
+     "Subject: 'the manager' – one person."
+    ],
+    "answer": "is – 'as well as' does not join subjects like 'and'."
+   },
+   "hi": {
+    "problem": "The manager, as well as his clerks, ___ present. (is / are)",
+    "steps": [
+     "'as well as his clerks' अतिरिक्त जानकारी है।",
+     "कर्ता: 'the manager' – एक व्यक्ति।"
+    ],
+    "answer": "is – 'as well as' 'and' की तरह कर्ता नहीं जोड़ता।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: The quality of the mangoes are very good.",
+    "steps": [
+     "Verb: 'are'.",
+     "What is very good? The quality.",
+     "Cover 'of the mangoes': 'The quality are' sounds wrong."
+    ],
+    "answer": "Error in 'are' → 'is'."
+   },
+   "hi": {
+    "problem": "गलती खोजें: The quality of the mangoes are very good.",
+    "steps": [
+     "क्रिया: 'are'।",
+     "क्या बहुत अच्छा है? quality।",
+     "'of the mangoes' ढकें: 'The quality are' गलत लगता है।"
+    ],
+    "answer": "गलती 'are' में → 'is'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Mohan and his sister ___ coming today. (is / are)",
+    "steps": [
+     "Two people joined by 'and'.",
+     "'and' makes the subject plural."
+    ],
+    "answer": "are – Mohan and his sister = two people."
+   },
+   "hi": {
+    "problem": "Mohan and his sister ___ coming today. (is / are)",
+    "steps": [
+     "'and' से जुड़े दो व्यक्ति।",
+     "'and' कर्ता को बहुवचन बनाता है।"
+    ],
+    "answer": "are – मोहन और उसकी बहन = दो लोग।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A number of trains ___ late today. (is / are)",
+    "steps": [
+     "'A number of' means 'many'.",
+     "Many trains → plural."
+    ],
+    "answer": "are – compare: 'The number of trains is 12.'"
+   },
+   "hi": {
+    "problem": "A number of trains ___ late today. (is / are)",
+    "steps": [
+     "'A number of' का अर्थ 'कई'।",
+     "कई ट्रेनें → बहुवचन।"
+    ],
+    "answer": "are – तुलना करें: 'The number of trains is 12.'"
+   }
+  }
+ ]
+}

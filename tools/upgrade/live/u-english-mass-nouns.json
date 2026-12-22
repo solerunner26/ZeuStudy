@@ -1,0 +1,81 @@
+{
+ "id": "u-english-mass-nouns",
+ "subject": "english",
+ "chapter": "articles_nouns",
+ "en": {
+  "title": "Mass nouns",
+  "idea": "In standard English, information and advice are uncountable. Use a piece of to count a unit.",
+  "example": [
+   "We received some advice. → one piece of advice"
+  ]
+ },
+ "hi": {
+  "title": "अगणनीय संज्ञाएँ",
+  "idea": "मानक अंग्रेज़ी में information और advice अगणनीय हैं। एक इकाई के लिए a piece of लगाएँ।",
+  "example": [
+   "We received some advice. → one piece of advice"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-04-1",
+   "answer": 1,
+   "en": {
+    "stem": "The desk supplied two ___.",
+    "options": [
+     "piece of information",
+     "pieces of information",
+     "informations",
+     "an information"
+    ],
+    "why": "The desk supplied two pieces of information. — In standard English, information and advice are uncountable. Use a piece of to count a unit.",
+    "alternate": "Count the container or unit, not the mass noun itself.",
+    "hint": "In standard English, information and advice are uncountable. Use a piece of to count a unit."
+   },
+   "hi": {
+    "stem": "The desk supplied two ___.",
+    "options": [
+     "piece of information",
+     "pieces of information",
+     "informations",
+     "an information"
+    ],
+    "why": "The desk supplied two pieces of information. — मानक अंग्रेज़ी में information और advice अगणनीय हैं। एक इकाई के लिए a piece of लगाएँ।",
+    "alternate": "मात्रा बताने वाली इकाई गिनें, अगणनीय संज्ञा को बहुवचन न बनाएँ।",
+    "hint": "मानक अंग्रेज़ी में information और advice अगणनीय हैं। एक इकाई के लिए a piece of लगाएँ।"
+   }
+  },
+  {
+   "id": "english-04-2",
+   "answer": 2,
+   "en": {
+    "stem": "She gave me ___ about the interview.",
+    "options": [
+     "several advices",
+     "an advice",
+     "some advice",
+     "many advice"
+    ],
+    "why": "She gave me some advice about the interview. — In standard English, information and advice are uncountable. Use a piece of to count a unit.",
+    "alternate": "Count the container or unit, not the mass noun itself.",
+    "hint": "In standard English, information and advice are uncountable. Use a piece of to count a unit."
+   },
+   "hi": {
+    "stem": "She gave me ___ about the interview.",
+    "options": [
+     "several advices",
+     "an advice",
+     "some advice",
+     "many advice"
+    ],
+    "why": "She gave me some advice about the interview. — मानक अंग्रेज़ी में information और advice अगणनीय हैं। एक इकाई के लिए a piece of लगाएँ।",
+    "alternate": "मात्रा बताने वाली इकाई गिनें, अगणनीय संज्ञा को बहुवचन न बनाएँ।",
+    "hint": "मानक अंग्रेज़ी में information और advice अगणनीय हैं। एक इकाई के लिए a piece of लगाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

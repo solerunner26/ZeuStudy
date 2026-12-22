@@ -1,0 +1,73 @@
+{
+ "id": "u-english-sound-before-spelling",
+ "subject": "english",
+ "chapter": "articles_nouns",
+ "en": {
+  "title": "Sound before spelling",
+  "idea": "Choose a before a consonant sound and an before a vowel sound.",
+  "example": [
+   "an hour → silent h • a university → /y/"
+  ]
+ },
+ "hi": {
+  "title": "अक्षर से पहले ध्वनि",
+  "idea": "व्यंजन ध्वनि से पहले a और स्वर ध्वनि से पहले an चुनें।",
+  "example": [
+   "an hour → silent h • a university → /y/"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-03-1",
+   "answer": 1,
+   "en": {
+    "stem": "Choose a or an: We need ___ honest review.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "why": "Choose a or an: We need an honest review. — Choose a before a consonant sound and an before a vowel sound.",
+    "alternate": "Say the next word aloud. An abbreviation may start with a vowel sound.",
+    "hint": "Choose a before a consonant sound and an before a vowel sound."
+   },
+   "hi": {
+    "stem": "Choose a or an: We need ___ honest review.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "why": "Choose a or an: We need an honest review. — व्यंजन ध्वनि से पहले a और स्वर ध्वनि से पहले an चुनें।",
+    "alternate": "अगला शब्द बोलें। संक्षिप्त नाम का पहला अक्षर बोलने पर स्वर से शुरू हो सकता है।",
+    "hint": "व्यंजन ध्वनि से पहले a और स्वर ध्वनि से पहले an चुनें।"
+   }
+  },
+  {
+   "id": "english-03-2",
+   "answer": 0,
+   "en": {
+    "stem": "Choose a or an: She submitted ___ useful report.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "why": "Choose a or an: She submitted a useful report. — Choose a before a consonant sound and an before a vowel sound.",
+    "alternate": "Say the next word aloud. An abbreviation may start with a vowel sound.",
+    "hint": "Choose a before a consonant sound and an before a vowel sound."
+   },
+   "hi": {
+    "stem": "Choose a or an: She submitted ___ useful report.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "why": "Choose a or an: She submitted a useful report. — व्यंजन ध्वनि से पहले a और स्वर ध्वनि से पहले an चुनें।",
+    "alternate": "अगला शब्द बोलें। संक्षिप्त नाम का पहला अक्षर बोलने पर स्वर से शुरू हो सकता है।",
+    "hint": "व्यंजन ध्वनि से पहले a और स्वर ध्वनि से पहले an चुनें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

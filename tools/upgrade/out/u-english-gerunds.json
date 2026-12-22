@@ -1,0 +1,449 @@
+{
+ "id": "u-english-gerunds",
+ "subject": "english",
+ "chapter": "verbals",
+ "en": {
+  "title": "Gerunds: the -ing form used as a noun",
+  "idea": "A gerund is a verb + ing that works like a noun, that is, it names an activity: swimming, reading, travelling. In 'Swimming is good exercise', 'swimming' is the name of an activity, just like 'cricket is a good game'. It looks like the continuous form ('is swimming'), but it does a noun's job.\n\nA gerund is used in three common places. 1) As the subject: 'Reading improves your English.' 2) After certain verbs: enjoy, avoid, finish, mind, suggest, keep, practise, deny, admit, consider, risk, give up, can't help. 'She enjoys solving puzzles.' 3) After a preposition (in, at, of, about, for, without, before, after): 'He is good at drawing.' 'She left without saying goodbye.'\n\nMethod: 1) Look at the word just before the blank. 2) Is it a preposition? Use -ing. 3) Is it a verb like enjoy, avoid, finish or mind? Use -ing. 4) Is the action itself the subject of the sentence? Use -ing. 5) If none of these, check whether the verb needs 'to + base verb' instead (decide to go, want to go).\n\nIllustration: 'They avoid ___ (travel) during rush hour.' The word before the blank is 'avoid', a gerund verb, so 'They avoid travelling during rush hour.' Careful: in 'look forward to', 'be used to' and 'object to', 'to' is a preposition, so -ing follows: 'I look forward to meeting you.'",
+  "example": [
+   "They avoid ___ late at night. (eat / eating)",
+   "Word before the blank: 'avoid'.",
+   "'avoid' is a gerund verb, so -ing follows.",
+   "eating – 'They avoid eating late at night.'"
+  ]
+ },
+ "hi": {
+  "title": "Gerund: संज्ञा की तरह इस्तेमाल होने वाला -ing रूप",
+  "idea": "Gerund वह 'क्रिया + ing' है जो संज्ञा (noun) की तरह काम करता है, यानी किसी काम का नाम बताता है: swimming (तैरना), reading (पढ़ना), travelling (यात्रा करना)। 'Swimming is good exercise' में 'swimming' एक काम का नाम है, जैसे 'cricket is a good game'। यह continuous रूप ('is swimming') जैसा दिखता है, पर काम संज्ञा का करता है।\n\nGerund तीन आम जगहों पर आता है। 1) कर्ता बनकर: 'Reading improves your English.' 2) कुछ खास क्रियाओं के बाद: enjoy, avoid, finish, mind, suggest, keep, practise, deny, admit, consider, risk, give up, can't help। 'She enjoys solving puzzles.' 3) preposition (in, at, of, about, for, without, before, after) के बाद: 'He is good at drawing.' 'She left without saying goodbye.'\n\nतरीका: 1) खाली जगह से ठीक पहले वाला शब्द देखें। 2) क्या वह preposition है? तो -ing लगाएँ। 3) क्या वह enjoy, avoid, finish, mind जैसी क्रिया है? तो -ing। 4) क्या वह काम ही वाक्य का कर्ता है? तो -ing। 5) इनमें से कुछ नहीं, तो देखें कि क्रिया को 'to + मूल क्रिया' चाहिए या नहीं (decide to go, want to go)।\n\nउदाहरण: 'They avoid ___ (travel) during rush hour.' खाली जगह से पहले 'avoid' है, जो gerund वाली क्रिया है, इसलिए 'They avoid travelling during rush hour.' ध्यान दें: 'look forward to', 'be used to' और 'object to' में 'to' एक preposition है, इसलिए बाद में -ing आता है: 'I look forward to meeting you.'",
+  "example": [
+   "They avoid ___ late at night. (eat / eating)",
+   "खाली जगह से पहले का शब्द: 'avoid'।",
+   "'avoid' gerund वाली क्रिया है, इसलिए -ing।",
+   "eating – 'They avoid eating late at night.'"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-15-1",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "She enjoys ___ complex puzzles.",
+    "options": [
+     "solving",
+     "solves",
+     "solve",
+     "to solve"
+    ],
+    "why": "'enjoy' is always followed by the -ing form: 'She enjoys solving complex puzzles.' 'to solve' is a common wrong choice.",
+    "alternate": "Ask 'She enjoys what?' – an activity, named with -ing: solving.",
+    "hint": "What form follows enjoy?"
+   },
+   "hi": {
+    "stem": "She enjoys ___ complex puzzles.",
+    "options": [
+     "solving",
+     "solves",
+     "solve",
+     "to solve"
+    ],
+    "why": "'enjoy' के बाद हमेशा -ing रूप आता है: 'She enjoys solving complex puzzles.' 'to solve' आम गलत चुनाव है।",
+    "alternate": "पूछें 'वह क्या enjoy करती है?' – एक काम, जिसका नाम -ing से: solving।",
+    "hint": "enjoy के बाद कौन-सा रूप आता है?"
+   }
+  },
+  {
+   "id": "english-15-2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "They avoid ___ during rush hour.",
+    "options": [
+     "travel",
+     "travelling",
+     "to travel",
+     "travelled"
+    ],
+    "why": "'avoid' takes the -ing form: 'They avoid travelling during rush hour.'",
+    "alternate": "'avoid' is in the same group as enjoy, finish and mind – all take -ing.",
+    "hint": "avoid + ?"
+   },
+   "hi": {
+    "stem": "They avoid ___ during rush hour.",
+    "options": [
+     "travel",
+     "travelling",
+     "to travel",
+     "travelled"
+    ],
+    "why": "'avoid' के बाद -ing रूप आता है: 'They avoid travelling during rush hour.'",
+    "alternate": "'avoid' उसी समूह में है जिसमें enjoy, finish और mind – सबके बाद -ing।",
+    "hint": "avoid + ?"
+   }
+  },
+  {
+   "id": "english-15-3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "___ every day improves your English.",
+    "options": [
+     "Reading",
+     "Read",
+     "Reads",
+     "Readed"
+    ],
+    "why": "The activity is the subject of the sentence, so it takes the gerund: 'Reading every day improves your English.'",
+    "alternate": "Ask: what improves your English? The activity of reading.",
+    "hint": "An activity as subject takes -ing."
+   },
+   "hi": {
+    "stem": "___ every day improves your English.",
+    "options": [
+     "Reading",
+     "Read",
+     "Reads",
+     "Readed"
+    ],
+    "why": "काम ही वाक्य का कर्ता है, इसलिए gerund: 'Reading every day improves your English.'",
+    "alternate": "पूछें: आपकी अंग्रेज़ी क्या सुधारता है? पढ़ने का काम।",
+    "hint": "कर्ता बना काम -ing लेता है।"
+   }
+  },
+  {
+   "id": "english-15-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "She is fond of ___ old coins.",
+    "options": [
+     "collect",
+     "to collect",
+     "collecting",
+     "collected"
+    ],
+    "why": "'of' is a preposition, and a verb after a preposition takes -ing: 'fond of collecting'.",
+    "alternate": "Replace the verb with a noun: 'fond of coins' works, so a noun-like -ing fits.",
+    "hint": "Look at the word just before the blank."
+   },
+   "hi": {
+    "stem": "She is fond of ___ old coins.",
+    "options": [
+     "collect",
+     "to collect",
+     "collecting",
+     "collected"
+    ],
+    "why": "'of' एक preposition है, और preposition के बाद क्रिया -ing लेती है: 'fond of collecting'।",
+    "alternate": "क्रिया की जगह संज्ञा रखकर देखें: 'fond of coins' ठीक है, इसलिए संज्ञा जैसा -ing रूप फ़िट होगा।",
+    "hint": "खाली जगह से ठीक पहले का शब्द देखें।"
+   }
+  },
+  {
+   "id": "english-15-5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Would you mind ___ the door?",
+    "options": [
+     "closing",
+     "to close",
+     "close",
+     "closed"
+    ],
+    "why": "'mind' is followed by -ing: 'Would you mind closing the door?'",
+    "alternate": "Same group as enjoy and avoid: mind + -ing.",
+    "hint": "mind + ?"
+   },
+   "hi": {
+    "stem": "Would you mind ___ the door?",
+    "options": [
+     "closing",
+     "to close",
+     "close",
+     "closed"
+    ],
+    "why": "'mind' के बाद -ing आता है: 'Would you mind closing the door?'",
+    "alternate": "enjoy और avoid वाला ही समूह: mind + -ing।",
+    "hint": "mind + ?"
+   }
+  },
+  {
+   "id": "english-15-6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Spot the error: (A) I am looking forward / (B) to meet you / (C) at the conference. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "In 'look forward to', 'to' is a preposition, so it needs -ing: 'to meeting you'. The error is in (B).",
+    "alternate": "Put a noun after it: 'I look forward to the meeting' works, so 'to meeting' is right.",
+    "hint": "Is this 'to' part of an infinitive or a preposition?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) I am looking forward / (B) to meet you / (C) at the conference. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'look forward to' में 'to' preposition है, इसलिए -ing चाहिए: 'to meeting you'। गलती (B) में है।",
+    "alternate": "इसके बाद संज्ञा रखें: 'I look forward to the meeting' सही है, इसलिए 'to meeting' सही।",
+    "hint": "यह 'to' infinitive का हिस्सा है या preposition?"
+   }
+  },
+  {
+   "id": "english-15-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Improve the part in brackets: He [is used to work] late at night.",
+    "options": [
+     "is used to working",
+     "is use to work",
+     "is used to worked",
+     "No improvement"
+    ],
+    "why": "'be used to' means 'be accustomed to', and its 'to' is a preposition, so -ing follows: 'He is used to working late at night.'",
+    "alternate": "Compare: 'He used to work late' (past habit, no 'is') vs 'He is used to working late' (accustomed).",
+    "hint": "'is used to' or 'used to'? They take different forms."
+   },
+   "hi": {
+    "stem": "Improve the part in brackets: He [is used to work] late at night.",
+    "options": [
+     "is used to working",
+     "is use to work",
+     "is used to worked",
+     "No improvement"
+    ],
+    "why": "'be used to' का अर्थ है 'आदत होना', और इसका 'to' preposition है, इसलिए बाद में -ing: 'He is used to working late at night.'",
+    "alternate": "तुलना करें: 'He used to work late' (पुरानी आदत, 'is' नहीं) और 'He is used to working late' (आदत है)।",
+    "hint": "'is used to' है या 'used to'? दोनों के बाद अलग रूप आते हैं।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Gerunds are everywhere in daily English: 'Thank you for coming', 'I am tired of waiting'. SSC fill-in-the-blank, error spotting and sentence improvement questions often hinge on one choice: -ing or 'to + verb'. The favourite traps are 'look forward to meet' and 'is used to work', which are wrong. Learn the three places for -ing and these questions become quick marks.",
+   "examples": [
+    {
+     "text": "Swimming is good exercise.",
+     "note": "The gerund 'swimming' is the subject of the sentence."
+    },
+    {
+     "text": "She enjoys solving puzzles.",
+     "note": "'enjoy' is always followed by -ing, never by 'to solve'."
+    },
+    {
+     "text": "He is good at drawing maps.",
+     "note": "'at' is a preposition, so the verb after it takes -ing."
+    },
+    {
+     "text": "Would you mind closing the window?",
+     "note": "A polite request with 'mind' + -ing."
+    },
+    {
+     "text": "She left without saying goodbye.",
+     "note": "'without' is a preposition → 'saying'."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "I look forward to meeting you. / He objected to waiting.",
+     "note": "Here 'to' is a preposition, not part of an infinitive, so -ing follows. 'look forward to meet' is wrong."
+    },
+    {
+     "text": "He stopped smoking. / He stopped to smoke.",
+     "note": "'stop + -ing' = quit the activity. 'stop + to + verb' = stop something else in order to do it. Same with remember and forget: the meaning changes."
+    },
+    {
+     "text": "I used to walk to school. / I am used to walking.",
+     "note": "'used to + base verb' = a past habit. 'be used to + -ing' = be accustomed to something."
+    }
+   ]
+  },
+  "hi": {
+   "why": "Gerund रोज़ की अंग्रेज़ी में हर जगह है: 'Thank you for coming', 'I am tired of waiting'। SSC के रिक्त स्थान, error spotting और sentence improvement प्रश्न अक्सर एक ही चुनाव पर टिके होते हैं: -ing या 'to + क्रिया'। सबसे पसंदीदा जाल 'look forward to meet' और 'is used to work' हैं, जो गलत हैं। -ing की तीन जगहें याद कर लें, तो ये प्रश्न जल्दी के अंक बन जाते हैं।",
+   "examples": [
+    {
+     "text": "Swimming is good exercise.",
+     "note": "Gerund 'swimming' वाक्य का कर्ता है।"
+    },
+    {
+     "text": "She enjoys solving puzzles.",
+     "note": "'enjoy' के बाद हमेशा -ing आता है, 'to solve' कभी नहीं।"
+    },
+    {
+     "text": "He is good at drawing maps.",
+     "note": "'at' एक preposition है, इसलिए उसके बाद की क्रिया में -ing।"
+    },
+    {
+     "text": "Would you mind closing the window?",
+     "note": "'mind' + -ing वाला विनम्र अनुरोध।"
+    },
+    {
+     "text": "She left without saying goodbye.",
+     "note": "'without' एक preposition है → 'saying'।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "I look forward to meeting you. / He objected to waiting.",
+     "note": "यहाँ 'to' preposition है, infinitive का हिस्सा नहीं, इसलिए बाद में -ing। 'look forward to meet' गलत है।"
+    },
+    {
+     "text": "He stopped smoking. / He stopped to smoke.",
+     "note": "'stop + -ing' = वह काम छोड़ देना। 'stop + to + क्रिया' = कुछ और रोककर यह काम करना। remember और forget में भी अर्थ बदलता है।"
+    },
+    {
+     "text": "I used to walk to school. / I am used to walking.",
+     "note": "'used to + मूल क्रिया' = पुरानी आदत। 'be used to + -ing' = किसी चीज़ की आदत होना।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Do I need -ing? Check the word before the blank",
+    "steps": [
+     "Look at the word just before the blank.",
+     "A preposition (in, at, of, without, 'to' in look forward to)? → -ing",
+     "A verb like enjoy, avoid, finish, mind, suggest, give up? → -ing",
+     "Is the action the subject of the sentence? → -ing",
+     "None of these? Check if the verb needs 'to + base verb'."
+    ]
+   },
+   "hi": {
+    "caption": "क्या -ing चाहिए? खाली जगह से पहले का शब्द देखें",
+    "steps": [
+     "खाली जगह से ठीक पहले का शब्द देखें।",
+     "Preposition (in, at, of, without, look forward to वाला 'to')? → -ing",
+     "enjoy, avoid, finish, mind, suggest, give up जैसी क्रिया? → -ing",
+     "क्या वह काम वाक्य का कर्ता है? → -ing",
+     "इनमें से कोई नहीं? देखें कि क्रिया को 'to + मूल क्रिया' चाहिए या नहीं।"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "They avoid ___ late at night. (eat / eating)",
+    "steps": [
+     "Word before the blank: 'avoid'.",
+     "'avoid' is a gerund verb, so -ing follows."
+    ],
+    "answer": "eating – 'They avoid eating late at night.'"
+   },
+   "hi": {
+    "problem": "They avoid ___ late at night. (eat / eating)",
+    "steps": [
+     "खाली जगह से पहले का शब्द: 'avoid'।",
+     "'avoid' gerund वाली क्रिया है, इसलिए -ing।"
+    ],
+    "answer": "eating – 'They avoid eating late at night.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "___ every morning keeps you fit. (Walk / Walking)",
+    "steps": [
+     "Ask: what keeps you fit? The activity of walking.",
+     "The action is the subject, so use the gerund."
+    ],
+    "answer": "Walking – 'Walking every morning keeps you fit.'"
+   },
+   "hi": {
+    "problem": "___ every morning keeps you fit. (Walk / Walking)",
+    "steps": [
+     "पूछें: आपको फ़िट क्या रखता है? चलने का काम।",
+     "काम ही कर्ता है, इसलिए gerund।"
+    ],
+    "answer": "Walking – 'Walking every morning keeps you fit.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "He is interested in ___ the army. (join / joining)",
+    "steps": [
+     "Word before the blank: 'in'.",
+     "'in' is a preposition → -ing."
+    ],
+    "answer": "joining – 'He is interested in joining the army.'"
+   },
+   "hi": {
+    "problem": "He is interested in ___ the army. (join / joining)",
+    "steps": [
+     "खाली जगह से पहले का शब्द: 'in'।",
+     "'in' एक preposition है → -ing।"
+    ],
+    "answer": "joining – 'He is interested in joining the army.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: I look forward to meet you next week.",
+    "steps": [
+     "'look forward to' is a fixed phrase.",
+     "Its 'to' is a preposition, so the verb after it needs -ing."
+    ],
+    "answer": "'to meet' → 'to meeting': 'I look forward to meeting you next week.'"
+   },
+   "hi": {
+    "problem": "गलती खोजें: I look forward to meet you next week.",
+    "steps": [
+     "'look forward to' एक तय वाक्यांश है।",
+     "इसका 'to' preposition है, इसलिए बाद वाली क्रिया में -ing चाहिए।"
+    ],
+    "answer": "'to meet' → 'to meeting': 'I look forward to meeting you next week.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "The doctor warned him, so he stopped ___ for good. (smoking / to smoke)",
+    "steps": [
+     "He quit the habit completely.",
+     "'stop + -ing' means quit; 'stop + to' would mean stop in order to smoke."
+    ],
+    "answer": "smoking – 'he stopped smoking for good.'"
+   },
+   "hi": {
+    "problem": "डॉक्टर ने चेताया, इसलिए उसने हमेशा के लिए ___ बंद कर दिया। (smoking / to smoke)",
+    "steps": [
+     "उसने आदत पूरी तरह छोड़ दी।",
+     "'stop + -ing' = छोड़ देना; 'stop + to' का अर्थ होता: सिगरेट पीने के लिए रुकना।"
+    ],
+    "answer": "smoking – 'he stopped smoking for good.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Improve: She is used to wake up early.",
+    "steps": [
+     "'is used to' means 'is accustomed to'.",
+     "In 'be used to', 'to' is a preposition → -ing.",
+     "Do not confuse it with 'used to + base' (past habit)."
+    ],
+    "answer": "'She is used to waking up early.'"
+   },
+   "hi": {
+    "problem": "सुधारिए: She is used to wake up early.",
+    "steps": [
+     "'is used to' का अर्थ है 'आदत होना'।",
+     "'be used to' में 'to' preposition है → -ing।",
+     "इसे 'used to + मूल क्रिया' (पुरानी आदत) से न मिलाएँ।"
+    ],
+    "answer": "'She is used to waking up early.'"
+   }
+  }
+ ]
+}

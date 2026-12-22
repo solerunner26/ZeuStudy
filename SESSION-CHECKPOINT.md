@@ -1,5 +1,10 @@
 # Session checkpoint — updated 2026-12-22
 
+## 2026-12-22 evening: in-app updates + GitHub
+- App 1.2.0 (versionCode 4) adds in-app updates (Updater.kt, PackageInstaller). Installed on the owner's Pixel over USB (signed out; needs New invite code). Signing = this laptop's debug keystore; backup at C:\Users\jaldi\ZeuStudy-Keys\debug.keystore (NOT in git). Every future APK must use it.
+- Server: /v1/app, /v1/app/apk, sync carries `app`. Release with `node tools/release-app.mjs <apk> --notes ".." [--target staging]` (stores app/apk/<code> + app/latest.json in KV PACKS_KV on live). Tested on staging (smoke passes). NOT yet deployed live and no live release uploaded (deploy needs owner OK).
+- GitHub: https://github.com/solerunner26/ZeuStudy (PUBLIC) main = f37f598; release v1.2.0 has the APK. .gitignore keeps out secrets, keystores, APKs, staging state, studio/library, wk02, Colab job text, content/plan, PDFs (except own monuments sample).
+
 ## 2026-12-22 later: student details + app 1.1.0
 - Migration 0007 (first_name, last_name, phone, email, city, dob, batch, photo base64, photo_v) LIVE; server version 293715ef. Portal: details fields + photo upload (shrunk to 320px JPEG). /v1/photo serves the photo to the signed-in student; profile JSON carries details + photo version, never the private note. Smoke test covers it (all pass).
 - App 1.1.0 (versionCode 3): teal one-colour design, line icons, profile card, no personal names ("Admin"), red NEW badges, sync summary, bell + theme toggle on Today, milestones behind a button + trophy shelf, privacy link at bottom of Me. 42 unit tests pass. Installed on the owner's Pixel over USB; it opens on the sign-in screen (the owner had uninstalled the old app), no crash. Owner needs a New invite code from the portal to sign in.

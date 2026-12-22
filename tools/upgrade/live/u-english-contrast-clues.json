@@ -1,0 +1,81 @@
+{
+ "id": "u-english-contrast-clues",
+ "subject": "english",
+ "chapter": "vocabulary",
+ "en": {
+  "title": "Contrast clues",
+  "idea": "Look for opposite descriptions connected by a contrast marker. Use the surrounding evidence to infer meaning.",
+  "example": [
+   "Unlike the noisy hall, the study room was tranquil. → calm"
+  ]
+ },
+ "hi": {
+  "title": "विरोध का संकेत",
+  "idea": "विरोध बताने वाले शब्द के दोनों ओर के अलग अर्थ देखें। आसपास के संकेत से शब्द का मतलब निकालें।",
+  "example": [
+   "Unlike the noisy hall, the study room was tranquil. → calm"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-21-1",
+   "answer": 0,
+   "en": {
+    "stem": "Unlike the long draft, the final notice was concise. What does concise mean?",
+    "options": [
+     "brief",
+     "unclear",
+     "expensive",
+     "late"
+    ],
+    "why": "brief — Look for opposite descriptions connected by a contrast marker. Use the surrounding evidence to infer meaning.",
+    "alternate": "Substitute each candidate and check whether the contrast still makes sense.",
+    "hint": "Look for opposite descriptions connected by a contrast marker. Use the surrounding evidence to infer meaning."
+   },
+   "hi": {
+    "stem": "Unlike the long draft, the final notice was concise. What does concise mean?",
+    "options": [
+     "brief",
+     "unclear",
+     "expensive",
+     "late"
+    ],
+    "why": "brief — विरोध बताने वाले शब्द के दोनों ओर के अलग अर्थ देखें। आसपास के संकेत से शब्द का मतलब निकालें।",
+    "alternate": "हर विकल्प को वाक्य में रखकर देखें कि विरोध का अर्थ बचता है या नहीं।",
+    "hint": "विरोध बताने वाले शब्द के दोनों ओर के अलग अर्थ देखें। आसपास के संकेत से शब्द का मतलब निकालें।"
+   }
+  },
+  {
+   "id": "english-21-2",
+   "answer": 1,
+   "en": {
+    "stem": "Unlike his generous sister, he was stingy and refused to share. What does stingy mean?",
+    "options": [
+     "full of energy",
+     "unwilling to give",
+     "eager to learn",
+     "quick to reply"
+    ],
+    "why": "unwilling to give — Look for opposite descriptions connected by a contrast marker. Use the surrounding evidence to infer meaning.",
+    "alternate": "Substitute each candidate and check whether the contrast still makes sense.",
+    "hint": "Look for opposite descriptions connected by a contrast marker. Use the surrounding evidence to infer meaning."
+   },
+   "hi": {
+    "stem": "Unlike his generous sister, he was stingy and refused to share. What does stingy mean?",
+    "options": [
+     "full of energy",
+     "unwilling to give",
+     "eager to learn",
+     "quick to reply"
+    ],
+    "why": "unwilling to give — विरोध बताने वाले शब्द के दोनों ओर के अलग अर्थ देखें। आसपास के संकेत से शब्द का मतलब निकालें।",
+    "alternate": "हर विकल्प को वाक्य में रखकर देखें कि विरोध का अर्थ बचता है या नहीं।",
+    "hint": "विरोध बताने वाले शब्द के दोनों ओर के अलग अर्थ देखें। आसपास के संकेत से शब्द का मतलब निकालें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

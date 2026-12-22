@@ -1,0 +1,469 @@
+{
+ "id": "u-english-equality",
+ "subject": "english",
+ "chapter": "comparison",
+ "en": {
+  "title": "Comparison of equality: as … as",
+  "idea": "When two people or things have the same amount of a quality, we use as + adjective + as. 'The hall is as wide as the stage' means the hall and the stage have equal width. This is the positive degree: the adjective stays in its plain form – 'wide', not 'wider' or 'widest'.\n\nTo say that one has LESS of the quality, use 'not as … as' or 'not so … as': 'Ravi is not as tall as his brother' (Ravi is shorter). After an action verb we describe the action, so the word between the two 'as' is an adverb: 'She runs as fast as her coach', 'He drives as carefully as his father.' After is / was / seems it is an adjective: 'The key is as useful as the original.'\n\nCommon mistakes: a comparative inside ('as taller as' ✗); mixing 'as' with 'than' ('as tall than' ✗); and many/much: 'as many books as' (countable) but 'as much water as' (uncountable).\n\nMethod: 1) Spot 'as … as' or the meaning 'equal'. 2) Put the plain adjective or adverb between the two 'as'. 3) Check that the closing word is 'as', never 'than'. 4) For a negative, 'not as' and 'not so' both work.\n\nExample: 'My new desk is as tall ___ yours.' The pattern must close with 'as' → 'as tall as yours'.",
+  "example": [
+   "This pen is as ___ as that one. (cheap / cheaper)",
+   "Pattern: as ___ as → equality.",
+   "Use the plain form, not the comparative.",
+   "cheap."
+  ]
+ },
+ "hi": {
+  "title": "बराबरी की तुलना: as … as",
+  "idea": "जब दो व्यक्तियों या चीज़ों में कोई गुण बराबर हो, तो as + विशेषण + as लगाते हैं। 'The hall is as wide as the stage' का अर्थ है हॉल और मंच की चौड़ाई बराबर है। यह positive degree है: विशेषण अपने सादे रूप में रहता है – 'wide', 'wider' या 'widest' नहीं।\n\nयह बताने के लिए कि किसी में गुण कम है, 'not as … as' या 'not so … as' लगाएँ: 'Ravi is not as tall as his brother' (रवि छोटा है)। काम बताने वाली क्रिया के बाद काम का ढंग बताते हैं, इसलिए दोनों 'as' के बीच क्रिया-विशेषण (adverb) आता है: 'She runs as fast as her coach', 'He drives as carefully as his father.' is / was / seems के बाद विशेषण (adjective) आता है: 'The key is as useful as the original.'\n\nआम गलतियाँ: बीच में comparative ('as taller as' ✗); 'as' के साथ 'than' ('as tall than' ✗); और many/much: 'as many books as' (गिनने योग्य) पर 'as much water as' (न गिनने योग्य)।\n\nतरीका: 1) 'as … as' या 'बराबर' वाला अर्थ पहचानें। 2) दोनों 'as' के बीच सादा विशेषण या क्रिया-विशेषण रखें। 3) जाँचें कि बंद करने वाला शब्द 'as' है, 'than' कभी नहीं। 4) नकारात्मक में 'not as' और 'not so' दोनों सही।\n\nउदाहरण: 'My new desk is as tall ___ yours.' ढाँचा 'as' से ही बंद होगा → 'as tall as yours'।",
+  "example": [
+   "This pen is as ___ as that one. (cheap / cheaper)",
+   "ढाँचा: as ___ as → बराबरी।",
+   "सादा रूप, comparative नहीं।",
+   "cheap।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-13-1",
+   "answer": 1,
+   "en": {
+    "stem": "The spare key is as ___ as the original.",
+    "options": [
+     "usefully",
+     "useful",
+     "most useful",
+     "more useful"
+    ],
+    "why": "The spare key is as useful as the original. — After 'is' we need the plain adjective 'useful' between the two 'as'.",
+    "alternate": "'more useful' and 'most useful' are not plain forms; 'usefully' is an adverb, but 'is' needs an adjective.",
+    "hint": "Plain form, and an adjective after is."
+   },
+   "hi": {
+    "stem": "The spare key is as ___ as the original.",
+    "options": [
+     "usefully",
+     "useful",
+     "most useful",
+     "more useful"
+    ],
+    "why": "The spare key is as useful as the original. — 'is' के बाद दोनों 'as' के बीच सादा विशेषण 'useful' चाहिए।",
+    "alternate": "'more useful' और 'most useful' सादे रूप नहीं; 'usefully' क्रिया-विशेषण है, पर 'is' के बाद विशेषण चाहिए।",
+    "hint": "सादा रूप, और is के बाद विशेषण।"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-13-2",
+   "answer": 0,
+   "en": {
+    "stem": "My new desk is as tall ___ yours.",
+    "options": [
+     "as",
+     "for",
+     "than",
+     "to"
+    ],
+    "why": "My new desk is as tall as yours. — The pattern opened with 'as', so it closes with 'as'.",
+    "alternate": "'than' belongs with comparatives like 'taller', not with 'as tall'.",
+    "hint": "as … ?"
+   },
+   "hi": {
+    "stem": "My new desk is as tall ___ yours.",
+    "options": [
+     "as",
+     "for",
+     "than",
+     "to"
+    ],
+    "why": "My new desk is as tall as yours. — ढाँचा 'as' से शुरू हुआ, इसलिए 'as' से ही बंद होगा।",
+    "alternate": "'than' 'taller' जैसे comparative के साथ आता है, 'as tall' के साथ नहीं।",
+    "hint": "as … ?"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-13-3",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "She can run as ___ as her elder brother.",
+    "options": [
+     "fast",
+     "faster",
+     "fastest",
+     "more fast"
+    ],
+    "why": "Equality needs the plain form between the two 'as' → as fast as.",
+    "alternate": "'faster' would need 'than': 'faster than her brother'.",
+    "hint": "No -er, no -est inside as … as."
+   },
+   "hi": {
+    "stem": "She can run as ___ as her elder brother.",
+    "options": [
+     "fast",
+     "faster",
+     "fastest",
+     "more fast"
+    ],
+    "why": "बराबरी के लिए दोनों 'as' के बीच सादा रूप → as fast as।",
+    "alternate": "'faster' के साथ 'than' चाहिए: 'faster than her brother'।",
+    "hint": "as … as के अंदर न -er, न -est।"
+   }
+  },
+  {
+   "id": "english-13-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "There were as ___ people at the fair as last year.",
+    "options": [
+     "much",
+     "more",
+     "many",
+     "most"
+    ],
+    "why": "'people' can be counted → as many … as.",
+    "alternate": "'much' is for things you cannot count, like water or sugar.",
+    "hint": "Can you count people?"
+   },
+   "hi": {
+    "stem": "There were as ___ people at the fair as last year.",
+    "options": [
+     "much",
+     "more",
+     "many",
+     "most"
+    ],
+    "why": "'people' गिने जा सकते हैं → as many … as।",
+    "alternate": "'much' न गिनी जाने वाली चीज़ों के लिए है, जैसे पानी या चीनी।",
+    "hint": "क्या लोगों को गिन सकते हैं?"
+   }
+  },
+  {
+   "id": "english-13-5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Your answer is not ___ good as mine.",
+    "options": [
+     "so",
+     "such",
+     "more",
+     "than"
+    ],
+    "why": "The negative of equality is 'not so … as' (or 'not as … as'). 'so' is the only option that fits.",
+    "alternate": "'such' needs a noun ('such a good answer'); 'more' and 'than' break the pattern.",
+    "hint": "not ___ good as … – which word pairs with the closing as?"
+   },
+   "hi": {
+    "stem": "Your answer is not ___ good as mine.",
+    "options": [
+     "so",
+     "such",
+     "more",
+     "than"
+    ],
+    "why": "बराबरी का नकारात्मक 'not so … as' (या 'not as … as') है। विकल्पों में सिर्फ़ 'so' ठीक बैठता है।",
+    "alternate": "'such' के बाद संज्ञा चाहिए ('such a good answer'); 'more' और 'than' ढाँचा तोड़ते हैं।",
+    "hint": "not ___ good as … – बंद करने वाले as के साथ कौन-सा शब्द जोड़ी बनाता है?"
+   }
+  },
+  {
+   "id": "english-13-6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Spot the error: (A) This year's results / (B) are as good / (C) than last year's. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'as good' must close with 'as', so (C) should be 'as last year's'.",
+    "alternate": "Join (B) and (C): 'as good than' mixes two patterns.",
+    "hint": "Look for 'than' after an 'as' pattern."
+   },
+   "hi": {
+    "stem": "Spot the error: (A) This year's results / (B) are as good / (C) than last year's. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'as good' को 'as' से बंद होना चाहिए, इसलिए (C) में 'as last year's' होना चाहिए।",
+    "alternate": "(B) और (C) जोड़ें: 'as good than' दो ढाँचों को मिला देता है।",
+    "hint": "'as' वाले ढाँचे के बाद 'than' खोजें।"
+   }
+  },
+  {
+   "id": "english-13-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "He is as good a player as his coach.",
+     "He is as a good player as his coach.",
+     "He is as good player than his coach.",
+     "He is a good as player as his coach."
+    ],
+    "why": "With a noun the order is as + adjective + a + noun + as: 'as good a player as'.",
+    "alternate": "Say it in two parts: 'as good' + 'a player' + 'as his coach'.",
+    "hint": "Where does 'a' go – before or after 'good'?"
+   },
+   "hi": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "He is as good a player as his coach.",
+     "He is as a good player as his coach.",
+     "He is as good player than his coach.",
+     "He is a good as player as his coach."
+    ],
+    "why": "संज्ञा के साथ क्रम है as + विशेषण + a + संज्ञा + as: 'as good a player as'।",
+    "alternate": "दो हिस्सों में बोलें: 'as good' + 'a player' + 'as his coach'।",
+    "hint": "'a' कहाँ आएगा – 'good' से पहले या बाद?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC error spotting often hides 'as … than', 'as taller as' or 'as much people as' in a sentence, and fill-in-the-blank questions test the closing 'as' and adjective-versus-adverb. The pattern is fixed, so a quick check of three points (plain form, closing 'as', many/much) gives sure marks. It is also how we compare fairly in reports: 'This year's sales are as high as last year's.'",
+   "examples": [
+    {
+     "text": "The hall is as wide as the stage.",
+     "note": "Plain adjective 'wide' between the two 'as' → equal width."
+    },
+    {
+     "text": "This box is as heavy as that one.",
+     "note": "'heavy', not 'heavier', inside the pattern."
+    },
+    {
+     "text": "Ravi is not as tall as his brother.",
+     "note": "Negative: Ravi has less height – he is shorter."
+    },
+    {
+     "text": "She sings as sweetly as a bird.",
+     "note": "'sings' is an action verb, so the adverb 'sweetly' is used."
+    },
+    {
+     "text": "I have as many books as you.",
+     "note": "'books' can be counted → 'as many'."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "He is the same age as me.",
+     "note": "'the same … as' also shows equality, with a noun (age, height, size). Never 'the same … than'."
+    },
+    {
+     "text": "She is as good a singer as her mother.",
+     "note": "When a noun follows, the order is as + adjective + a/an + noun + as – not \"as a good singer as\"."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC error spotting में अक्सर 'as … than', 'as taller as' या 'as much people as' छिपाया जाता है, और रिक्त स्थान में बंद करने वाला 'as' तथा adjective बनाम adverb पूछा जाता है। ढाँचा तय है, इसलिए तीन बातों (सादा रूप, बंद करने वाला 'as', many/much) की जाँच से पक्के अंक मिलते हैं। रिपोर्ट में बराबरी ऐसे ही लिखते हैं: 'This year's sales are as high as last year's.'",
+   "examples": [
+    {
+     "text": "The hall is as wide as the stage.",
+     "note": "दोनों 'as' के बीच सादा विशेषण 'wide' → चौड़ाई बराबर।"
+    },
+    {
+     "text": "This box is as heavy as that one.",
+     "note": "ढाँचे के अंदर 'heavy', 'heavier' नहीं।"
+    },
+    {
+     "text": "Ravi is not as tall as his brother.",
+     "note": "नकारात्मक: रवि की लंबाई कम है – वह छोटा है।"
+    },
+    {
+     "text": "She sings as sweetly as a bird.",
+     "note": "'sings' काम वाली क्रिया है, इसलिए क्रिया-विशेषण 'sweetly'।"
+    },
+    {
+     "text": "I have as many books as you.",
+     "note": "'books' गिनी जा सकती हैं → 'as many'।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "He is the same age as me.",
+     "note": "'the same … as' भी बराबरी दिखाता है, संज्ञा के साथ (age, height, size)। 'the same … than' कभी नहीं।"
+    },
+    {
+     "text": "She is as good a singer as her mother.",
+     "note": "जब संज्ञा साथ हो तो क्रम as + विशेषण + a/an + संज्ञा + as होता है – \"as a good singer as\" नहीं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Two equal sides held by as … as",
+    "parts": [
+     {
+      "text": "The hall",
+      "tag": "first thing"
+     },
+     {
+      "text": "is as",
+      "tag": "opening 'as'"
+     },
+     {
+      "text": "wide",
+      "tag": "plain adjective (no -er)"
+     },
+     {
+      "text": "as",
+      "tag": "closing 'as' – never 'than'"
+     },
+     {
+      "text": "the stage.",
+      "tag": "second thing"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "as … as से जुड़े दो बराबर हिस्से",
+    "parts": [
+     {
+      "text": "The hall",
+      "tag": "पहली चीज़"
+     },
+     {
+      "text": "is as",
+      "tag": "शुरू वाला 'as'"
+     },
+     {
+      "text": "wide",
+      "tag": "सादा विशेषण (-er नहीं)"
+     },
+     {
+      "text": "as",
+      "tag": "बंद करने वाला 'as' – 'than' कभी नहीं"
+     },
+     {
+      "text": "the stage.",
+      "tag": "दूसरी चीज़"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "This pen is as ___ as that one. (cheap / cheaper)",
+    "steps": [
+     "Pattern: as ___ as → equality.",
+     "Use the plain form, not the comparative."
+    ],
+    "answer": "cheap."
+   },
+   "hi": {
+    "problem": "This pen is as ___ as that one. (cheap / cheaper)",
+    "steps": [
+     "ढाँचा: as ___ as → बराबरी।",
+     "सादा रूप, comparative नहीं।"
+    ],
+    "answer": "cheap।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Sita is as clever ___ Gita. (than / as)",
+    "steps": [
+     "The pattern opened with 'as'.",
+     "It must close with 'as' too."
+    ],
+    "answer": "as."
+   },
+   "hi": {
+    "problem": "Sita is as clever ___ Gita. (than / as)",
+    "steps": [
+     "ढाँचा 'as' से शुरू हुआ।",
+     "बंद भी 'as' से ही होगा।"
+    ],
+    "answer": "as।"
+   }
+  },
+  {
+   "en": {
+    "problem": "He drives as ___ as a professional. (careful / carefully)",
+    "steps": [
+     "'drives' is an action verb.",
+     "We describe how he drives → adverb."
+    ],
+    "answer": "carefully."
+   },
+   "hi": {
+    "problem": "He drives as ___ as a professional. (careful / carefully)",
+    "steps": [
+     "'drives' काम वाली क्रिया है।",
+     "वह कैसे चलाता है, यह बताना है → क्रिया-विशेषण।"
+    ],
+    "answer": "carefully।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: My room is as bigger as yours.",
+    "steps": [
+     "'bigger' is a comparative inside the as … as pattern.",
+     "Equality needs the plain form."
+    ],
+    "answer": "'bigger' → 'big': My room is as big as yours."
+   },
+   "hi": {
+    "problem": "गलती खोजें: My room is as bigger as yours.",
+    "steps": [
+     "as … as ढाँचे के अंदर 'bigger' comparative है।",
+     "बराबरी के लिए सादा रूप चाहिए।"
+    ],
+    "answer": "'bigger' → 'big': My room is as big as yours."
+   }
+  },
+  {
+   "en": {
+    "problem": "Improve: Delhi is not cold than Shimla.",
+    "steps": [
+     "Meaning: Delhi has less cold than Shimla.",
+     "Use 'not as … as' (or 'not so … as')."
+    ],
+    "answer": "Delhi is not as cold as Shimla."
+   },
+   "hi": {
+    "problem": "सुधारें: Delhi is not cold than Shimla.",
+    "steps": [
+     "अर्थ: दिल्ली में शिमला से कम ठंड है।",
+     "'not as … as' (या 'not so … as') लगाएँ।"
+    ],
+    "answer": "Delhi is not as cold as Shimla."
+   }
+  },
+  {
+   "en": {
+    "problem": "There is as ___ sugar in this jar as in that one. (many / much)",
+    "steps": [
+     "Sugar cannot be counted one by one.",
+     "Uncountable → 'much'."
+    ],
+    "answer": "much."
+   },
+   "hi": {
+    "problem": "There is as ___ sugar in this jar as in that one. (many / much)",
+    "steps": [
+     "चीनी एक-एक करके गिनी नहीं जाती।",
+     "न गिनने योग्य → 'much'।"
+    ],
+    "answer": "much।"
+   }
+  }
+ ]
+}

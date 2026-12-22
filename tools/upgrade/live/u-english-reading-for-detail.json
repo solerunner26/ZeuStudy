@@ -1,0 +1,81 @@
+{
+ "id": "u-english-reading-for-detail",
+ "subject": "english",
+ "chapter": "reading",
+ "en": {
+  "title": "Reading for detail",
+  "idea": "Find the exact condition in a short notice. Do not import an unstated exception.",
+  "example": [
+   "Pickup is available after noon only. → morning pickup is excluded"
+  ]
+ },
+ "hi": {
+  "title": "तथ्य खोजकर पढ़ना",
+  "idea": "सूचना की ठीक शर्त खोजें। अपनी ओर से कोई अपवाद न जोड़ें।",
+  "example": [
+   "Pickup is available after noon only. → morning pickup is excluded"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-29-1",
+   "answer": 2,
+   "en": {
+    "stem": "Forms are issued only on weekdays, but returns are accepted daily. What can you do on Sunday?",
+    "options": [
+     "neither activity",
+     "collect a form only",
+     "return a form only",
+     "collect and return a form"
+    ],
+    "why": "return a form only — Find the exact condition in a short notice. Do not import an unstated exception.",
+    "alternate": "Underline restrictions such as only, before or except, then test each option.",
+    "hint": "Find the exact condition in a short notice. Do not import an unstated exception."
+   },
+   "hi": {
+    "stem": "Forms are issued only on weekdays, but returns are accepted daily. What can you do on Sunday?",
+    "options": [
+     "neither activity",
+     "collect a form only",
+     "return a form only",
+     "collect and return a form"
+    ],
+    "why": "return a form only — सूचना की ठीक शर्त खोजें। अपनी ओर से कोई अपवाद न जोड़ें।",
+    "alternate": "only, before और except जैसे शब्दों पर ध्यान देकर हर विकल्प पर शर्त लागू करें।",
+    "hint": "सूचना की ठीक शर्त खोजें। अपनी ओर से कोई अपवाद न जोड़ें।"
+   }
+  },
+  {
+   "id": "english-29-2",
+   "answer": 0,
+   "en": {
+    "stem": "The hall is free for members. Visitors must buy a ticket. Who must pay according to this notice?",
+    "options": [
+     "visitors",
+     "everyone",
+     "nobody",
+     "members only"
+    ],
+    "why": "visitors — Find the exact condition in a short notice. Do not import an unstated exception.",
+    "alternate": "Underline restrictions such as only, before or except, then test each option.",
+    "hint": "Find the exact condition in a short notice. Do not import an unstated exception."
+   },
+   "hi": {
+    "stem": "The hall is free for members. Visitors must buy a ticket. Who must pay according to this notice?",
+    "options": [
+     "visitors",
+     "everyone",
+     "nobody",
+     "members only"
+    ],
+    "why": "visitors — सूचना की ठीक शर्त खोजें। अपनी ओर से कोई अपवाद न जोड़ें।",
+    "alternate": "only, before और except जैसे शब्दों पर ध्यान देकर हर विकल्प पर शर्त लागू करें।",
+    "hint": "सूचना की ठीक शर्त खोजें। अपनी ओर से कोई अपवाद न जोड़ें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

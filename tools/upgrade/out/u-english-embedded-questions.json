@@ -1,0 +1,467 @@
+{
+ "id": "u-english-embedded-questions",
+ "subject": "english",
+ "chapter": "sentence",
+ "en": {
+  "title": "Embedded (indirect) questions: word order",
+  "idea": "A direct question changes the normal word order: the helping verb jumps in front of the subject. 'Where is the counter?' 'When does the bus leave?' But when the question is placed inside another sentence – after 'Can you tell me …', 'Do you know …', 'I wonder …', 'He asked …' – it becomes an embedded (indirect) question and goes back to normal statement order: subject + verb.\n\nSo 'Where is the counter?' becomes 'Can you tell me where the counter is?', and 'When does the bus leave?' becomes 'Do you know when the bus leaves?' Notice that do / does / did disappears and the main verb carries the tense: does leave → leaves, did go → went.\n\nFor yes/no questions (no question word), use 'if' or 'whether': 'Is he coming?' → 'I wonder if he is coming.' The final mark follows the outer sentence: 'Do you know where he lives?' ends with a question mark, but 'I don't know where he lives.' ends with a full stop.\n\nMethod: 1) Keep the question word (where, when, why, what, how) – or use if / whether. 2) Put the subject next. 3) Then the verb, in normal order. 4) Remove do / does / did and adjust the verb. 5) Check the end mark.\n\nExample: 'Do you know when ___?' Subject 'the bus', then verb 'leaves' → 'when the bus leaves'.",
+  "example": [
+   "Can you tell me where ___? (is the bank / the bank is)",
+   "'Can you tell me' – the question is inside a sentence.",
+   "Use statement order: subject + verb.",
+   "the bank is."
+  ]
+ },
+ "hi": {
+  "title": "वाक्य के अंदर प्रश्न (Embedded questions): शब्द-क्रम",
+  "idea": "सीधे प्रश्न (direct question) में सामान्य शब्द-क्रम बदल जाता है: सहायक क्रिया कर्ता से आगे आ जाती है। 'Where is the counter?' 'When does the bus leave?' पर जब यही प्रश्न किसी दूसरे वाक्य के अंदर आता है – 'Can you tell me …', 'Do you know …', 'I wonder …', 'He asked …' के बाद – तो वह embedded (indirect) question बन जाता है और सामान्य कथन वाले क्रम में लौट आता है: कर्ता + क्रिया।\n\nइसलिए 'Where is the counter?' बनता है 'Can you tell me where the counter is?', और 'When does the bus leave?' बनता है 'Do you know when the bus leaves?' ध्यान दें: do / does / did हट जाता है और काल (tense) मुख्य क्रिया पर आ जाता है: does leave → leaves, did go → went।\n\nहाँ/ना वाले प्रश्नों (जिनमें प्रश्नवाचक शब्द नहीं) के लिए 'if' या 'whether' लगाएँ: 'Is he coming?' → 'I wonder if he is coming.' अंत का चिह्न बाहर वाले वाक्य से तय होता है: 'Do you know where he lives?' के अंत में प्रश्नचिह्न, पर 'I don't know where he lives.' के अंत में पूर्णविराम।\n\nतरीका: 1) प्रश्नवाचक शब्द (where, when, why, what, how) रखें – या if / whether लगाएँ। 2) उसके बाद कर्ता। 3) फिर क्रिया, सामान्य क्रम में। 4) do / does / did हटाकर क्रिया का रूप ठीक करें। 5) अंत का चिह्न जाँचें।\n\nउदाहरण: 'Do you know when ___?' कर्ता 'the bus', फिर क्रिया 'leaves' → 'when the bus leaves'।",
+  "example": [
+   "Can you tell me where ___? (is the bank / the bank is)",
+   "'Can you tell me' – प्रश्न वाक्य के अंदर है।",
+   "कथन वाला क्रम: कर्ता + क्रिया।",
+   "the bank is।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-25-1",
+   "answer": 1,
+   "en": {
+    "stem": "Can you tell me where ___?",
+    "options": [
+     "is the counter",
+     "the counter is",
+     "counter the is",
+     "the is counter"
+    ],
+    "why": "Can you tell me where the counter is? — Inside a sentence the question takes statement order: subject 'the counter' + verb 'is'.",
+    "alternate": "First answer the question as a statement: 'The counter is there.' Keep that order.",
+    "hint": "After where, put the subject before the verb."
+   },
+   "hi": {
+    "stem": "Can you tell me where ___?",
+    "options": [
+     "is the counter",
+     "the counter is",
+     "counter the is",
+     "the is counter"
+    ],
+    "why": "Can you tell me where the counter is? — वाक्य के अंदर प्रश्न कथन वाला क्रम लेता है: कर्ता 'the counter' + क्रिया 'is'।",
+    "alternate": "पहले उत्तर कथन की तरह बोलें: 'The counter is there.' वही क्रम रखें।",
+    "hint": "where के बाद कर्ता को क्रिया से पहले रखें।"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-25-2",
+   "answer": 0,
+   "en": {
+    "stem": "Do you know when ___?",
+    "options": [
+     "the bus leaves",
+     "the bus does leaves",
+     "does the bus leave",
+     "leaves the bus does"
+    ],
+    "why": "Do you know when the bus leaves? — 'does' disappears in an embedded question, and 'leave' becomes 'leaves'.",
+    "alternate": "Direct: 'When does the bus leave?' Embedded: '… when the bus leaves'.",
+    "hint": "Remove does and give the -s to the verb."
+   },
+   "hi": {
+    "stem": "Do you know when ___?",
+    "options": [
+     "the bus leaves",
+     "the bus does leaves",
+     "does the bus leave",
+     "leaves the bus does"
+    ],
+    "why": "Do you know when the bus leaves? — embedded question में 'does' हट जाता है, और 'leave' बनता है 'leaves'।",
+    "alternate": "सीधा: 'When does the bus leave?' अंदर: '… when the bus leaves'।",
+    "hint": "does हटाएँ और -s क्रिया को दें।"
+   },
+   "level": 2
+  },
+  {
+   "id": "english-25-3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "I don't know what ___.",
+    "options": [
+     "does she want",
+     "wants she",
+     "she does wants",
+     "she wants"
+    ],
+    "why": "Statement order inside the sentence: subject 'she' + verb 'wants'.",
+    "alternate": "'does she want' is question order; 'does wants' uses two verb forms.",
+    "hint": "Subject first, then the verb."
+   },
+   "hi": {
+    "stem": "I don't know what ___.",
+    "options": [
+     "does she want",
+     "wants she",
+     "she does wants",
+     "she wants"
+    ],
+    "why": "वाक्य के अंदर कथन वाला क्रम: कर्ता 'she' + क्रिया 'wants'।",
+    "alternate": "'does she want' प्रश्न वाला क्रम है; 'does wants' में क्रिया के दो रूप हैं।",
+    "hint": "पहले कर्ता, फिर क्रिया।"
+   }
+  },
+  {
+   "id": "english-25-4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Could you tell me ___ the train is late?",
+    "options": [
+     "that",
+     "whether",
+     "what",
+     "does"
+    ],
+    "why": "'Is the train late?' is a yes/no question, so it is joined with 'whether' (or 'if').",
+    "alternate": "Ask: can the answer be yes or no? Then use if / whether.",
+    "hint": "There is no question word in the original question."
+   },
+   "hi": {
+    "stem": "Could you tell me ___ the train is late?",
+    "options": [
+     "that",
+     "whether",
+     "what",
+     "does"
+    ],
+    "why": "'Is the train late?' हाँ/ना वाला प्रश्न है, इसलिए 'whether' (या 'if') से जुड़ता है।",
+    "alternate": "पूछें: क्या उत्तर हाँ या ना हो सकता है? तो if / whether।",
+    "hint": "मूल प्रश्न में कोई प्रश्नवाचक शब्द नहीं है।"
+   }
+  },
+  {
+   "id": "english-25-5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "The officer asked me where ___.",
+    "options": [
+     "did I live",
+     "do I live",
+     "I did lived",
+     "I lived"
+    ],
+    "why": "Reported question in the past: subject 'I' + past verb 'lived'; 'did' is not used.",
+    "alternate": "Direct: 'Where do you live?' Reported: 'where I lived'.",
+    "hint": "'asked' is past – keep the verb in the past too."
+   },
+   "hi": {
+    "stem": "The officer asked me where ___.",
+    "options": [
+     "did I live",
+     "do I live",
+     "I did lived",
+     "I lived"
+    ],
+    "why": "भूतकाल में बताया गया प्रश्न: कर्ता 'I' + भूतकाल क्रिया 'lived'; 'did' नहीं आता।",
+    "alternate": "सीधा: 'Where do you live?' बताया हुआ: 'where I lived'।",
+    "hint": "'asked' भूतकाल है – क्रिया भी भूतकाल में रखें।"
+   }
+  },
+  {
+   "id": "english-25-6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Spot the error: (A) The tourist asked / (B) the guard where / (C) was the museum. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "Inside the sentence the order must be subject + verb: (C) should be 'the museum was'.",
+    "alternate": "Read (B)+(C): 'where was the museum' sounds like a direct question – wrong here.",
+    "hint": "Check the order after where."
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The tourist asked / (B) the guard where / (C) was the museum. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "वाक्य के अंदर क्रम कर्ता + क्रिया होना चाहिए: (C) में 'the museum was' होना चाहिए।",
+    "alternate": "(B)+(C) पढ़ें: 'where was the museum' सीधे प्रश्न जैसा है – यहाँ गलत।",
+    "hint": "where के बाद का क्रम जाँचें।"
+   }
+  },
+  {
+   "id": "english-25-7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Choose the correct indirect speech: She said to him, 'When will you return?'",
+    "options": [
+     "She asked him when will he return.",
+     "She asked him when would he return.",
+     "She said him when he will return.",
+     "She asked him when he would return."
+    ],
+    "why": "'said to' → 'asked'; 'you' → 'he'; 'will' → 'would' (past reporting verb); statement order: 'he would return'.",
+    "alternate": "Check three things: asked, would, subject before verb.",
+    "hint": "What happens to 'will' after a past reporting verb?"
+   },
+   "hi": {
+    "stem": "Choose the correct indirect speech: She said to him, 'When will you return?'",
+    "options": [
+     "She asked him when will he return.",
+     "She asked him when would he return.",
+     "She said him when he will return.",
+     "She asked him when he would return."
+    ],
+    "why": "'said to' → 'asked'; 'you' → 'he'; 'will' → 'would' (रिपोर्ट करने वाली क्रिया भूतकाल); कथन वाला क्रम: 'he would return'।",
+    "alternate": "तीन बातें जाँचें: asked, would, कर्ता क्रिया से पहले।",
+    "hint": "भूतकाल वाली रिपोर्टिंग क्रिया के बाद 'will' का क्या होता है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC tests this in narration (direct to indirect speech), error spotting and sentence improvement. 'He asked me where was I going' is one of the most common exam errors. Polite requests at offices, banks and interviews also use embedded questions ('Could you tell me where the office is?'), so getting the order right helps in real life too.",
+   "examples": [
+    {
+     "text": "I know where the desk is.",
+     "note": "Statement order: subject 'the desk' + verb 'is'."
+    },
+    {
+     "text": "Can you tell me what time the shop opens?",
+     "note": "'does the shop open' → 'the shop opens' (does disappears, -s comes back)."
+    },
+    {
+     "text": "She asked me why I was late.",
+     "note": "'Why were you late?' → subject 'I' comes before 'was'."
+    },
+    {
+     "text": "I wonder whether it will rain today.",
+     "note": "Yes/no question 'Will it rain?' → 'whether it will rain'."
+    },
+    {
+     "text": "Please tell me how much this costs.",
+     "note": "'How much does this cost?' → 'how much this costs'."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "He asked me where was I going. ✗ → He asked me where I was going.",
+     "note": "The most common exam error: the question order stays inside the reported sentence. Put the subject first."
+    },
+    {
+     "text": "Do you know who broke the window?",
+     "note": "When 'who' or 'what' is itself the subject, the order is already subject + verb, so nothing moves: 'Who broke the window?' → 'who broke the window'."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC इसे narration (direct से indirect speech), error spotting और sentence improvement में पूछता है। 'He asked me where was I going' परीक्षा की सबसे आम गलतियों में से एक है। दफ़्तर, बैंक और इंटरव्यू में विनम्र प्रश्न भी इसी तरह पूछे जाते हैं ('Could you tell me where the office is?'), इसलिए सही क्रम असल ज़िंदगी में भी काम आता है।",
+   "examples": [
+    {
+     "text": "I know where the desk is.",
+     "note": "कथन वाला क्रम: कर्ता 'the desk' + क्रिया 'is'।"
+    },
+    {
+     "text": "Can you tell me what time the shop opens?",
+     "note": "'does the shop open' → 'the shop opens' (does हटा, -s लौटा)।"
+    },
+    {
+     "text": "She asked me why I was late.",
+     "note": "'Why were you late?' → कर्ता 'I' क्रिया 'was' से पहले।"
+    },
+    {
+     "text": "I wonder whether it will rain today.",
+     "note": "हाँ/ना प्रश्न 'Will it rain?' → 'whether it will rain'।"
+    },
+    {
+     "text": "Please tell me how much this costs.",
+     "note": "'How much does this cost?' → 'how much this costs'।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "He asked me where was I going. ✗ → He asked me where I was going.",
+     "note": "परीक्षा की सबसे आम गलती: बताए गए वाक्य के अंदर प्रश्न वाला क्रम रह जाता है। कर्ता पहले रखें।"
+    },
+    {
+     "text": "Do you know who broke the window?",
+     "note": "जब 'who' या 'what' खुद कर्ता हो, तो क्रम पहले से कर्ता + क्रिया है, कुछ नहीं हिलता: 'Who broke the window?' → 'who broke the window'।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Inside a sentence, the question becomes a statement",
+    "left": {
+     "title": "Direct question",
+     "items": [
+      "Where is the counter?",
+      "When does the bus leave?",
+      "Is he coming?",
+      "Why did she cry?"
+     ]
+    },
+    "right": {
+     "title": "Embedded question",
+     "items": [
+      "… where the counter is.",
+      "… when the bus leaves.",
+      "… if he is coming.",
+      "… why she cried."
+     ]
+    }
+   },
+   "hi": {
+    "caption": "वाक्य के अंदर प्रश्न, कथन बन जाता है",
+    "left": {
+     "title": "सीधा प्रश्न",
+     "items": [
+      "Where is the counter?",
+      "When does the bus leave?",
+      "Is he coming?",
+      "Why did she cry?"
+     ]
+    },
+    "right": {
+     "title": "अंदर रखा प्रश्न",
+     "items": [
+      "… where the counter is.",
+      "… when the bus leaves.",
+      "… if he is coming.",
+      "… why she cried."
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Can you tell me where ___? (is the bank / the bank is)",
+    "steps": [
+     "'Can you tell me' – the question is inside a sentence.",
+     "Use statement order: subject + verb."
+    ],
+    "answer": "the bank is."
+   },
+   "hi": {
+    "problem": "Can you tell me where ___? (is the bank / the bank is)",
+    "steps": [
+     "'Can you tell me' – प्रश्न वाक्य के अंदर है।",
+     "कथन वाला क्रम: कर्ता + क्रिया।"
+    ],
+    "answer": "the bank is।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Change: What does he want? → I don't know ___.",
+    "steps": [
+     "Keep 'what'.",
+     "Remove 'does'; 'want' becomes 'wants'.",
+     "Subject + verb: he wants."
+    ],
+    "answer": "I don't know what he wants."
+   },
+   "hi": {
+    "problem": "बदलें: What does he want? → I don't know ___.",
+    "steps": [
+     "'what' रखें।",
+     "'does' हटाएँ; 'want' बनता है 'wants'।",
+     "कर्ता + क्रिया: he wants।"
+    ],
+    "answer": "I don't know what he wants."
+   }
+  },
+  {
+   "en": {
+    "problem": "Change: Is the office open? → Could you tell me ___?",
+    "steps": [
+     "No question word – it is a yes/no question.",
+     "Use 'if' or 'whether', then subject + verb."
+    ],
+    "answer": "Could you tell me if (whether) the office is open?"
+   },
+   "hi": {
+    "problem": "बदलें: Is the office open? → Could you tell me ___?",
+    "steps": [
+     "प्रश्नवाचक शब्द नहीं – यह हाँ/ना प्रश्न है।",
+     "'if' या 'whether', फिर कर्ता + क्रिया।"
+    ],
+    "answer": "Could you tell me if (whether) the office is open?"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: She asked me where did I live.",
+    "steps": [
+     "'did I live' is question order.",
+     "Remove 'did'; the past goes onto the verb: lived."
+    ],
+    "answer": "She asked me where I lived."
+   },
+   "hi": {
+    "problem": "गलती खोजें: She asked me where did I live.",
+    "steps": [
+     "'did I live' प्रश्न वाला क्रम है।",
+     "'did' हटाएँ; भूतकाल क्रिया पर: lived।"
+    ],
+    "answer": "She asked me where I lived."
+   }
+  },
+  {
+   "en": {
+    "problem": "Narration: He said to me, 'Why are you late?'",
+    "steps": [
+     "'said to' → 'asked'.",
+     "'you' → 'I' (the speaker is talking to me).",
+     "Past reporting verb: 'are' → 'was'.",
+     "Statement order: I was."
+    ],
+    "answer": "He asked me why I was late."
+   },
+   "hi": {
+    "problem": "Narration: He said to me, 'Why are you late?'",
+    "steps": [
+     "'said to' → 'asked'।",
+     "'you' → 'I' (वह मुझसे बात कर रहा है)।",
+     "रिपोर्ट करने वाली क्रिया भूतकाल में: 'are' → 'was'।",
+     "कथन वाला क्रम: I was।"
+    ],
+    "answer": "He asked me why I was late."
+   }
+  },
+  {
+   "en": {
+    "problem": "Change: Who called you? → Tell me ___.",
+    "steps": [
+     "'Who' is the subject of 'called'.",
+     "The order is already subject + verb – nothing moves."
+    ],
+    "answer": "Tell me who called you."
+   },
+   "hi": {
+    "problem": "बदलें: Who called you? → Tell me ___.",
+    "steps": [
+     "'Who' क्रिया 'called' का कर्ता है।",
+     "क्रम पहले से कर्ता + क्रिया है – कुछ नहीं हिलता।"
+    ],
+    "answer": "Tell me who called you."
+   }
+  }
+ ]
+}

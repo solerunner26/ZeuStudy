@@ -1,0 +1,479 @@
+{
+ "id": "u-english-frequency-adverbs",
+ "subject": "english",
+ "chapter": "comparison",
+ "en": {
+  "title": "Frequency adverbs: where to put always, usually, never",
+  "idea": "Frequency adverbs answer the question 'How often?'. From most to least: always, usually, often, sometimes, rarely / seldom / hardly ever, never. 'I always walk' means every time; 'I never walk' means not even once.\n\nIn a normal statement these words have a fixed place. Rule 1: put the adverb BEFORE an ordinary main verb: 'We usually meet on Fridays.' Rule 2: put it AFTER am, is, are, was or were when that form of be is the only verb: 'He is usually punctual.' Rule 3: when there is a helping verb (have, has, will, can, must, do, does, did…), put it AFTER the first helping verb: 'She has never seen snow.' 'You can always call me.'\n\nMethod: 1) Find the verb group of the sentence. 2) Is it only am/is/are/was/were? Put the adverb after it. 3) Is there a helping verb? Put the adverb after the first helping verb. 4) Otherwise put it just before the main verb. Never put it between a verb and its object: 'I drink always tea' is wrong.\n\nSee one sentence change: 'They are late.' → 'They are often late.' 'They come late.' → 'They often come late.' 'They have come late.' → 'They have often come late.'",
+  "example": [
+   "Put 'often' in the right place: Ravi goes to the library.",
+   "The only verb is 'goes', an ordinary main verb.",
+   "Rule 1: the adverb goes before the main verb.",
+   "Ravi often goes to the library."
+  ]
+ },
+ "hi": {
+  "title": "बारंबारता बताने वाले शब्द (Frequency adverbs): always, usually, never कहाँ रखें",
+  "idea": "Frequency adverbs 'कितनी बार?' का जवाब देते हैं। सबसे ज़्यादा से सबसे कम: always (हमेशा), usually (आमतौर पर), often (अक्सर), sometimes (कभी-कभी), rarely / seldom / hardly ever (शायद ही कभी), never (कभी नहीं)। 'I always walk' यानी हर बार; 'I never walk' यानी एक बार भी नहीं।\n\nसामान्य वाक्य में इन शब्दों की जगह तय होती है। नियम 1: साधारण मुख्य क्रिया से पहले रखें: 'We usually meet on Fridays.' नियम 2: जब am, is, are, was या were अकेली क्रिया हो, तो उसके बाद रखें: 'He is usually punctual.' नियम 3: जब सहायक क्रिया हो (have, has, will, can, must, do, does, did…), तो पहली सहायक क्रिया के बाद रखें: 'She has never seen snow.' 'You can always call me.'\n\nतरीका: 1) वाक्य का क्रिया-समूह खोजें। 2) क्या सिर्फ़ am/is/are/was/were है? तो उसके बाद रखें। 3) क्या सहायक क्रिया है? तो पहली सहायक क्रिया के बाद रखें। 4) नहीं तो मुख्य क्रिया के ठीक पहले रखें। क्रिया और उसके object के बीच कभी न रखें: 'I drink always tea' गलत है।\n\nएक वाक्य बदलते देखें: 'They are late.' → 'They are often late.' 'They come late.' → 'They often come late.' 'They have come late.' → 'They have often come late.'",
+  "example": [
+   "'often' सही जगह रखें: Ravi goes to the library.",
+   "अकेली क्रिया 'goes' है, जो साधारण मुख्य क्रिया है।",
+   "नियम 1: adverb मुख्य क्रिया के पहले।",
+   "Ravi often goes to the library."
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-14-1",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "Choose the neutral word order.",
+    "options": [
+     "Usually meet we on Fridays.",
+     "We on usually meet Fridays.",
+     "We usually meet on Fridays.",
+     "We meet on usually Fridays."
+    ],
+    "why": "'meet' is an ordinary main verb, so 'usually' goes just before it: 'We usually meet on Fridays.' The other options break the normal word order.",
+    "alternate": "Start with the plain sentence 'We meet on Fridays', then slide 'usually' in front of the verb.",
+    "hint": "Is there a helping verb or a lone 'is/are'? If not, the adverb goes before the main verb."
+   },
+   "hi": {
+    "stem": "Choose the neutral word order.",
+    "options": [
+     "Usually meet we on Fridays.",
+     "We on usually meet Fridays.",
+     "We usually meet on Fridays.",
+     "We meet on usually Fridays."
+    ],
+    "why": "'meet' साधारण मुख्य क्रिया है, इसलिए 'usually' उसके ठीक पहले: 'We usually meet on Fridays.' बाकी विकल्पों में शब्दों का क्रम टूट गया है।",
+    "alternate": "पहले सादा वाक्य 'We meet on Fridays' बनाएँ, फिर 'usually' को क्रिया के आगे रखें।",
+    "hint": "क्या सहायक क्रिया या अकेला 'is/are' है? नहीं, तो adverb मुख्य क्रिया से पहले।"
+   }
+  },
+  {
+   "id": "english-14-2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Choose the neutral statement.",
+    "options": [
+     "He usually punctual is.",
+     "He is usually punctual.",
+     "Is usually he punctual.",
+     "Usually punctual he."
+    ],
+    "why": "'is' is the only verb here, so 'usually' comes after it: 'He is usually punctual.'",
+    "alternate": "Say 'He is punctual' first, then put 'usually' right after 'is'.",
+    "hint": "With a lone am/is/are/was/were, the adverb comes after the verb."
+   },
+   "hi": {
+    "stem": "Choose the neutral statement.",
+    "options": [
+     "He usually punctual is.",
+     "He is usually punctual.",
+     "Is usually he punctual.",
+     "Usually punctual he."
+    ],
+    "why": "यहाँ 'is' ही अकेली क्रिया है, इसलिए 'usually' उसके बाद: 'He is usually punctual.'",
+    "alternate": "पहले 'He is punctual' बोलें, फिर 'usually' को 'is' के ठीक बाद रखें।",
+    "hint": "अकेली am/is/are/was/were के साथ adverb क्रिया के बाद आता है।"
+   }
+  },
+  {
+   "id": "english-14-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "My father ___ to work by bus.",
+    "options": [
+     "goes usually",
+     "usually goes",
+     "usually go",
+     "go usually"
+    ],
+    "why": "'goes' is an ordinary verb, so 'usually' comes before it; 'My father' is singular, so 'goes' (not 'go').",
+    "alternate": "Two checks: position (before the main verb) and agreement (he/she → goes).",
+    "hint": "Adverb before an ordinary verb – and check the -es."
+   },
+   "hi": {
+    "stem": "My father ___ to work by bus.",
+    "options": [
+     "goes usually",
+     "usually goes",
+     "usually go",
+     "go usually"
+    ],
+    "why": "'goes' साधारण क्रिया है, इसलिए 'usually' उसके पहले; 'My father' एकवचन है, इसलिए 'goes' ('go' नहीं)।",
+    "alternate": "दो जाँच: जगह (मुख्य क्रिया से पहले) और मेल (he/she → goes)।",
+    "hint": "साधारण क्रिया से पहले adverb – और -es भी देखें।"
+   }
+  },
+  {
+   "id": "english-14-4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "I have seen never a tiger.",
+     "Never I have seen a tiger.",
+     "I have seen a tiger never.",
+     "I have never seen a tiger."
+    ],
+    "why": "With a helping verb ('have'), the adverb goes after the first helper: 'I have never seen a tiger.' 'Never I have…' would need inversion ('Never have I…').",
+    "alternate": "Split the verb group 'have seen' and drop 'never' into the gap.",
+    "hint": "Find the first helping verb."
+   },
+   "hi": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "I have seen never a tiger.",
+     "Never I have seen a tiger.",
+     "I have seen a tiger never.",
+     "I have never seen a tiger."
+    ],
+    "why": "सहायक क्रिया ('have') हो तो adverb पहली सहायक क्रिया के बाद: 'I have never seen a tiger.' 'Never I have…' में inversion ('Never have I…') चाहिए होता।",
+    "alternate": "क्रिया-समूह 'have seen' को अलग करें और बीच में 'never' रखें।",
+    "hint": "पहली सहायक क्रिया खोजें।"
+   }
+  },
+  {
+   "id": "english-14-5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Spot the error: (A) Rohan reads / (B) usually the newspaper / (C) before breakfast. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'usually' has been put between the verb 'reads' and its object 'the newspaper'. Correct: 'Rohan usually reads the newspaper before breakfast.' So the error is in (B).",
+    "alternate": "Remove 'usually' and see that 'reads the newspaper' must stay together.",
+    "hint": "Can anything sit between a verb and its object?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) Rohan reads / (B) usually the newspaper / (C) before breakfast. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'usually' क्रिया 'reads' और उसके object 'the newspaper' के बीच रखा गया है। सही: 'Rohan usually reads the newspaper before breakfast.' इसलिए गलती (B) में है।",
+    "alternate": "'usually' हटाएँ तो दिखेगा कि 'reads the newspaper' साथ रहने चाहिए।",
+    "hint": "क्या क्रिया और object के बीच कुछ आ सकता है?"
+   }
+  },
+  {
+   "id": "english-14-6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Choose the grammatically correct sentence.",
+    "options": [
+     "Seldom we get such a chance.",
+     "Seldom we do get such a chance.",
+     "Seldom get we such a chance.",
+     "Seldom do we get such a chance."
+    ],
+    "why": "When 'seldom' starts the sentence, the helping verb comes before the subject. Simple present uses 'do': 'Seldom do we get such a chance.'",
+    "alternate": "Turn it into a question shape: 'Do we get…?' → 'Seldom do we get…'.",
+    "hint": "Negative adverb first → helper before subject."
+   },
+   "hi": {
+    "stem": "Choose the grammatically correct sentence.",
+    "options": [
+     "Seldom we get such a chance.",
+     "Seldom we do get such a chance.",
+     "Seldom get we such a chance.",
+     "Seldom do we get such a chance."
+    ],
+    "why": "जब 'seldom' से वाक्य शुरू हो, तो सहायक क्रिया कर्ता से पहले आती है। Simple present में 'do' लगता है: 'Seldom do we get such a chance.'",
+    "alternate": "इसे प्रश्न के आकार में सोचें: 'Do we get…?' → 'Seldom do we get…'।",
+    "hint": "नकारात्मक adverb पहले → सहायक क्रिया कर्ता से पहले।"
+   }
+  },
+  {
+   "id": "english-14-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Improve the part in brackets: He [goes hardly ever to the cinema].",
+    "options": [
+     "hardly ever goes to the cinema",
+     "goes to the hardly ever cinema",
+     "hardly goes ever to the cinema",
+     "No improvement"
+    ],
+    "why": "'hardly ever' works as one frequency adverb and goes before the ordinary verb 'goes': 'He hardly ever goes to the cinema.'",
+    "alternate": "Replace 'hardly ever' with 'rarely' and place it: 'He rarely goes…' – same spot.",
+    "hint": "Keep 'hardly ever' together, before the main verb."
+   },
+   "hi": {
+    "stem": "Improve the part in brackets: He [goes hardly ever to the cinema].",
+    "options": [
+     "hardly ever goes to the cinema",
+     "goes to the hardly ever cinema",
+     "hardly goes ever to the cinema",
+     "No improvement"
+    ],
+    "why": "'hardly ever' एक frequency adverb की तरह काम करता है और साधारण क्रिया 'goes' से पहले आता है: 'He hardly ever goes to the cinema.'",
+    "alternate": "'hardly ever' की जगह 'rarely' रखकर देखें: 'He rarely goes…' – वही जगह।",
+    "hint": "'hardly ever' को साथ रखें, मुख्य क्रिया से पहले।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "We use these words all the time to talk about habits and routines. SSC papers test their position in error spotting ('reads usually the paper'), sentence improvement and sentence rearrangement, and harder papers test inversion after never, seldom and hardly ('Seldom do we…'). Knowing three simple position rules turns these into easy marks.",
+   "examples": [
+    {
+     "text": "We usually meet on Fridays.",
+     "note": "'meet' is an ordinary main verb, so 'usually' goes before it."
+    },
+    {
+     "text": "He is always punctual.",
+     "note": "'is' is the only verb, so 'always' comes after it."
+    },
+    {
+     "text": "She has never seen snow.",
+     "note": "Helping verb 'has' + main verb 'seen': the adverb sits after the first helping verb."
+    },
+    {
+     "text": "They don't often eat out.",
+     "note": "In a negative, the adverb comes after don't / doesn't / didn't."
+    },
+    {
+     "text": "My grandfather seldom watches TV.",
+     "note": "'seldom' = rarely. It goes before the main verb, and 'watches' still keeps its -es."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Sometimes I walk to the office.",
+     "note": "'sometimes', 'usually' and 'often' may also start a sentence for emphasis. 'always' and 'never' normally do not start a statement."
+    },
+    {
+     "text": "Always wear a helmet. / Never tell lies.",
+     "note": "In commands (imperatives), 'always' and 'never' come first."
+    },
+    {
+     "text": "Never have I seen such a crowd. / Seldom do we get such a chance.",
+     "note": "When never, seldom, rarely or hardly starts the sentence, the helping verb comes before the subject (inversion)."
+    }
+   ]
+  },
+  "hi": {
+   "why": "आदतें और दिनचर्या बताने के लिए ये शब्द रोज़ इस्तेमाल होते हैं। SSC पेपर में error spotting ('reads usually the paper'), sentence improvement और वाक्य-क्रम वाले प्रश्नों में इनकी जगह पूछी जाती है, और कठिन प्रश्नों में never, seldom, hardly के बाद inversion ('Seldom do we…') आता है। जगह के तीन आसान नियम याद हों तो ये आसान अंक हैं।",
+   "examples": [
+    {
+     "text": "We usually meet on Fridays.",
+     "note": "'meet' साधारण मुख्य क्रिया है, इसलिए 'usually' उसके पहले।"
+    },
+    {
+     "text": "He is always punctual.",
+     "note": "'is' अकेली क्रिया है, इसलिए 'always' उसके बाद।"
+    },
+    {
+     "text": "She has never seen snow.",
+     "note": "सहायक क्रिया 'has' + मुख्य क्रिया 'seen': adverb पहली सहायक क्रिया के बाद।"
+    },
+    {
+     "text": "They don't often eat out.",
+     "note": "नकारात्मक वाक्य में adverb don't / doesn't / didn't के बाद आता है।"
+    },
+    {
+     "text": "My grandfather seldom watches TV.",
+     "note": "'seldom' = शायद ही कभी। यह मुख्य क्रिया से पहले आता है, और 'watches' का -es बना रहता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Sometimes I walk to the office.",
+     "note": "'sometimes', 'usually' और 'often' ज़ोर देने के लिए वाक्य की शुरुआत में भी आ सकते हैं। 'always' और 'never' सामान्य कथन की शुरुआत में आमतौर पर नहीं आते।"
+    },
+    {
+     "text": "Always wear a helmet. / Never tell lies.",
+     "note": "आदेश या सलाह वाले वाक्यों (imperative) में 'always' और 'never' सबसे पहले आते हैं।"
+    },
+    {
+     "text": "Never have I seen such a crowd. / Seldom do we get such a chance.",
+     "note": "जब never, seldom, rarely या hardly से वाक्य शुरू हो, तो सहायक क्रिया कर्ता से पहले आती है (inversion)।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Where the adverb sits when there is a helping verb",
+    "parts": [
+     {
+      "text": "She",
+      "tag": "subject"
+     },
+     {
+      "text": "has",
+      "tag": "first helping verb"
+     },
+     {
+      "text": "never",
+      "tag": "frequency adverb – after the helper"
+     },
+     {
+      "text": "seen",
+      "tag": "main verb"
+     },
+     {
+      "text": "snow.",
+      "tag": "object – nothing comes between verb and object"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "सहायक क्रिया होने पर adverb कहाँ बैठता है",
+    "parts": [
+     {
+      "text": "She",
+      "tag": "कर्ता"
+     },
+     {
+      "text": "has",
+      "tag": "पहली सहायक क्रिया"
+     },
+     {
+      "text": "never",
+      "tag": "frequency adverb – सहायक के बाद"
+     },
+     {
+      "text": "seen",
+      "tag": "मुख्य क्रिया"
+     },
+     {
+      "text": "snow.",
+      "tag": "object – क्रिया और object के बीच कुछ नहीं"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Put 'often' in the right place: Ravi goes to the library.",
+    "steps": [
+     "The only verb is 'goes', an ordinary main verb.",
+     "Rule 1: the adverb goes before the main verb."
+    ],
+    "answer": "Ravi often goes to the library."
+   },
+   "hi": {
+    "problem": "'often' सही जगह रखें: Ravi goes to the library.",
+    "steps": [
+     "अकेली क्रिया 'goes' है, जो साधारण मुख्य क्रिया है।",
+     "नियम 1: adverb मुख्य क्रिया के पहले।"
+    ],
+    "answer": "Ravi often goes to the library."
+   }
+  },
+  {
+   "en": {
+    "problem": "Put 'often' in the right place: The trains are late in winter.",
+    "steps": [
+     "The only verb is 'are', a form of be.",
+     "Rule 2: the adverb goes after a lone be."
+    ],
+    "answer": "The trains are often late in winter."
+   },
+   "hi": {
+    "problem": "'often' सही जगह रखें: The trains are late in winter.",
+    "steps": [
+     "अकेली क्रिया 'are' है, जो be का रूप है।",
+     "नियम 2: अकेली be क्रिया के बाद।"
+    ],
+    "answer": "The trains are often late in winter."
+   }
+  },
+  {
+   "en": {
+    "problem": "Put 'always' in the right place: The answer sheets will be checked twice.",
+    "steps": [
+     "Verb group: 'will be checked' – three words.",
+     "The first helping verb is 'will'.",
+     "Rule 3: the adverb goes after the first helping verb."
+    ],
+    "answer": "The answer sheets will always be checked twice."
+   },
+   "hi": {
+    "problem": "'always' सही जगह रखें: The answer sheets will be checked twice.",
+    "steps": [
+     "क्रिया-समूह: 'will be checked' – तीन शब्द।",
+     "पहली सहायक क्रिया 'will' है।",
+     "नियम 3: adverb पहली सहायक क्रिया के बाद।"
+    ],
+    "answer": "The answer sheets will always be checked twice."
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: (A) My sister drinks / (B) always green tea / (C) after dinner. / (D) No error",
+    "steps": [
+     "'always' sits between the verb 'drinks' and its object 'green tea'.",
+     "That place is never allowed. 'drinks' is an ordinary verb, so 'always' must come before it."
+    ],
+    "answer": "(B) – correct: 'My sister always drinks green tea after dinner.'"
+   },
+   "hi": {
+    "problem": "गलती खोजें: (A) My sister drinks / (B) always green tea / (C) after dinner. / (D) No error",
+    "steps": [
+     "'always' क्रिया 'drinks' और उसके object 'green tea' के बीच बैठा है।",
+     "यह जगह कभी सही नहीं। 'drinks' साधारण क्रिया है, इसलिए 'always' उसके पहले आएगा।"
+    ],
+    "answer": "(B) – सही: 'My sister always drinks green tea after dinner.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Make it negative using 'usually': He takes the bus.",
+    "steps": [
+     "Negative of 'takes' needs the helper 'does not' + base verb 'take'.",
+     "Now there is a helping verb, so 'usually' goes after 'doesn't'."
+    ],
+    "answer": "He doesn't usually take the bus."
+   },
+   "hi": {
+    "problem": "'usually' के साथ नकारात्मक बनाइए: He takes the bus.",
+    "steps": [
+     "'takes' के नकारात्मक में सहायक 'does not' + मूल क्रिया 'take' चाहिए।",
+     "अब सहायक क्रिया है, इसलिए 'usually' 'doesn't' के बाद।"
+    ],
+    "answer": "He doesn't usually take the bus."
+   }
+  },
+  {
+   "en": {
+    "problem": "Choose: Never ___ such a beautiful sunset. (I have seen / have I seen)",
+    "steps": [
+     "The sentence starts with the negative adverb 'Never'.",
+     "Then the helping verb jumps before the subject: have + I."
+    ],
+    "answer": "have I seen – 'Never have I seen such a beautiful sunset.'"
+   },
+   "hi": {
+    "problem": "चुनिए: Never ___ such a beautiful sunset. (I have seen / have I seen)",
+    "steps": [
+     "वाक्य नकारात्मक adverb 'Never' से शुरू होता है।",
+     "तब सहायक क्रिया कर्ता से पहले आ जाती है: have + I।"
+    ],
+    "answer": "have I seen – 'Never have I seen such a beautiful sunset.'"
+   }
+  }
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "id": "u-english-evidence-and-inference",
+ "subject": "english",
+ "chapter": "reading",
+ "en": {
+  "title": "Evidence and inference: what must follow",
+  "idea": "In reading passages and statement–conclusion questions you must separate three things: what the text says (the evidence), what must be true because of it (a valid inference or conclusion), and what only might be true (a guess). SSC asks for the one that MUST follow.\n\nA necessary conclusion stays true whatever the unstated details are. 'Every shortlisted applicant received an email. Noor was shortlisted.' → 'Noor received an email' is certain. 'Noor got the job' is not: the text never says that shortlisted people got jobs. It may be likely, but likely is not certain.\n\nWatch the strong words: all, every, no, none, only. 'All A are B' + 'X is an A' → 'X is B'. 'No A may do B' + 'X is an A' → 'X may not do B'. But 'All A are B' does NOT mean 'All B are A' (all roses are flowers, but not all flowers are roses).\n\nMethod: 1) Underline the facts. 2) Read each option. 3) Ask: 'Could this be false while the facts are still true?' If yes, reject it. 4) Reject options that add new information – feelings, reasons, the future, extra people. 5) Keep the option that the facts force.\n\nExample: 'All passes expired. Mira held a pass.' Could Mira's pass still be valid? No, because every pass expired. So 'Mira's pass expired' must follow.",
+  "example": [
+   "Every student in Class A passed. Ravi is in Class A. What follows?",
+   "'Every student' in Class A includes Ravi.",
+   "Can Ravi have failed? No.",
+   "Ravi passed."
+  ]
+ },
+ "hi": {
+  "title": "प्रमाण और निष्कर्ष: क्या ज़रूर सही है",
+  "idea": "Reading passage और कथन–निष्कर्ष (statement–conclusion) प्रश्नों में तीन चीज़ें अलग करनी होती हैं: पाठ क्या कहता है (प्रमाण, evidence), उसके कारण क्या ज़रूर सही है (सही निष्कर्ष, inference), और क्या सिर्फ़ शायद सही है (अनुमान)। SSC वही पूछता है जो ज़रूर (MUST) निकलता है।\n\nज़रूरी निष्कर्ष वह है जो बिना बताई बातों के बदलने पर भी सही रहे। 'Every shortlisted applicant received an email. Noor was shortlisted.' → 'Noor received an email' पक्का है। 'Noor got the job' पक्का नहीं: पाठ कहीं नहीं कहता कि shortlisted लोगों को नौकरी मिली। ऐसा हो सकता है, पर 'हो सकता है' का अर्थ 'पक्का' नहीं।\n\nमज़बूत शब्दों पर ध्यान दें: all, every, no, none, only। 'All A are B' + 'X is an A' → 'X is B'। 'No A may do B' + 'X is an A' → 'X may not do B'। पर 'All A are B' का अर्थ 'All B are A' नहीं है (सारे गुलाब फूल हैं, पर सारे फूल गुलाब नहीं)।\n\nतरीका: 1) तथ्यों को रेखांकित करें। 2) हर विकल्प पढ़ें। 3) पूछें: 'क्या तथ्य सही रहते हुए यह गलत हो सकता है?' हाँ, तो हटा दें। 4) नई जानकारी जोड़ने वाले विकल्प हटाएँ – भावनाएँ, कारण, भविष्य, नए लोग। 5) वही रखें जिसे तथ्य मजबूर करते हैं।\n\nउदाहरण: 'All passes expired. Mira held a pass.' क्या मीरा का पास अब भी चालू हो सकता है? नहीं, क्योंकि हर पास खत्म हो गया। इसलिए 'Mira's pass expired' ज़रूर निकलता है।",
+  "example": [
+   "Every student in Class A passed. Ravi is in Class A. What follows?",
+   "Class A के 'Every student' में रवि शामिल है।",
+   "क्या रवि फ़ेल हो सकता है? नहीं।",
+   "Ravi passed."
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-30-1",
+   "answer": 2,
+   "en": {
+    "stem": "Every shortlisted applicant received an email. Noor was shortlisted. What follows?",
+    "options": [
+     "Noor got the job.",
+     "Only Noor applied.",
+     "Noor received an email.",
+     "Noor replied immediately."
+    ],
+    "why": "Noor received an email. — Every shortlisted applicant got an email, and Noor was shortlisted, so this must be true.",
+    "alternate": "Test 'Noor got the job': could it be false while the facts stay true? Yes – so reject it.",
+    "hint": "Which option is forced by the word \"every\"?"
+   },
+   "hi": {
+    "stem": "Every shortlisted applicant received an email. Noor was shortlisted. What follows?",
+    "options": [
+     "Noor got the job.",
+     "Only Noor applied.",
+     "Noor received an email.",
+     "Noor replied immediately."
+    ],
+    "why": "Noor received an email. — हर shortlisted उम्मीदवार को email मिला, और नूर shortlisted थी, इसलिए यह ज़रूर सही है।",
+    "alternate": "'Noor got the job' परखें: क्या तथ्य सही रहते हुए यह गलत हो सकता है? हाँ – इसलिए हटा दें।",
+    "hint": "\"every\" शब्द किस विकल्प को मजबूर करता है?"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-30-2",
+   "answer": 1,
+   "en": {
+    "stem": "No vehicles may enter the park. A van is a vehicle. Which statement follows?",
+    "options": [
+     "The park is closed.",
+     "A van may not enter the park.",
+     "All vans are parked outside.",
+     "No one may walk there."
+    ],
+    "why": "A van may not enter the park. — 'No vehicles' includes every vehicle, and a van is a vehicle.",
+    "alternate": "'The park is closed' and 'No one may walk there' go beyond the rule – people on foot are not mentioned.",
+    "hint": "Apply the rule only to what it covers: vehicles."
+   },
+   "hi": {
+    "stem": "No vehicles may enter the park. A van is a vehicle. Which statement follows?",
+    "options": [
+     "The park is closed.",
+     "A van may not enter the park.",
+     "All vans are parked outside.",
+     "No one may walk there."
+    ],
+    "why": "A van may not enter the park. — 'No vehicles' में हर वाहन शामिल है, और वैन एक वाहन है।",
+    "alternate": "'The park is closed' और 'No one may walk there' नियम से आगे जाते हैं – पैदल लोगों की बात ही नहीं है।",
+    "hint": "नियम सिर्फ़ उसी पर लगाएँ जिसके बारे में है: वाहन।"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-30-3",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Only registered members can vote in the club election. Raj voted in the election. What follows?",
+    "options": [
+     "Raj is a registered member.",
+     "Raj is the club president.",
+     "Raj voted for his friend.",
+     "All members voted."
+    ],
+    "why": "'Only registered members can vote', and Raj voted, so he must be a registered member. The other options add facts not given.",
+    "alternate": "'only' works like a gate: anyone who got through must be a member.",
+    "hint": "What does the word 'only' guarantee?"
+   },
+   "hi": {
+    "stem": "Only registered members can vote in the club election. Raj voted in the election. What follows?",
+    "options": [
+     "Raj is a registered member.",
+     "Raj is the club president.",
+     "Raj voted for his friend.",
+     "All members voted."
+    ],
+    "why": "'Only registered members can vote', और राज ने वोट दिया, इसलिए वह registered member होगा ही। बाकी विकल्प ऐसी बातें जोड़ते हैं जो दी नहीं गईं।",
+    "alternate": "'only' एक दरवाज़े की तरह है: जो अंदर पहुँचा वह सदस्य ही है।",
+    "hint": "'only' शब्द किस बात की गारंटी देता है?"
+   }
+  },
+  {
+   "id": "english-30-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "All the books on this shelf are in Hindi. 'Godan' is on this shelf. What follows?",
+    "options": [
+     "All Hindi books are on this shelf.",
+     "'Godan' is a new book.",
+     "'Godan' is in Hindi.",
+     "The shelf is full."
+    ],
+    "why": "Every book on the shelf is in Hindi, and 'Godan' is on the shelf, so it is in Hindi. 'All Hindi books are on this shelf' reverses the 'all' statement.",
+    "alternate": "Pattern: All A are B; X is A → X is B.",
+    "hint": "Apply the rule to the one book named."
+   },
+   "hi": {
+    "stem": "All the books on this shelf are in Hindi. 'Godan' is on this shelf. What follows?",
+    "options": [
+     "All Hindi books are on this shelf.",
+     "'Godan' is a new book.",
+     "'Godan' is in Hindi.",
+     "The shelf is full."
+    ],
+    "why": "शेल्फ़ की हर किताब हिंदी में है, और 'Godan' उसी शेल्फ़ पर है, इसलिए वह हिंदी में है। 'All Hindi books are on this shelf' 'all' वाले कथन को उलट देता है।",
+    "alternate": "ढाँचा: All A are B; X is A → X is B।",
+    "hint": "नियम को उस एक किताब पर लगाएँ।"
+   }
+  },
+  {
+   "id": "english-30-5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Rina is older than Tina. Tina is older than Mina. Which statement must be true?",
+    "options": [
+     "Rina is older than Mina.",
+     "Mina is older than Rina.",
+     "Tina is the oldest.",
+     "Mina and Rina are twins."
+    ],
+    "why": "Chain: Rina > Tina > Mina, so Rina is older than Mina.",
+    "alternate": "Draw the order in a line from oldest to youngest.",
+    "hint": "Put the three names in order."
+   },
+   "hi": {
+    "stem": "Rina is older than Tina. Tina is older than Mina. Which statement must be true?",
+    "options": [
+     "Rina is older than Mina.",
+     "Mina is older than Rina.",
+     "Tina is the oldest.",
+     "Mina and Rina are twins."
+    ],
+    "why": "कड़ी: Rina > Tina > Mina, इसलिए रीना मीना से बड़ी है।",
+    "alternate": "सबसे बड़े से सबसे छोटे तक एक लाइन में क्रम बनाएँ।",
+    "hint": "तीनों नाम क्रम में रखें।"
+   }
+  },
+  {
+   "id": "english-30-6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "All the clerks in this office know typing. Mohan knows typing. What follows?",
+    "options": [
+     "Mohan is a clerk in this office.",
+     "Mohan does not work in this office.",
+     "It cannot be said for certain whether Mohan is a clerk here.",
+     "Everyone who knows typing is a clerk."
+    ],
+    "why": "The rule goes one way: clerk → knows typing. Knowing typing does not make Mohan a clerk, and nothing says he is not one. So it cannot be decided.",
+    "alternate": "Compare: All roses are flowers; a lily is a flower – that does not make it a rose.",
+    "hint": "Can an 'all' statement be read backwards?"
+   },
+   "hi": {
+    "stem": "All the clerks in this office know typing. Mohan knows typing. What follows?",
+    "options": [
+     "Mohan is a clerk in this office.",
+     "Mohan does not work in this office.",
+     "It cannot be said for certain whether Mohan is a clerk here.",
+     "Everyone who knows typing is a clerk."
+    ],
+    "why": "नियम एक तरफ़ा है: clerk → typing आती है। typing आने से मोहन clerk नहीं बन जाता, और यह भी नहीं लिखा कि वह clerk नहीं है। इसलिए तय नहीं कह सकते।",
+    "alternate": "तुलना करें: सारे गुलाब फूल हैं; lily एक फूल है – इससे वह गुलाब नहीं बनती।",
+    "hint": "क्या 'all' वाले कथन को उल्टा पढ़ सकते हैं?"
+   }
+  },
+  {
+   "id": "english-30-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Passage: 'The new bridge cut travel time between the two towns from an hour to twenty minutes. Shops near the old ferry have lost customers.' Which inference is best supported?",
+    "options": [
+     "Many people now use the bridge instead of the ferry.",
+     "The bridge was built by a private company.",
+     "The ferry has been closed by the government.",
+     "Shop owners are planning to move near the bridge."
+    ],
+    "why": "A faster bridge and fewer customers near the ferry together show that people have shifted to the bridge. Who built it, a closure, or shop owners' plans are not mentioned.",
+    "alternate": "Reject every option that brings in a new person or plan.",
+    "hint": "Which option uses both facts and adds nothing new?"
+   },
+   "hi": {
+    "stem": "Passage: 'The new bridge cut travel time between the two towns from an hour to twenty minutes. Shops near the old ferry have lost customers.' Which inference is best supported?",
+    "options": [
+     "Many people now use the bridge instead of the ferry.",
+     "The bridge was built by a private company.",
+     "The ferry has been closed by the government.",
+     "Shop owners are planning to move near the bridge."
+    ],
+    "why": "तेज़ पुल और फ़ेरी के पास कम ग्राहक, दोनों मिलकर दिखाते हैं कि लोग पुल पर चले गए। पुल किसने बनाया, फ़ेरी बंद होना या दुकानदारों की योजना – इनका ज़िक्र नहीं है।",
+    "alternate": "हर वह विकल्प हटाएँ जो कोई नया व्यक्ति या योजना लाता है।",
+    "hint": "कौन-सा विकल्प दोनों तथ्यों का उपयोग करता है और कुछ नया नहीं जोड़ता?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC reading comprehension asks 'Which of the following can be inferred?' or 'What does the author imply?', and trap options always sound true but go beyond the text. Statement–conclusion questions test the same skill. Learning to ask 'Could this be false?' protects you from those traps, and it also helps you check claims you read in news and messages.",
+   "examples": [
+    {
+     "text": "All passes expired. Mira held a pass. → Mira's pass expired.",
+     "note": "The rule covers every pass, so it covers Mira's."
+    },
+    {
+     "text": "No vehicles may enter the park. A van is a vehicle. → A van may not enter the park.",
+     "note": "'No vehicles' includes every vehicle, so the van too."
+    },
+    {
+     "text": "The shop opens only on weekdays. Today is Sunday. → The shop is not open today.",
+     "note": "'only on weekdays' rules out Sunday."
+    },
+    {
+     "text": "Ravi scored more than Sita. Sita scored more than Amit. → Ravi scored more than Amit.",
+     "note": "A chain of comparisons: if Ravi > Sita and Sita > Amit, then Ravi > Amit."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "All roses are flowers. ✗ → All flowers are roses.",
+     "note": "Reversing an 'all' statement is not valid. Many flowers are not roses."
+    },
+    {
+     "text": "Some students passed.",
+     "note": "In reasoning questions this only says at least one passed. It does not prove that some failed – that would be a guess."
+    },
+    {
+     "text": "Noor was shortlisted. → Noor got the job? ✗",
+     "note": "It sounds likely, but likely is not certain. An inference must be forced by the text."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC reading comprehension में 'Which of the following can be inferred?' या 'What does the author imply?' पूछा जाता है, और जाल वाले विकल्प सच लगते हैं पर पाठ से आगे चले जाते हैं। कथन–निष्कर्ष प्रश्न भी यही कौशल जाँचते हैं। 'क्या यह गलत हो सकता है?' पूछने की आदत आपको इन जालों से बचाती है, और खबरों व संदेशों के दावों को परखने में भी मदद करती है।",
+   "examples": [
+    {
+     "text": "All passes expired. Mira held a pass. → Mira's pass expired.",
+     "note": "नियम हर पास पर लागू है, इसलिए मीरा के पास पर भी।"
+    },
+    {
+     "text": "No vehicles may enter the park. A van is a vehicle. → A van may not enter the park.",
+     "note": "'No vehicles' में हर वाहन शामिल है, इसलिए वैन भी।"
+    },
+    {
+     "text": "The shop opens only on weekdays. Today is Sunday. → The shop is not open today.",
+     "note": "'only on weekdays' रविवार को बाहर कर देता है।"
+    },
+    {
+     "text": "Ravi scored more than Sita. Sita scored more than Amit. → Ravi scored more than Amit.",
+     "note": "तुलना की कड़ी: अगर Ravi > Sita और Sita > Amit, तो Ravi > Amit।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "All roses are flowers. ✗ → All flowers are roses.",
+     "note": "'all' वाले कथन को उलटना सही नहीं। बहुत से फूल गुलाब नहीं होते।"
+    },
+    {
+     "text": "Some students passed.",
+     "note": "Reasoning प्रश्नों में इसका अर्थ सिर्फ़ इतना है कि कम से कम एक पास हुआ। इससे यह साबित नहीं होता कि कुछ फ़ेल हुए – वह अनुमान होगा।"
+    },
+    {
+     "text": "Noor was shortlisted. → Noor got the job? ✗",
+     "note": "सुनने में संभव लगता है, पर संभव का अर्थ पक्का नहीं। निष्कर्ष वही जिसे पाठ मजबूर करे।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Test every option the same way",
+    "steps": [
+     "Read the facts only",
+     "Read one option",
+     "Ask: can it be false while the facts stay true?",
+     "Yes → reject it; it is only a guess",
+     "No → it must follow; choose it"
+    ]
+   },
+   "hi": {
+    "caption": "हर विकल्प को एक ही तरह परखें",
+    "steps": [
+     "सिर्फ़ तथ्य पढ़ें",
+     "एक विकल्प पढ़ें",
+     "पूछें: क्या तथ्य सही रहते हुए यह गलत हो सकता है?",
+     "हाँ → हटा दें; यह सिर्फ़ अनुमान है",
+     "नहीं → यह ज़रूर निकलता है; इसे चुनें"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Every student in Class A passed. Ravi is in Class A. What follows?",
+    "steps": [
+     "'Every student' in Class A includes Ravi.",
+     "Can Ravi have failed? No."
+    ],
+    "answer": "Ravi passed."
+   },
+   "hi": {
+    "problem": "Every student in Class A passed. Ravi is in Class A. What follows?",
+    "steps": [
+     "Class A के 'Every student' में रवि शामिल है।",
+     "क्या रवि फ़ेल हो सकता है? नहीं।"
+    ],
+    "answer": "Ravi passed."
+   }
+  },
+  {
+   "en": {
+    "problem": "No mobile phones are allowed in the exam hall. Sita has a mobile phone. What follows? (a) Sita cannot take her phone into the hall. (b) Sita will miss the exam.",
+    "steps": [
+     "'No mobile phones' covers Sita's phone → (a) is forced.",
+     "She can leave the phone outside, so (b) can be false."
+    ],
+    "answer": "(a) – (b) adds something the facts do not say."
+   },
+   "hi": {
+    "problem": "No mobile phones are allowed in the exam hall. Sita has a mobile phone. What follows? (a) Sita cannot take her phone into the hall. (b) Sita will miss the exam.",
+    "steps": [
+     "'No mobile phones' में सीता का फ़ोन भी आता है → (a) पक्का है।",
+     "वह फ़ोन बाहर छोड़ सकती है, इसलिए (b) गलत हो सकता है।"
+    ],
+    "answer": "(a) – (b) ऐसी बात जोड़ता है जो तथ्यों में नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The library lends books only to members. Arjun borrowed a book from the library. What follows?",
+    "steps": [
+     "'only to members' – nobody else can borrow.",
+     "Arjun borrowed one, so he must be a member."
+    ],
+    "answer": "Arjun is a member of the library."
+   },
+   "hi": {
+    "problem": "The library lends books only to members. Arjun borrowed a book from the library. What follows?",
+    "steps": [
+     "'only to members' – कोई और उधार नहीं ले सकता।",
+     "अर्जुन ने किताब ली, इसलिए वह सदस्य होगा ही।"
+    ],
+    "answer": "Arjun is a member of the library."
+   }
+  },
+  {
+   "en": {
+    "problem": "All engineers in this office know Excel. Meena knows Excel. Is Meena an engineer?",
+    "steps": [
+     "The rule goes one way: engineer → knows Excel.",
+     "Others (clerks, managers) may also know Excel."
+    ],
+    "answer": "Cannot be concluded – reversing an \"all\" rule is not valid."
+   },
+   "hi": {
+    "problem": "All engineers in this office know Excel. Meena knows Excel. Is Meena an engineer?",
+    "steps": [
+     "नियम एक तरफ़ा है: engineer → Excel आता है।",
+     "दूसरे लोग (clerk, manager) भी Excel जानते हो सकते हैं।"
+    ],
+    "answer": "तय नहीं कह सकते – \"all\" वाले नियम को उलटना सही नहीं।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The train was cancelled, so the passengers took buses. Which can be inferred? (a) The passengers were angry. (b) The passengers still needed to travel. (c) The railway lost money.",
+    "steps": [
+     "(a) adds feelings – not stated.",
+     "(c) adds money – not stated.",
+     "Taking buses shows they still had to travel."
+    ],
+    "answer": "(b)."
+   },
+   "hi": {
+    "problem": "The train was cancelled, so the passengers took buses. Which can be inferred? (a) The passengers were angry. (b) The passengers still needed to travel. (c) The railway lost money.",
+    "steps": [
+     "(a) भावनाएँ जोड़ता है – लिखा नहीं।",
+     "(c) पैसे की बात जोड़ता है – लिखा नहीं।",
+     "बस लेना बताता है कि उन्हें यात्रा करनी ही थी।"
+    ],
+    "answer": "(b)।"
+   }
+  },
+  {
+   "en": {
+    "problem": "A is taller than B. B is taller than C. Who is the shortest?",
+    "steps": [
+     "Order the chain: A > B > C.",
+     "The last in the chain is the shortest."
+    ],
+    "answer": "C."
+   },
+   "hi": {
+    "problem": "A is taller than B. B is taller than C. Who is the shortest?",
+    "steps": [
+     "कड़ी को क्रम में रखें: A > B > C।",
+     "कड़ी में आखिरी सबसे छोटा।"
+    ],
+    "answer": "C।"
+   }
+  }
+ ]
+}

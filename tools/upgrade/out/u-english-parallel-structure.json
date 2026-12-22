@@ -1,0 +1,479 @@
+{
+ "id": "u-english-parallel-structure",
+ "subject": "english",
+ "chapter": "sentence",
+ "en": {
+  "title": "Parallel structure: matching forms in a list",
+  "idea": "When two or more items are joined by and, or, but, or by pairs like both…and, either…or, neither…nor, not only…but also, every item must have the same grammatical form. This is called parallel structure. All -ing forms: 'filing, taking and greeting'. All base verbs: 'plan, check and book'. All nouns: 'patience, honesty and skill'. All adjectives: 'clean, bright and spacious'.\n\nWhy? A list is like a row of matching boxes. 'She likes cooking, reading and to swim' sounds broken because the last box has a different shape. Correct: 'She likes cooking, reading and swimming.'\n\nMethod: 1) Find the joining word (and, or, but) or the pair (not only…but also). 2) Look at the form of the first item. 3) Make every other item match it. 4) With pairs, the words right after each half must match: 'not only + noun… but also + noun'. 5) Words shared by all items (like 'must' or 'to') can be written once at the start.\n\nIllustration: 'We must plan the route, check the fare and ___ tickets.' The items after 'must' are base verbs (plan, check), so the last one is 'book': 'We must plan the route, check the fare and book tickets.'",
+  "example": [
+   "My hobbies are painting, singing and ___. (dance / dancing)",
+   "Joining word: 'and'.",
+   "Items so far: painting, singing – both -ing.",
+   "dancing"
+  ]
+ },
+ "hi": {
+  "title": "समान बनावट (Parallel structure): सूची में एक जैसे रूप",
+  "idea": "जब दो या ज़्यादा चीज़ें and, or, but से, या both…and, either…or, neither…nor, not only…but also जैसी जोड़ियों से जुड़ी हों, तो हर चीज़ का व्याकरणिक रूप एक जैसा होना चाहिए। इसे parallel structure कहते हैं। सब -ing रूप: 'filing, taking and greeting'। सब मूल क्रियाएँ: 'plan, check and book'। सब संज्ञाएँ: 'patience, honesty and skill'। सब विशेषण: 'clean, bright and spacious'।\n\nक्यों? सूची एक जैसे डिब्बों की कतार जैसी है। 'She likes cooking, reading and to swim' टूटा हुआ लगता है, क्योंकि आख़िरी डिब्बे का आकार अलग है। सही: 'She likes cooking, reading and swimming.'\n\nतरीका: 1) जोड़ने वाला शब्द (and, or, but) या जोड़ी (not only…but also) खोजें। 2) पहली चीज़ का रूप देखें। 3) बाकी हर चीज़ को उसी रूप में लाएँ। 4) जोड़ी में, दोनों हिस्सों के ठीक बाद वाले शब्द एक जैसे हों: 'not only + संज्ञा… but also + संज्ञा'। 5) सब पर लागू होने वाले शब्द (जैसे 'must' या 'to') शुरू में एक बार लिखे जा सकते हैं।\n\nउदाहरण: 'We must plan the route, check the fare and ___ tickets.' 'must' के बाद मूल क्रियाएँ हैं (plan, check), इसलिए आख़िरी भी 'book': 'We must plan the route, check the fare and book tickets.'",
+  "example": [
+   "My hobbies are painting, singing and ___. (dance / dancing)",
+   "जोड़ने वाला शब्द: 'and'।",
+   "अब तक की चीज़ें: painting, singing – दोनों -ing।",
+   "dancing"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-24-1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Her duties include filing papers, taking calls and ___ visitors.",
+    "options": [
+     "to greet",
+     "greeting",
+     "greeted",
+     "greets"
+    ],
+    "why": "The list already has 'filing' and 'taking' (-ing forms), so the third item must be 'greeting': 'filing papers, taking calls and greeting visitors.'",
+    "alternate": "Cover the middle item and compare: 'filing papers and greeting visitors' – same shape.",
+    "hint": "What form are the first two items?"
+   },
+   "hi": {
+    "stem": "Her duties include filing papers, taking calls and ___ visitors.",
+    "options": [
+     "to greet",
+     "greeting",
+     "greeted",
+     "greets"
+    ],
+    "why": "सूची में पहले से 'filing' और 'taking' (-ing रूप) हैं, इसलिए तीसरी चीज़ 'greeting' होगी: 'filing papers, taking calls and greeting visitors.'",
+    "alternate": "बीच वाली चीज़ ढककर तुलना करें: 'filing papers and greeting visitors' – एक जैसा आकार।",
+    "hint": "पहली दो चीज़ें किस रूप में हैं?"
+   }
+  },
+  {
+   "id": "english-24-2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "We must plan the route, check the fare and ___ tickets.",
+    "options": [
+     "book",
+     "to book",
+     "booked",
+     "booking"
+    ],
+    "why": "'must' covers all three verbs, so each is a base form: 'plan the route, check the fare and book tickets.'",
+    "alternate": "Read 'We must book tickets' – it works, so 'book' matches.",
+    "hint": "Which word is shared by all the verbs?"
+   },
+   "hi": {
+    "stem": "We must plan the route, check the fare and ___ tickets.",
+    "options": [
+     "book",
+     "to book",
+     "booked",
+     "booking"
+    ],
+    "why": "'must' तीनों क्रियाओं पर लागू है, इसलिए हर क्रिया मूल रूप में: 'plan the route, check the fare and book tickets.'",
+    "alternate": "'We must book tickets' पढ़ें – सही लगता है, इसलिए 'book' मेल खाता है।",
+    "hint": "कौन-सा शब्द सब क्रियाओं के लिए है?"
+   }
+  },
+  {
+   "id": "english-24-3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "She likes singing, dancing and ___.",
+    "options": [
+     "to paint",
+     "paints",
+     "painted",
+     "painting"
+    ],
+    "why": "The first two items are -ing forms, so the third is 'painting'.",
+    "alternate": "Read it as a row of boxes: singing / dancing / painting.",
+    "hint": "Match the form of the first item."
+   },
+   "hi": {
+    "stem": "She likes singing, dancing and ___.",
+    "options": [
+     "to paint",
+     "paints",
+     "painted",
+     "painting"
+    ],
+    "why": "पहली दो चीज़ें -ing रूप हैं, इसलिए तीसरी 'painting'।",
+    "alternate": "इसे डिब्बों की कतार की तरह पढ़ें: singing / dancing / painting।",
+    "hint": "पहली चीज़ के रूप से मिलाएँ।"
+   }
+  },
+  {
+   "id": "english-24-4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The new manager is honest, hard-working and ___.",
+    "options": [
+     "has kindness",
+     "kind",
+     "a kind man",
+     "kindly"
+    ],
+    "why": "'honest' and 'hard-working' are adjectives after 'is', so the third item must be an adjective too: 'kind'. 'kindly' is an adverb, and 'a kind man' is a noun phrase.",
+    "alternate": "Test each: 'The manager is kind' works best alongside 'is honest'.",
+    "hint": "What part of speech are the first two items?"
+   },
+   "hi": {
+    "stem": "The new manager is honest, hard-working and ___.",
+    "options": [
+     "has kindness",
+     "kind",
+     "a kind man",
+     "kindly"
+    ],
+    "why": "'is' के बाद 'honest' और 'hard-working' विशेषण हैं, इसलिए तीसरी चीज़ भी विशेषण: 'kind'। 'kindly' adverb है, और 'a kind man' संज्ञा-वाक्यांश।",
+    "alternate": "हर विकल्प जाँचें: 'is honest' के साथ 'The manager is kind' सबसे ठीक बैठता है।",
+    "hint": "पहली दो चीज़ें कौन-सा शब्द-भेद हैं?"
+   }
+  },
+  {
+   "id": "english-24-5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "He prefers reading books to ___ television.",
+    "options": [
+     "watch",
+     "watched",
+     "watches",
+     "watching"
+    ],
+    "why": "'prefer X to Y' needs matching forms. X is 'reading' (-ing), so Y is 'watching'.",
+    "alternate": "Also, 'to' here is a preposition, so -ing follows anyway.",
+    "hint": "Compare the two sides of 'to'."
+   },
+   "hi": {
+    "stem": "He prefers reading books to ___ television.",
+    "options": [
+     "watch",
+     "watched",
+     "watches",
+     "watching"
+    ],
+    "why": "'prefer X to Y' में दोनों रूप एक जैसे चाहिए। X 'reading' (-ing) है, इसलिए Y 'watching'।",
+    "alternate": "साथ ही, यहाँ 'to' preposition है, इसलिए वैसे भी -ing आता है।",
+    "hint": "'to' के दोनों तरफ़ तुलना करें।"
+   }
+  },
+  {
+   "id": "english-24-6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Spot the error: (A) The professor not only teaches / (B) English but also / (C) Hindi to the students. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'not only' is followed by a verb (teaches) but 'but also' by a noun (Hindi). Correct: 'The professor teaches not only English but also Hindi…'. The misplaced 'not only' is in (A).",
+    "alternate": "Check what comes right after each half of the pair.",
+    "hint": "not only + ? … but also + ?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The professor not only teaches / (B) English but also / (C) Hindi to the students. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'not only' के बाद क्रिया (teaches) है, पर 'but also' के बाद संज्ञा (Hindi)। सही: 'The professor teaches not only English but also Hindi…'। गलत जगह रखा 'not only' (A) में है।",
+    "alternate": "जोड़ी के हर हिस्से के ठीक बाद क्या आता है, देखें।",
+    "hint": "not only + ? … but also + ?"
+   }
+  },
+  {
+   "id": "english-24-7",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Improve the part in brackets: Our aim is to finish the project, test it [and that we deliver it on time].",
+    "options": [
+     "and delivering it on time",
+     "and that it is delivered on time",
+     "and deliver it on time",
+     "No improvement"
+    ],
+    "why": "The list after 'to' has base verbs: finish, test. The third item must also be a base verb: 'and deliver it on time'.",
+    "alternate": "Read: 'Our aim is to deliver it on time' – the shared 'to' fits.",
+    "hint": "Which word covers all the items?"
+   },
+   "hi": {
+    "stem": "Improve the part in brackets: Our aim is to finish the project, test it [and that we deliver it on time].",
+    "options": [
+     "and delivering it on time",
+     "and that it is delivered on time",
+     "and deliver it on time",
+     "No improvement"
+    ],
+    "why": "'to' के बाद की सूची में मूल क्रियाएँ हैं: finish, test। तीसरी चीज़ भी मूल क्रिया हो: 'and deliver it on time'।",
+    "alternate": "पढ़ें: 'Our aim is to deliver it on time' – साझा 'to' ठीक बैठता है।",
+    "hint": "कौन-सा शब्द सब चीज़ों पर लागू है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Parallel structure makes writing clear and balanced, which matters in letters, essays and descriptive answers. In SSC it appears in error spotting, sentence improvement and fill-in-the-blanks, especially with lists ('and to deliver'), comparisons ('walking to driving') and pairs like 'not only…but also'. Once you learn to compare the items in a list, these errors become easy to see.",
+   "examples": [
+    {
+     "text": "She likes cooking, reading and swimming.",
+     "note": "Three -ing forms in one list."
+    },
+    {
+     "text": "We must plan the route, check the fare and book tickets.",
+     "note": "'must' is shared; all three verbs are base forms."
+    },
+    {
+     "text": "The job needs patience, honesty and skill.",
+     "note": "Three nouns."
+    },
+    {
+     "text": "He wants to rest, eat and sleep.",
+     "note": "'to' is written once and covers all three verbs. Writing 'to' before each is also fine – just do not mix."
+    },
+    {
+     "text": "She is not only clever but also kind.",
+     "note": "After 'not only' an adjective, after 'but also' an adjective."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Wrong: He not only lost his bag but also his phone. Right: He lost not only his bag but also his phone.",
+     "note": "With pairs, place each half just before the matching items. Here both halves must be followed by nouns."
+    },
+    {
+     "text": "Wrong: Walking is better than to run. Right: Walking is better than running.",
+     "note": "Comparisons (than, as, prefer…to) also need matching forms on both sides."
+    },
+    {
+     "text": "Wrong: The room was clean, bright and had a lot of space.",
+     "note": "A list of adjectives cannot end with a clause. Right: 'clean, bright and spacious'."
+    }
+   ]
+  },
+  "hi": {
+   "why": "Parallel structure लेखन को साफ़ और संतुलित बनाता है, जो पत्र, निबंध और descriptive उत्तरों में ज़रूरी है। SSC में यह error spotting, sentence improvement और रिक्त स्थान में आता है, खासकर सूचियों ('and to deliver'), तुलना ('walking to driving') और 'not only…but also' जैसी जोड़ियों के साथ। सूची की चीज़ों की आपस में तुलना करना सीख लें, तो ये गलतियाँ आसानी से दिखेंगी।",
+   "examples": [
+    {
+     "text": "She likes cooking, reading and swimming.",
+     "note": "एक सूची में तीन -ing रूप।"
+    },
+    {
+     "text": "We must plan the route, check the fare and book tickets.",
+     "note": "'must' सबके लिए है; तीनों क्रियाएँ मूल रूप में।"
+    },
+    {
+     "text": "The job needs patience, honesty and skill.",
+     "note": "तीन संज्ञाएँ।"
+    },
+    {
+     "text": "He wants to rest, eat and sleep.",
+     "note": "'to' एक बार लिखा है और तीनों क्रियाओं पर लागू है। हर क्रिया से पहले 'to' लिखना भी ठीक है – बस मिलाएँ नहीं।"
+    },
+    {
+     "text": "She is not only clever but also kind.",
+     "note": "'not only' के बाद विशेषण, 'but also' के बाद भी विशेषण।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Wrong: He not only lost his bag but also his phone. Right: He lost not only his bag but also his phone.",
+     "note": "जोड़ी में हर हिस्सा मेल खाने वाली चीज़ों के ठीक पहले रखें। यहाँ दोनों हिस्सों के बाद संज्ञा चाहिए।"
+    },
+    {
+     "text": "Wrong: Walking is better than to run. Right: Walking is better than running.",
+     "note": "तुलना (than, as, prefer…to) में भी दोनों तरफ़ एक जैसे रूप चाहिए।"
+    },
+    {
+     "text": "Wrong: The room was clean, bright and had a lot of space.",
+     "note": "विशेषणों की सूची किसी उपवाक्य पर खत्म नहीं हो सकती। सही: 'clean, bright and spacious'।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "Every item after the joining word has the same shape",
+    "parts": [
+     {
+      "text": "Her duties include",
+      "tag": "start of the sentence"
+     },
+     {
+      "text": "filing papers,",
+      "tag": "item 1: -ing form"
+     },
+     {
+      "text": "taking calls",
+      "tag": "item 2: -ing form"
+     },
+     {
+      "text": "and",
+      "tag": "joining word"
+     },
+     {
+      "text": "greeting visitors.",
+      "tag": "item 3: -ing form – matches"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "जोड़ने वाले शब्द से जुड़ी हर चीज़ का आकार एक जैसा",
+    "parts": [
+     {
+      "text": "Her duties include",
+      "tag": "वाक्य की शुरुआत"
+     },
+     {
+      "text": "filing papers,",
+      "tag": "चीज़ 1: -ing रूप"
+     },
+     {
+      "text": "taking calls",
+      "tag": "चीज़ 2: -ing रूप"
+     },
+     {
+      "text": "and",
+      "tag": "जोड़ने वाला शब्द"
+     },
+     {
+      "text": "greeting visitors.",
+      "tag": "चीज़ 3: -ing रूप – मेल खाता है"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "My hobbies are painting, singing and ___. (dance / dancing)",
+    "steps": [
+     "Joining word: 'and'.",
+     "Items so far: painting, singing – both -ing."
+    ],
+    "answer": "dancing"
+   },
+   "hi": {
+    "problem": "My hobbies are painting, singing and ___. (dance / dancing)",
+    "steps": [
+     "जोड़ने वाला शब्द: 'and'।",
+     "अब तक की चीज़ें: painting, singing – दोनों -ing।"
+    ],
+    "answer": "dancing"
+   }
+  },
+  {
+   "en": {
+    "problem": "He decided to eat, rest and ___ early. (sleeping / sleep)",
+    "steps": [
+     "'to' is written once before the list.",
+     "eat, rest are base verbs, so the third is a base verb too."
+    ],
+    "answer": "sleep – 'He decided to eat, rest and sleep early.'"
+   },
+   "hi": {
+    "problem": "He decided to eat, rest and ___ early. (sleeping / sleep)",
+    "steps": [
+     "'to' सूची से पहले एक बार लिखा है।",
+     "eat, rest मूल क्रियाएँ हैं, इसलिए तीसरी भी मूल क्रिया।"
+    ],
+    "answer": "sleep – 'He decided to eat, rest and sleep early.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: The coach told us to run fast, jump high and that we should rest well.",
+    "steps": [
+     "Items: 'run fast', 'jump high' – base verbs after 'to'.",
+     "The third item is a full clause 'that we should rest well' – a different shape."
+    ],
+    "answer": "'…to run fast, jump high and rest well.'"
+   },
+   "hi": {
+    "problem": "गलती खोजें: The coach told us to run fast, jump high and that we should rest well.",
+    "steps": [
+     "चीज़ें: 'run fast', 'jump high' – 'to' के बाद मूल क्रियाएँ।",
+     "तीसरी चीज़ पूरा उपवाक्य 'that we should rest well' है – अलग आकार।"
+    ],
+    "answer": "'…to run fast, jump high and rest well.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Improve: He not only lost his bag but also his phone.",
+    "steps": [
+     "After 'not only' comes a verb (lost); after 'but also' a noun (his phone).",
+     "Move 'not only' so that both halves are followed by nouns."
+    ],
+    "answer": "'He lost not only his bag but also his phone.'"
+   },
+   "hi": {
+    "problem": "सुधारिए: He not only lost his bag but also his phone.",
+    "steps": [
+     "'not only' के बाद क्रिया (lost) है; 'but also' के बाद संज्ञा (his phone)।",
+     "'not only' को खिसकाएँ ताकि दोनों हिस्सों के बाद संज्ञा आए।"
+    ],
+    "answer": "'He lost not only his bag but also his phone.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Choose: I prefer walking to ___. (drive / driving)",
+    "steps": [
+     "'prefer X to Y' compares two things.",
+     "X is 'walking' (-ing), so Y must be -ing too."
+    ],
+    "answer": "driving – 'I prefer walking to driving.'"
+   },
+   "hi": {
+    "problem": "चुनिए: I prefer walking to ___. (drive / driving)",
+    "steps": [
+     "'prefer X to Y' दो चीज़ों की तुलना करता है।",
+     "X 'walking' (-ing) है, इसलिए Y भी -ing होगा।"
+    ],
+    "answer": "driving – 'I prefer walking to driving.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Improve: The hall was clean, bright and had a lot of space.",
+    "steps": [
+     "Items: clean, bright – adjectives.",
+     "'had a lot of space' is a verb phrase – it breaks the list.",
+     "Turn it into an adjective: spacious."
+    ],
+    "answer": "'The hall was clean, bright and spacious.'"
+   },
+   "hi": {
+    "problem": "सुधारिए: The hall was clean, bright and had a lot of space.",
+    "steps": [
+     "चीज़ें: clean, bright – विशेषण।",
+     "'had a lot of space' एक क्रिया-वाक्यांश है – सूची तोड़ता है।",
+     "इसे विशेषण में बदलें: spacious।"
+    ],
+    "answer": "'The hall was clean, bright and spacious.'"
+   }
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "id": "u-english-past-perfect",
+ "subject": "english",
+ "chapter": "tenses",
+ "en": {
+  "title": "Past perfect: had + V3 for the earlier past action",
+  "idea": "The past perfect (had + past participle, V3) is the 'past before the past'. When two things happened in the past, it marks the one that happened FIRST. 'When I reached the station, the train had left.' Both happened in the past, but the train left first; I reached later.\n\nSo the rule is: earlier past action → had + V3; later past action → simple past (V2). 'had' is the same for every subject: I had, she had, they had. Signal words that often show two past times: before, after, when, by the time, already, until, by + a past time ('by 5 pm yesterday').\n\nMethod: 1) Find the two past actions. 2) Ask: which happened first? 3) Put the earlier one in had + V3. 4) Put the later one in simple past. 5) If there is only one past action, do not use the past perfect – simple past is enough.\n\nPicture a timeline: [train leaves] ——→ [I reach the station] ——→ now. The left event is the earlier past, so 'the train had left'; the middle one is the simple past, 'I reached'. Compare: 'When I reached, the train left' means it left just as or after I arrived – a different story.",
+  "example": [
+   "When we reached the cinema, the film ___. (started / had started)",
+   "Two past actions: reaching, starting.",
+   "Which was first? The film started before we came in.",
+   "Earlier action → had + V3.",
+   "had started"
+  ]
+ },
+ "hi": {
+  "title": "Past perfect: पहले हुए काम के लिए had + V3",
+  "idea": "Past perfect (had + क्रिया का तीसरा रूप, V3) 'अतीत से भी पहले का अतीत' है। जब अतीत में दो काम हुए हों, तो यह उस काम को बताता है जो पहले हुआ। 'When I reached the station, the train had left.' दोनों काम अतीत में हुए, पर ट्रेन पहले गई; मैं बाद में पहुँचा।\n\nइसलिए नियम: पहले हुआ काम → had + V3; बाद में हुआ काम → simple past (V2)। 'had' हर कर्ता के साथ एक जैसा रहता है: I had, she had, they had। अतीत के दो समय दिखाने वाले संकेत शब्द: before, after, when, by the time, already, until, by + अतीत का समय ('by 5 pm yesterday')।\n\nतरीका: 1) अतीत के दोनों काम खोजें। 2) पूछें: पहले कौन-सा हुआ? 3) पहले वाले को had + V3 में रखें। 4) बाद वाले को simple past में रखें। 5) अगर अतीत का सिर्फ़ एक ही काम है, तो past perfect न लगाएँ – simple past काफ़ी है।\n\nएक समय-रेखा सोचें: [ट्रेन जाती है] ——→ [मैं स्टेशन पहुँचता हूँ] ——→ अभी। बाईं घटना पहले का अतीत है, इसलिए 'the train had left'; बीच वाली simple past है, 'I reached'। तुलना करें: 'When I reached, the train left' का अर्थ है ट्रेन मेरे पहुँचते ही या बाद में गई – यह अलग कहानी है।",
+  "example": [
+   "When we reached the cinema, the film ___. (started / had started)",
+   "अतीत के दो काम: पहुँचना, शुरू होना।",
+   "पहले कौन-सा? हमारे आने से पहले फ़िल्म शुरू हो गई थी।",
+   "पहले वाला काम → had + V3।",
+   "had started"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-07-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "When I reached the station, the train ___.",
+    "options": [
+     "has left",
+     "had left",
+     "leaves",
+     "is leaving"
+    ],
+    "why": "Both actions are past, and the train left first. The earlier past action takes had + V3: 'the train had left'.",
+    "alternate": "'reached' is past, so 'has left' and 'leaves' (present forms) cannot match it.",
+    "hint": "Which happened first?"
+   },
+   "hi": {
+    "stem": "When I reached the station, the train ___.",
+    "options": [
+     "has left",
+     "had left",
+     "leaves",
+     "is leaving"
+    ],
+    "why": "दोनों काम अतीत के हैं, और ट्रेन पहले गई। अतीत का पहला काम had + V3 लेता है: 'the train had left'।",
+    "alternate": "'reached' अतीत है, इसलिए 'has left' और 'leaves' (वर्तमान रूप) मेल नहीं खाते।",
+    "hint": "पहले क्या हुआ?"
+   }
+  },
+  {
+   "id": "english-07-1",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "By the time we arrived yesterday, the bus had already ___.",
+    "options": [
+     "going",
+     "go",
+     "gone",
+     "went"
+    ],
+    "why": "Two past events: the bus went first, we arrived later. The earlier one takes had + V3, and V3 of 'go' is 'gone': 'the bus had already gone.'",
+    "alternate": "go – went – gone: 'went' is V2 and cannot follow 'had'.",
+    "hint": "had + which form of 'go'?"
+   },
+   "hi": {
+    "stem": "By the time we arrived yesterday, the bus had already ___.",
+    "options": [
+     "going",
+     "go",
+     "gone",
+     "went"
+    ],
+    "why": "अतीत की दो घटनाएँ: बस पहले गई, हम बाद में पहुँचे। पहली घटना had + V3 लेती है, और 'go' का V3 'gone' है: 'the bus had already gone.'",
+    "alternate": "go – went – gone: 'went' V2 है और 'had' के बाद नहीं आता।",
+    "hint": "had + 'go' का कौन-सा रूप?"
+   }
+  },
+  {
+   "id": "english-07-2",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Before the audit began, we had ___ every entry twice.",
+    "options": [
+     "check",
+     "checking",
+     "checks",
+     "checked"
+    ],
+    "why": "The checking was complete before the audit began, so had + V3: 'we had checked every entry twice.'",
+    "alternate": "Timeline: checked (first) → audit began (later).",
+    "hint": "After 'had' comes V3."
+   },
+   "hi": {
+    "stem": "Before the audit began, we had ___ every entry twice.",
+    "options": [
+     "check",
+     "checking",
+     "checks",
+     "checked"
+    ],
+    "why": "जाँच audit शुरू होने से पहले पूरी हो चुकी थी, इसलिए had + V3: 'we had checked every entry twice.'",
+    "alternate": "समय-रेखा: checked (पहले) → audit began (बाद में)।",
+    "hint": "'had' के बाद V3 आता है।"
+   }
+  },
+  {
+   "id": "english-07-4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "She ___ the report before the meeting started.",
+    "options": [
+     "has finished",
+     "had finished",
+     "finishes",
+     "had finish"
+    ],
+    "why": "The report was finished before the meeting started (past), so had + V3: 'had finished'. 'had finish' lacks V3.",
+    "alternate": "Timeline: finished (first) → meeting started (later).",
+    "hint": "had + V3 for the earlier action."
+   },
+   "hi": {
+    "stem": "She ___ the report before the meeting started.",
+    "options": [
+     "has finished",
+     "had finished",
+     "finishes",
+     "had finish"
+    ],
+    "why": "रिपोर्ट मीटिंग शुरू होने (अतीत) से पहले पूरी हुई, इसलिए had + V3: 'had finished'। 'had finish' में V3 नहीं है।",
+    "alternate": "समय-रेखा: finished (पहले) → meeting started (बाद में)।",
+    "hint": "पहले वाले काम के लिए had + V3।"
+   }
+  },
+  {
+   "id": "english-07-5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Improve the part in brackets: He told me that he [has already paid] the fee.",
+    "options": [
+     "had already paid",
+     "already pays",
+     "has already been paid",
+     "No improvement"
+    ],
+    "why": "'told' is past, and the paying happened before the telling, so the past perfect is needed: 'He told me that he had already paid the fee.'",
+    "alternate": "In reported speech after a past verb, 'has paid' moves back to 'had paid'.",
+    "hint": "The main verb 'told' is in the past."
+   },
+   "hi": {
+    "stem": "Improve the part in brackets: He told me that he [has already paid] the fee.",
+    "options": [
+     "had already paid",
+     "already pays",
+     "has already been paid",
+     "No improvement"
+    ],
+    "why": "'told' अतीत है, और भुगतान बताने से पहले हुआ, इसलिए past perfect चाहिए: 'He told me that he had already paid the fee.'",
+    "alternate": "अतीत वाली कहने की क्रिया के बाद reported speech में 'has paid' पीछे जाकर 'had paid' बनता है।",
+    "hint": "मुख्य क्रिया 'told' अतीत में है।"
+   }
+  },
+  {
+   "id": "english-07-6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Spot the error: (A) I had visited / (B) my uncle's house / (C) last Sunday. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "There is only one past action with a fixed time 'last Sunday', so the simple past is needed: 'I visited my uncle's house last Sunday.' The error is in (A).",
+    "alternate": "Look for a second, later past action. None → no past perfect.",
+    "hint": "How many past actions are there?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) I had visited / (B) my uncle's house / (C) last Sunday. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "अतीत का एक ही काम है, तय समय 'last Sunday' के साथ, इसलिए simple past चाहिए: 'I visited my uncle's house last Sunday.' गलती (A) में है।",
+    "alternate": "बाद में हुआ कोई दूसरा अतीत का काम खोजें। नहीं है → past perfect नहीं।",
+    "hint": "अतीत के कितने काम हैं?"
+   }
+  },
+  {
+   "id": "english-07-7",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "By the time the fire brigade arrived, the house ___ to ashes.",
+    "options": [
+     "burnt",
+     "has burnt",
+     "is burnt",
+     "had burnt"
+    ],
+    "why": "'By the time … arrived' marks the later past point; the burning was already complete before it, so had + V3: 'had burnt'.",
+    "alternate": "'By the time + past' is a strong signal for had + V3 in the other half.",
+    "hint": "Was the burning finished before they arrived?"
+   },
+   "hi": {
+    "stem": "By the time the fire brigade arrived, the house ___ to ashes.",
+    "options": [
+     "burnt",
+     "has burnt",
+     "is burnt",
+     "had burnt"
+    ],
+    "why": "'By the time … arrived' बाद वाला अतीत का बिंदु है; जलना उससे पहले पूरा हो चुका था, इसलिए had + V3: 'had burnt'।",
+    "alternate": "'By the time + अतीत' दूसरे हिस्से में had + V3 का पक्का संकेत है।",
+    "hint": "क्या उनके आने से पहले जलना पूरा हो चुका था?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Stories, reports and statements about past events need the past perfect to show which thing happened first. SSC tests it in fill-in-the-blanks with 'by the time' and 'before', in error spotting (past perfect wrongly used with 'yesterday' or 'last Sunday'), in sentence improvement and in reported speech ('He said that he had…'). Putting the two events on a timeline solves almost all of them.",
+   "examples": [
+    {
+     "text": "When I reached the station, the train had left.",
+     "note": "First the train left (had left), then I reached (reached)."
+    },
+    {
+     "text": "She had finished her work before the guests arrived.",
+     "note": "Work finished first → had finished; guests came later → arrived."
+    },
+    {
+     "text": "By the time the police arrived, the thieves had escaped.",
+     "note": "'By the time' + simple past, then had + V3 for what was already complete."
+    },
+    {
+     "text": "I realised that I had left my keys at home.",
+     "note": "Leaving the keys came before realising."
+    },
+    {
+     "text": "They had never seen the sea before they visited Goa.",
+     "note": "'never' sits after 'had'; the not-seeing was before the visit."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "He left after he finished / had finished the work.",
+     "note": "With 'before' and 'after', the order is already clear, so the simple past is also correct. Exams usually prefer had + V3 for the earlier action."
+    },
+    {
+     "text": "Wrong: I had gone to Delhi yesterday. Right: I went to Delhi yesterday.",
+     "note": "One past action with a time like yesterday or last week takes the simple past, not had + V3."
+    },
+    {
+     "text": "Wrong: had went, had wrote. Right: had gone, had written.",
+     "note": "After 'had' always use V3, not V2."
+    }
+   ]
+  },
+  "hi": {
+   "why": "कहानियाँ, रिपोर्ट और अतीत की घटनाओं के बयान में यह दिखाने के लिए past perfect चाहिए कि कौन-सा काम पहले हुआ। SSC इसे 'by the time' और 'before' वाले रिक्त स्थान, error spotting ('yesterday' या 'last Sunday' के साथ गलत past perfect), sentence improvement और reported speech ('He said that he had…') में पूछता है। दोनों घटनाओं को समय-रेखा पर रखने से लगभग सब हल हो जाते हैं।",
+   "examples": [
+    {
+     "text": "When I reached the station, the train had left.",
+     "note": "पहले ट्रेन गई (had left), फिर मैं पहुँचा (reached)।"
+    },
+    {
+     "text": "She had finished her work before the guests arrived.",
+     "note": "काम पहले खत्म हुआ → had finished; मेहमान बाद में आए → arrived।"
+    },
+    {
+     "text": "By the time the police arrived, the thieves had escaped.",
+     "note": "'By the time' + simple past, फिर जो पहले पूरा हो चुका उसके लिए had + V3।"
+    },
+    {
+     "text": "I realised that I had left my keys at home.",
+     "note": "चाबी छोड़ना, ध्यान आने से पहले हुआ।"
+    },
+    {
+     "text": "They had never seen the sea before they visited Goa.",
+     "note": "'never' 'had' के बाद आता है; समुद्र न देखना यात्रा से पहले की बात है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "He left after he finished / had finished the work.",
+     "note": "'before' और 'after' के साथ क्रम पहले से साफ़ है, इसलिए simple past भी सही है। परीक्षा में आमतौर पर पहले वाले काम के लिए had + V3 अपेक्षित होता है।"
+    },
+    {
+     "text": "Wrong: I had gone to Delhi yesterday. Right: I went to Delhi yesterday.",
+     "note": "yesterday या last week जैसे समय के साथ अतीत का एक ही काम simple past लेता है, had + V3 नहीं।"
+    },
+    {
+     "text": "Wrong: had went, had wrote. Right: had gone, had written.",
+     "note": "'had' के बाद हमेशा V3, V2 नहीं।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Two past actions: which came first?",
+    "left": {
+     "title": "Happened FIRST → had + V3",
+     "items": [
+      "the train had left",
+      "she had finished her work",
+      "the thieves had escaped"
+     ]
+    },
+    "right": {
+     "title": "Happened LATER → simple past",
+     "items": [
+      "when I reached the station",
+      "before the guests arrived",
+      "by the time the police arrived"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "अतीत के दो काम: पहले कौन-सा?",
+    "left": {
+     "title": "पहले हुआ → had + V3",
+     "items": [
+      "the train had left",
+      "she had finished her work",
+      "the thieves had escaped"
+     ]
+    },
+    "right": {
+     "title": "बाद में हुआ → simple past",
+     "items": [
+      "when I reached the station",
+      "before the guests arrived",
+      "by the time the police arrived"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "When we reached the cinema, the film ___. (started / had started)",
+    "steps": [
+     "Two past actions: reaching, starting.",
+     "Which was first? The film started before we came in.",
+     "Earlier action → had + V3."
+    ],
+    "answer": "had started"
+   },
+   "hi": {
+    "problem": "When we reached the cinema, the film ___. (started / had started)",
+    "steps": [
+     "अतीत के दो काम: पहुँचना, शुरू होना।",
+     "पहले कौन-सा? हमारे आने से पहले फ़िल्म शुरू हो गई थी।",
+     "पहले वाला काम → had + V3।"
+    ],
+    "answer": "had started"
+   }
+  },
+  {
+   "en": {
+    "problem": "Join with 'before': We cooked dinner. Then the guests arrived.",
+    "steps": [
+     "Cooking came first → had cooked.",
+     "Arriving came later → arrived."
+    ],
+    "answer": "'We had cooked dinner before the guests arrived.'"
+   },
+   "hi": {
+    "problem": "'before' से जोड़िए: We cooked dinner. Then the guests arrived.",
+    "steps": [
+     "खाना पहले बना → had cooked।",
+     "आना बाद में हुआ → arrived।"
+    ],
+    "answer": "'We had cooked dinner before the guests arrived.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "He had ___ the letter before lunch. (wrote / written)",
+    "steps": [
+     "After 'had' we need V3.",
+     "write – wrote – written."
+    ],
+    "answer": "written"
+   },
+   "hi": {
+    "problem": "He had ___ the letter before lunch. (wrote / written)",
+    "steps": [
+     "'had' के बाद V3 चाहिए।",
+     "write – wrote – written।"
+    ],
+    "answer": "written"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: I had gone to the market yesterday.",
+    "steps": [
+     "There is only one past action, with 'yesterday'.",
+     "No earlier/later pair → simple past."
+    ],
+    "answer": "'had gone' → 'went': 'I went to the market yesterday.'"
+   },
+   "hi": {
+    "problem": "गलती खोजें: I had gone to the market yesterday.",
+    "steps": [
+     "अतीत का सिर्फ़ एक काम है, 'yesterday' के साथ।",
+     "पहले/बाद की कोई जोड़ी नहीं → simple past।"
+    ],
+    "answer": "'had gone' → 'went': 'I went to the market yesterday.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Improve: By the time the fire brigade came, the house burnt down.",
+    "steps": [
+     "'By the time' + 'came' = the later action.",
+     "The burning was already complete before that → had + V3."
+    ],
+    "answer": "'…the house had burnt down.'"
+   },
+   "hi": {
+    "problem": "सुधारिए: By the time the fire brigade came, the house burnt down.",
+    "steps": [
+     "'By the time' + 'came' = बाद वाला काम।",
+     "जलना उससे पहले ही पूरा हो चुका था → had + V3।"
+    ],
+    "answer": "'…the house had burnt down.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Reported speech: She said, 'I have lost my phone.'",
+    "steps": [
+     "The reporting verb 'said' is in the past.",
+     "The losing happened before she spoke → have lost becomes had lost."
+    ],
+    "answer": "'She said that she had lost her phone.'"
+   },
+   "hi": {
+    "problem": "Reported speech: She said, 'I have lost my phone.'",
+    "steps": [
+     "कहने वाली क्रिया 'said' अतीत में है।",
+     "फ़ोन खोना उसके बोलने से पहले हुआ → have lost बनता है had lost।"
+    ],
+    "answer": "'She said that she had lost her phone.'"
+   }
+  }
+ ]
+}

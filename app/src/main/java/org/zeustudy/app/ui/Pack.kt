@@ -157,7 +157,7 @@ private fun PackHome(model: AppModel, l: Learning, unit: LessonUnit, hindi: Bool
 private fun Notes(unit: LessonUnit, hindi: Boolean) {
     val z = LocalZeu.current
     val side = unit.side(hindi)
-    ClayCard { Text(tr("एक विचार", "The idea"), style = Type.eyebrow, color = z.accentInk); Text(side.idea, style = Type.sentence, color = z.ink) }
+    ClayCard { Text(tr("एक विचार", "The idea"), style = Type.eyebrow, color = z.accentInk); Text(side.idea, style = if (unit.concept != null) Type.body else Type.sentence, color = z.ink) }
     unit.summary?.pick(hindi)?.let { points ->
         ClayCard {
             Text(tr("याद रखें", "Remember"), style = Type.eyebrow, color = z.accentInk)

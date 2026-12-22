@@ -1,0 +1,81 @@
+{
+ "id": "u-english-evidence-and-inference",
+ "subject": "english",
+ "chapter": "reading",
+ "en": {
+  "title": "Evidence and inference",
+  "idea": "A necessary conclusion must follow even when unstated details change.",
+  "example": [
+   "All passes expired. Mira held a pass. → Mira's pass expired."
+  ]
+ },
+ "hi": {
+  "title": "प्रमाण और निष्कर्ष",
+  "idea": "अनिवार्य निष्कर्ष ऐसा हो जो अनकही जानकारी बदलने पर भी सही रहे।",
+  "example": [
+   "All passes expired. Mira held a pass. → Mira's pass expired."
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-30-1",
+   "answer": 2,
+   "en": {
+    "stem": "Every shortlisted applicant received an email. Noor was shortlisted. What follows?",
+    "options": [
+     "Noor got the job.",
+     "Only Noor applied.",
+     "Noor received an email.",
+     "Noor replied immediately."
+    ],
+    "why": "Noor received an email. — A necessary conclusion must follow even when unstated details change.",
+    "alternate": "Reject options that invent a cause, a quantity or a future event.",
+    "hint": "A necessary conclusion must follow even when unstated details change."
+   },
+   "hi": {
+    "stem": "Every shortlisted applicant received an email. Noor was shortlisted. What follows?",
+    "options": [
+     "Noor got the job.",
+     "Only Noor applied.",
+     "Noor received an email.",
+     "Noor replied immediately."
+    ],
+    "why": "Noor received an email. — अनिवार्य निष्कर्ष ऐसा हो जो अनकही जानकारी बदलने पर भी सही रहे।",
+    "alternate": "ऐसे विकल्प हटाएँ जो अपनी ओर से कारण, मात्रा या भविष्य की घटना जोड़ते हैं।",
+    "hint": "अनिवार्य निष्कर्ष ऐसा हो जो अनकही जानकारी बदलने पर भी सही रहे।"
+   }
+  },
+  {
+   "id": "english-30-2",
+   "answer": 1,
+   "en": {
+    "stem": "No vehicles may enter the park. A van is a vehicle. Which statement follows?",
+    "options": [
+     "The park is closed.",
+     "A van may not enter the park.",
+     "All vans are parked outside.",
+     "No one may walk there."
+    ],
+    "why": "A van may not enter the park. — A necessary conclusion must follow even when unstated details change.",
+    "alternate": "Reject options that invent a cause, a quantity or a future event.",
+    "hint": "A necessary conclusion must follow even when unstated details change."
+   },
+   "hi": {
+    "stem": "No vehicles may enter the park. A van is a vehicle. Which statement follows?",
+    "options": [
+     "The park is closed.",
+     "A van may not enter the park.",
+     "All vans are parked outside.",
+     "No one may walk there."
+    ],
+    "why": "A van may not enter the park. — अनिवार्य निष्कर्ष ऐसा हो जो अनकही जानकारी बदलने पर भी सही रहे।",
+    "alternate": "ऐसे विकल्प हटाएँ जो अपनी ओर से कारण, मात्रा या भविष्य की घटना जोड़ते हैं।",
+    "hint": "अनिवार्य निष्कर्ष ऐसा हो जो अनकही जानकारी बदलने पर भी सही रहे।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

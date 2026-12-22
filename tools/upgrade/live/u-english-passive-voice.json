@@ -1,0 +1,81 @@
+{
+ "id": "u-english-passive-voice",
+ "subject": "english",
+ "chapter": "modals_voice",
+ "en": {
+  "title": "Passive voice",
+  "idea": "When the subject receives the action, use a form of be plus the past participle.",
+  "example": [
+   "The clerk stamped the slip. → The slip was stamped."
+  ]
+ },
+ "hi": {
+  "title": "कर्मवाच्य",
+  "idea": "जब कर्ता पर काम किया जा रहा हो, तो be का रूप और क्रिया का तीसरा रूप लगाएँ।",
+  "example": [
+   "The clerk stamped the slip. → The slip was stamped."
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-09-1",
+   "answer": 1,
+   "en": {
+    "stem": "The letter was ___ by the manager.",
+    "options": [
+     "writing",
+     "written",
+     "write",
+     "wrote"
+    ],
+    "why": "The letter was written by the manager. — When the subject receives the action, use a form of be plus the past participle.",
+    "alternate": "Look for the doer after by. Keep the original tense in the helping verb.",
+    "hint": "When the subject receives the action, use a form of be plus the past participle."
+   },
+   "hi": {
+    "stem": "The letter was ___ by the manager.",
+    "options": [
+     "writing",
+     "written",
+     "write",
+     "wrote"
+    ],
+    "why": "The letter was written by the manager. — जब कर्ता पर काम किया जा रहा हो, तो be का रूप और क्रिया का तीसरा रूप लगाएँ।",
+    "alternate": "by के बाद काम करने वाले को पहचानें। सहायक क्रिया में मूल काल बनाए रखें।",
+    "hint": "जब कर्ता पर काम किया जा रहा हो, तो be का रूप और क्रिया का तीसरा रूप लगाएँ।"
+   }
+  },
+  {
+   "id": "english-09-2",
+   "answer": 2,
+   "en": {
+    "stem": "All parcels are ___ by security staff.",
+    "options": [
+     "inspect",
+     "inspecting",
+     "inspected",
+     "inspects"
+    ],
+    "why": "All parcels are inspected by security staff. — When the subject receives the action, use a form of be plus the past participle.",
+    "alternate": "Look for the doer after by. Keep the original tense in the helping verb.",
+    "hint": "When the subject receives the action, use a form of be plus the past participle."
+   },
+   "hi": {
+    "stem": "All parcels are ___ by security staff.",
+    "options": [
+     "inspect",
+     "inspecting",
+     "inspected",
+     "inspects"
+    ],
+    "why": "All parcels are inspected by security staff. — जब कर्ता पर काम किया जा रहा हो, तो be का रूप और क्रिया का तीसरा रूप लगाएँ।",
+    "alternate": "by के बाद काम करने वाले को पहचानें। सहायक क्रिया में मूल काल बनाए रखें।",
+    "hint": "जब कर्ता पर काम किया जा रहा हो, तो be का रूप और क्रिया का तीसरा रूप लगाएँ।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

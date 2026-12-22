@@ -1,0 +1,73 @@
+{
+ "id": "u-english-common-confusions",
+ "subject": "english",
+ "chapter": "vocabulary",
+ "en": {
+  "title": "Common confusions",
+  "idea": "In ordinary usage, accept means receive willingly and except means excluding.",
+  "example": [
+   "I accept all terms except the last one."
+  ]
+ },
+ "hi": {
+  "title": "मिलते शब्दों में अंतर",
+  "idea": "सामान्य प्रयोग में accept का अर्थ स्वीकार करना और except का अर्थ को छोड़कर है।",
+  "example": [
+   "I accept all terms except the last one."
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-27-1",
+   "answer": 1,
+   "en": {
+    "stem": "We ___ your invitation with pleasure.",
+    "options": [
+     "except",
+     "accept"
+    ],
+    "why": "We accept your invitation with pleasure. — In ordinary usage, accept means receive willingly and except means excluding.",
+    "alternate": "Decide whether a person is agreeing or an item is being left out.",
+    "hint": "In ordinary usage, accept means receive willingly and except means excluding."
+   },
+   "hi": {
+    "stem": "We ___ your invitation with pleasure.",
+    "options": [
+     "except",
+     "accept"
+    ],
+    "why": "We accept your invitation with pleasure. — सामान्य प्रयोग में accept का अर्थ स्वीकार करना और except का अर्थ को छोड़कर है।",
+    "alternate": "पहचानें कि व्यक्ति सहमति दे रहा है या सूची से कोई चीज़ हट रही है।",
+    "hint": "सामान्य प्रयोग में accept का अर्थ स्वीकार करना और except का अर्थ को छोड़कर है।"
+   }
+  },
+  {
+   "id": "english-27-2",
+   "answer": 1,
+   "en": {
+    "stem": "All counters ___ the last one are open.",
+    "options": [
+     "accept",
+     "except"
+    ],
+    "why": "All counters except the last one are open. — In ordinary usage, accept means receive willingly and except means excluding.",
+    "alternate": "Decide whether a person is agreeing or an item is being left out.",
+    "hint": "In ordinary usage, accept means receive willingly and except means excluding."
+   },
+   "hi": {
+    "stem": "All counters ___ the last one are open.",
+    "options": [
+     "accept",
+     "except"
+    ],
+    "why": "All counters except the last one are open. — सामान्य प्रयोग में accept का अर्थ स्वीकार करना और except का अर्थ को छोड़कर है।",
+    "alternate": "पहचानें कि व्यक्ति सहमति दे रहा है या सूची से कोई चीज़ हट रही है।",
+    "hint": "सामान्य प्रयोग में accept का अर्थ स्वीकार करना और except का अर्थ को छोड़कर है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

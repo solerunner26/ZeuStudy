@@ -1,0 +1,467 @@
+{
+ "id": "u-english-mass-nouns",
+ "subject": "english",
+ "chapter": "articles_nouns",
+ "en": {
+  "title": "Uncountable (mass) nouns: information, advice, furniture",
+  "idea": "Nouns are of two kinds. Countable nouns name things we can count one by one: one book, two books, a chair, many chairs. Uncountable (mass) nouns name things we see as one mass, not as separate pieces: water, milk, rice, information, advice, furniture, luggage, baggage, equipment, news, scenery, machinery, stationery, homework, traffic.\n\nAn uncountable noun follows four rules. 1) No plural -s: 'informations', 'advices', 'furnitures' are wrong. 2) No 'a' or 'an': 'an advice' is wrong. 3) It takes a singular verb: 'The furniture is new.' 4) Use much, little, some, a lot of, any with it – not many, few, several or a number.\n\nTo count an uncountable noun, put a counting word before it: a piece of advice, two pieces of information, an item of news, a cup of tea, a bag of rice. Now the counting word takes the plural and the verb: 'Two pieces of information were missing.'\n\nMethod: 1) Is the noun on the uncountable list? 2) Remove any 'a/an' and '-s'. 3) Use a singular verb and much / little / some. 4) Need a number? Add 'piece(s) of' or another unit. Example: 'He gave me many advices.' → 'He gave me a lot of advice.' or 'He gave me many pieces of advice.'",
+  "example": [
+   "He bought new ___ for the office. (furniture / furnitures)",
+   "'furniture' is on the uncountable list.",
+   "Uncountable nouns never take -s.",
+   "furniture"
+  ]
+ },
+ "hi": {
+  "title": "अगणनीय संज्ञाएँ (Uncountable nouns): information, advice, furniture",
+  "idea": "संज्ञाएँ दो तरह की होती हैं। गणनीय (countable) संज्ञाएँ वे चीज़ें हैं जिन्हें एक-एक करके गिन सकते हैं: one book, two books, a chair, many chairs। अगणनीय (uncountable / mass) संज्ञाएँ वे चीज़ें हैं जिन्हें हम अलग-अलग टुकड़ों में नहीं, एक ढेर या समूह के रूप में देखते हैं: water, milk, rice, information, advice, furniture, luggage, baggage, equipment, news, scenery, machinery, stationery, homework, traffic।\n\nअगणनीय संज्ञा के चार नियम हैं। 1) बहुवचन -s नहीं: 'informations', 'advices', 'furnitures' गलत हैं। 2) 'a' या 'an' नहीं: 'an advice' गलत है। 3) इसके साथ एकवचन क्रिया: 'The furniture is new.' 4) इसके साथ much, little, some, a lot of, any लगाएँ – many, few, several या कोई संख्या नहीं।\n\nअगणनीय संज्ञा को गिनना हो तो उसके आगे गिनती वाला शब्द लगाएँ: a piece of advice, two pieces of information, an item of news, a cup of tea, a bag of rice। अब बहुवचन और क्रिया गिनती वाले शब्द से चलते हैं: 'Two pieces of information were missing.'\n\nतरीका: 1) क्या संज्ञा अगणनीय सूची में है? 2) 'a/an' और '-s' हटा दें। 3) एकवचन क्रिया और much / little / some लगाएँ। 4) संख्या चाहिए? 'piece(s) of' या कोई और इकाई जोड़ें। उदाहरण: 'He gave me many advices.' → 'He gave me a lot of advice.' या 'He gave me many pieces of advice.'",
+  "example": [
+   "He bought new ___ for the office. (furniture / furnitures)",
+   "'furniture' अगणनीय सूची में है।",
+   "अगणनीय संज्ञा में कभी -s नहीं लगता।",
+   "furniture"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-04-1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "The desk supplied two ___.",
+    "options": [
+     "piece of information",
+     "pieces of information",
+     "informations",
+     "an information"
+    ],
+    "why": "'information' is uncountable, so to count it we use 'pieces of': 'two pieces of information'. 'informations' and 'an information' are wrong, and 'two piece' needs a plural.",
+    "alternate": "Count the unit, not the mass: two pieces, two cups, two bags.",
+    "hint": "Can 'information' take -s? What do we count instead?"
+   },
+   "hi": {
+    "stem": "The desk supplied two ___.",
+    "options": [
+     "piece of information",
+     "pieces of information",
+     "informations",
+     "an information"
+    ],
+    "why": "'information' अगणनीय है, इसलिए गिनने के लिए 'pieces of' लगाते हैं: 'two pieces of information'। 'informations' और 'an information' गलत हैं, और 'two piece' में बहुवचन चाहिए।",
+    "alternate": "ढेर को नहीं, इकाई को गिनें: two pieces, two cups, two bags।",
+    "hint": "क्या 'information' में -s लग सकता है? तो फिर किसे गिनते हैं?"
+   }
+  },
+  {
+   "id": "english-04-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "The furnitures are new.",
+     "The furniture is new.",
+     "The furniture are new.",
+     "The furnitures is new."
+    ],
+    "why": "'furniture' is uncountable: no -s, and it takes a singular verb: 'The furniture is new.'",
+    "alternate": "Think of it as one mass of things → 'is'.",
+    "hint": "Two checks: the -s and the verb."
+   },
+   "hi": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "The furnitures are new.",
+     "The furniture is new.",
+     "The furniture are new.",
+     "The furnitures is new."
+    ],
+    "why": "'furniture' अगणनीय है: -s नहीं, और इसके साथ एकवचन क्रिया: 'The furniture is new.'",
+    "alternate": "इसे चीज़ों का एक समूह मानें → 'is'।",
+    "hint": "दो जाँच: -s और क्रिया।"
+   }
+  },
+  {
+   "id": "english-04-2",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "She gave me ___ about the interview.",
+    "options": [
+     "several advices",
+     "an advice",
+     "some advice",
+     "many advice"
+    ],
+    "why": "'advice' is uncountable: no 'an', no '-s', and not with 'many' or 'several'. 'some advice' is correct.",
+    "alternate": "To count it, say 'a piece of advice' or 'two pieces of advice'.",
+    "hint": "Which word goes with an uncountable noun?"
+   },
+   "hi": {
+    "stem": "She gave me ___ about the interview.",
+    "options": [
+     "several advices",
+     "an advice",
+     "some advice",
+     "many advice"
+    ],
+    "why": "'advice' अगणनीय है: न 'an', न '-s', और न 'many' या 'several' के साथ। 'some advice' सही है।",
+    "alternate": "गिनना हो तो 'a piece of advice' या 'two pieces of advice' कहें।",
+    "hint": "अगणनीय संज्ञा के साथ कौन-सा शब्द आता है?"
+   }
+  },
+  {
+   "id": "english-04-4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "How ___ luggage are you carrying?",
+    "options": [
+     "much",
+     "many",
+     "few",
+     "several"
+    ],
+    "why": "'luggage' is uncountable, so 'how much', not 'how many'.",
+    "alternate": "You would say 'how many bags' but 'how much luggage'.",
+    "hint": "Countable or uncountable?"
+   },
+   "hi": {
+    "stem": "How ___ luggage are you carrying?",
+    "options": [
+     "much",
+     "many",
+     "few",
+     "several"
+    ],
+    "why": "'luggage' अगणनीय है, इसलिए 'how much', 'how many' नहीं।",
+    "alternate": "'how many bags' कहेंगे, पर 'how much luggage'।",
+    "hint": "गणनीय या अगणनीय?"
+   }
+  },
+  {
+   "id": "english-04-5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The news ___ very encouraging.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have been"
+    ],
+    "why": "'news' looks plural because of the -s, but it is uncountable and singular: 'The news is very encouraging.'",
+    "alternate": "Replace 'news' with 'the report': 'The report is…' – singular.",
+    "hint": "Does the -s in 'news' make it plural?"
+   },
+   "hi": {
+    "stem": "The news ___ very encouraging.",
+    "options": [
+     "are",
+     "were",
+     "is",
+     "have been"
+    ],
+    "why": "'news' -s के कारण बहुवचन लगता है, पर यह अगणनीय और एकवचन है: 'The news is very encouraging.'",
+    "alternate": "'news' की जगह 'the report' रखें: 'The report is…' – एकवचन।",
+    "hint": "क्या 'news' का -s उसे बहुवचन बनाता है?"
+   }
+  },
+  {
+   "id": "english-04-6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Spot the error: (A) The police officer / (B) gave us some useful informations / (C) about the route. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'information' is uncountable and never takes -s: 'some useful information'. The error is in (B).",
+    "alternate": "If you need a number: 'two pieces of information'.",
+    "hint": "Check the noun ending in -s."
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The police officer / (B) gave us some useful informations / (C) about the route. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'information' अगणनीय है और इसमें कभी -s नहीं लगता: 'some useful information'। गलती (B) में है।",
+    "alternate": "संख्या चाहिए तो: 'two pieces of information'।",
+    "hint": "-s पर खत्म होने वाली संज्ञा देखें।"
+   }
+  },
+  {
+   "id": "english-04-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Improve the part in brackets: We need [some more equipments] for the laboratory.",
+    "options": [
+     "some more equipment",
+     "some more of equipments",
+     "many more equipment",
+     "No improvement"
+    ],
+    "why": "'equipment' is uncountable: no -s and not with 'many'. 'some more equipment' is correct.",
+    "alternate": "Count it if needed: 'two more pieces of equipment'.",
+    "hint": "Two errors are possible: the -s and the quantity word."
+   },
+   "hi": {
+    "stem": "Improve the part in brackets: We need [some more equipments] for the laboratory.",
+    "options": [
+     "some more equipment",
+     "some more of equipments",
+     "many more equipment",
+     "No improvement"
+    ],
+    "why": "'equipment' अगणनीय है: न -s, न 'many' के साथ। 'some more equipment' सही है।",
+    "alternate": "गिनना हो तो: 'two more pieces of equipment'।",
+    "hint": "दो गलतियाँ संभव: -s और मात्रा वाला शब्द।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Indian students often say 'informations', 'luggages' or 'an advice' because the Hindi words can be counted. SSC error-spotting questions use exactly these nouns again and again (information, advice, furniture, luggage, equipment, scenery, news), along with many/much and the verb that agrees. Learn the list and the four rules and you will catch these errors at once.",
+   "examples": [
+    {
+     "text": "She gave me some advice.",
+     "note": "'advice' is uncountable: no 'an', no '-s'; use 'some'."
+    },
+    {
+     "text": "Two pieces of information were missing.",
+     "note": "'pieces' does the counting, so the verb is plural 'were'."
+    },
+    {
+     "text": "The furniture in this room is new.",
+     "note": "One mass of furniture → singular verb 'is'."
+    },
+    {
+     "text": "How much luggage do you have?",
+     "note": "'luggage' is uncountable, so 'much', not 'many'."
+    },
+    {
+     "text": "The news is good.",
+     "note": "'news' ends in -s but is singular and uncountable."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "I need some paper. / I bought a paper.",
+     "note": "Some nouns change meaning: 'paper' (material) is uncountable, but 'a paper' means a newspaper and is countable."
+    },
+    {
+     "text": "Two teas, please.",
+     "note": "In ordering food and drink, 'two teas' means two cups of tea. This is everyday speech; in exam sentences keep the rules above."
+    },
+    {
+     "text": "less water, fewer bottles",
+     "note": "Use 'less' with uncountable nouns and 'fewer' with countable plurals."
+    }
+   ]
+  },
+  "hi": {
+   "why": "भारतीय विद्यार्थी अक्सर 'informations', 'luggages' या 'an advice' बोल देते हैं, क्योंकि हिंदी में इन्हें गिना जा सकता है। SSC के error spotting प्रश्न बार-बार यही संज्ञाएँ (information, advice, furniture, luggage, equipment, scenery, news) many/much और क्रिया के मेल के साथ पूछते हैं। सूची और चार नियम याद कर लें, तो ये गलतियाँ तुरंत पकड़ में आएँगी।",
+   "examples": [
+    {
+     "text": "She gave me some advice.",
+     "note": "'advice' अगणनीय है: न 'an', न '-s'; 'some' लगाएँ।"
+    },
+    {
+     "text": "Two pieces of information were missing.",
+     "note": "गिनती 'pieces' कर रहा है, इसलिए क्रिया बहुवचन 'were'।"
+    },
+    {
+     "text": "The furniture in this room is new.",
+     "note": "furniture एक समूह है → एकवचन क्रिया 'is'।"
+    },
+    {
+     "text": "How much luggage do you have?",
+     "note": "'luggage' अगणनीय है, इसलिए 'much', 'many' नहीं।"
+    },
+    {
+     "text": "The news is good.",
+     "note": "'news' के अंत में -s है, फिर भी यह एकवचन और अगणनीय है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "I need some paper. / I bought a paper.",
+     "note": "कुछ संज्ञाओं का अर्थ बदल जाता है: 'paper' (काग़ज़) अगणनीय है, पर 'a paper' यानी अख़बार, जो गणनीय है।"
+    },
+    {
+     "text": "Two teas, please.",
+     "note": "खाना-पीना मँगाते समय 'two teas' का अर्थ है दो कप चाय। यह बोलचाल है; परीक्षा वाले वाक्यों में ऊपर के नियम ही मानें।"
+    },
+    {
+     "text": "less water, fewer bottles",
+     "note": "अगणनीय संज्ञा के साथ 'less' और गणनीय बहुवचन के साथ 'fewer'।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Countable vs uncountable nouns",
+    "left": {
+     "title": "Countable",
+     "items": [
+      "a chair / two chairs",
+      "many suggestions, a few tips",
+      "The chairs are new."
+     ]
+    },
+    "right": {
+     "title": "Uncountable",
+     "items": [
+      "furniture (no a, no -s) / two pieces of furniture",
+      "much advice, a little information",
+      "The furniture is new."
+     ]
+    }
+   },
+   "hi": {
+    "caption": "गणनीय बनाम अगणनीय संज्ञाएँ",
+    "left": {
+     "title": "गणनीय (Countable)",
+     "items": [
+      "a chair / two chairs",
+      "many suggestions, a few tips",
+      "The chairs are new."
+     ]
+    },
+    "right": {
+     "title": "अगणनीय (Uncountable)",
+     "items": [
+      "furniture (न a, न -s) / two pieces of furniture",
+      "much advice, a little information",
+      "The furniture is new."
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "He bought new ___ for the office. (furniture / furnitures)",
+    "steps": [
+     "'furniture' is on the uncountable list.",
+     "Uncountable nouns never take -s."
+    ],
+    "answer": "furniture"
+   },
+   "hi": {
+    "problem": "He bought new ___ for the office. (furniture / furnitures)",
+    "steps": [
+     "'furniture' अगणनीय सूची में है।",
+     "अगणनीय संज्ञा में कभी -s नहीं लगता।"
+    ],
+    "answer": "furniture"
+   }
+  },
+  {
+   "en": {
+    "problem": "The information you gave ___ very useful. (was / were)",
+    "steps": [
+     "Subject: 'the information' – uncountable.",
+     "Uncountable nouns take a singular verb."
+    ],
+    "answer": "was"
+   },
+   "hi": {
+    "problem": "The information you gave ___ very useful. (was / were)",
+    "steps": [
+     "कर्ता: 'the information' – अगणनीय।",
+     "अगणनीय संज्ञा के साथ एकवचन क्रिया।"
+    ],
+    "answer": "was"
+   }
+  },
+  {
+   "en": {
+    "problem": "Give me two ___. (advices / pieces of advice)",
+    "steps": [
+     "'advice' cannot take a number or -s.",
+     "Add a counting word: pieces of."
+    ],
+    "answer": "pieces of advice – 'Give me two pieces of advice.'"
+   },
+   "hi": {
+    "problem": "Give me two ___. (advices / pieces of advice)",
+    "steps": [
+     "'advice' के साथ संख्या या -s नहीं लग सकता।",
+     "गिनती वाला शब्द जोड़ें: pieces of।"
+    ],
+    "answer": "pieces of advice – 'Give me two pieces of advice.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "We do not have ___ equipment in the lab. (many / much)",
+    "steps": [
+     "'equipment' is uncountable.",
+     "Uncountable → much / little."
+    ],
+    "answer": "much"
+   },
+   "hi": {
+    "problem": "We do not have ___ equipment in the lab. (many / much)",
+    "steps": [
+     "'equipment' अगणनीय है।",
+     "अगणनीय → much / little।"
+    ],
+    "answer": "much"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: (A) The tourists / (B) had many luggages / (C) with them. / (D) No error",
+    "steps": [
+     "'luggage' is uncountable: no -s.",
+     "And 'many' cannot go with it."
+    ],
+    "answer": "(B) – correct: 'had a lot of luggage'."
+   },
+   "hi": {
+    "problem": "गलती खोजें: (A) The tourists / (B) had many luggages / (C) with them. / (D) No error",
+    "steps": [
+     "'luggage' अगणनीय है: -s नहीं।",
+     "और इसके साथ 'many' नहीं आता।"
+    ],
+    "answer": "(B) – सही: 'had a lot of luggage'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Improve: He gave me an useful information.",
+    "steps": [
+     "'information' cannot take 'a' or 'an'.",
+     "Drop the article, or count it with 'a piece of'.",
+     "'useful' starts with a 'you' sound, so it is 'a useful', not 'an useful'."
+    ],
+    "answer": "'He gave me some useful information.' or 'He gave me a useful piece of information.'"
+   },
+   "hi": {
+    "problem": "सुधारिए: He gave me an useful information.",
+    "steps": [
+     "'information' के साथ 'a' या 'an' नहीं आता।",
+     "article हटाएँ, या 'a piece of' से गिनें।",
+     "'useful' की शुरुआत 'यू' ध्वनि से है, इसलिए 'a useful', 'an useful' नहीं।"
+    ],
+    "answer": "'He gave me some useful information.' या 'He gave me a useful piece of information.'"
+   }
+  }
+ ]
+}

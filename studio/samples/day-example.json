@@ -1,51 +1,1247 @@
-{"day":1,
-"title":["Four anchors on the map","मानचित्र के चार लंगर"],
-"idea":["Think of India as a big wall and four monuments as the nails that hold the picture up. Once the nails are in, every other monument can hang near one of them.\n\nNorth: the Taj Mahal in Agra. Shah Jahan built this white marble tomb for his wife Mumtaz Mahal, beside the Yamuna.\n\nWest: the Gateway of India in Mumbai. This arch faces the sea and marks a royal visit. Years later the last British troops left through it, so an arch of welcome became an arch of goodbye.\n\nSouth: the Charminar in Hyderabad. The name is the answer: char means four, minar means tower.\n\nEast: the Victoria Memorial in Kolkata. It is also white marble, so people confuse it with the Taj. The Taj is a tomb, the Memorial is a museum.","भारत को एक बड़ी दीवार मानिए और चार स्मारकों को वे कीलें, जिन पर पूरी तस्वीर टिकी है। कीलें लग गईं, तो हर दूसरा स्मारक इनमें से किसी एक के पास टाँगा जा सकता है।\n\nउत्तर: आगरा का ताजमहल। शाहजहाँ ने यमुना किनारे सफ़ेद संगमरमर का यह मक़बरा अपनी पत्नी मुमताज़ महल के लिए बनवाया।\n\nपश्चिम: मुंबई का गेटवे ऑफ़ इंडिया। समुद्र की ओर देखता यह मेहराब एक शाही यात्रा की याद में बना। बरसों बाद आख़िरी ब्रिटिश सैनिक इसी से होकर लौटे, यानी स्वागत का द्वार विदाई का द्वार बन गया।\n\nदक्षिण: हैदराबाद का चारमीनार। नाम में ही उत्तर है: चार मीनारें।\n\nपूर्व: कोलकाता का विक्टोरिया मेमोरियल। यह भी सफ़ेद संगमरमर का है, इसलिए लोग इसे ताज समझ लेते हैं। ताज मक़बरा है, मेमोरियल संग्रहालय है।"],
-"idea_src":[[1,"fix four of them on the map"],[1,"The last British troops to leave independent India passed through it"],[1,"Two white marble buildings are easy to mix up"]],
-"example":[["Clue: white marble, but not a tomb. Which monument is it?","संकेत: सफ़ेद संगमरमर, पर मक़बरा नहीं। कौन-सा स्मारक है?"],["Two of today's monuments are white marble: the Taj Mahal and the Victoria Memorial.","आज के दो स्मारक सफ़ेद संगमरमर के हैं: ताजमहल और विक्टोरिया मेमोरियल।"],["The Taj Mahal is a tomb, so it is ruled out.","ताजमहल मक़बरा है, इसलिए वह हट गया।"],["Answer: the Victoria Memorial in Kolkata.","उत्तर: कोलकाता का विक्टोरिया मेमोरियल।"]],
-"summary":[["Taj Mahal: Agra, tomb built by Shah Jahan.","ताजमहल: आगरा, शाहजहाँ का बनवाया मक़बरा।"],["Gateway of India: Mumbai, arch for a royal visit.","गेटवे ऑफ़ इंडिया: मुंबई, शाही यात्रा की याद का मेहराब।"],["Charminar: Hyderabad, four minarets.","चारमीनार: हैदराबाद, चार मीनारें।"],["Victoria Memorial: Kolkata, now a museum.","विक्टोरिया मेमोरियल: कोलकाता, अब संग्रहालय।"]],
-"tricks":[{"name":["Tomb or museum?","मक़बरा या संग्रहालय?"],"steps":["See white marble, then ask: tomb or museum? Tomb means Taj. Museum means Memorial.","सफ़ेद संगमरमर दिखे तो पूछिए: मक़बरा या संग्रहालय? मक़बरा यानी ताज। संग्रहालय यानी मेमोरियल।"],"why":["The stone is the same in both, so the use of the building decides.","दोनों में पत्थर एक जैसा है, इसलिए इमारत का काम ही फ़ैसला करता है।"],"fails":["It does not help when the clue is only a city or a year.","जब संकेत में केवल शहर या वर्ष हो, तब यह काम नहीं आता।"]}],
-"terms":[
-[["Taj Mahal","ताजमहल"],["White marble tomb in Agra","आगरा का सफ़ेद संगमरमर का मक़बरा"],[1,"It is a white marble mausoleum on the bank of the Yamuna"]],
-[["Gateway of India","गेटवे ऑफ़ इंडिया"],["Arch on the Mumbai seafront","मुंबई के समुद्र तट का मेहराब"],[1,"stands on the seafront of Mumbai"]],
-[["Charminar","चारमीनार"],["Four minarets in Hyderabad","हैदराबाद की चार मीनारें"],[1,"Its name means four minarets"]],
-[["Victoria Memorial","विक्टोरिया मेमोरियल"],["Marble hall, now a museum","संगमरमर का भवन, अब संग्रहालय"],[1,"It is a white marble hall built in memory of Queen Victoria"]],
-[["Shah Jahan","शाहजहाँ"],["Built the Taj Mahal","ताजमहल बनवाया"],[1,"The Mughal emperor Shah Jahan"]],
-[["Muhammad Quli Qutb Shah","मुहम्मद कुली क़ुतुब शाह"],["Built the Charminar","चारमीनार बनवाया"],[1,"Muhammad Quli Qutb Shah built"]],
-[["Lord Curzon","लॉर्ड कर्ज़न"],["Proposed the Victoria Memorial","विक्टोरिया मेमोरियल का प्रस्ताव रखा"],[1,"Lord Curzon proposed it"]],
-[["Who was Mumtaz Mahal?","मुमताज़ महल कौन थीं?"],["Shah Jahan's wife","शाहजहाँ की पत्नी"],[1,"in memory of his wife Mumtaz Mahal"]],
-[["When did the Taj Mahal join the UNESCO list?","ताजमहल यूनेस्को सूची में कब आया?"],["1983","1983"],[1,"It joined the UNESCO World Heritage List in 1983"]],
-[["When was the Charminar built?","चारमीनार कब बना?"],["1591","1591"],[1,"Qutb Shah built it in 1591"]],
-[["When was the Gateway of India completed?","गेटवे ऑफ़ इंडिया कब पूरा हुआ?"],["1924","1924"],[1,"It was completed in 1924"]],
-[["When did the Victoria Memorial open?","विक्टोरिया मेमोरियल कब खुला?"],["1921","1921"],[1,"it opened in 1921"]]],
-"truths":[
-{"s":["The Taj Mahal stands in Uttar Pradesh.","ताजमहल उत्तर प्रदेश में है।"],"a":true,"why":["It is in Agra, Uttar Pradesh.","यह उत्तर प्रदेश के आगरा में है।"],"src":[1,"The Taj Mahal stands in Agra, Uttar Pradesh"]},
-{"s":["The Charminar is in Mumbai.","चारमीनार मुंबई में है।"],"a":false,"why":["The Charminar is in Hyderabad.","चारमीनार हैदराबाद में है।"],"src":[1,"The Charminar stands in Hyderabad, Telangana"]},
-{"s":["The Victoria Memorial is a tomb.","विक्टोरिया मेमोरियल एक मक़बरा है।"],"a":false,"why":["It is a museum. The Taj Mahal is the tomb.","यह संग्रहालय है। मक़बरा ताजमहल है।"],"src":[1,"Memorial is a museum in Kolkata"]},
-{"s":["The Gateway of India was completed in 1911.","गेटवे ऑफ़ इंडिया 1911 में पूरा हुआ।"],"a":false,"why":["The royal visit was in 1911. The arch was completed in 1924.","शाही यात्रा 1911 में हुई थी। मेहराब 1924 में पूरा हुआ।"],"src":[1,"It was completed in 1924"]},
-{"s":["Work on the Taj Mahal began about 1632.","ताजमहल का काम लगभग 1632 में शुरू हुआ।"],"a":true,"why":["The notes give about 1632 as the start.","नोट्स में शुरुआत लगभग 1632 बताई गई है।"],"src":[1,"Work began about 1632"]},
-{"s":["The Taj Mahal is on the bank of the Yamuna.","ताजमहल यमुना के किनारे है।"],"a":true,"why":["It stands beside the Yamuna in Agra.","यह आगरा में यमुना के किनारे है।"],"src":[1,"on the bank of the Yamuna"]},
-{"s":["Akbar built the Charminar.","चारमीनार अकबर ने बनवाया।"],"a":false,"why":["Muhammad Quli Qutb Shah built it.","इसे मुहम्मद कुली क़ुतुब शाह ने बनवाया।"],"src":[1,"Muhammad Quli Qutb Shah built"]},
-{"s":["The Victoria Memorial is in West Bengal.","विक्टोरिया मेमोरियल पश्चिम बंगाल में है।"],"a":true,"why":["It is in Kolkata, West Bengal.","यह पश्चिम बंगाल के कोलकाता में है।"],"src":[1,"The Victoria Memorial stands in Kolkata, West Bengal"]}],
-"questions":[
-{"q":["Who built the Taj Mahal?","ताजमहल किसने बनवाया?"],"o":[["Shah Jahan","शाहजहाँ"],["Lord Curzon","लॉर्ड कर्ज़न"],["King George V","जॉर्ज पंचम"],["Muhammad Quli Qutb Shah","मुहम्मद कुली क़ुतुब शाह"]],"why":["Shah Jahan had it made for his wife.","शाहजहाँ ने इसे अपनी पत्नी की याद में बनवाया।"],"alt":["Link the two names: Shah Jahan and Mumtaz Mahal, the emperor and his wife.","दो नाम जोड़िए: शाहजहाँ और मुमताज़ महल, बादशाह और उनकी पत्नी।"],"hint":["He was a Mughal emperor.","वे मुग़ल बादशाह थे।"],"src":[1,"The Mughal emperor Shah Jahan"]},
-{"q":["The Taj Mahal was built in memory of whom?","ताजमहल किसकी याद में बना?"],"o":[["Mumtaz Mahal","मुमताज़ महल"],["Queen Victoria","महारानी विक्टोरिया"],["Queen Mary","महारानी मैरी"],["Shah Jahan","शाहजहाँ"]],"why":["It was built for Mumtaz Mahal, the wife of Shah Jahan.","यह शाहजहाँ की पत्नी मुमताज़ महल के लिए बना।"],"alt":["A tomb remembers a person. This one remembers the emperor's wife.","मक़बरा किसी की याद में बनता है। यह बादशाह की पत्नी की याद में है।"],"hint":["Her name also has Mahal in it.","उनके नाम में भी महल आता है।"],"src":[1,"in memory of his wife Mumtaz Mahal"]},
-{"q":["Beside which river is the Taj Mahal?","ताजमहल किस नदी के किनारे है?"],"o":[["Yamuna","यमुना"],["Ganga","गंगा"],["Narmada","नर्मदा"],["Godavari","गोदावरी"]],"why":["The Taj Mahal stands on the bank of the Yamuna.","ताजमहल यमुना के किनारे खड़ा है।"],"alt":["Agra lies on the Yamuna, so its famous tomb does too.","आगरा यमुना पर बसा है, इसलिए उसका मक़बरा भी वहीं है।"],"hint":["Think of the river of Agra.","आगरा की नदी सोचिए।"],"src":[1,"on the bank of the Yamuna"]},
-{"q":["In which year did the Taj Mahal join the UNESCO World Heritage List?","ताजमहल यूनेस्को विश्व धरोहर सूची में किस वर्ष आया?"],"o":[["1983","1983"],["1924","1924"],["1948","1948"],["1921","1921"]],"why":["It joined the list in 1983.","यह 1983 में सूची में आया।"],"alt":["The other three years belong to the Gateway of India and the Victoria Memorial.","बाक़ी तीन वर्ष गेटवे ऑफ़ इंडिया और विक्टोरिया मेमोरियल के हैं।"],"hint":["It is the latest of the four years.","यह चारों में सबसे बाद का वर्ष है।"],"src":[1,"It joined the UNESCO World Heritage List in 1983"]},
-{"q":["In which city is the Gateway of India?","गेटवे ऑफ़ इंडिया किस शहर में है?"],"o":[["Mumbai","मुंबई"],["Kolkata","कोलकाता"],["Hyderabad","हैदराबाद"],["Agra","आगरा"]],"why":["It stands on the seafront of Mumbai.","यह मुंबई के समुद्र तट पर है।"],"alt":["A gateway to the sea needs a sea city on the west coast.","समुद्र की ओर खुलता द्वार पश्चिमी तट के शहर में होगा।"],"hint":["Think of the west coast.","पश्चिमी तट सोचिए।"],"src":[1,"stands on the seafront of Mumbai"]},
-{"q":["Why was the Gateway of India built?","गेटवे ऑफ़ इंडिया क्यों बनाया गया?"],"o":[["To mark a royal visit","शाही यात्रा की याद में"],["To be a tomb","मक़बरे के लिए"],["To hold a library","पुस्तकालय के लिए"],["To guard a palace","महल की रक्षा के लिए"]],"why":["It marks the visit of King George V and Queen Mary.","यह जॉर्ज पंचम और महारानी मैरी की यात्रा की याद में है।"],"alt":["Picture a welcome arch put up for important guests.","ख़ास मेहमानों के स्वागत का द्वार सोचिए।"],"hint":["Guests came by sea.","मेहमान समुद्र से आए थे।"],"src":[1,"mark the visit of King George V and Queen Mary"]},
-{"q":["In which year was the Gateway of India completed?","गेटवे ऑफ़ इंडिया किस वर्ष पूरा हुआ?"],"o":[["1924","1924"],["1911","1911"],["1948","1948"],["1591","1591"]],"why":["The visit was in 1911, but the arch was completed in 1924.","यात्रा 1911 में हुई, पर मेहराब 1924 में पूरा हुआ।"],"alt":["First the visit, then the building. So the year must be after 1911.","पहले यात्रा, फिर निर्माण। इसलिए वर्ष 1911 के बाद का होगा।"],"hint":["It is after the royal visit.","यह शाही यात्रा के बाद का वर्ष है।"],"src":[1,"It was completed in 1924"]},
-{"q":["Who passed through the Gateway of India in 1948?","1948 में गेटवे ऑफ़ इंडिया से कौन गुज़रा?"],"o":[["The last British troops","आख़िरी ब्रिटिश सैनिक"],["Shah Jahan's army","शाहजहाँ की सेना"],["Queen Victoria","महारानी विक्टोरिया"],["Lord Curzon","लॉर्ड कर्ज़न"]],"why":["The last British troops left independent India through it.","आज़ाद भारत से आख़िरी ब्रिटिश सैनिक इसी से होकर गए।"],"alt":["The arch of welcome became an arch of goodbye.","स्वागत का द्वार विदाई का द्वार बन गया।"],"hint":["India was already independent.","भारत तब आज़ाद हो चुका था।"],"src":[1,"The last British troops to leave independent India"]},
-{"q":["In which city is the Charminar?","चारमीनार किस शहर में है?"],"o":[["Hyderabad","हैदराबाद"],["Mumbai","मुंबई"],["Agra","आगरा"],["Kolkata","कोलकाता"]],"why":["The Charminar stands in Hyderabad, Telangana.","चारमीनार तेलंगाना के हैदराबाद में है।"],"alt":["It is the southern nail in our picture.","यह हमारी तस्वीर की दक्षिणी कील है।"],"hint":["It is in Telangana.","यह तेलंगाना में है।"],"src":[1,"The Charminar stands in Hyderabad, Telangana"]},
-{"q":["Who built the Charminar?","चारमीनार किसने बनवाया?"],"o":[["Muhammad Quli Qutb Shah","मुहम्मद कुली क़ुतुब शाह"],["Shah Jahan","शाहजहाँ"],["Lord Curzon","लॉर्ड कर्ज़न"],["King George V","जॉर्ज पंचम"]],"why":["It is the work of Muhammad Quli Qutb Shah, from 1591.","इसे 1591 में मुहम्मद कुली क़ुतुब शाह ने बनवाया।"],"alt":["Shah Jahan belongs to Agra and Curzon to Kolkata, so they do not fit.","शाहजहाँ आगरा से और कर्ज़न कोलकाता से जुड़े हैं, इसलिए वे ठीक नहीं।"],"hint":["His name has Quli in it.","उनके नाम में कुली आता है।"],"src":[1,"Muhammad Quli Qutb Shah built"]},
-{"q":["What does the name Charminar mean?","चारमीनार नाम का अर्थ क्या है?"],"o":[["Four minarets","चार मीनारें"],["White marble","सफ़ेद संगमरमर"],["Sea gate","समुद्री द्वार"],["Royal tomb","शाही मक़बरा"]],"why":["It means four minarets. There is one on every corner.","नाम का अर्थ है चार मीनारें, हर कोने पर एक।"],"alt":["Split the word: char and minar.","शब्द तोड़िए: चार और मीनार।"],"hint":["Say the name slowly.","नाम धीरे-धीरे बोलिए।"],"src":[1,"Its name means four minarets"]},
-{"q":["In which city is the Victoria Memorial?","विक्टोरिया मेमोरियल किस शहर में है?"],"o":[["Kolkata","कोलकाता"],["Mumbai","मुंबई"],["Agra","आगरा"],["Hyderabad","हैदराबाद"]],"why":["It stands in Kolkata, West Bengal.","यह पश्चिम बंगाल के कोलकाता में है।"],"alt":["It is the eastern nail in our picture.","यह हमारी तस्वीर की पूर्वी कील है।"],"hint":["Think of the east.","पूर्व दिशा सोचिए।"],"src":[1,"The Victoria Memorial stands in Kolkata"]},
-{"q":["What is the Victoria Memorial used as now?","विक्टोरिया मेमोरियल अब किस काम आता है?"],"o":[["A museum","संग्रहालय"],["A tomb","मक़बरा"],["A fort","क़िला"],["A railway station","रेलवे स्टेशन"]],"why":["The marble hall is now a museum.","संगमरमर का यह भवन अब संग्रहालय है।"],"alt":["Memorial and museum both start with M.","मेमोरियल में घूमने वाले पुरानी चीज़ें देखने आते हैं।"],"hint":["People visit it to see old things.","लोग यहाँ पुरानी चीज़ें देखने आते हैं।"],"src":[1,"Memorial is a museum in Kolkata"]},
-{"q":["Who proposed the Victoria Memorial?","विक्टोरिया मेमोरियल का प्रस्ताव किसने रखा?"],"o":[["Lord Curzon","लॉर्ड कर्ज़न"],["Shah Jahan","शाहजहाँ"],["Queen Mary","महारानी मैरी"],["Mumtaz Mahal","मुमताज़ महल"]],"why":["The idea came from Lord Curzon. The doors opened in 1921.","लॉर्ड कर्ज़न ने प्रस्ताव रखा और यह 1921 में खुला।"],"alt":["A memorial to a British queen was the idea of a British lord.","ब्रिटिश महारानी के स्मारक का विचार एक ब्रिटिश लॉर्ड का था।"],"hint":["He was a British lord.","वे एक ब्रिटिश लॉर्ड थे।"],"src":[1,"Lord Curzon proposed it"]},
-{"q":["Which two of these monuments are both white marble?","इनमें से कौन-से दो स्मारक सफ़ेद संगमरमर के हैं?"],"o":[["Taj Mahal and Victoria Memorial","ताजमहल और विक्टोरिया मेमोरियल"],["Charminar and Gateway of India","चारमीनार और गेटवे ऑफ़ इंडिया"],["Taj Mahal and Charminar","ताजमहल और चारमीनार"],["Gateway of India and Victoria Memorial","गेटवे ऑफ़ इंडिया और विक्टोरिया मेमोरियल"]],"why":["Both are white marble, which is why people mix them up.","दोनों सफ़ेद संगमरमर के हैं, इसीलिए लोग इन्हें मिला देते हैं।"],"alt":["One is a tomb and the other a museum, but the stone is the same.","एक मक़बरा है और दूसरा संग्रहालय, पर पत्थर एक है।"],"hint":["Think of the tomb and the museum.","मक़बरा और संग्रहालय सोचिए।"],"src":[1,"Two white marble buildings are easy to mix up"]},
-{"q":["Which of these was built first?","इनमें से सबसे पहले कौन बना?"],"o":[["Charminar","चारमीनार"],["Taj Mahal","ताजमहल"],["Victoria Memorial","विक्टोरिया मेमोरियल"],["Gateway of India","गेटवे ऑफ़ इंडिया"]],"why":["The Charminar was built in 1591. The other three came later.","चारमीनार 1591 में बना। बाक़ी तीनों बाद में बने।"],"alt":["Put the years in order: 1591, 1632, 1921, 1924.","वर्षों को क्रम में रखिए: 1591, 1632, 1921, 1924।"],"hint":["Its year begins with 15.","इसका वर्ष 15 से शुरू होता है।"],"src":[1,"Qutb Shah built it in 1591"]}],
-"activity":{"board":"india","title":["Pin the four anchors","चार लंगर लगाइए"],"targets":[
-{"label":["Taj Mahal","ताजमहल"],"clue":["The marble tomb in Agra","आगरा का संगमरमर का मक़बरा"],"x":78.0,"y":27.2,"src":[8,"Taj Mahal: 27.2 N, 78.0 E"]},
-{"label":["Gateway of India","गेटवे ऑफ़ इंडिया"],"clue":["The arch facing the sea","समुद्र की ओर देखता मेहराब"],"x":72.8,"y":18.9,"src":[8,"Gateway of India: 18.9 N, 72.8 E"]},
-{"label":["Charminar","चारमीनार"],"clue":["Four minarets","चार मीनारें"],"x":78.5,"y":17.4,"src":[8,"Charminar: 17.4 N, 78.5 E"]},
-{"label":["Victoria Memorial","विक्टोरिया मेमोरियल"],"clue":["The marble museum in the east","पूर्व का संगमरमर का संग्रहालय"],"x":88.3,"y":22.5,"src":[8,"Victoria Memorial: 22.5 N, 88.3 E"]}]}}
+{
+ "day": 1,
+ "title": [
+  "Four anchors on the map",
+  "मानचित्र के चार लंगर"
+ ],
+ "idea": [
+  "Think of India as a big wall and four monuments as the nails that hold the picture up. Once the nails are in, every other monument can hang near one of them.\n\nNorth: the Taj Mahal in Agra. Shah Jahan built this white marble tomb for his wife Mumtaz Mahal, beside the Yamuna.\n\nWest: the Gateway of India in Mumbai. This arch faces the sea and marks a royal visit. Years later the last British troops left through it, so an arch of welcome became an arch of goodbye.\n\nSouth: the Charminar in Hyderabad. The name is the answer: char means four, minar means tower.\n\nEast: the Victoria Memorial in Kolkata. It is also white marble, so people confuse it with the Taj. The Taj is a tomb, the Memorial is a museum.",
+  "भारत को एक बड़ी दीवार मानिए और चार स्मारकों को वे कीलें, जिन पर पूरी तस्वीर टिकी है। कीलें लग गईं, तो हर दूसरा स्मारक इनमें से किसी एक के पास टाँगा जा सकता है।\n\nउत्तर: आगरा का ताजमहल। शाहजहाँ ने यमुना किनारे सफ़ेद संगमरमर का यह मक़बरा अपनी पत्नी मुमताज़ महल के लिए बनवाया।\n\nपश्चिम: मुंबई का गेटवे ऑफ़ इंडिया। समुद्र की ओर देखता यह मेहराब एक शाही यात्रा की याद में बना। बरसों बाद आख़िरी ब्रिटिश सैनिक इसी से होकर लौटे, यानी स्वागत का द्वार विदाई का द्वार बन गया।\n\nदक्षिण: हैदराबाद का चारमीनार। नाम में ही उत्तर है: चार मीनारें।\n\nपूर्व: कोलकाता का विक्टोरिया मेमोरियल। यह भी सफ़ेद संगमरमर का है, इसलिए लोग इसे ताज समझ लेते हैं। ताज मक़बरा है, मेमोरियल संग्रहालय है।"
+ ],
+ "idea_src": [
+  [
+   1,
+   "fix four of them on the map"
+  ],
+  [
+   1,
+   "The last British troops to leave independent India passed through it"
+  ],
+  [
+   1,
+   "Two white marble buildings are easy to mix up"
+  ]
+ ],
+ "summary": [
+  [
+   "Taj Mahal: Agra, tomb built by Shah Jahan.",
+   "ताजमहल: आगरा, शाहजहाँ का बनवाया मक़बरा।"
+  ],
+  [
+   "Gateway of India: Mumbai, arch for a royal visit.",
+   "गेटवे ऑफ़ इंडिया: मुंबई, शाही यात्रा की याद का मेहराब।"
+  ],
+  [
+   "Charminar: Hyderabad, four minarets.",
+   "चारमीनार: हैदराबाद, चार मीनारें।"
+  ],
+  [
+   "Victoria Memorial: Kolkata, now a museum.",
+   "विक्टोरिया मेमोरियल: कोलकाता, अब संग्रहालय।"
+  ]
+ ],
+ "tricks": [
+  {
+   "name": [
+    "Tomb or museum?",
+    "मक़बरा या संग्रहालय?"
+   ],
+   "steps": [
+    "See white marble, then ask: tomb or museum? Tomb means Taj. Museum means Memorial.",
+    "सफ़ेद संगमरमर दिखे तो पूछिए: मक़बरा या संग्रहालय? मक़बरा यानी ताज। संग्रहालय यानी मेमोरियल।"
+   ],
+   "why": [
+    "The stone is the same in both, so the use of the building decides.",
+    "दोनों में पत्थर एक जैसा है, इसलिए इमारत का काम ही फ़ैसला करता है।"
+   ],
+   "fails": [
+    "It does not help when the clue is only a city or a year.",
+    "जब संकेत में केवल शहर या वर्ष हो, तब यह काम नहीं आता।"
+   ]
+  }
+ ],
+ "terms": [
+  [
+   [
+    "Taj Mahal",
+    "ताजमहल"
+   ],
+   [
+    "White marble tomb in Agra",
+    "आगरा का सफ़ेद संगमरमर का मक़बरा"
+   ],
+   [
+    1,
+    "It is a white marble mausoleum on the bank of the Yamuna"
+   ]
+  ],
+  [
+   [
+    "Gateway of India",
+    "गेटवे ऑफ़ इंडिया"
+   ],
+   [
+    "Arch on the Mumbai seafront",
+    "मुंबई के समुद्र तट का मेहराब"
+   ],
+   [
+    1,
+    "stands on the seafront of Mumbai"
+   ]
+  ],
+  [
+   [
+    "Charminar",
+    "चारमीनार"
+   ],
+   [
+    "Four minarets in Hyderabad",
+    "हैदराबाद की चार मीनारें"
+   ],
+   [
+    1,
+    "Its name means four minarets"
+   ]
+  ],
+  [
+   [
+    "Victoria Memorial",
+    "विक्टोरिया मेमोरियल"
+   ],
+   [
+    "Marble hall, now a museum",
+    "संगमरमर का भवन, अब संग्रहालय"
+   ],
+   [
+    1,
+    "It is a white marble hall built in memory of Queen Victoria"
+   ]
+  ],
+  [
+   [
+    "Shah Jahan",
+    "शाहजहाँ"
+   ],
+   [
+    "Built the Taj Mahal",
+    "ताजमहल बनवाया"
+   ],
+   [
+    1,
+    "The Mughal emperor Shah Jahan"
+   ]
+  ],
+  [
+   [
+    "Muhammad Quli Qutb Shah",
+    "मुहम्मद कुली क़ुतुब शाह"
+   ],
+   [
+    "Built the Charminar",
+    "चारमीनार बनवाया"
+   ],
+   [
+    1,
+    "Muhammad Quli Qutb Shah built"
+   ]
+  ],
+  [
+   [
+    "Lord Curzon",
+    "लॉर्ड कर्ज़न"
+   ],
+   [
+    "Proposed the Victoria Memorial",
+    "विक्टोरिया मेमोरियल का प्रस्ताव रखा"
+   ],
+   [
+    1,
+    "Lord Curzon proposed it"
+   ]
+  ],
+  [
+   [
+    "Who was Mumtaz Mahal?",
+    "मुमताज़ महल कौन थीं?"
+   ],
+   [
+    "Shah Jahan's wife",
+    "शाहजहाँ की पत्नी"
+   ],
+   [
+    1,
+    "in memory of his wife Mumtaz Mahal"
+   ]
+  ],
+  [
+   [
+    "When did the Taj Mahal join the UNESCO list?",
+    "ताजमहल यूनेस्को सूची में कब आया?"
+   ],
+   [
+    "1983",
+    "1983"
+   ],
+   [
+    1,
+    "It joined the UNESCO World Heritage List in 1983"
+   ]
+  ],
+  [
+   [
+    "When was the Charminar built?",
+    "चारमीनार कब बना?"
+   ],
+   [
+    "1591",
+    "1591"
+   ],
+   [
+    1,
+    "Qutb Shah built it in 1591"
+   ]
+  ],
+  [
+   [
+    "When was the Gateway of India completed?",
+    "गेटवे ऑफ़ इंडिया कब पूरा हुआ?"
+   ],
+   [
+    "1924",
+    "1924"
+   ],
+   [
+    1,
+    "It was completed in 1924"
+   ]
+  ],
+  [
+   [
+    "When did the Victoria Memorial open?",
+    "विक्टोरिया मेमोरियल कब खुला?"
+   ],
+   [
+    "1921",
+    "1921"
+   ],
+   [
+    1,
+    "it opened in 1921"
+   ]
+  ]
+ ],
+ "truths": [
+  {
+   "s": [
+    "The Taj Mahal stands in Uttar Pradesh.",
+    "ताजमहल उत्तर प्रदेश में है।"
+   ],
+   "a": true,
+   "why": [
+    "It is in Agra, Uttar Pradesh.",
+    "यह उत्तर प्रदेश के आगरा में है।"
+   ],
+   "src": [
+    1,
+    "The Taj Mahal stands in Agra, Uttar Pradesh"
+   ]
+  },
+  {
+   "s": [
+    "The Charminar is in Mumbai.",
+    "चारमीनार मुंबई में है।"
+   ],
+   "a": false,
+   "why": [
+    "The Charminar is in Hyderabad.",
+    "चारमीनार हैदराबाद में है।"
+   ],
+   "src": [
+    1,
+    "The Charminar stands in Hyderabad, Telangana"
+   ]
+  },
+  {
+   "s": [
+    "The Victoria Memorial is a tomb.",
+    "विक्टोरिया मेमोरियल एक मक़बरा है।"
+   ],
+   "a": false,
+   "why": [
+    "It is a museum. The Taj Mahal is the tomb.",
+    "यह संग्रहालय है। मक़बरा ताजमहल है।"
+   ],
+   "src": [
+    1,
+    "Memorial is a museum in Kolkata"
+   ]
+  },
+  {
+   "s": [
+    "The Gateway of India was completed in 1911.",
+    "गेटवे ऑफ़ इंडिया 1911 में पूरा हुआ।"
+   ],
+   "a": false,
+   "why": [
+    "The royal visit was in 1911. The arch was completed in 1924.",
+    "शाही यात्रा 1911 में हुई थी। मेहराब 1924 में पूरा हुआ।"
+   ],
+   "src": [
+    1,
+    "It was completed in 1924"
+   ]
+  },
+  {
+   "s": [
+    "Work on the Taj Mahal began about 1632.",
+    "ताजमहल का काम लगभग 1632 में शुरू हुआ।"
+   ],
+   "a": true,
+   "why": [
+    "The notes give about 1632 as the start.",
+    "नोट्स में शुरुआत लगभग 1632 बताई गई है।"
+   ],
+   "src": [
+    1,
+    "Work began about 1632"
+   ]
+  },
+  {
+   "s": [
+    "The Taj Mahal is on the bank of the Yamuna.",
+    "ताजमहल यमुना के किनारे है।"
+   ],
+   "a": true,
+   "why": [
+    "It stands beside the Yamuna in Agra.",
+    "यह आगरा में यमुना के किनारे है।"
+   ],
+   "src": [
+    1,
+    "on the bank of the Yamuna"
+   ]
+  },
+  {
+   "s": [
+    "Akbar built the Charminar.",
+    "चारमीनार अकबर ने बनवाया।"
+   ],
+   "a": false,
+   "why": [
+    "Muhammad Quli Qutb Shah built it.",
+    "इसे मुहम्मद कुली क़ुतुब शाह ने बनवाया।"
+   ],
+   "src": [
+    1,
+    "Muhammad Quli Qutb Shah built"
+   ]
+  },
+  {
+   "s": [
+    "The Victoria Memorial is in West Bengal.",
+    "विक्टोरिया मेमोरियल पश्चिम बंगाल में है।"
+   ],
+   "a": true,
+   "why": [
+    "It is in Kolkata, West Bengal.",
+    "यह पश्चिम बंगाल के कोलकाता में है।"
+   ],
+   "src": [
+    1,
+    "The Victoria Memorial stands in Kolkata, West Bengal"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": [
+    "Who built the Taj Mahal?",
+    "ताजमहल किसने बनवाया?"
+   ],
+   "o": [
+    [
+     "Shah Jahan",
+     "शाहजहाँ"
+    ],
+    [
+     "Lord Curzon",
+     "लॉर्ड कर्ज़न"
+    ],
+    [
+     "King George V",
+     "जॉर्ज पंचम"
+    ],
+    [
+     "Muhammad Quli Qutb Shah",
+     "मुहम्मद कुली क़ुतुब शाह"
+    ]
+   ],
+   "why": [
+    "Shah Jahan had it made for his wife.",
+    "शाहजहाँ ने इसे अपनी पत्नी की याद में बनवाया।"
+   ],
+   "alt": [
+    "Link the two names: Shah Jahan and Mumtaz Mahal, the emperor and his wife.",
+    "दो नाम जोड़िए: शाहजहाँ और मुमताज़ महल, बादशाह और उनकी पत्नी।"
+   ],
+   "hint": [
+    "He was a Mughal emperor.",
+    "वे मुग़ल बादशाह थे।"
+   ],
+   "src": [
+    1,
+    "The Mughal emperor Shah Jahan"
+   ],
+   "level": 1
+  },
+  {
+   "q": [
+    "The Taj Mahal was built in memory of whom?",
+    "ताजमहल किसकी याद में बना?"
+   ],
+   "o": [
+    [
+     "Mumtaz Mahal",
+     "मुमताज़ महल"
+    ],
+    [
+     "Queen Victoria",
+     "महारानी विक्टोरिया"
+    ],
+    [
+     "Queen Mary",
+     "महारानी मैरी"
+    ],
+    [
+     "Shah Jahan",
+     "शाहजहाँ"
+    ]
+   ],
+   "why": [
+    "It was built for Mumtaz Mahal, the wife of Shah Jahan.",
+    "यह शाहजहाँ की पत्नी मुमताज़ महल के लिए बना।"
+   ],
+   "alt": [
+    "A tomb remembers a person. This one remembers the emperor's wife.",
+    "मक़बरा किसी की याद में बनता है। यह बादशाह की पत्नी की याद में है।"
+   ],
+   "hint": [
+    "Her name also has Mahal in it.",
+    "उनके नाम में भी महल आता है।"
+   ],
+   "src": [
+    1,
+    "in memory of his wife Mumtaz Mahal"
+   ],
+   "level": 1
+  },
+  {
+   "q": [
+    "Beside which river is the Taj Mahal?",
+    "ताजमहल किस नदी के किनारे है?"
+   ],
+   "o": [
+    [
+     "Yamuna",
+     "यमुना"
+    ],
+    [
+     "Ganga",
+     "गंगा"
+    ],
+    [
+     "Narmada",
+     "नर्मदा"
+    ],
+    [
+     "Godavari",
+     "गोदावरी"
+    ]
+   ],
+   "why": [
+    "The Taj Mahal stands on the bank of the Yamuna.",
+    "ताजमहल यमुना के किनारे खड़ा है।"
+   ],
+   "alt": [
+    "Agra lies on the Yamuna, so its famous tomb does too.",
+    "आगरा यमुना पर बसा है, इसलिए उसका मक़बरा भी वहीं है।"
+   ],
+   "hint": [
+    "Think of the river of Agra.",
+    "आगरा की नदी सोचिए।"
+   ],
+   "src": [
+    1,
+    "on the bank of the Yamuna"
+   ],
+   "level": 1
+  },
+  {
+   "q": [
+    "In which year did the Taj Mahal join the UNESCO World Heritage List?",
+    "ताजमहल यूनेस्को विश्व धरोहर सूची में किस वर्ष आया?"
+   ],
+   "o": [
+    [
+     "1983",
+     "1983"
+    ],
+    [
+     "1924",
+     "1924"
+    ],
+    [
+     "1948",
+     "1948"
+    ],
+    [
+     "1921",
+     "1921"
+    ]
+   ],
+   "why": [
+    "It joined the list in 1983.",
+    "यह 1983 में सूची में आया।"
+   ],
+   "alt": [
+    "The other three years belong to the Gateway of India and the Victoria Memorial.",
+    "बाक़ी तीन वर्ष गेटवे ऑफ़ इंडिया और विक्टोरिया मेमोरियल के हैं।"
+   ],
+   "hint": [
+    "It is the latest of the four years.",
+    "यह चारों में सबसे बाद का वर्ष है।"
+   ],
+   "src": [
+    1,
+    "It joined the UNESCO World Heritage List in 1983"
+   ],
+   "level": 1
+  },
+  {
+   "q": [
+    "In which city is the Gateway of India?",
+    "गेटवे ऑफ़ इंडिया किस शहर में है?"
+   ],
+   "o": [
+    [
+     "Mumbai",
+     "मुंबई"
+    ],
+    [
+     "Kolkata",
+     "कोलकाता"
+    ],
+    [
+     "Hyderabad",
+     "हैदराबाद"
+    ],
+    [
+     "Agra",
+     "आगरा"
+    ]
+   ],
+   "why": [
+    "It stands on the seafront of Mumbai.",
+    "यह मुंबई के समुद्र तट पर है।"
+   ],
+   "alt": [
+    "A gateway to the sea needs a sea city on the west coast.",
+    "समुद्र की ओर खुलता द्वार पश्चिमी तट के शहर में होगा।"
+   ],
+   "hint": [
+    "Think of the west coast.",
+    "पश्चिमी तट सोचिए।"
+   ],
+   "src": [
+    1,
+    "stands on the seafront of Mumbai"
+   ],
+   "level": 1
+  },
+  {
+   "q": [
+    "Why was the Gateway of India built?",
+    "गेटवे ऑफ़ इंडिया क्यों बनाया गया?"
+   ],
+   "o": [
+    [
+     "To mark a royal visit",
+     "शाही यात्रा की याद में"
+    ],
+    [
+     "To be a tomb",
+     "मक़बरे के लिए"
+    ],
+    [
+     "To hold a library",
+     "पुस्तकालय के लिए"
+    ],
+    [
+     "To guard a palace",
+     "महल की रक्षा के लिए"
+    ]
+   ],
+   "why": [
+    "It marks the visit of King George V and Queen Mary.",
+    "यह जॉर्ज पंचम और महारानी मैरी की यात्रा की याद में है।"
+   ],
+   "alt": [
+    "Picture a welcome arch put up for important guests.",
+    "ख़ास मेहमानों के स्वागत का द्वार सोचिए।"
+   ],
+   "hint": [
+    "Guests came by sea.",
+    "मेहमान समुद्र से आए थे।"
+   ],
+   "src": [
+    1,
+    "mark the visit of King George V and Queen Mary"
+   ],
+   "level": 2
+  },
+  {
+   "q": [
+    "In which year was the Gateway of India completed?",
+    "गेटवे ऑफ़ इंडिया किस वर्ष पूरा हुआ?"
+   ],
+   "o": [
+    [
+     "1924",
+     "1924"
+    ],
+    [
+     "1911",
+     "1911"
+    ],
+    [
+     "1948",
+     "1948"
+    ],
+    [
+     "1591",
+     "1591"
+    ]
+   ],
+   "why": [
+    "The visit was in 1911, but the arch was completed in 1924.",
+    "यात्रा 1911 में हुई, पर मेहराब 1924 में पूरा हुआ।"
+   ],
+   "alt": [
+    "First the visit, then the building. So the year must be after 1911.",
+    "पहले यात्रा, फिर निर्माण। इसलिए वर्ष 1911 के बाद का होगा।"
+   ],
+   "hint": [
+    "It is after the royal visit.",
+    "यह शाही यात्रा के बाद का वर्ष है।"
+   ],
+   "src": [
+    1,
+    "It was completed in 1924"
+   ],
+   "level": 2
+  },
+  {
+   "q": [
+    "Who passed through the Gateway of India in 1948?",
+    "1948 में गेटवे ऑफ़ इंडिया से कौन गुज़रा?"
+   ],
+   "o": [
+    [
+     "The last British troops",
+     "आख़िरी ब्रिटिश सैनिक"
+    ],
+    [
+     "Shah Jahan's army",
+     "शाहजहाँ की सेना"
+    ],
+    [
+     "Queen Victoria",
+     "महारानी विक्टोरिया"
+    ],
+    [
+     "Lord Curzon",
+     "लॉर्ड कर्ज़न"
+    ]
+   ],
+   "why": [
+    "The last British troops left independent India through it.",
+    "आज़ाद भारत से आख़िरी ब्रिटिश सैनिक इसी से होकर गए।"
+   ],
+   "alt": [
+    "The arch of welcome became an arch of goodbye.",
+    "स्वागत का द्वार विदाई का द्वार बन गया।"
+   ],
+   "hint": [
+    "India was already independent.",
+    "भारत तब आज़ाद हो चुका था।"
+   ],
+   "src": [
+    1,
+    "The last British troops to leave independent India"
+   ],
+   "level": 2
+  },
+  {
+   "q": [
+    "In which city is the Charminar?",
+    "चारमीनार किस शहर में है?"
+   ],
+   "o": [
+    [
+     "Hyderabad",
+     "हैदराबाद"
+    ],
+    [
+     "Mumbai",
+     "मुंबई"
+    ],
+    [
+     "Agra",
+     "आगरा"
+    ],
+    [
+     "Kolkata",
+     "कोलकाता"
+    ]
+   ],
+   "why": [
+    "The Charminar stands in Hyderabad, Telangana.",
+    "चारमीनार तेलंगाना के हैदराबाद में है।"
+   ],
+   "alt": [
+    "It is the southern nail in our picture.",
+    "यह हमारी तस्वीर की दक्षिणी कील है।"
+   ],
+   "hint": [
+    "It is in Telangana.",
+    "यह तेलंगाना में है।"
+   ],
+   "src": [
+    1,
+    "The Charminar stands in Hyderabad, Telangana"
+   ],
+   "level": 2
+  },
+  {
+   "q": [
+    "Who built the Charminar?",
+    "चारमीनार किसने बनवाया?"
+   ],
+   "o": [
+    [
+     "Muhammad Quli Qutb Shah",
+     "मुहम्मद कुली क़ुतुब शाह"
+    ],
+    [
+     "Shah Jahan",
+     "शाहजहाँ"
+    ],
+    [
+     "Lord Curzon",
+     "लॉर्ड कर्ज़न"
+    ],
+    [
+     "King George V",
+     "जॉर्ज पंचम"
+    ]
+   ],
+   "why": [
+    "It is the work of Muhammad Quli Qutb Shah, from 1591.",
+    "इसे 1591 में मुहम्मद कुली क़ुतुब शाह ने बनवाया।"
+   ],
+   "alt": [
+    "Shah Jahan belongs to Agra and Curzon to Kolkata, so they do not fit.",
+    "शाहजहाँ आगरा से और कर्ज़न कोलकाता से जुड़े हैं, इसलिए वे ठीक नहीं।"
+   ],
+   "hint": [
+    "His name has Quli in it.",
+    "उनके नाम में कुली आता है।"
+   ],
+   "src": [
+    1,
+    "Muhammad Quli Qutb Shah built"
+   ],
+   "level": 2
+  },
+  {
+   "q": [
+    "What does the name Charminar mean?",
+    "चारमीनार नाम का अर्थ क्या है?"
+   ],
+   "o": [
+    [
+     "Four minarets",
+     "चार मीनारें"
+    ],
+    [
+     "White marble",
+     "सफ़ेद संगमरमर"
+    ],
+    [
+     "Sea gate",
+     "समुद्री द्वार"
+    ],
+    [
+     "Royal tomb",
+     "शाही मक़बरा"
+    ]
+   ],
+   "why": [
+    "It means four minarets. There is one on every corner.",
+    "नाम का अर्थ है चार मीनारें, हर कोने पर एक।"
+   ],
+   "alt": [
+    "Split the word: char and minar.",
+    "शब्द तोड़िए: चार और मीनार।"
+   ],
+   "hint": [
+    "Say the name slowly.",
+    "नाम धीरे-धीरे बोलिए।"
+   ],
+   "src": [
+    1,
+    "Its name means four minarets"
+   ],
+   "level": 2
+  },
+  {
+   "q": [
+    "In which city is the Victoria Memorial?",
+    "विक्टोरिया मेमोरियल किस शहर में है?"
+   ],
+   "o": [
+    [
+     "Kolkata",
+     "कोलकाता"
+    ],
+    [
+     "Mumbai",
+     "मुंबई"
+    ],
+    [
+     "Agra",
+     "आगरा"
+    ],
+    [
+     "Hyderabad",
+     "हैदराबाद"
+    ]
+   ],
+   "why": [
+    "It stands in Kolkata, West Bengal.",
+    "यह पश्चिम बंगाल के कोलकाता में है।"
+   ],
+   "alt": [
+    "It is the eastern nail in our picture.",
+    "यह हमारी तस्वीर की पूर्वी कील है।"
+   ],
+   "hint": [
+    "Think of the east.",
+    "पूर्व दिशा सोचिए।"
+   ],
+   "src": [
+    1,
+    "The Victoria Memorial stands in Kolkata"
+   ],
+   "level": 3
+  },
+  {
+   "q": [
+    "What is the Victoria Memorial used as now?",
+    "विक्टोरिया मेमोरियल अब किस काम आता है?"
+   ],
+   "o": [
+    [
+     "A museum",
+     "संग्रहालय"
+    ],
+    [
+     "A tomb",
+     "मक़बरा"
+    ],
+    [
+     "A fort",
+     "क़िला"
+    ],
+    [
+     "A railway station",
+     "रेलवे स्टेशन"
+    ]
+   ],
+   "why": [
+    "The marble hall is now a museum.",
+    "संगमरमर का यह भवन अब संग्रहालय है।"
+   ],
+   "alt": [
+    "Memorial and museum both start with M.",
+    "मेमोरियल में घूमने वाले पुरानी चीज़ें देखने आते हैं।"
+   ],
+   "hint": [
+    "People visit it to see old things.",
+    "लोग यहाँ पुरानी चीज़ें देखने आते हैं।"
+   ],
+   "src": [
+    1,
+    "Memorial is a museum in Kolkata"
+   ],
+   "level": 3
+  },
+  {
+   "q": [
+    "Who proposed the Victoria Memorial?",
+    "विक्टोरिया मेमोरियल का प्रस्ताव किसने रखा?"
+   ],
+   "o": [
+    [
+     "Lord Curzon",
+     "लॉर्ड कर्ज़न"
+    ],
+    [
+     "Shah Jahan",
+     "शाहजहाँ"
+    ],
+    [
+     "Queen Mary",
+     "महारानी मैरी"
+    ],
+    [
+     "Mumtaz Mahal",
+     "मुमताज़ महल"
+    ]
+   ],
+   "why": [
+    "The idea came from Lord Curzon. The doors opened in 1921.",
+    "लॉर्ड कर्ज़न ने प्रस्ताव रखा और यह 1921 में खुला।"
+   ],
+   "alt": [
+    "A memorial to a British queen was the idea of a British lord.",
+    "ब्रिटिश महारानी के स्मारक का विचार एक ब्रिटिश लॉर्ड का था।"
+   ],
+   "hint": [
+    "He was a British lord.",
+    "वे एक ब्रिटिश लॉर्ड थे।"
+   ],
+   "src": [
+    1,
+    "Lord Curzon proposed it"
+   ],
+   "level": 3
+  },
+  {
+   "q": [
+    "Which two of these monuments are both white marble?",
+    "इनमें से कौन-से दो स्मारक सफ़ेद संगमरमर के हैं?"
+   ],
+   "o": [
+    [
+     "Taj Mahal and Victoria Memorial",
+     "ताजमहल और विक्टोरिया मेमोरियल"
+    ],
+    [
+     "Charminar and Gateway of India",
+     "चारमीनार और गेटवे ऑफ़ इंडिया"
+    ],
+    [
+     "Taj Mahal and Charminar",
+     "ताजमहल और चारमीनार"
+    ],
+    [
+     "Gateway of India and Victoria Memorial",
+     "गेटवे ऑफ़ इंडिया और विक्टोरिया मेमोरियल"
+    ]
+   ],
+   "why": [
+    "Both are white marble, which is why people mix them up.",
+    "दोनों सफ़ेद संगमरमर के हैं, इसीलिए लोग इन्हें मिला देते हैं।"
+   ],
+   "alt": [
+    "One is a tomb and the other a museum, but the stone is the same.",
+    "एक मक़बरा है और दूसरा संग्रहालय, पर पत्थर एक है।"
+   ],
+   "hint": [
+    "Think of the tomb and the museum.",
+    "मक़बरा और संग्रहालय सोचिए।"
+   ],
+   "src": [
+    1,
+    "Two white marble buildings are easy to mix up"
+   ],
+   "level": 3
+  },
+  {
+   "q": [
+    "Which of these was built first?",
+    "इनमें से सबसे पहले कौन बना?"
+   ],
+   "o": [
+    [
+     "Charminar",
+     "चारमीनार"
+    ],
+    [
+     "Taj Mahal",
+     "ताजमहल"
+    ],
+    [
+     "Victoria Memorial",
+     "विक्टोरिया मेमोरियल"
+    ],
+    [
+     "Gateway of India",
+     "गेटवे ऑफ़ इंडिया"
+    ]
+   ],
+   "why": [
+    "The Charminar was built in 1591. The other three came later.",
+    "चारमीनार 1591 में बना। बाक़ी तीनों बाद में बने।"
+   ],
+   "alt": [
+    "Put the years in order: 1591, 1632, 1921, 1924.",
+    "वर्षों को क्रम में रखिए: 1591, 1632, 1921, 1924।"
+   ],
+   "hint": [
+    "Its year begins with 15.",
+    "इसका वर्ष 15 से शुरू होता है।"
+   ],
+   "src": [
+    1,
+    "Qutb Shah built it in 1591"
+   ],
+   "level": 3
+  }
+ ],
+ "activity": {
+  "board": "india",
+  "title": [
+   "Pin the four anchors",
+   "चार लंगर लगाइए"
+  ],
+  "targets": [
+   {
+    "label": [
+     "Taj Mahal",
+     "ताजमहल"
+    ],
+    "clue": [
+     "The marble tomb in Agra",
+     "आगरा का संगमरमर का मक़बरा"
+    ],
+    "x": 78.0,
+    "y": 27.2,
+    "src": [
+     8,
+     "Taj Mahal: 27.2 N, 78.0 E"
+    ]
+   },
+   {
+    "label": [
+     "Gateway of India",
+     "गेटवे ऑफ़ इंडिया"
+    ],
+    "clue": [
+     "The arch facing the sea",
+     "समुद्र की ओर देखता मेहराब"
+    ],
+    "x": 72.8,
+    "y": 18.9,
+    "src": [
+     8,
+     "Gateway of India: 18.9 N, 72.8 E"
+    ]
+   },
+   {
+    "label": [
+     "Charminar",
+     "चारमीनार"
+    ],
+    "clue": [
+     "Four minarets",
+     "चार मीनारें"
+    ],
+    "x": 78.5,
+    "y": 17.4,
+    "src": [
+     8,
+     "Charminar: 17.4 N, 78.5 E"
+    ]
+   },
+   {
+    "label": [
+     "Victoria Memorial",
+     "विक्टोरिया मेमोरियल"
+    ],
+    "clue": [
+     "The marble museum in the east",
+     "पूर्व का संगमरमर का संग्रहालय"
+    ],
+    "x": 88.3,
+    "y": 22.5,
+    "src": [
+     8,
+     "Victoria Memorial: 22.5 N, 88.3 E"
+    ]
+   }
+  ]
+ },
+ "why": [
+  "Questions on famous monuments come in almost every SSC general awareness paper. Knowing who built a monument, where it stands and what it is made of lets you answer them in seconds and remember them for long.",
+  "लगभग हर SSC सामान्य जागरूकता पेपर में प्रसिद्ध स्मारकों पर प्रश्न आते हैं। स्मारक किसने बनवाया, कहाँ है और किससे बना है, यह जानने से आप सेकंडों में उत्तर दे पाते हैं और लंबे समय तक याद रखते हैं।"
+ ],
+ "examples": [
+  {
+   "x": [
+    "The Taj Mahal is a white marble tomb in Agra.",
+    "ताजमहल आगरा में सफ़ेद संगमरमर का मक़बरा है।"
+   ],
+   "note": [
+    "Three facts in one line: what, where and made of what.",
+    "एक पंक्ति में तीन बातें: क्या, कहाँ और किससे बना।"
+   ]
+  },
+  {
+   "x": [
+    "The Victoria Memorial in Kolkata is white marble but not a tomb.",
+    "कोलकाता का विक्टोरिया मेमोरियल सफ़ेद संगमरमर का है, पर मक़बरा नहीं।"
+   ],
+   "note": [
+    "Same stone as the Taj, different purpose: a good pair to compare.",
+    "ताज जैसा पत्थर, पर अलग उद्देश्य: तुलना के लिए अच्छी जोड़ी।"
+   ]
+  },
+  {
+   "x": [
+    "The Red Fort in Delhi is built of red sandstone.",
+    "दिल्ली का लाल किला लाल बलुआ पत्थर से बना है।"
+   ],
+   "note": [
+    "The name itself tells you the stone.",
+    "नाम से ही पत्थर का पता चलता है।"
+   ]
+  }
+ ],
+ "exceptions": [
+  {
+   "x": [
+    "Not every white marble monument is a tomb.",
+    "हर सफ़ेद संगमरमर का स्मारक मक़बरा नहीं होता।"
+   ],
+   "note": [
+    "Check the purpose, not only the stone.",
+    "केवल पत्थर नहीं, उद्देश्य भी देखें।"
+   ]
+  }
+ ],
+ "picture": {
+  "type": "compare",
+  "caption": [
+   "Same stone, different purpose",
+   "एक पत्थर, अलग उद्देश्य"
+  ],
+  "left": {
+   "title": [
+    "Tomb",
+    "मक़बरा"
+   ],
+   "items": [
+    [
+     "Taj Mahal, Agra",
+     "ताजमहल, आगरा"
+    ]
+   ]
+  },
+  "right": {
+   "title": [
+    "Not a tomb",
+    "मक़बरा नहीं"
+   ],
+   "items": [
+    [
+     "Victoria Memorial, Kolkata",
+     "विक्टोरिया मेमोरियल, कोलकाता"
+    ]
+   ]
+  }
+ },
+ "worked": [
+  {
+   "problem": [
+    "Clue: white marble, but not a tomb. Which monument is it?",
+    "संकेत: सफ़ेद संगमरमर, पर मक़बरा नहीं। कौन-सा स्मारक है?"
+   ],
+   "steps": [
+    [
+     "Two of today's monuments are white marble: the Taj Mahal and the Victoria Memorial.",
+     "आज के दो स्मारक सफ़ेद संगमरमर के हैं: ताजमहल और विक्टोरिया मेमोरियल।"
+    ],
+    [
+     "The Taj Mahal is a tomb, so it is ruled out.",
+     "ताजमहल मक़बरा है, इसलिए वह हट गया।"
+    ]
+   ],
+   "answer": [
+    "Answer: the Victoria Memorial in Kolkata.",
+    "उत्तर: कोलकाता का विक्टोरिया मेमोरियल।"
+   ]
+  },
+  {
+   "problem": [
+    "Which monument in Delhi is named after its colour?",
+    "दिल्ली का कौन-सा स्मारक अपने रंग के नाम पर है?"
+   ],
+   "steps": [
+    [
+     "Think of monuments in Delhi.",
+     "दिल्ली के स्मारक सोचिए।"
+    ],
+    [
+     "Which one has a colour in its name?",
+     "किसके नाम में रंग है?"
+    ]
+   ],
+   "answer": [
+    "Answer: the Red Fort.",
+    "उत्तर: लाल किला।"
+   ]
+  },
+  {
+   "problem": [
+    "A white marble tomb stands on a river bank in Agra. Name it.",
+    "आगरा में नदी किनारे सफ़ेद संगमरमर का मक़बरा है। नाम बताइए।"
+   ],
+   "steps": [
+    [
+     "Agra + tomb + white marble.",
+     "आगरा + मक़बरा + सफ़ेद संगमरमर।"
+    ],
+    [
+     "Only one monument fits all three.",
+     "तीनों पर एक ही स्मारक बैठता है।"
+    ]
+   ],
+   "answer": [
+    "Answer: the Taj Mahal.",
+    "उत्तर: ताजमहल।"
+   ]
+  },
+  {
+   "problem": [
+    "Which of these is in Kolkata: Red Fort or Victoria Memorial?",
+    "इनमें से कोलकाता में कौन-सा है: लाल किला या विक्टोरिया मेमोरियल?"
+   ],
+   "steps": [
+    [
+     "The Red Fort is in Delhi.",
+     "लाल किला दिल्ली में है।"
+    ],
+    [
+     "So the other one is the answer.",
+     "इसलिए दूसरा उत्तर है।"
+    ]
+   ],
+   "answer": [
+    "Answer: the Victoria Memorial.",
+    "उत्तर: विक्टोरिया मेमोरियल।"
+   ]
+  }
+ ]
+}

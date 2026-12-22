@@ -1,0 +1,492 @@
+{
+ "id": "u-english-relative-possession",
+ "subject": "english",
+ "chapter": "pronouns",
+ "en": {
+  "title": "Whose: the relative pronoun of possession",
+  "idea": "Relative pronouns – who, whom, which, that and whose – join a second clause that describes a noun. Among them, 'whose' shows possession: it takes the place of his, her, its or their. 'The girl called us. Her bag was lost.' becomes 'The girl whose bag was lost called us.'\n\n'whose' is always followed straight away by a noun – the thing owned: whose bag, whose card, whose notes. Compare the others: 'who' is followed by a verb (the man who called), 'whom' is followed by a new subject (the man whom we met), 'which' is for things, and 'that' can be used for people or things. 'whose' works for people and also for things and animals: 'a house whose roof leaks'.\n\nMethod: 1) Look at the word just after the blank. 2) If it is a noun that belongs to the noun before the blank, test it with his/her/its/their: 'her card expired' makes sense → use whose. 3) If the next word is a verb, use who (people) or which/that (things). 4) If the next word starts a new subject (we, he, the manager), use whom, which or that.\n\nExample: 'The customer ___ card expired returned today.' The next word 'card' is a noun, and 'her card expired' makes sense. So 'The customer whose card expired returned today.' 'who card' or 'which card' would be wrong.",
+  "example": [
+   "The girl ___ bag was lost called us. (who / whose)",
+   "Word after the blank: 'bag' – a noun.",
+   "Test: 'her bag was lost' makes sense – possession.",
+   "whose – 'The girl whose bag was lost called us.'"
+  ]
+ },
+ "hi": {
+  "title": "Whose: स्वामित्व बताने वाला relative pronoun",
+  "idea": "Relative pronoun – who, whom, which, that और whose – एक दूसरा clause जोड़ते हैं जो किसी संज्ञा के बारे में बताता है। इनमें 'whose' स्वामित्व (किसका) दिखाता है: यह his, her, its या their की जगह आता है। 'The girl called us. Her bag was lost.' बनता है 'The girl whose bag was lost called us.'\n\n'whose' के ठीक बाद हमेशा एक संज्ञा आती है – जो चीज़ किसी की है: whose bag, whose card, whose notes। बाकी से तुलना करें: 'who' के बाद क्रिया आती है (the man who called), 'whom' के बाद नया कर्ता आता है (the man whom we met), 'which' वस्तुओं के लिए है, और 'that' व्यक्ति या वस्तु दोनों के लिए। 'whose' व्यक्तियों के साथ-साथ वस्तुओं और जानवरों के लिए भी चलता है: 'a house whose roof leaks'।\n\nतरीका: 1) खाली जगह के ठीक बाद वाला शब्द देखें। 2) अगर वह ऐसी संज्ञा है जो पहले वाली संज्ञा की है, तो his/her/its/their लगाकर जाँचें: 'her card expired' अर्थपूर्ण है → whose लगाएँ। 3) अगर अगला शब्द क्रिया है, तो who (व्यक्ति) या which/that (वस्तु)। 4) अगर अगला शब्द नया कर्ता है (we, he, the manager), तो whom, which या that।\n\nउदाहरण: 'The customer ___ card expired returned today.' अगला शब्द 'card' संज्ञा है, और 'her card expired' अर्थपूर्ण है। इसलिए 'The customer whose card expired returned today.' 'who card' या 'which card' गलत होगा।",
+  "example": [
+   "The girl ___ bag was lost called us. (who / whose)",
+   "खाली जगह के बाद का शब्द: 'bag' – संज्ञा।",
+   "जाँच: 'her bag was lost' अर्थपूर्ण है – स्वामित्व।",
+   "whose – 'The girl whose bag was lost called us.'"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-11-1",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "The customer ___ card expired returned today.",
+    "options": [
+     "who",
+     "whom",
+     "which",
+     "whose"
+    ],
+    "why": "The customer whose card expired returned today. A noun ('card') follows the blank and belongs to the customer: 'her card expired'. Only 'whose' shows that.",
+    "alternate": "Put 'his' or 'her' in the blank. If it makes sense, the answer is 'whose'.",
+    "hint": "What kind of word comes right after the blank?"
+   },
+   "hi": {
+    "stem": "The customer ___ card expired returned today.",
+    "options": [
+     "who",
+     "whom",
+     "which",
+     "whose"
+    ],
+    "why": "The customer whose card expired returned today। खाली जगह के बाद संज्ञा ('card') है जो ग्राहक की है: 'her card expired'। यह केवल 'whose' बताता है।",
+    "alternate": "खाली जगह में 'his' या 'her' रखें। अर्थ बने तो उत्तर 'whose'।",
+    "hint": "खाली जगह के ठीक बाद कैसा शब्द है?"
+   }
+  },
+  {
+   "id": "english-11-2",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "We assisted a writer ___ notes had gone missing.",
+    "options": [
+     "who",
+     "that",
+     "whose",
+     "where"
+    ],
+    "why": "We assisted a writer whose notes had gone missing. 'notes' is a noun owned by the writer: 'his/her notes'. 'who', 'that' and 'where' cannot show possession.",
+    "alternate": "Split it: 'We assisted a writer. His notes had gone missing.' – his → whose.",
+    "hint": "Whose notes were missing?"
+   },
+   "hi": {
+    "stem": "We assisted a writer ___ notes had gone missing.",
+    "options": [
+     "who",
+     "that",
+     "whose",
+     "where"
+    ],
+    "why": "We assisted a writer whose notes had gone missing। 'notes' लेखक की संज्ञा है: 'his/her notes'। 'who', 'that' और 'where' स्वामित्व नहीं बताते।",
+    "alternate": "दो वाक्य बनाएँ: 'We assisted a writer. His notes had gone missing.' – his → whose।",
+    "hint": "notes किसके खोए थे?"
+   }
+  },
+  {
+   "id": "english-11-3",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "This is the boy ___ father is a doctor.",
+    "options": [
+     "who",
+     "whom",
+     "which",
+     "whose"
+    ],
+    "why": "'father' is a noun that belongs to the boy: 'his father is a doctor'. So 'whose'.",
+    "alternate": "Split it: 'This is the boy. His father is a doctor.'",
+    "hint": "Replace the blank with 'his' – does it make sense?"
+   },
+   "hi": {
+    "stem": "This is the boy ___ father is a doctor.",
+    "options": [
+     "who",
+     "whom",
+     "which",
+     "whose"
+    ],
+    "why": "'father' संज्ञा है जो लड़के से जुड़ी है: 'his father is a doctor'। इसलिए 'whose'।",
+    "alternate": "दो वाक्य बनाएँ: 'This is the boy. His father is a doctor.'",
+    "hint": "खाली जगह में 'his' रखें – अर्थ बनता है?"
+   }
+  },
+  {
+   "id": "english-11-4",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "I know a man ___ can speak six languages.",
+    "options": [
+     "whose",
+     "who",
+     "whom",
+     "which"
+    ],
+    "why": "The word after the blank is the verb 'can speak', and the man does the speaking. So use 'who'. 'whose' needs a noun after it; 'which' is for things.",
+    "alternate": "Split it: 'I know a man. He can speak six languages.' – he → who.",
+    "hint": "Is the next word a noun or a verb?"
+   },
+   "hi": {
+    "stem": "I know a man ___ can speak six languages.",
+    "options": [
+     "whose",
+     "who",
+     "whom",
+     "which"
+    ],
+    "why": "खाली जगह के बाद क्रिया 'can speak' है, और बोलने वाला वही आदमी है। इसलिए 'who'। 'whose' के बाद संज्ञा चाहिए; 'which' वस्तुओं के लिए है।",
+    "alternate": "दो वाक्य बनाएँ: 'I know a man. He can speak six languages.' – he → who।",
+    "hint": "अगला शब्द संज्ञा है या क्रिया?"
+   }
+  },
+  {
+   "id": "english-11-5",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "We stayed in a hotel ___ rooms were small but clean.",
+    "options": [
+     "who",
+     "whom",
+     "what",
+     "whose"
+    ],
+    "why": "'rooms' is a noun that belongs to the hotel: 'its rooms were small'. 'whose' can be used for things as well as people.",
+    "alternate": "Split it: 'We stayed in a hotel. Its rooms were small but clean.' – its → whose.",
+    "hint": "Can 'whose' be used for a thing like a hotel?"
+   },
+   "hi": {
+    "stem": "We stayed in a hotel ___ rooms were small but clean.",
+    "options": [
+     "who",
+     "whom",
+     "what",
+     "whose"
+    ],
+    "why": "'rooms' संज्ञा है जो होटल की है: 'its rooms were small'। 'whose' व्यक्तियों के साथ वस्तुओं के लिए भी आता है।",
+    "alternate": "दो वाक्य बनाएँ: 'We stayed in a hotel. Its rooms were small but clean.' – its → whose।",
+    "hint": "क्या 'whose' होटल जैसी वस्तु के लिए आ सकता है?"
+   }
+  },
+  {
+   "id": "english-11-6",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Spot the error: (A) The author who's novel / (B) won the award / (C) is from Kerala. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'who's' means 'who is' or 'who has'. The novel belongs to the author, so possession is needed: 'The author whose novel won the award'. Part (A) has the error.",
+    "alternate": "Expand 'who's': 'The author who is novel…' makes no sense.",
+    "hint": "What is 'who's' short for?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The author who's novel / (B) won the award / (C) is from Kerala. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'who's' का अर्थ 'who is' या 'who has' है। उपन्यास लेखक का है, इसलिए स्वामित्व चाहिए: 'The author whose novel won the award'। गलती भाग (A) में है।",
+    "alternate": "'who's' को खोलें: 'The author who is novel…' का कोई अर्थ नहीं।",
+    "hint": "'who's' किसका छोटा रूप है?"
+   }
+  },
+  {
+   "id": "english-11-7",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Combine the sentences: 'I met a farmer. His crops were destroyed by floods.'",
+    "options": [
+     "I met a farmer who his crops were destroyed by floods.",
+     "I met a farmer whom crops were destroyed by floods.",
+     "I met a farmer which crops were destroyed by floods.",
+     "I met a farmer whose crops were destroyed by floods."
+    ],
+    "why": "'His' shows possession, so it becomes 'whose', and 'his' is dropped. Keeping 'who his' repeats the owner; 'whom' and 'which' cannot show possession.",
+    "alternate": "Replace the possessive word (his) with 'whose' and join.",
+    "hint": "Which word in the second sentence shows possession?"
+   },
+   "hi": {
+    "stem": "Combine the sentences: 'I met a farmer. His crops were destroyed by floods.'",
+    "options": [
+     "I met a farmer who his crops were destroyed by floods.",
+     "I met a farmer whom crops were destroyed by floods.",
+     "I met a farmer which crops were destroyed by floods.",
+     "I met a farmer whose crops were destroyed by floods."
+    ],
+    "why": "'His' स्वामित्व दिखाता है, इसलिए वह 'whose' बनता है, और 'his' हट जाता है। 'who his' मालिक को दोहराता है; 'whom' और 'which' स्वामित्व नहीं बताते।",
+    "alternate": "स्वामित्व वाले शब्द (his) की जगह 'whose' रखें और जोड़ दें।",
+    "hint": "दूसरे वाक्य में कौन-सा शब्द स्वामित्व दिखाता है?"
+   }
+  },
+  {
+   "id": "english-11-8",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "Spot the error: (A) The students whom / (B) names are on the list / (C) must report by 10 a.m. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "A noun ('names') follows the relative pronoun and belongs to the students: 'their names are on the list'. So it must be 'The students whose names…'. Part (A) has the error.",
+    "alternate": "Split it: 'The students must report. Their names are on the list.' – their → whose.",
+    "hint": "Look at the word right after 'whom'."
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The students whom / (B) names are on the list / (C) must report by 10 a.m. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "relative pronoun के बाद संज्ञा ('names') है जो छात्रों की है: 'their names are on the list'। इसलिए 'The students whose names…' होना चाहिए। गलती भाग (A) में है।",
+    "alternate": "दो वाक्य बनाएँ: 'The students must report. Their names are on the list.' – their → whose।",
+    "hint": "'whom' के ठीक बाद वाला शब्द देखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "SSC fill-in-the-blank and error-spotting questions regularly offer who, whom, which and whose together, and the trap is choosing 'who' before a noun or writing 'who's' for 'whose'. The same skill is used in sentence joining ('combine using whose') and makes your own writing shorter and smoother.",
+   "examples": [
+    {
+     "text": "The girl whose bag was lost called us.",
+     "note": "'whose bag' = her bag. 'whose' links the bag to its owner, the girl."
+    },
+    {
+     "text": "We helped a writer whose notes had gone missing.",
+     "note": "'whose notes' = his or her notes; a noun follows 'whose'."
+    },
+    {
+     "text": "This is the house whose roof leaks.",
+     "note": "'whose' works for things too: 'its roof leaks'."
+    },
+    {
+     "text": "Students whose forms are complete may enter.",
+     "note": "Plural owners: 'their forms' → still 'whose'."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Who's calling? (= Who is calling?)",
+     "note": "'who's' is a short form of 'who is' or 'who has'. It never shows possession, so 'the man who's car' is wrong."
+    },
+    {
+     "text": "the man who helped us / the man whom we helped",
+     "note": "If a verb comes next, use 'who'; if a new subject comes next, use 'whom'. Use 'whose' only before a noun that is owned."
+    }
+   ]
+  },
+  "hi": {
+   "why": "SSC के fill-in-the-blank और error-spotting प्रश्नों में अक्सर who, whom, which और whose एक साथ दिए जाते हैं, और जाल है संज्ञा से पहले 'who' चुनना या 'whose' की जगह 'who's' लिखना। यही कौशल वाक्य जोड़ने ('combine using whose') में भी काम आता है और आपकी लिखावट को छोटा और साफ़ बनाता है।",
+   "examples": [
+    {
+     "text": "The girl whose bag was lost called us.",
+     "note": "'whose bag' = her bag। 'whose' थैले को उसकी मालिक, लड़की, से जोड़ता है।"
+    },
+    {
+     "text": "We helped a writer whose notes had gone missing.",
+     "note": "'whose notes' = उसके notes; 'whose' के बाद संज्ञा आई है।"
+    },
+    {
+     "text": "This is the house whose roof leaks.",
+     "note": "'whose' वस्तुओं के लिए भी चलता है: 'its roof leaks'।"
+    },
+    {
+     "text": "Students whose forms are complete may enter.",
+     "note": "कई मालिक: 'their forms' → फिर भी 'whose'।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Who's calling? (= Who is calling?)",
+     "note": "'who's', 'who is' या 'who has' का छोटा रूप है। यह कभी स्वामित्व नहीं बताता, इसलिए 'the man who's car' गलत है।"
+    },
+    {
+     "text": "the man who helped us / the man whom we helped",
+     "note": "अगर आगे क्रिया है तो 'who'; अगर नया कर्ता है तो 'whom'। 'whose' केवल उस संज्ञा से पहले जो किसी की हो।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "parts",
+   "en": {
+    "caption": "whose = his / her / its / their, and a noun follows",
+    "parts": [
+     {
+      "text": "The girl",
+      "tag": "owner (noun)"
+     },
+     {
+      "text": "whose",
+      "tag": "relative pronoun = her"
+     },
+     {
+      "text": "bag",
+      "tag": "thing owned (noun)"
+     },
+     {
+      "text": "was lost",
+      "tag": "rest of the clause"
+     },
+     {
+      "text": "called us.",
+      "tag": "main verb of the sentence"
+     }
+    ]
+   },
+   "hi": {
+    "caption": "whose = his / her / its / their, और आगे संज्ञा",
+    "parts": [
+     {
+      "text": "The girl",
+      "tag": "मालिक (संज्ञा)"
+     },
+     {
+      "text": "whose",
+      "tag": "relative pronoun = her"
+     },
+     {
+      "text": "bag",
+      "tag": "जिसकी चीज़ है (संज्ञा)"
+     },
+     {
+      "text": "was lost",
+      "tag": "clause का बाकी हिस्सा"
+     },
+     {
+      "text": "called us.",
+      "tag": "वाक्य की मुख्य क्रिया"
+     }
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "The girl ___ bag was lost called us. (who / whose)",
+    "steps": [
+     "Word after the blank: 'bag' – a noun.",
+     "Test: 'her bag was lost' makes sense – possession."
+    ],
+    "answer": "whose – 'The girl whose bag was lost called us.'"
+   },
+   "hi": {
+    "problem": "The girl ___ bag was lost called us. (who / whose)",
+    "steps": [
+     "खाली जगह के बाद का शब्द: 'bag' – संज्ञा।",
+     "जाँच: 'her bag was lost' अर्थपूर्ण है – स्वामित्व।"
+    ],
+    "answer": "whose – 'The girl whose bag was lost called us.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Combine using a relative pronoun: This is the house. Its roof was repaired last year.",
+    "steps": [
+     "'Its' shows possession → whose.",
+     "Put the clause right after 'the house'."
+    ],
+    "answer": "This is the house whose roof was repaired last year."
+   },
+   "hi": {
+    "problem": "relative pronoun से जोड़ें: This is the house. Its roof was repaired last year.",
+    "steps": [
+     "'Its' स्वामित्व दिखाता है → whose।",
+     "clause को 'the house' के ठीक बाद रखें।"
+    ],
+    "answer": "This is the house whose roof was repaired last year."
+   }
+  },
+  {
+   "en": {
+    "problem": "The officer ___ signed the letter is on leave. (who / whose)",
+    "steps": [
+     "Word after the blank: 'signed' – a verb.",
+     "No noun is owned, so 'whose' cannot fit."
+    ],
+    "answer": "who – 'The officer who signed the letter is on leave.'"
+   },
+   "hi": {
+    "problem": "The officer ___ signed the letter is on leave. (who / whose)",
+    "steps": [
+     "खाली जगह के बाद का शब्द: 'signed' – क्रिया।",
+     "कोई संज्ञा किसी की नहीं बताई गई, इसलिए 'whose' नहीं बैठता।"
+    ],
+    "answer": "who – 'The officer who signed the letter is on leave.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: The player who's bat broke left the field.",
+    "steps": [
+     "'who's' = 'who is' – 'who is bat broke' makes no sense.",
+     "The bat belongs to the player → possession."
+    ],
+    "answer": "'who's' → 'whose': The player whose bat broke left the field."
+   },
+   "hi": {
+    "problem": "गलती खोजें: The player who's bat broke left the field.",
+    "steps": [
+     "'who's' = 'who is' – 'who is bat broke' का कोई अर्थ नहीं।",
+     "बल्ला खिलाड़ी का है → स्वामित्व।"
+    ],
+    "answer": "'who's' → 'whose': The player whose bat broke left the field."
+   }
+  },
+  {
+   "en": {
+    "problem": "The teacher ___ we met yesterday is new. (whose / whom)",
+    "steps": [
+     "Word after the blank: 'we' – a new subject, not an owned noun.",
+     "We met the teacher, so the teacher is the object."
+    ],
+    "answer": "whom – 'The teacher whom we met yesterday is new.'"
+   },
+   "hi": {
+    "problem": "The teacher ___ we met yesterday is new. (whose / whom)",
+    "steps": [
+     "खाली जगह के बाद का शब्द: 'we' – नया कर्ता, कोई स्वामित्व वाली संज्ञा नहीं।",
+     "हम teacher से मिले, इसलिए teacher कर्म है।"
+    ],
+    "answer": "whom – 'The teacher whom we met yesterday is new.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Students ___ applications are incomplete will not get admit cards.",
+    "steps": [
+     "Word after the blank: 'applications' – a noun.",
+     "Test: 'their applications are incomplete' – possession.",
+     "'whose' is the same for one owner or many."
+    ],
+    "answer": "whose"
+   },
+   "hi": {
+    "problem": "Students ___ applications are incomplete will not get admit cards.",
+    "steps": [
+     "खाली जगह के बाद का शब्द: 'applications' – संज्ञा।",
+     "जाँच: 'their applications are incomplete' – स्वामित्व।",
+     "'whose' एक मालिक हो या कई, एक जैसा रहता है।"
+    ],
+    "answer": "whose"
+   }
+  }
+ ]
+}

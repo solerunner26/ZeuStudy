@@ -1,0 +1,81 @@
+{
+ "id": "u-english-since-and-for",
+ "subject": "english",
+ "chapter": "tenses",
+ "en": {
+  "title": "Since and for",
+  "idea": "Since introduces a starting point. For introduces a duration.",
+  "example": [
+   "since Monday ↔ for several days"
+  ]
+ },
+ "hi": {
+  "title": "शुरुआत या अवधि",
+  "idea": "Since शुरुआत का समय बताता है। For बताता है कि कितना समय बीता।",
+  "example": [
+   "since Monday ↔ for several days"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-06-1",
+   "answer": 2,
+   "en": {
+    "stem": "I have lived here ___ April.",
+    "options": [
+     "for",
+     "by",
+     "since",
+     "during"
+    ],
+    "why": "I have lived here since April. — Since introduces a starting point. For introduces a duration.",
+    "alternate": "Ask whether the missing phrase answers starting when or how long.",
+    "hint": "Since introduces a starting point. For introduces a duration."
+   },
+   "hi": {
+    "stem": "I have lived here ___ April.",
+    "options": [
+     "for",
+     "by",
+     "since",
+     "during"
+    ],
+    "why": "I have lived here since April. — Since शुरुआत का समय बताता है। For बताता है कि कितना समय बीता।",
+    "alternate": "पूछें कि आगे लिखा समय कब से बताता है या कितनी देर से।",
+    "hint": "Since शुरुआत का समय बताता है। For बताता है कि कितना समय बीता।"
+   }
+  },
+  {
+   "id": "english-06-2",
+   "answer": 2,
+   "en": {
+    "stem": "We have been waiting ___ nearly an hour.",
+    "options": [
+     "since",
+     "from",
+     "for",
+     "at"
+    ],
+    "why": "We have been waiting for nearly an hour. — Since introduces a starting point. For introduces a duration.",
+    "alternate": "Ask whether the missing phrase answers starting when or how long.",
+    "hint": "Since introduces a starting point. For introduces a duration."
+   },
+   "hi": {
+    "stem": "We have been waiting ___ nearly an hour.",
+    "options": [
+     "since",
+     "from",
+     "for",
+     "at"
+    ],
+    "why": "We have been waiting for nearly an hour. — Since शुरुआत का समय बताता है। For बताता है कि कितना समय बीता।",
+    "alternate": "पूछें कि आगे लिखा समय कब से बताता है या कितनी देर से।",
+    "hint": "Since शुरुआत का समय बताता है। For बताता है कि कितना समय बीता।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

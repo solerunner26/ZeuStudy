@@ -1,0 +1,472 @@
+{
+ "id": "u-english-time-prepositions",
+ "subject": "english",
+ "chapter": "prepositions",
+ "en": {
+  "title": "At, on, in: prepositions of time",
+  "idea": "English uses three small words to place an event in time, and the choice depends on how big the piece of time is. 'at' is for a point – an exact clock time or a fixed moment: at 9 o'clock, at noon, at midnight, at sunrise, at night. 'on' is for a day or a date: on Monday, on 15 August, on my birthday, on Tuesday morning. 'in' is for longer periods: months, years, seasons, centuries and the parts of a day: in June, in 2024, in winter, in the morning.\n\nThink of it as small to big: at (a point) → on (a day) → in (a longer stretch). Two special points: once a day or date is named, 'on' wins – 'in the morning' but 'on Monday morning', 'on the morning of 5 June'. And no preposition is used before this, next, last or every, or with today, tomorrow and yesterday: 'next Friday', not 'on next Friday'.\n\nMethod: 1) Read the whole time expression after the blank, not just the first word. 2) Does it start with this/next/last/every, or is it today/tomorrow/yesterday? → no preposition. 3) Does it contain a day or a date? → on. 4) Is it an exact time or a fixed point (noon, night)? → at. 5) Is it a month, year, season or 'the morning/afternoon/evening' alone? → in.\n\nExample: 'The workshop starts ___ Tuesday morning.' The expression contains a day, Tuesday → on. 'The counter opens ___ nine o'clock.' An exact clock time → at.",
+  "example": [
+   "The class starts ___ 7:30 a.m.",
+   "7:30 a.m. is an exact clock time.",
+   "A point in time → at.",
+   "at – 'at 7:30 a.m.'"
+  ]
+ },
+ "hi": {
+  "title": "At, on, in: समय के prepositions",
+  "idea": "अंग्रेज़ी में किसी घटना का समय बताने के लिए तीन छोटे शब्द हैं, और चुनाव इस पर निर्भर करता है कि समय का टुकड़ा कितना बड़ा है। 'at' एक बिंदु के लिए है – घड़ी का ठीक समय या कोई तय पल: at 9 o'clock, at noon, at midnight, at sunrise, at night। 'on' दिन या तारीख़ के लिए है: on Monday, on 15 August, on my birthday, on Tuesday morning। 'in' लंबी अवधि के लिए है: महीने, साल, मौसम, सदियाँ और दिन के हिस्से: in June, in 2024, in winter, in the morning।\n\nइसे छोटे से बड़े की तरह सोचें: at (एक बिंदु) → on (एक दिन) → in (लंबा समय)। दो ख़ास बातें: जैसे ही दिन या तारीख़ बताई जाए, 'on' जीतता है – 'in the morning' पर 'on Monday morning', 'on the morning of 5 June'। और this, next, last, every से पहले, या today, tomorrow, yesterday के साथ कोई preposition नहीं लगता: 'next Friday', न कि 'on next Friday'।\n\nतरीका: 1) खाली जगह के बाद का पूरा समय-वाक्यांश पढ़ें, केवल पहला शब्द नहीं। 2) क्या वह this/next/last/every से शुरू होता है, या today/tomorrow/yesterday है? → कोई preposition नहीं। 3) क्या उसमें कोई दिन या तारीख़ है? → on। 4) क्या वह ठीक समय या तय पल (noon, night) है? → at। 5) क्या वह महीना, साल, मौसम या अकेला 'the morning/afternoon/evening' है? → in।\n\nउदाहरण: 'The workshop starts ___ Tuesday morning.' वाक्यांश में दिन Tuesday है → on। 'The counter opens ___ nine o'clock.' घड़ी का ठीक समय → at।",
+  "example": [
+   "The class starts ___ 7:30 a.m.",
+   "7:30 a.m. घड़ी का ठीक समय है।",
+   "समय का एक बिंदु → at।",
+   "at – 'at 7:30 a.m.'"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-17-1",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "The counter opens ___ nine o'clock each day.",
+    "options": [
+     "on",
+     "into",
+     "at",
+     "in"
+    ],
+    "why": "The counter opens at nine o'clock each day. 'nine o'clock' is an exact clock time, and exact times take 'at'.",
+    "alternate": "Small to big: clock time is the smallest piece → at.",
+    "hint": "Is 'nine o'clock' a point, a day or a long period?"
+   },
+   "hi": {
+    "stem": "The counter opens ___ nine o'clock each day.",
+    "options": [
+     "on",
+     "into",
+     "at",
+     "in"
+    ],
+    "why": "The counter opens at nine o'clock each day। 'nine o'clock' घड़ी का ठीक समय है, और ठीक समय के साथ 'at' आता है।",
+    "alternate": "छोटे से बड़ा: घड़ी का समय सबसे छोटा टुकड़ा है → at।",
+    "hint": "'nine o'clock' एक बिंदु है, दिन है या लंबी अवधि?"
+   }
+  },
+  {
+   "id": "english-17-2",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The workshop starts ___ Tuesday morning.",
+    "options": [
+     "at",
+     "in",
+     "on",
+     "into"
+    ],
+    "why": "The workshop starts on Tuesday morning. A named day (Tuesday) takes 'on', and it still wins when 'morning' follows. Alone it would be 'in the morning'.",
+    "alternate": "Read the whole expression: 'Tuesday morning' contains a day → on.",
+    "hint": "Does the time expression contain a day?"
+   },
+   "hi": {
+    "stem": "The workshop starts ___ Tuesday morning.",
+    "options": [
+     "at",
+     "in",
+     "on",
+     "into"
+    ],
+    "why": "The workshop starts on Tuesday morning। दिन का नाम (Tuesday) 'on' लेता है, और बाद में 'morning' आने पर भी वही जीतता है। अकेले होता तो 'in the morning'।",
+    "alternate": "पूरा वाक्यांश पढ़ें: 'Tuesday morning' में दिन है → on।",
+    "hint": "क्या समय-वाक्यांश में कोई दिन है?"
+   }
+  },
+  {
+   "id": "english-17-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Our final exam begins ___ March.",
+    "options": [
+     "on",
+     "in",
+     "at",
+     "into"
+    ],
+    "why": "'March' is a month on its own, and months take 'in'.",
+    "alternate": "If a date were added it would change: 'on 3 March'.",
+    "hint": "Month alone → which preposition?"
+   },
+   "hi": {
+    "stem": "Our final exam begins ___ March.",
+    "options": [
+     "on",
+     "in",
+     "at",
+     "into"
+    ],
+    "why": "'March' अकेला महीना है, और महीनों के साथ 'in' आता है।",
+    "alternate": "तारीख़ जुड़ती तो बदल जाता: 'on 3 March'।",
+    "hint": "अकेला महीना → कौन-सा preposition?"
+   }
+  },
+  {
+   "id": "english-17-4",
+   "level": 1,
+   "answer": 3,
+   "en": {
+    "stem": "Independence Day is celebrated ___ 15 August.",
+    "options": [
+     "in",
+     "at",
+     "of",
+     "on"
+    ],
+    "why": "'15 August' is a date (day + month), and dates take 'on'.",
+    "alternate": "Compare: 'in August' (month alone) but 'on 15 August' (a date).",
+    "hint": "Is this a month alone, or a date?"
+   },
+   "hi": {
+    "stem": "Independence Day is celebrated ___ 15 August.",
+    "options": [
+     "in",
+     "at",
+     "of",
+     "on"
+    ],
+    "why": "'15 August' एक तारीख़ (दिन + महीना) है, और तारीख़ के साथ 'on' आता है।",
+    "alternate": "तुलना करें: 'in August' (अकेला महीना) पर 'on 15 August' (तारीख़)।",
+    "hint": "यह अकेला महीना है या तारीख़?"
+   }
+  },
+  {
+   "id": "english-17-5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "The last train leaves ___ midnight.",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "within"
+    ],
+    "why": "'midnight' is a fixed point in time, like noon, so it takes 'at'.",
+    "alternate": "Group it with clock times: at 12 o'clock = at midnight.",
+    "hint": "Is midnight a point or a period?"
+   },
+   "hi": {
+    "stem": "The last train leaves ___ midnight.",
+    "options": [
+     "in",
+     "at",
+     "on",
+     "within"
+    ],
+    "why": "'midnight' noon की तरह समय का एक तय बिंदु है, इसलिए 'at' लेता है।",
+    "alternate": "इसे घड़ी के समय के साथ रखें: at 12 o'clock = at midnight।",
+    "hint": "midnight एक बिंदु है या अवधि?"
+   }
+  },
+  {
+   "id": "english-17-6",
+   "level": 3,
+   "answer": 3,
+   "en": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "We will meet on next Friday.",
+     "We will meet at next Friday.",
+     "We will meet in next Friday.",
+     "We will meet next Friday."
+    ],
+    "why": "No preposition is used before 'next', 'last', 'this' or 'every' with a time word. So 'We will meet next Friday.'",
+    "alternate": "Compare: 'on Friday' but 'next Friday'.",
+    "hint": "What does 'next' do to the preposition?"
+   },
+   "hi": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "We will meet on next Friday.",
+     "We will meet at next Friday.",
+     "We will meet in next Friday.",
+     "We will meet next Friday."
+    ],
+    "why": "समय शब्द के साथ 'next', 'last', 'this' या 'every' से पहले कोई preposition नहीं लगता। इसलिए 'We will meet next Friday.'",
+    "alternate": "तुलना करें: 'on Friday' पर 'next Friday'।",
+    "hint": "'next' आने पर preposition का क्या होता है?"
+   }
+  },
+  {
+   "id": "english-17-7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Spot the error: (A) The meeting was held / (B) in the morning / (C) of 5 June. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "A particular date is given ('of 5 June'), so 'in the morning' must change to 'on the morning'. Part (B) has the error.",
+    "alternate": "Read (B) and (C) together: 'the morning of 5 June' is a specific day → on.",
+    "hint": "What changes when a date is added to 'the morning'?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) The meeting was held / (B) in the morning / (C) of 5 June. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "एक ख़ास तारीख़ दी गई है ('of 5 June'), इसलिए 'in the morning' को 'on the morning' होना चाहिए। गलती भाग (B) में है।",
+    "alternate": "(B) और (C) साथ पढ़ें: 'the morning of 5 June' एक ख़ास दिन है → on।",
+    "hint": "'the morning' के साथ तारीख़ जुड़ने पर क्या बदलता है?"
+   }
+  },
+  {
+   "id": "english-17-8",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "Improve the underlined part: 'She was born on 1998 in a small village.'",
+    "options": [
+     "in 1998",
+     "at 1998",
+     "during the 1998",
+     "No improvement"
+    ],
+    "why": "A year alone is a long period, so it takes 'in': 'born in 1998'. 'on' is only for a day or a full date (on 4 May 1998).",
+    "alternate": "Small to big: year = big → in.",
+    "hint": "Is 1998 a day or a year?"
+   },
+   "hi": {
+    "stem": "Improve the underlined part: 'She was born on 1998 in a small village.'",
+    "options": [
+     "in 1998",
+     "at 1998",
+     "during the 1998",
+     "No improvement"
+    ],
+    "why": "अकेला साल लंबी अवधि है, इसलिए 'in' लेता है: 'born in 1998'। 'on' केवल दिन या पूरी तारीख़ के लिए है (on 4 May 1998)।",
+    "alternate": "छोटे से बड़ा: साल = बड़ा → in।",
+    "hint": "1998 एक दिन है या साल?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Prepositions of time come up in nearly every SSC paper – in fill-in-the-blanks, error spotting ('in Monday', 'on next week') and cloze passages. Hindi uses 'ko', 'mein' and 'baje' in different ways, so guessing from Hindi often fails. A clear small-to-big rule turns these into quick marks and makes dates and timings in your letters correct.",
+   "examples": [
+    {
+     "text": "The counter opens at nine o'clock.",
+     "note": "Exact clock time → at."
+    },
+    {
+     "text": "The workshop starts on Tuesday morning.",
+     "note": "A day is named, so 'on' – even though 'morning' follows."
+    },
+    {
+     "text": "Our exam is in March.",
+     "note": "A month alone → in."
+    },
+    {
+     "text": "Independence Day is celebrated on 15 August.",
+     "note": "A date (day + month) → on."
+    },
+    {
+     "text": "We work in the morning and sleep at night.",
+     "note": "'in the morning / afternoon / evening' but 'at night' – a fixed expression."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "next Friday, last year, every day, tomorrow",
+     "note": "No at, on or in before this/next/last/every, or with today, tomorrow, yesterday."
+    },
+    {
+     "text": "on the morning of 5 June",
+     "note": "'in the morning' changes to 'on' once a particular day or date is added."
+    },
+    {
+     "text": "The train left on time. / We reached in time for the show.",
+     "note": "'on time' = at the planned time (punctual); 'in time' = early enough, before it was too late."
+    }
+   ]
+  },
+  "hi": {
+   "why": "समय के prepositions लगभग हर SSC पेपर में आते हैं – fill-in-the-blanks, error spotting ('in Monday', 'on next week') और cloze passage में। हिंदी में 'को', 'में' और 'बजे' अलग तरह से लगते हैं, इसलिए हिंदी से अंदाज़ा लगाना अक्सर गलत होता है। छोटे से बड़े वाला साफ़ नियम इन्हें जल्दी मिलने वाले अंक बना देता है और आपके पत्रों में तारीख़ और समय सही लिखे जाते हैं।",
+   "examples": [
+    {
+     "text": "The counter opens at nine o'clock.",
+     "note": "घड़ी का ठीक समय → at।"
+    },
+    {
+     "text": "The workshop starts on Tuesday morning.",
+     "note": "दिन बताया गया है, इसलिए 'on' – भले बाद में 'morning' आया हो।"
+    },
+    {
+     "text": "Our exam is in March.",
+     "note": "अकेला महीना → in।"
+    },
+    {
+     "text": "Independence Day is celebrated on 15 August.",
+     "note": "तारीख़ (दिन + महीना) → on।"
+    },
+    {
+     "text": "We work in the morning and sleep at night.",
+     "note": "'in the morning / afternoon / evening' पर 'at night' – तय प्रयोग।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "next Friday, last year, every day, tomorrow",
+     "note": "this/next/last/every से पहले, या today, tomorrow, yesterday के साथ at, on, in नहीं लगता।"
+    },
+    {
+     "text": "on the morning of 5 June",
+     "note": "किसी ख़ास दिन या तारीख़ के जुड़ते ही 'in the morning' 'on' में बदल जाता है।"
+    },
+    {
+     "text": "The train left on time. / We reached in time for the show.",
+     "note": "'on time' = तय समय पर (समय का पाबंद); 'in time' = देर होने से पहले, समय रहते।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Choose at, on or in in four checks",
+    "steps": [
+     "this / next / last / every, or today / tomorrow / yesterday? → no preposition (next Friday)",
+     "A day or a date in it? → on (on Monday, on 5 June, on Monday morning)",
+     "An exact time or fixed point? → at (at 9 o'clock, at noon, at night)",
+     "Month, year, season or the morning? → in (in June, in 2024, in winter, in the morning)"
+    ]
+   },
+   "hi": {
+    "caption": "चार जाँच में at, on या in चुनें",
+    "steps": [
+     "this / next / last / every, या today / tomorrow / yesterday? → कोई preposition नहीं (next Friday)",
+     "इसमें कोई दिन या तारीख़ है? → on (on Monday, on 5 June, on Monday morning)",
+     "ठीक समय या तय पल? → at (at 9 o'clock, at noon, at night)",
+     "महीना, साल, मौसम या the morning? → in (in June, in 2024, in winter, in the morning)"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "The class starts ___ 7:30 a.m.",
+    "steps": [
+     "7:30 a.m. is an exact clock time.",
+     "A point in time → at."
+    ],
+    "answer": "at – 'at 7:30 a.m.'"
+   },
+   "hi": {
+    "problem": "The class starts ___ 7:30 a.m.",
+    "steps": [
+     "7:30 a.m. घड़ी का ठीक समय है।",
+     "समय का एक बिंदु → at।"
+    ],
+    "answer": "at – 'at 7:30 a.m.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "My birthday is ___ 12 May.",
+    "steps": [
+     "'12 May' is a date (day + month).",
+     "Dates take 'on'; 'in' is only for the month alone (in May)."
+    ],
+    "answer": "on – 'on 12 May'."
+   },
+   "hi": {
+    "problem": "My birthday is ___ 12 May.",
+    "steps": [
+     "'12 May' एक तारीख़ है (दिन + महीना)।",
+     "तारीख़ के साथ 'on'; 'in' केवल अकेले महीने के लिए (in May)।"
+    ],
+    "answer": "on – 'on 12 May'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Mangoes are sweetest ___ summer.",
+    "steps": [
+     "'summer' is a season – a long stretch of time."
+    ],
+    "answer": "in – 'in summer'."
+   },
+   "hi": {
+    "problem": "Mangoes are sweetest ___ summer.",
+    "steps": [
+     "'summer' एक मौसम है – लंबी अवधि।"
+    ],
+    "answer": "in – 'in summer'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "I will call you ___ Sunday evening.",
+    "steps": [
+     "The expression contains a day: Sunday.",
+     "A named day makes it 'on', even with 'evening'."
+    ],
+    "answer": "on – 'on Sunday evening'."
+   },
+   "hi": {
+    "problem": "I will call you ___ Sunday evening.",
+    "steps": [
+     "वाक्यांश में दिन है: Sunday।",
+     "दिन का नाम होने से 'on' लगता है, 'evening' के साथ भी।"
+    ],
+    "answer": "on – 'on Sunday evening'।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Correct the sentence: We are leaving on next Monday.",
+    "steps": [
+     "'next' comes before the day.",
+     "No preposition before this/next/last/every."
+    ],
+    "answer": "We are leaving next Monday."
+   },
+   "hi": {
+    "problem": "वाक्य ठीक करें: We are leaving on next Monday.",
+    "steps": [
+     "दिन से पहले 'next' आया है।",
+     "this/next/last/every से पहले कोई preposition नहीं।"
+    ],
+    "answer": "We are leaving next Monday."
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the errors: The shop opens at the morning and closes in night.",
+    "steps": [
+     "Part of the day with 'the' → in the morning.",
+     "'night' is the fixed exception → at night."
+    ],
+    "answer": "The shop opens in the morning and closes at night."
+   },
+   "hi": {
+    "problem": "गलतियाँ खोजें: The shop opens at the morning and closes in night.",
+    "steps": [
+     "'the' के साथ दिन का हिस्सा → in the morning।",
+     "'night' तय अपवाद है → at night।"
+    ],
+    "answer": "The shop opens in the morning and closes at night."
+   }
+  }
+ ]
+}

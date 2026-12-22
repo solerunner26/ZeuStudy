@@ -1,0 +1,469 @@
+{
+ "id": "u-english-sound-before-spelling",
+ "subject": "english",
+ "chapter": "articles_nouns",
+ "en": {
+  "title": "A or an: go by the sound, not the spelling",
+  "idea": "'a' and 'an' both mean 'one', and they come before a singular noun that can be counted: a book, an apple. The choice between them depends on the first SOUND of the next word – not on its first letter. Use 'an' before a vowel sound (the sounds of a, e, i, o, u as in apple, egg, ink, orange, umbrella). Use 'a' before a consonant sound.\n\nThe traps come when spelling and sound differ. Silent h: hour, honest, honour and heir begin with a vowel sound → an hour, an honest man. But in house, hotel and hospital the h is spoken → a house. A 'u' that sounds like 'yoo' begins with a consonant sound: a university, a uniform, a useful report, a European. An 'o' that sounds like 'wun': a one-day match. Letters read aloud also count: M is read 'em', so an MLA; U is read 'yoo', so a UPSC exam.\n\nMethod: 1) Look at the word right after the blank – it may be an adjective, not the noun (an honest man, a useful report). 2) Say that word aloud. 3) Listen to the very first sound. 4) Vowel sound → an; consonant sound → a.\n\nExample: 'We need ___ honest review.' The next word 'honest' is said 'onest' – the h is silent, so it starts with a vowel sound → an. 'She submitted ___ useful report.' 'useful' starts with a 'yoo' sound → a.",
+  "example": [
+   "Choose: ___ hour (a / an)",
+   "Say 'hour' aloud: the h is silent.",
+   "It starts with the vowel sound 'our'.",
+   "an hour"
+  ]
+ },
+ "hi": {
+  "title": "A या an: वर्तनी नहीं, ध्वनि देखें",
+  "idea": "'a' और 'an' दोनों का अर्थ 'एक' है, और ये गिनी जा सकने वाली एकवचन संज्ञा से पहले आते हैं: a book, an apple। इनमें से चुनाव अगले शब्द की पहली ध्वनि (SOUND) पर निर्भर करता है – उसके पहले अक्षर पर नहीं। स्वर ध्वनि (apple, egg, ink, orange, umbrella में a, e, i, o, u की ध्वनि) से पहले 'an' लगाएँ। व्यंजन ध्वनि से पहले 'a' लगाएँ।\n\nजाल तब आते हैं जब वर्तनी और ध्वनि अलग हों। Silent h: hour, honest, honour और heir स्वर ध्वनि से शुरू होते हैं → an hour, an honest man। पर house, hotel और hospital में h बोला जाता है → a house। जो 'u' 'यू' जैसा बोला जाता है, वह व्यंजन ध्वनि से शुरू होता है: a university, a uniform, a useful report, a European। जो 'o' 'वन' जैसा बोला जाता है: a one-day match। अक्षर बोलकर पढ़े जाएँ तो भी यही नियम: M को 'एम' पढ़ते हैं, इसलिए an MLA; U को 'यू' पढ़ते हैं, इसलिए a UPSC exam।\n\nतरीका: 1) खाली जगह के ठीक बाद वाला शब्द देखें – वह संज्ञा नहीं, विशेषण भी हो सकता है (an honest man, a useful report)। 2) उस शब्द को बोलकर पढ़ें। 3) सबसे पहली ध्वनि सुनें। 4) स्वर ध्वनि → an; व्यंजन ध्वनि → a।\n\nउदाहरण: 'We need ___ honest review.' अगला शब्द 'honest' 'ऑनेस्ट' बोला जाता है – h silent है, इसलिए यह स्वर ध्वनि से शुरू होता है → an। 'She submitted ___ useful report.' 'useful' 'यू' ध्वनि से शुरू होता है → a।",
+  "example": [
+   "चुनें: ___ hour (a / an)",
+   "'hour' बोलकर पढ़ें: h silent है।",
+   "यह स्वर ध्वनि 'आवर' से शुरू होता है।",
+   "an hour"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-03-1",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Choose a or an: We need ___ honest review.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "why": "We need an honest review. In 'honest' the h is silent, so the word starts with a vowel sound ('onest'). A vowel sound takes 'an'.",
+    "alternate": "Say the next word aloud and listen to its first sound, not its first letter.",
+    "hint": "Is the h in 'honest' spoken?"
+   },
+   "hi": {
+    "stem": "Choose a or an: We need ___ honest review.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "why": "We need an honest review। 'honest' में h silent है, इसलिए शब्द स्वर ध्वनि ('ऑनेस्ट') से शुरू होता है। स्वर ध्वनि के साथ 'an'।",
+    "alternate": "अगला शब्द बोलकर पढ़ें और पहला अक्षर नहीं, पहली ध्वनि सुनें।",
+    "hint": "क्या 'honest' का h बोला जाता है?"
+   }
+  },
+  {
+   "id": "english-03-2",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "Choose a or an: She submitted ___ useful report.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "why": "She submitted a useful report. 'useful' begins with a 'yoo' sound, which is a consonant sound, so 'a' – even though u is a vowel letter.",
+    "alternate": "Compare 'a useful report' with 'an unusual report': same letter, different sound.",
+    "hint": "Say 'useful' – what is the first sound?"
+   },
+   "hi": {
+    "stem": "Choose a or an: She submitted ___ useful report.",
+    "options": [
+     "a",
+     "an"
+    ],
+    "why": "She submitted a useful report। 'useful' 'यू' ध्वनि से शुरू होता है, जो व्यंजन ध्वनि है, इसलिए 'a' – भले u स्वर अक्षर हो।",
+    "alternate": "'a useful report' और 'an unusual report' की तुलना करें: अक्षर एक, ध्वनि अलग।",
+    "hint": "'useful' बोलें – पहली ध्वनि क्या है?"
+   }
+  },
+  {
+   "id": "english-03-3",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Choose the correctly written phrase.",
+    "options": [
+     "a hour",
+     "an honest man",
+     "an university",
+     "a apple"
+    ],
+    "why": "'honest' has a silent h, so it starts with a vowel sound → 'an honest man'. The others should be 'an hour', 'a university' and 'an apple'.",
+    "alternate": "Say each phrase aloud; the wrong ones sound awkward.",
+    "hint": "Check the first sound of each word after the article."
+   },
+   "hi": {
+    "stem": "Choose the correctly written phrase.",
+    "options": [
+     "a hour",
+     "an honest man",
+     "an university",
+     "a apple"
+    ],
+    "why": "'honest' में h silent है, इसलिए वह स्वर ध्वनि से शुरू होता है → 'an honest man'। बाकी सही रूप में 'an hour', 'a university' और 'an apple' होंगे।",
+    "alternate": "हर वाक्यांश बोलकर पढ़ें; गलत वाले अटपटे लगते हैं।",
+    "hint": "article के बाद वाले हर शब्द की पहली ध्वनि जाँचें।"
+   }
+  },
+  {
+   "id": "english-03-4",
+   "level": 2,
+   "answer": 3,
+   "en": {
+    "stem": "Which phrase uses the article correctly?",
+    "options": [
+     "an uniform",
+     "an one-way street",
+     "a MBA degree",
+     "a one-way street"
+    ],
+    "why": "'one' is said 'wun', a consonant sound → 'a one-way street'. 'uniform' starts with 'yoo' → a uniform; 'MBA' starts with 'em' → an MBA degree.",
+    "alternate": "Ignore the spelling; say each word and listen.",
+    "hint": "How is 'one' pronounced?"
+   },
+   "hi": {
+    "stem": "Which phrase uses the article correctly?",
+    "options": [
+     "an uniform",
+     "an one-way street",
+     "a MBA degree",
+     "a one-way street"
+    ],
+    "why": "'one' को 'वन' बोलते हैं, जो व्यंजन ध्वनि है → 'a one-way street'। 'uniform' 'यू' से शुरू → a uniform; 'MBA' 'एम' से शुरू → an MBA degree।",
+    "alternate": "वर्तनी भूल जाएँ; हर शब्द बोलकर सुनें।",
+    "hint": "'one' का उच्चारण कैसे होता है?"
+   }
+  },
+  {
+   "id": "english-03-5",
+   "level": 2,
+   "answer": 1,
+   "en": {
+    "stem": "Choose the correct pair of articles: He needs ___ X-ray and ___ useful report from the doctor.",
+    "options": [
+     "a, an",
+     "an, a",
+     "a, a",
+     "an, an"
+    ],
+    "why": "'X-ray' is read 'eks-ray', starting with a vowel sound → an. 'useful' starts with 'yoo', a consonant sound → a.",
+    "alternate": "Say both words aloud: 'eks…' and 'yoo…'.",
+    "hint": "How do you say the letter X?"
+   },
+   "hi": {
+    "stem": "Choose the correct pair of articles: He needs ___ X-ray and ___ useful report from the doctor.",
+    "options": [
+     "a, an",
+     "an, a",
+     "a, a",
+     "an, an"
+    ],
+    "why": "'X-ray' को 'एक्स-रे' पढ़ते हैं, जो स्वर ध्वनि से शुरू होता है → an। 'useful' 'यू' से शुरू होता है, जो व्यंजन ध्वनि है → a।",
+    "alternate": "दोनों शब्द बोलें: 'एक्स…' और 'यू…'।",
+    "hint": "X अक्षर कैसे बोला जाता है?"
+   }
+  },
+  {
+   "id": "english-03-6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Spot the error: (A) He has been / (B) a honorary member / (C) of the club for years. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "In 'honorary' the h is silent (like 'honour'), so the word starts with a vowel sound → 'an honorary member'. Part (B) has the error.",
+    "alternate": "Words made from 'honour' keep the silent h: honourable, honorary.",
+    "hint": "Is the h in 'honorary' spoken?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) He has been / (B) a honorary member / (C) of the club for years. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'honorary' में h silent है ('honour' की तरह), इसलिए शब्द स्वर ध्वनि से शुरू होता है → 'an honorary member'। गलती भाग (B) में है।",
+    "alternate": "'honour' से बने शब्दों में भी h silent रहता है: honourable, honorary।",
+    "hint": "क्या 'honorary' का h बोला जाता है?"
+   }
+  },
+  {
+   "id": "english-03-7",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Choose the sentence with correct articles.",
+    "options": [
+     "An university student filed an FIR.",
+     "A university student filed an FIR.",
+     "A university student filed a FIR.",
+     "An university student filed a FIR."
+    ],
+    "why": "'university' starts with 'yoo' (consonant sound) → a university. 'FIR' is read 'ef-eye-ar', starting with a vowel sound → an FIR.",
+    "alternate": "Treat each article separately: say 'yoo…' and 'ef…'.",
+    "hint": "How is the letter F read aloud?"
+   },
+   "hi": {
+    "stem": "Choose the sentence with correct articles.",
+    "options": [
+     "An university student filed an FIR.",
+     "A university student filed an FIR.",
+     "A university student filed a FIR.",
+     "An university student filed a FIR."
+    ],
+    "why": "'university' 'यू' (व्यंजन ध्वनि) से शुरू होता है → a university। 'FIR' को 'एफ़-आई-आर' पढ़ते हैं, जो स्वर ध्वनि से शुरू होता है → an FIR।",
+    "alternate": "हर article अलग से जाँचें: 'यू…' और 'एफ़…' बोलें।",
+    "hint": "F अक्षर बोलकर कैसे पढ़ा जाता है?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Articles appear in almost every SSC English section – in fill-in-the-blanks, error spotting and cloze tests – and 'a/an' questions are built on exactly these traps: silent h, 'yoo' sounds and abbreviations. The rule takes a minute to learn and gives sure marks; it also makes your spoken English sound natural.",
+   "examples": [
+    {
+     "text": "an hour",
+     "note": "The h is silent; 'hour' starts with the vowel sound 'our'."
+    },
+    {
+     "text": "a university",
+     "note": "The letter u is a vowel, but the sound is 'yoo' – a consonant sound."
+    },
+    {
+     "text": "a one-way street",
+     "note": "'one' is said 'wun' – it starts with a 'w' sound."
+    },
+    {
+     "text": "an MLA",
+     "note": "The letter M is read 'em', which starts with a vowel sound."
+    },
+    {
+     "text": "an honest officer",
+     "note": "The article goes with the word right after it – here the adjective 'honest' (silent h)."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "a house, a hotel BUT an hour, an honest man",
+     "note": "Only a few common words have a silent h: hour, honest, honour, heir and words made from them. In most words the h is spoken → a."
+    },
+    {
+     "text": "a useful report BUT an unusual report",
+     "note": "Same first letter u, different sounds: 'yoo' → a; 'uh' → an."
+    },
+    {
+     "text": "a USB cable BUT an umbrella",
+     "note": "An abbreviation read letter by letter starts with the letter's sound: U is read 'yoo', so 'a USB cable'."
+    }
+   ]
+  },
+  "hi": {
+   "why": "Articles लगभग हर SSC English भाग में आते हैं – fill-in-the-blanks, error spotting और cloze test में – और 'a/an' के प्रश्न ठीक इन्हीं जालों पर बनते हैं: silent h, 'यू' ध्वनि और संक्षिप्त रूप (abbreviation)। नियम एक मिनट में सीखा जाता है और पक्के अंक देता है; इससे आपकी बोली जाने वाली अंग्रेज़ी भी स्वाभाविक लगती है।",
+   "examples": [
+    {
+     "text": "an hour",
+     "note": "h silent है; 'hour' स्वर ध्वनि 'आवर' से शुरू होता है।"
+    },
+    {
+     "text": "a university",
+     "note": "u अक्षर स्वर है, पर ध्वनि 'यू' है – व्यंजन ध्वनि।"
+    },
+    {
+     "text": "a one-way street",
+     "note": "'one' को 'वन' बोलते हैं – यह 'व' ध्वनि से शुरू होता है।"
+    },
+    {
+     "text": "an MLA",
+     "note": "M अक्षर 'एम' पढ़ा जाता है, जो स्वर ध्वनि से शुरू होता है।"
+    },
+    {
+     "text": "an honest officer",
+     "note": "article अपने ठीक बाद वाले शब्द के हिसाब से लगता है – यहाँ विशेषण 'honest' (silent h)।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "a house, a hotel BUT an hour, an honest man",
+     "note": "केवल कुछ आम शब्दों में h silent होता है: hour, honest, honour, heir और इनसे बने शब्द। ज़्यादातर शब्दों में h बोला जाता है → a।"
+    },
+    {
+     "text": "a useful report BUT an unusual report",
+     "note": "पहला अक्षर एक ही u, ध्वनि अलग: 'यू' → a; 'अ' → an।"
+    },
+    {
+     "text": "a USB cable BUT an umbrella",
+     "note": "जो संक्षिप्त रूप अक्षर-अक्षर पढ़ा जाता है, वह अक्षर की ध्वनि से शुरू होता है: U 'यू' पढ़ा जाता है, इसलिए 'a USB cable'।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Listen to the first sound, not the first letter",
+    "left": {
+     "title": "a + consonant sound",
+     "items": [
+      "a book",
+      "a university (yoo)",
+      "a one-rupee coin (wun)",
+      "a European (yoo)",
+      "a house (h spoken)"
+     ]
+    },
+    "right": {
+     "title": "an + vowel sound",
+     "items": [
+      "an apple",
+      "an hour (h silent)",
+      "an honest man",
+      "an MLA (em)",
+      "an X-ray (eks)"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "पहला अक्षर नहीं, पहली ध्वनि सुनें",
+    "left": {
+     "title": "a + व्यंजन ध्वनि",
+     "items": [
+      "a book",
+      "a university (यू)",
+      "a one-rupee coin (वन)",
+      "a European (यू)",
+      "a house (h बोला जाता है)"
+     ]
+    },
+    "right": {
+     "title": "an + स्वर ध्वनि",
+     "items": [
+      "an apple",
+      "an hour (h silent)",
+      "an honest man",
+      "an MLA (एम)",
+      "an X-ray (एक्स)"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "Choose: ___ hour (a / an)",
+    "steps": [
+     "Say 'hour' aloud: the h is silent.",
+     "It starts with the vowel sound 'our'."
+    ],
+    "answer": "an hour"
+   },
+   "hi": {
+    "problem": "चुनें: ___ hour (a / an)",
+    "steps": [
+     "'hour' बोलकर पढ़ें: h silent है।",
+     "यह स्वर ध्वनि 'आवर' से शुरू होता है।"
+    ],
+    "answer": "an hour"
+   }
+  },
+  {
+   "en": {
+    "problem": "Choose: ___ university (a / an)",
+    "steps": [
+     "The first letter u is a vowel – but do not trust the letter.",
+     "Say it: 'yoo-niversity' – it starts with a 'y' sound, a consonant sound."
+    ],
+    "answer": "a university"
+   },
+   "hi": {
+    "problem": "चुनें: ___ university (a / an)",
+    "steps": [
+     "पहला अक्षर u स्वर है – पर अक्षर पर भरोसा न करें।",
+     "बोलें: 'यूनिवर्सिटी' – यह 'य' ध्वनि से शुरू होता है, जो व्यंजन ध्वनि है।"
+    ],
+    "answer": "a university"
+   }
+  },
+  {
+   "en": {
+    "problem": "Fill in: ___ old man and ___ young boy",
+    "steps": [
+     "The article goes with the word right after it – here the adjectives.",
+     "'old' starts with a vowel sound → an.",
+     "'young' starts with a 'y' sound → a."
+    ],
+    "answer": "an old man and a young boy"
+   },
+   "hi": {
+    "problem": "भरें: ___ old man and ___ young boy",
+    "steps": [
+     "article अपने ठीक बाद वाले शब्द से तय होता है – यहाँ विशेषण।",
+     "'old' स्वर ध्वनि से शुरू होता है → an।",
+     "'young' 'य' ध्वनि से शुरू होता है → a।"
+    ],
+    "answer": "an old man and a young boy"
+   }
+  },
+  {
+   "en": {
+    "problem": "Fill in: He met ___ MLA and ___ UPSC aspirant.",
+    "steps": [
+     "Abbreviations read letter by letter go by the letter's sound.",
+     "M is read 'em' – vowel sound → an.",
+     "U is read 'yoo' – consonant sound → a."
+    ],
+    "answer": "an MLA and a UPSC aspirant"
+   },
+   "hi": {
+    "problem": "भरें: He met ___ MLA and ___ UPSC aspirant.",
+    "steps": [
+     "अक्षर-अक्षर पढ़े जाने वाले संक्षिप्त रूप अक्षर की ध्वनि से चलते हैं।",
+     "M 'एम' पढ़ा जाता है – स्वर ध्वनि → an।",
+     "U 'यू' पढ़ा जाता है – व्यंजन ध्वनि → a।"
+    ],
+    "answer": "an MLA and a UPSC aspirant"
+   }
+  },
+  {
+   "en": {
+    "problem": "India won ___ one-day match. (a / an)",
+    "steps": [
+     "'one' is spelt with o, but said 'wun'.",
+     "'w' is a consonant sound."
+    ],
+    "answer": "a one-day match"
+   },
+   "hi": {
+    "problem": "India won ___ one-day match. (a / an)",
+    "steps": [
+     "'one' की वर्तनी o से है, पर बोलते 'वन' हैं।",
+     "'व' व्यंजन ध्वनि है।"
+    ],
+    "answer": "a one-day match"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the errors: It was a honour to meet an European writer.",
+    "steps": [
+     "'honour' – h silent → vowel sound → 'an honour'.",
+     "'European' – starts with 'yoo' → consonant sound → 'a European'."
+    ],
+    "answer": "It was an honour to meet a European writer."
+   },
+   "hi": {
+    "problem": "गलतियाँ खोजें: It was a honour to meet an European writer.",
+    "steps": [
+     "'honour' – h silent → स्वर ध्वनि → 'an honour'।",
+     "'European' – 'यू' से शुरू → व्यंजन ध्वनि → 'a European'।"
+    ],
+    "answer": "It was an honour to meet a European writer."
+   }
+  }
+ ]
+}

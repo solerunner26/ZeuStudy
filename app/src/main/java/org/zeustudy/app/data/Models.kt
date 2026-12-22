@@ -52,9 +52,101 @@ data class QSide(val stem: String, val options: List<String>, val why: String, v
 data class Visual(val type: String, val values: List<Double>, val labels: Bi2)
 data class Bi2(val en: List<String>, val hi: List<String>) { fun pick(hindi: Boolean) = if (hindi) hi else en }
 
-data class Question(val id: String, val answer: Int, val en: QSide, val hi: QSide, val visual: Visual?) {
+/** [level] is 1 easy, 2 medium, 3 hard; 0 when the content does not say. */
+data class Question(val id: String, val answer: Int, val en: QSide, val hi: QSide, val visual: Visual?, val level: Int = 0) {
     fun side(hindi: Boolean) = if (hindi) hi else en
 }
+
+/** An example (or an exception) with the reason it works, shown on the concept screens. */
+data class Note(val text: String, val note: String)
+data class ConceptSide(val why: String, val examples: List<Note>, val exceptions: List<Note>)
+data class Part(val text: String, val tag: String)
+data class PicColumn(val title: String, val items: List<String>)
+/** One language of a concept picture. Only the fields of its type are filled; the rest stay empty. */
+data class PicSide(val caption: String, val parts: List<Part> = emptyList(), val steps: List<String> = emptyList(),
+                   val left: PicColumn? = null, val right: PicColumn? = null)
+/** A diagram the student taps through: "parts" (labelled pieces), "flow" (steps with arrows) or "compare" (two columns). */
+data class Picture(val type: String, val en: PicSide, val hi: PicSide) {
+    fun pick(hindi: Boolean) = if (hindi) hi else en
+
+    companion object {
+        val TYPES = setOf("parts", "flow", "compare")
+
+        /** Null for an unknown type or a broken picture; the concept still shows without it. */
+        fun parse(o: JSONObject?): Picture? = runCatching {
+            if (o == null) return null
+            val type = o.getString("type")
+            if (type !in TYPES) return null
+            fun col(x: JSONObject) = PicColumn(x.getString("title"), x.getJSONArray("items").strings().filter { it.isNotBlank() })
+            fun side(x: JSONObject): PicSide? {
+                val caption = x.str("caption")
+                return when (type) {
+                    "parts" -> x.getJSONArray("parts").objects().map { Part(it.getString("text"), it.str("tag")) }
+                        .filter { it.text.isNotBlank() }.takeIf { it.isNotEmpty() }?.let { PicSide(caption, parts = it) }
+                    "flow" -> x.getJSONArray("steps").strings().filter { it.isNotBlank() }.takeIf { it.isNotEmpty() }?.let { PicSide(caption, steps = it) }
+                    else -> {
+                        val l = col(x.getJSONObject("left")); val r = col(x.getJSONObject("right"))
+                        if (l.items.isEmpty() || r.items.isEmpty()) null else PicSide(caption, left = l, right = r)
+                    }
+                }
+            }
+            val en = side(o.getJSONObject("en")) ?: return null
+            val hi = side(o.getJSONObject("hi")) ?: return null
+            Picture(type, en, hi)
+        }.getOrNull()
+    }
+}
+
+/** The "teach it first" part of a lesson (format v2): why it matters, examples, exceptions and an optional picture. */
+data class Concept(val en: ConceptSide, val hi: ConceptSide, val picture: Picture?) {
+    fun side(hindi: Boolean) = if (hindi) hi else en
+    val hasExceptions get() = en.exceptions.isNotEmpty() || hi.exceptions.isNotEmpty()
+
+    companion object {
+        /** Null when missing or malformed (no "why" or no examples in either language): the lesson falls back to "One idea". */
+        fun parse(o: JSONObject?): Concept? = runCatching {
+            if (o == null) return null
+            fun notes(a: JSONArray?) = a.objects().mapNotNull { n ->
+                runCatching { Note(n.getString("text"), n.str("note")) }.getOrNull()?.takeIf { it.text.isNotBlank() }
+            }
+            fun side(x: JSONObject): ConceptSide? {
+                val why = x.str("why")
+                val examples = notes(x.optJSONArray("examples"))
+                if (why.isEmpty() || examples.isEmpty()) return null
+                return ConceptSide(why, examples, runCatching { notes(x.optJSONArray("exceptions")) }.getOrDefault(emptyList()))
+            }
+            val en = side(o.getJSONObject("en")) ?: return null
+            val hi = side(o.getJSONObject("hi")) ?: return null
+            Concept(en, hi, Picture.parse(o.optJSONObject("picture")))
+        }.getOrNull()
+    }
+}
+
+data class WorkedSide(val problem: String, val steps: List<String>, val answer: String) {
+    /** Taps needed to reveal everything after the problem: each step, then the answer (when there is one). */
+    val reveals get() = steps.size + if (answer.isNotEmpty()) 1 else 0
+}
+
+object Worked {
+    /** Each item that parses is kept; a broken one is skipped. */
+    fun parse(a: JSONArray?): List<Both<WorkedSide>> = a.objectsOrSkip().mapNotNull { w ->
+        runCatching {
+            fun side(x: JSONObject) = WorkedSide(x.getString("problem").trim(), x.optJSONArray("steps").strings().filter { it.isNotBlank() },
+                x.str("answer"))
+            Both(side(w.getJSONObject("en")), side(w.getJSONObject("hi")))
+        }.getOrNull()?.takeIf { it.en.problem.isNotEmpty() && it.hi.problem.isNotEmpty() }
+    }
+
+    /** Old content has only "example" lines: the first line is the problem, the last the answer, the rest the steps. */
+    fun fromExample(lines: List<String>): WorkedSide? {
+        val l = lines.filter { it.isNotBlank() }
+        if (l.isEmpty()) return null
+        return WorkedSide(l.first(), if (l.size > 2) l.subList(1, l.size - 1) else emptyList(), if (l.size > 1) l.last() else "")
+    }
+}
+
+/** The idea text split into paragraphs on blank lines, so the concept builds up one card at a time. */
+fun paragraphs(text: String): List<String> = text.split(Regex("\\n\\s*\\n")).map { it.trim() }.filter { it.isNotEmpty() }
 
 data class Video(val id: String, val title: String, val channel: String, val seconds: Int)
 /** A pair of the same item in English and Hindi, e.g. a trick, flashcard or game item. */
@@ -109,6 +201,9 @@ data class LessonUnit(
     val truths: List<Pair<Boolean, Both<Truth>>> = emptyList(),
     val activity: Activity? = null,
     val day: PackDay? = null,
+    /** Lesson format v2: when present the lesson teaches the concept first, then [worked] examples, then "Your turn". */
+    val concept: Concept? = null,
+    val worked: List<Both<WorkedSide>> = emptyList(),
 ) {
     fun side(hindi: Boolean) = if (hindi) hi else en
     val title get() = Bi(en.title, hi.title)
@@ -128,7 +223,14 @@ data class LessonUnit(
             truths = o.optJSONArray("truths").objects().map { it.getBoolean("answer") to both(it) { s -> Truth(s.getString("statement"), s.getString("why")) } },
             activity = Activity.parse(o.optJSONObject("activity")),
             day = PackDay.parse(o.optJSONObject("day")),
-        )
+        ).let { u ->
+            val concept = Concept.parse(o.optJSONObject("concept")) ?: return@let u
+            val worked = runCatching { Worked.parse(o.optJSONArray("worked")) }.getOrDefault(emptyList()).ifEmpty {
+                val en = Worked.fromExample(u.en.example); val hi = Worked.fromExample(u.hi.example)
+                if (en != null && hi != null) listOf(Both(en, hi)) else emptyList()
+            }
+            u.copy(concept = concept, worked = worked)
+        }
 
         private fun parseCore(o: JSONObject): LessonUnit {
             fun side(x: JSONObject) = Side(x.getString("title"), x.getString("idea"), x.getJSONArray("example").strings())
@@ -140,7 +242,8 @@ data class LessonUnit(
                     Visual(it.optString("type", "bar"), List(values.length()) { i -> values.getDouble(i) },
                         Bi2(it.getJSONArray("en").strings(), it.getJSONArray("hi").strings()))
                 }
-                Question(q.getString("id"), q.getInt("answer"), qside(q.getJSONObject("en")), qside(q.getJSONObject("hi")), v)
+                Question(q.getString("id"), q.getInt("answer"), qside(q.getJSONObject("en")), qside(q.getJSONObject("hi")), v,
+                    q.optInt("level", 0).takeIf { it in 1..3 } ?: 0)
             }
             return LessonUnit(o.getString("id"), o.optInt("version", 1), o.getString("subject"), o.getString("chapter"),
                 o.optInt("order"), side(o.getJSONObject("en")), side(o.getJSONObject("hi")), qs,
@@ -182,4 +285,9 @@ data class Profile(
 }
 
 fun JSONArray?.objects(): List<JSONObject> = if (this == null) emptyList() else List(length()) { getJSONObject(it) }
+/** Trimmed text; "" for a missing key or JSON null (Android's optString would give "null"). */
+private fun JSONObject.str(k: String): String = if (isNull(k)) "" else optString(k).trim()
+
+/** Like [objects], but an entry that is not an object is skipped instead of throwing. */
+fun JSONArray?.objectsOrSkip(): List<JSONObject> = if (this == null) emptyList() else List(length()) { optJSONObject(it) }.filterNotNull()
 fun JSONArray?.strings(): List<String> = if (this == null) emptyList() else List(length()) { getString(it) }

@@ -1,0 +1,81 @@
+{
+ "id": "u-english-agreement-after-alternatives",
+ "subject": "english",
+ "chapter": "agreement",
+ "en": {
+  "title": "Agreement after alternatives",
+  "idea": "With either … or joining different noun numbers, use the nearer subject for formal verb agreement.",
+  "example": [
+   "Either my aunt or my cousins are coming. → cousins + are"
+  ]
+ },
+ "hi": {
+  "title": "दो विकल्पों के साथ क्रिया",
+  "idea": "either … or में अलग-अलग वचन की संज्ञाओं के साथ औपचारिक प्रयोग में क्रिया पास वाले कर्ता के अनुसार रखें।",
+  "example": [
+   "Either my aunt or my cousins are coming. → cousins + are"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-18-1",
+   "answer": 3,
+   "en": {
+    "stem": "Either the manager or her deputies ___ available now.",
+    "options": [
+     "be",
+     "am",
+     "is",
+     "are"
+    ],
+    "why": "Either the manager or her deputies are available now. — With either … or joining different noun numbers, use the nearer subject for formal verb agreement.",
+    "alternate": "Read only the last subject and the verb before checking the full sentence.",
+    "hint": "With either … or joining different noun numbers, use the nearer subject for formal verb agreement."
+   },
+   "hi": {
+    "stem": "Either the manager or her deputies ___ available now.",
+    "options": [
+     "be",
+     "am",
+     "is",
+     "are"
+    ],
+    "why": "Either the manager or her deputies are available now. — either … or में अलग-अलग वचन की संज्ञाओं के साथ औपचारिक प्रयोग में क्रिया पास वाले कर्ता के अनुसार रखें।",
+    "alternate": "पहले केवल आखिरी कर्ता और क्रिया पढ़ें। फिर पूरा वाक्य जाँचें।",
+    "hint": "either … or में अलग-अलग वचन की संज्ञाओं के साथ औपचारिक प्रयोग में क्रिया पास वाले कर्ता के अनुसार रखें।"
+   }
+  },
+  {
+   "id": "english-18-2",
+   "answer": 2,
+   "en": {
+    "stem": "Either the clerks or the cashier ___ the key.",
+    "options": [
+     "have",
+     "having",
+     "has",
+     "were"
+    ],
+    "why": "Either the clerks or the cashier has the key. — With either … or joining different noun numbers, use the nearer subject for formal verb agreement.",
+    "alternate": "Read only the last subject and the verb before checking the full sentence.",
+    "hint": "With either … or joining different noun numbers, use the nearer subject for formal verb agreement."
+   },
+   "hi": {
+    "stem": "Either the clerks or the cashier ___ the key.",
+    "options": [
+     "have",
+     "having",
+     "has",
+     "were"
+    ],
+    "why": "Either the clerks or the cashier has the key. — either … or में अलग-अलग वचन की संज्ञाओं के साथ औपचारिक प्रयोग में क्रिया पास वाले कर्ता के अनुसार रखें।",
+    "alternate": "पहले केवल आखिरी कर्ता और क्रिया पढ़ें। फिर पूरा वाक्य जाँचें।",
+    "hint": "either … or में अलग-अलग वचन की संज्ञाओं के साथ औपचारिक प्रयोग में क्रिया पास वाले कर्ता के अनुसार रखें।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ }
+}

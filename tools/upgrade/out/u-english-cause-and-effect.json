@@ -1,0 +1,504 @@
+{
+ "id": "u-english-cause-and-effect",
+ "subject": "english",
+ "chapter": "sentence",
+ "en": {
+  "title": "Cause and effect: because, so, therefore",
+  "idea": "Every event has a cause (the reason why it happens) and an effect (the result that follows). In 'It rained, so the match was cancelled', the rain is the cause and the cancelled match is the effect. English joins the two with linking words, and each linking word points in one direction only.\n\nReason words come just before the CAUSE: because, since, as, because of, due to, owing to. Result words come just before the EFFECT: so, therefore, hence, consequently, as a result. One grammar point: because, since and as are followed by a full clause (subject + verb), but because of, due to and owing to are followed by a noun phrase: 'because it rained' but 'because of the rain'.\n\nMethod: 1) Read both halves of the sentence. 2) Ask: which half made the other happen? That half is the cause. 3) Look at the half right after the blank. If it is the cause, choose a reason word; if it is the effect, choose a result word. 4) Check what follows the blank: a clause or only a noun. 5) Reject contrast words (although, but, yet) – they show surprise, not cause.\n\nExample: 'The road was blocked, ___ we took another route.' After the blank comes 'we took another route' – the result – so the answer is 'so'. Now: 'We took another route ___ the road was blocked.' After the blank comes the reason, so 'because'.",
+  "example": [
+   "We missed the train ___ we were late. (so / because)",
+   "After the blank: 'we were late'.",
+   "Being late made us miss the train – it is the cause.",
+   "A cause needs a reason word.",
+   "because – it introduces the reason."
+  ]
+ },
+ "hi": {
+  "title": "कारण और परिणाम: because, so, therefore",
+  "idea": "हर घटना का एक कारण (cause: वह क्यों हुई) और एक परिणाम (effect: उसके बाद क्या हुआ) होता है। 'It rained, so the match was cancelled' में बारिश कारण है और मैच रद्द होना परिणाम। अंग्रेज़ी में इन दोनों को जोड़ने वाले शब्द होते हैं, और हर शब्द एक ही दिशा दिखाता है।\n\nकारण वाले शब्द CAUSE से ठीक पहले आते हैं: because, since, as, because of, due to, owing to। परिणाम वाले शब्द EFFECT से ठीक पहले आते हैं: so, therefore, hence, consequently, as a result। व्याकरण की एक बात: because, since और as के बाद पूरा उपवाक्य (कर्ता + क्रिया) आता है, पर because of, due to और owing to के बाद सिर्फ़ संज्ञा वाला हिस्सा: 'because it rained' पर 'because of the rain'।\n\nतरीका: 1) वाक्य के दोनों हिस्से पढ़ें। 2) पूछें: किस हिस्से की वजह से दूसरा हुआ? वही कारण है। 3) खाली जगह के ठीक बाद वाला हिस्सा देखें। वह कारण है तो कारण वाला शब्द चुनें; परिणाम है तो परिणाम वाला शब्द। 4) देखें कि खाली जगह के बाद पूरा उपवाक्य है या सिर्फ़ संज्ञा। 5) विरोध वाले शब्द (although, but, yet) हटा दें – वे हैरानी दिखाते हैं, कारण नहीं।\n\nउदाहरण: 'The road was blocked, ___ we took another route.' खाली जगह के बाद 'we took another route' है – यह परिणाम है – इसलिए 'so'। अब: 'We took another route ___ the road was blocked.' खाली जगह के बाद कारण है, इसलिए 'because'।",
+  "example": [
+   "We missed the train ___ we were late. (so / because)",
+   "खाली जगह के बाद: 'we were late'।",
+   "देर होने से ट्रेन छूटी – यह कारण है।",
+   "कारण से पहले कारण वाला शब्द।",
+   "because – यह कारण बताता है।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-23-1",
+   "answer": 3,
+   "en": {
+    "stem": "Choose the connector that explicitly gives the reason: We stayed indoors ___ it was raining.",
+    "options": [
+     "although",
+     "so",
+     "yet",
+     "because"
+    ],
+    "why": "We stayed indoors because it was raining. — 'it was raining' is the reason, and 'because' introduces a reason.",
+    "alternate": "Ask 'Why did we stay indoors?' The answer after the blank is the reason.",
+    "hint": "Is the part after the blank the reason or the result?"
+   },
+   "hi": {
+    "stem": "Choose the connector that explicitly gives the reason: We stayed indoors ___ it was raining.",
+    "options": [
+     "although",
+     "so",
+     "yet",
+     "because"
+    ],
+    "why": "We stayed indoors because it was raining. — 'it was raining' कारण है, और 'because' कारण बताता है।",
+    "alternate": "पूछें 'हम घर में क्यों रहे?' खाली जगह के बाद वाला हिस्सा उत्तर (कारण) है।",
+    "hint": "खाली जगह के बाद वाला हिस्सा कारण है या परिणाम?"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-23-2",
+   "answer": 1,
+   "en": {
+    "stem": "Choose the connector that explicitly gives the result: The bridge was closed, ___ we turned back.",
+    "options": [
+     "because",
+     "so",
+     "unless",
+     "whereas"
+    ],
+    "why": "The bridge was closed, so we turned back. — 'we turned back' is the result, and 'so' introduces a result.",
+    "alternate": "Ask 'What happened next?' Turning back happened because of the closed bridge.",
+    "hint": "Is the part after the blank the reason or the result?"
+   },
+   "hi": {
+    "stem": "Choose the connector that explicitly gives the result: The bridge was closed, ___ we turned back.",
+    "options": [
+     "because",
+     "so",
+     "unless",
+     "whereas"
+    ],
+    "why": "The bridge was closed, so we turned back. — 'we turned back' परिणाम है, और 'so' परिणाम बताता है।",
+    "alternate": "पूछें 'फिर क्या हुआ?' पुल बंद था, इसलिए हम लौटे।",
+    "hint": "खाली जगह के बाद वाला हिस्सा कारण है या परिणाम?"
+   },
+   "level": 1
+  },
+  {
+   "id": "english-23-3",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The train was late ___ a signal failure.",
+    "options": [
+     "because",
+     "so",
+     "due to",
+     "therefore"
+    ],
+    "why": "'a signal failure' is a noun phrase giving the reason, so it needs 'due to'. 'because' would need a clause ('because a signal failed').",
+    "alternate": "Is there a verb after the blank? No → choose the noun-type reason word.",
+    "hint": "Reason or result? Clause or noun?"
+   },
+   "hi": {
+    "stem": "The train was late ___ a signal failure.",
+    "options": [
+     "because",
+     "so",
+     "due to",
+     "therefore"
+    ],
+    "why": "'a signal failure' कारण बताने वाला संज्ञा-हिस्सा है, इसलिए 'due to'। 'because' के बाद उपवाक्य चाहिए ('because a signal failed')।",
+    "alternate": "खाली जगह के बाद क्रिया है? नहीं → संज्ञा वाला कारण-शब्द चुनें।",
+    "hint": "कारण या परिणाम? उपवाक्य या संज्ञा?"
+   }
+  },
+  {
+   "id": "english-23-4",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "He had not prepared well; ___, he could not answer the questions.",
+    "options": [
+     "therefore",
+     "because",
+     "although",
+     "unless"
+    ],
+    "why": "Not preparing is the cause; not answering is the result. A result word after a semicolon: 'therefore'.",
+    "alternate": "Try 'so' in the blank – it fits; 'therefore' is its formal form.",
+    "hint": "The part after the blank is the result."
+   },
+   "hi": {
+    "stem": "He had not prepared well; ___, he could not answer the questions.",
+    "options": [
+     "therefore",
+     "because",
+     "although",
+     "unless"
+    ],
+    "why": "तैयारी न करना कारण है; उत्तर न दे पाना परिणाम। semicolon के बाद परिणाम वाला शब्द: 'therefore'।",
+    "alternate": "खाली जगह में 'so' रखकर देखें – ठीक बैठता है; 'therefore' उसी का औपचारिक रूप है।",
+    "hint": "खाली जगह के बाद वाला हिस्सा परिणाम है।"
+   }
+  },
+  {
+   "id": "english-23-5",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "___ it was very cold, we lit a fire.",
+    "options": [
+     "Although",
+     "Unless",
+     "Since",
+     "Therefore"
+    ],
+    "why": "The cold is the reason for lighting a fire, so 'Since' (= because). 'Although' would mean the fire was a surprise.",
+    "alternate": "Swap the halves: 'We lit a fire because it was very cold.'",
+    "hint": "Is lighting a fire a natural result of the cold?"
+   },
+   "hi": {
+    "stem": "___ it was very cold, we lit a fire.",
+    "options": [
+     "Although",
+     "Unless",
+     "Since",
+     "Therefore"
+    ],
+    "why": "ठंड आग जलाने का कारण है, इसलिए 'Since' (= because)। 'Although' का अर्थ होता कि आग जलाना अजीब था।",
+    "alternate": "हिस्से उलटें: 'We lit a fire because it was very cold.'",
+    "hint": "क्या आग जलाना ठंड का स्वाभाविक परिणाम है?"
+   }
+  },
+  {
+   "id": "english-23-6",
+   "level": 3,
+   "answer": 1,
+   "en": {
+    "stem": "Spot the error: (A) Because the river was flooded, / (B) so the villagers moved / (C) to higher ground. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'Because' already introduces the cause, so 'so' in (B) is extra. Correct: 'Because the river was flooded, the villagers moved to higher ground.'",
+    "alternate": "Count the connectors: one link, two connectors → one is wrong.",
+    "hint": "Can 'because' and 'so' both be used for the same link?"
+   },
+   "hi": {
+    "stem": "Spot the error: (A) Because the river was flooded, / (B) so the villagers moved / (C) to higher ground. / (D) No error",
+    "options": [
+     "(A)",
+     "(B)",
+     "(C)",
+     "(D)"
+    ],
+    "why": "'Because' कारण बता चुका है, इसलिए (B) में 'so' फ़ालतू है। सही: 'Because the river was flooded, the villagers moved to higher ground.'",
+    "alternate": "जोड़ने वाले शब्द गिनें: संबंध एक, शब्द दो → एक गलत है।",
+    "hint": "क्या एक ही संबंध के लिए 'because' और 'so' दोनों लग सकते हैं?"
+   }
+  },
+  {
+   "id": "english-23-7",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Choose the sentence that correctly shows cause and effect.",
+    "options": [
+     "Owing to he was absent, he missed the test.",
+     "He missed the test because of he was absent.",
+     "He missed the test owing to his absence.",
+     "Owing to his absence, so he missed the test."
+    ],
+    "why": "'owing to' needs a noun phrase ('his absence') and no second connector. The other choices either put a full clause after 'owing to' / 'because of', or add an extra 'so'.",
+    "alternate": "Check two things: noun after 'owing to / because of', and only one connector.",
+    "hint": "What kind of words follow 'owing to'?"
+   },
+   "hi": {
+    "stem": "Choose the sentence that correctly shows cause and effect.",
+    "options": [
+     "Owing to he was absent, he missed the test.",
+     "He missed the test because of he was absent.",
+     "He missed the test owing to his absence.",
+     "Owing to his absence, so he missed the test."
+    ],
+    "why": "'owing to' के बाद संज्ञा-हिस्सा ('his absence') चाहिए और दूसरा जोड़ने वाला शब्द नहीं। बाकी विकल्पों में या तो 'owing to' / 'because of' के बाद पूरा उपवाक्य है, या फ़ालतू 'so' है।",
+    "alternate": "दो बातें जाँचें: 'owing to / because of' के बाद संज्ञा, और एक ही जोड़ने वाला शब्द।",
+    "hint": "'owing to' के बाद किस तरह के शब्द आते हैं?"
+   }
+  },
+  {
+   "id": "english-23-8",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "The heavy rain caused the flooding. Which sentence keeps the same meaning?",
+    "options": [
+     "It rained heavily; consequently, the area flooded.",
+     "The area flooded, so it rained heavily.",
+     "Although it rained heavily, the area flooded.",
+     "The area flooded unless it rained heavily."
+    ],
+    "why": "Cause = heavy rain, effect = flooding. 'consequently' introduces the effect. Of the other choices, one reverses cause and effect ('flooded, so it rained'), one shows contrast ('Although') and one makes no sense ('unless').",
+    "alternate": "Check that the word after the connector is the flooding (the effect).",
+    "hint": "Which came first, the rain or the flood?"
+   },
+   "hi": {
+    "stem": "The heavy rain caused the flooding. Which sentence keeps the same meaning?",
+    "options": [
+     "It rained heavily; consequently, the area flooded.",
+     "The area flooded, so it rained heavily.",
+     "Although it rained heavily, the area flooded.",
+     "The area flooded unless it rained heavily."
+    ],
+    "why": "कारण = भारी बारिश, परिणाम = बाढ़। 'consequently' परिणाम बताता है। बाकी विकल्पों में एक कारण-परिणाम उलट देता है ('flooded, so it rained'), एक विरोध दिखाता है ('Although') और एक का कोई अर्थ नहीं ('unless')।",
+    "alternate": "जाँचें कि जोड़ने वाले शब्द के बाद बाढ़ (परिणाम) आए।",
+    "hint": "पहले क्या हुआ, बारिश या बाढ़?"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Linking words decide the meaning of a sentence: put 'so' where 'because' belongs and the cause and result swap places. SSC tests this in fill in the blanks, sentence joining, cloze tests, error spotting ('because of he was ill') and in reading passages that ask why something happened. Knowing the direction of each connector gives quick, sure marks.",
+   "examples": [
+    {
+     "text": "We stayed indoors because it was raining.",
+     "note": "After 'because' comes the reason: it was raining."
+    },
+    {
+     "text": "It was raining, so we stayed indoors.",
+     "note": "After 'so' comes the result: we stayed indoors."
+    },
+    {
+     "text": "The match was cancelled due to heavy rain.",
+     "note": "'due to' + noun phrase 'heavy rain' (no verb after it)."
+    },
+    {
+     "text": "He did not study; therefore, he failed.",
+     "note": "'therefore' introduces the result. It usually follows a semicolon or starts a new sentence."
+    },
+    {
+     "text": "Since you are tired, you should rest.",
+     "note": "'since' = because. The reason can come first in the sentence."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Because of he was ill, he stayed home. ✗",
+     "note": "'because of' needs a noun, not a clause. Correct: 'Because he was ill …' or 'Because of his illness …'."
+    },
+    {
+     "text": "Because it was late, so we left. ✗",
+     "note": "Use only one connector for one link: either 'Because it was late, we left' or 'It was late, so we left'."
+    },
+    {
+     "text": "He has lived here since 2015.",
+     "note": "'since' can also mean 'from that time' (time, not reason). Read the context."
+    }
+   ]
+  },
+  "hi": {
+   "why": "जोड़ने वाले शब्द वाक्य का अर्थ तय करते हैं: जहाँ 'because' चाहिए वहाँ 'so' लगा दें तो कारण और परिणाम की जगह बदल जाती है। SSC इसे रिक्त स्थान, वाक्य जोड़ने, cloze test, error spotting ('because of he was ill') और उन passages में पूछता है जिनमें 'क्यों हुआ' पूछा जाता है। हर शब्द की दिशा पता हो तो अंक जल्दी और पक्के मिलते हैं।",
+   "examples": [
+    {
+     "text": "We stayed indoors because it was raining.",
+     "note": "'because' के बाद कारण है: बारिश हो रही थी।"
+    },
+    {
+     "text": "It was raining, so we stayed indoors.",
+     "note": "'so' के बाद परिणाम है: हम घर में रहे।"
+    },
+    {
+     "text": "The match was cancelled due to heavy rain.",
+     "note": "'due to' + संज्ञा वाला हिस्सा 'heavy rain' (इसके बाद क्रिया नहीं)।"
+    },
+    {
+     "text": "He did not study; therefore, he failed.",
+     "note": "'therefore' परिणाम बताता है। यह आमतौर पर semicolon के बाद या नए वाक्य की शुरुआत में आता है।"
+    },
+    {
+     "text": "Since you are tired, you should rest.",
+     "note": "'since' = because। कारण वाक्य में पहले भी आ सकता है।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "Because of he was ill, he stayed home. ✗",
+     "note": "'because of' के बाद संज्ञा चाहिए, उपवाक्य नहीं। सही: 'Because he was ill …' या 'Because of his illness …'।"
+    },
+    {
+     "text": "Because it was late, so we left. ✗",
+     "note": "एक संबंध के लिए एक ही शब्द: या 'Because it was late, we left' या 'It was late, so we left'।"
+    },
+    {
+     "text": "He has lived here since 2015.",
+     "note": "'since' का अर्थ 'उस समय से' भी होता है (समय, कारण नहीं)। संदर्भ देखें।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "compare",
+   "en": {
+    "caption": "Which side of the link comes after the word?",
+    "left": {
+     "title": "Reason words → CAUSE",
+     "items": [
+      "because + clause",
+      "since / as + clause",
+      "because of + noun",
+      "due to / owing to + noun"
+     ]
+    },
+    "right": {
+     "title": "Result words → EFFECT",
+     "items": [
+      "so",
+      "therefore",
+      "hence / thus",
+      "consequently / as a result"
+     ]
+    }
+   },
+   "hi": {
+    "caption": "शब्द के बाद कौन-सा हिस्सा आता है?",
+    "left": {
+     "title": "कारण वाले शब्द → CAUSE",
+     "items": [
+      "because + उपवाक्य",
+      "since / as + उपवाक्य",
+      "because of + संज्ञा",
+      "due to / owing to + संज्ञा"
+     ]
+    },
+    "right": {
+     "title": "परिणाम वाले शब्द → EFFECT",
+     "items": [
+      "so",
+      "therefore",
+      "hence / thus",
+      "consequently / as a result"
+     ]
+    }
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "We missed the train ___ we were late. (so / because)",
+    "steps": [
+     "After the blank: 'we were late'.",
+     "Being late made us miss the train – it is the cause.",
+     "A cause needs a reason word."
+    ],
+    "answer": "because – it introduces the reason."
+   },
+   "hi": {
+    "problem": "We missed the train ___ we were late. (so / because)",
+    "steps": [
+     "खाली जगह के बाद: 'we were late'।",
+     "देर होने से ट्रेन छूटी – यह कारण है।",
+     "कारण से पहले कारण वाला शब्द।"
+    ],
+    "answer": "because – यह कारण बताता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The shop was closed, ___ we went home. (because / so)",
+    "steps": [
+     "After the blank: 'we went home'.",
+     "Going home happened because the shop was closed – it is the result."
+    ],
+    "answer": "so – it introduces the result."
+   },
+   "hi": {
+    "problem": "The shop was closed, ___ we went home. (because / so)",
+    "steps": [
+     "खाली जगह के बाद: 'we went home'।",
+     "दुकान बंद थी इसलिए घर गए – यह परिणाम है।"
+    ],
+    "answer": "so – यह परिणाम बताता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "The flight was delayed ___ fog. (because / because of)",
+    "steps": [
+     "After the blank: only 'fog' – a noun, no verb.",
+     "A noun needs 'because of', not 'because'."
+    ],
+    "answer": "because of – 'because' would need 'there was fog'."
+   },
+   "hi": {
+    "problem": "The flight was delayed ___ fog. (because / because of)",
+    "steps": [
+     "खाली जगह के बाद सिर्फ़ 'fog' – संज्ञा, क्रिया नहीं।",
+     "संज्ञा से पहले 'because of', 'because' नहीं।"
+    ],
+    "answer": "because of – 'because' के लिए 'there was fog' चाहिए।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: Because the roads were wet, so the bus moved slowly.",
+    "steps": [
+     "'Because' already marks the cause.",
+     "'so' marks the same link again – double connector."
+    ],
+    "answer": "Remove 'so': Because the roads were wet, the bus moved slowly."
+   },
+   "hi": {
+    "problem": "गलती खोजें: Because the roads were wet, so the bus moved slowly.",
+    "steps": [
+     "'Because' कारण पहले ही बता रहा है।",
+     "'so' वही संबंध दोबारा बताता है – दो जोड़ने वाले शब्द।"
+    ],
+    "answer": "'so' हटाएँ: Because the roads were wet, the bus moved slowly."
+   }
+  },
+  {
+   "en": {
+    "problem": "___ he worked hard, he passed the exam. (Although / Since)",
+    "steps": [
+     "Hard work naturally leads to passing – no surprise.",
+     "'Although' shows surprise or contrast, so it does not fit."
+    ],
+    "answer": "Since – it gives the reason."
+   },
+   "hi": {
+    "problem": "___ he worked hard, he passed the exam. (Although / Since)",
+    "steps": [
+     "मेहनत से पास होना स्वाभाविक है – कोई हैरानी नहीं।",
+     "'Although' हैरानी या विरोध दिखाता है, इसलिए यहाँ नहीं।"
+    ],
+    "answer": "Since – यह कारण बताता है।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Join with 'therefore': She was ill. She could not attend the class.",
+    "steps": [
+     "Cause: she was ill.",
+     "Effect: she could not attend.",
+     "'therefore' goes before the effect, after a semicolon."
+    ],
+    "answer": "She was ill; therefore, she could not attend the class."
+   },
+   "hi": {
+    "problem": "'therefore' से जोड़ें: She was ill. She could not attend the class.",
+    "steps": [
+     "कारण: she was ill।",
+     "परिणाम: she could not attend।",
+     "'therefore' परिणाम से पहले, semicolon के बाद।"
+    ],
+    "answer": "She was ill; therefore, she could not attend the class."
+   }
+  }
+ ]
+}

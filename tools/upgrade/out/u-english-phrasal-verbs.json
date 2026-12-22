@@ -1,0 +1,453 @@
+{
+ "id": "u-english-phrasal-verbs",
+ "subject": "english",
+ "chapter": "prepositions",
+ "en": {
+  "title": "Phrasal verbs: verb + small word = new meaning",
+  "idea": "A phrasal verb is a verb joined with a small word (a particle) such as up, off, out, into, after, down or on. Together they make a new meaning that often cannot be guessed from the separate words. 'put' + 'off' does not mean 'place something away'; 'put off' means postpone. 'The hearing was put off until next week' = postponed.\n\nCommon ones for exams: call off = cancel; put off = postpone; give up = quit; look after = take care of; look into = investigate; look for = search; turn down = reject (or lower the volume); carry out = perform; bring up = raise a child; take after = resemble; run out of = have none left; break down = stop working.\n\nMethod: 1) Read the whole sentence, not just the phrase. 2) Do not translate word by word. 3) Use the clues around it (until next week, find its cause, due to rain). 4) Try a one-word meaning in its place. 5) Re-read: if the sentence still makes the same sense, your meaning is right.\n\nIllustration: 'Please look into the complaint and find its cause.' The clue 'find its cause' tells you this is about checking carefully. Try 'investigate': 'Please investigate the complaint and find its cause.' It fits, so look into = investigate.",
+  "example": [
+   "What does 'run out of' mean? 'We have run out of sugar.'",
+   "It is not about running.",
+   "Clue: sugar is something we use up.",
+   "Try: 'We have no sugar left.' – it fits.",
+   "run out of = have none left."
+  ]
+ },
+ "hi": {
+  "title": "Phrasal verbs: क्रिया + छोटा शब्द = नया अर्थ",
+  "idea": "Phrasal verb एक क्रिया और एक छोटे शब्द (particle) से बनता है, जैसे up, off, out, into, after, down या on। दोनों मिलकर एक नया अर्थ बनाते हैं, जिसका अंदाज़ा अलग-अलग शब्दों से अक्सर नहीं लगता। 'put' + 'off' का अर्थ 'कुछ हटाकर रखना' नहीं है; 'put off' का अर्थ है टालना (postpone)। 'The hearing was put off until next week' = टाल दी गई।\n\nपरीक्षा के आम phrasal verbs: call off = रद्द करना; put off = टालना; give up = छोड़ देना; look after = देखभाल करना; look into = जाँच करना; look for = ढूँढना; turn down = ठुकराना (या आवाज़ धीमी करना); carry out = पूरा करना; bring up = (बच्चे को) पालना; take after = (परिवार के किसी से) मिलता-जुलता होना; run out of = खत्म हो जाना; break down = खराब हो जाना।\n\nतरीका: 1) सिर्फ़ phrase नहीं, पूरा वाक्य पढ़ें। 2) शब्द-दर-शब्द अनुवाद न करें। 3) आस-पास के संकेत देखें (until next week, find its cause, due to rain)। 4) उसकी जगह एक शब्द वाला अर्थ रखकर देखें। 5) दोबारा पढ़ें: अगर वाक्य का अर्थ वही रहता है, तो आपका अर्थ सही है।\n\nउदाहरण: 'Please look into the complaint and find its cause.' संकेत 'find its cause' बताता है कि बात ध्यान से जाँचने की है। 'investigate' रखकर देखें: 'Please investigate the complaint and find its cause.' ठीक बैठता है, इसलिए look into = investigate।",
+  "example": [
+   "'run out of' का क्या अर्थ है? 'We have run out of sugar.'",
+   "यह दौड़ने के बारे में नहीं है।",
+   "संकेत: चीनी इस्तेमाल होकर खत्म होती है।",
+   "रखकर देखें: 'We have no sugar left.' – ठीक बैठता है।",
+   "run out of = खत्म हो जाना।"
+  ]
+ },
+ "questions": [
+  {
+   "id": "english-26-1",
+   "level": 1,
+   "answer": 2,
+   "en": {
+    "stem": "They put off the hearing until next week. What does put off mean?",
+    "options": [
+     "started",
+     "attended",
+     "postponed",
+     "recorded"
+    ],
+    "why": "'put off' means postpone. The clue 'until next week' shows the hearing was moved to a later date: 'They postponed the hearing until next week.'",
+    "alternate": "Put each option into the sentence; only 'postponed … until next week' keeps the meaning.",
+    "hint": "What does 'until next week' tell you?"
+   },
+   "hi": {
+    "stem": "They put off the hearing until next week. What does put off mean?",
+    "options": [
+     "started",
+     "attended",
+     "postponed",
+     "recorded"
+    ],
+    "why": "'put off' का अर्थ है टालना (postpone)। संकेत 'until next week' बताता है कि सुनवाई बाद की तारीख पर खिसकाई गई: 'They postponed the hearing until next week.'",
+    "alternate": "हर विकल्प वाक्य में रखें; सिर्फ़ 'postponed … until next week' से अर्थ वही रहता है।",
+    "hint": "'until next week' क्या बताता है?"
+   }
+  },
+  {
+   "id": "english-26-2",
+   "level": 1,
+   "answer": 1,
+   "en": {
+    "stem": "Please look into the complaint and find its cause. What does look into mean?",
+    "options": [
+     "ignore",
+     "investigate",
+     "announce",
+     "withdraw"
+    ],
+    "why": "'look into' means investigate. The clue 'find its cause' shows careful checking: 'Please investigate the complaint.'",
+    "alternate": "Picture looking 'into' something to see what is inside – that is investigating.",
+    "hint": "What do you do to find the cause of a complaint?"
+   },
+   "hi": {
+    "stem": "Please look into the complaint and find its cause. What does look into mean?",
+    "options": [
+     "ignore",
+     "investigate",
+     "announce",
+     "withdraw"
+    ],
+    "why": "'look into' का अर्थ है जाँच करना (investigate)। संकेत 'find its cause' ध्यान से जाँचने की बात बताता है: 'Please investigate the complaint.'",
+    "alternate": "किसी चीज़ के 'अंदर' झाँककर देखना सोचें – यही जाँच है।",
+    "hint": "शिकायत का कारण जानने के लिए क्या करते हैं?"
+   }
+  },
+  {
+   "id": "english-26-3",
+   "level": 1,
+   "answer": 0,
+   "en": {
+    "stem": "My grandmother looks ___ the children when my parents are at work.",
+    "options": [
+     "after",
+     "for",
+     "into",
+     "up"
+    ],
+    "why": "'look after' = take care of. The children need care while the parents are at work.",
+    "alternate": "look for = search, look into = investigate, look up = find in a dictionary – none fits.",
+    "hint": "Which one means 'take care of'?"
+   },
+   "hi": {
+    "stem": "My grandmother looks ___ the children when my parents are at work.",
+    "options": [
+     "after",
+     "for",
+     "into",
+     "up"
+    ],
+    "why": "'look after' = देखभाल करना। माता-पिता के काम पर होने पर बच्चों को देखभाल चाहिए।",
+    "alternate": "look for = ढूँढना, look into = जाँचना, look up = शब्दकोश में देखना – कोई ठीक नहीं बैठता।",
+    "hint": "कौन-सा 'देखभाल करना' का अर्थ देता है?"
+   }
+  },
+  {
+   "id": "english-26-4",
+   "level": 2,
+   "answer": 2,
+   "en": {
+    "stem": "The committee turned down his proposal. What does 'turned down' mean?",
+    "options": [
+     "accepted",
+     "discussed",
+     "rejected",
+     "changed"
+    ],
+    "why": "'turn down' a proposal or offer = reject it.",
+    "alternate": "Think of a thumb turned down – a 'no'.",
+    "hint": "Was the proposal a yes or a no?"
+   },
+   "hi": {
+    "stem": "The committee turned down his proposal. What does 'turned down' mean?",
+    "options": [
+     "accepted",
+     "discussed",
+     "rejected",
+     "changed"
+    ],
+    "why": "किसी प्रस्ताव या पेशकश को 'turn down' करना = उसे ठुकराना (reject)।",
+    "alternate": "नीचे की ओर अँगूठा सोचें – मतलब 'ना'।",
+    "hint": "प्रस्ताव पर हाँ हुआ या ना?"
+   }
+  },
+  {
+   "id": "english-26-5",
+   "level": 2,
+   "answer": 0,
+   "en": {
+    "stem": "We have run ___ milk; please buy some.",
+    "options": [
+     "out of",
+     "into",
+     "off",
+     "over"
+    ],
+    "why": "'run out of' = have none left. 'please buy some' is the clue that the milk is finished.",
+    "alternate": "'run into' = meet by chance; 'run over' = hit with a vehicle – they do not fit.",
+    "hint": "Why must someone buy milk?"
+   },
+   "hi": {
+    "stem": "We have run ___ milk; please buy some.",
+    "options": [
+     "out of",
+     "into",
+     "off",
+     "over"
+    ],
+    "why": "'run out of' = खत्म हो जाना। 'please buy some' संकेत है कि दूध खत्म है।",
+    "alternate": "'run into' = अचानक मिलना; 'run over' = गाड़ी से कुचलना – ये ठीक नहीं बैठते।",
+    "hint": "किसी को दूध क्यों खरीदना है?"
+   }
+  },
+  {
+   "id": "english-26-6",
+   "level": 3,
+   "answer": 2,
+   "en": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "The music was loud, so I turned down it.",
+     "The music was loud, so I down turned it.",
+     "The music was loud, so I turned it down.",
+     "The music was loud, so I turned it to down."
+    ],
+    "why": "With a pronoun object (it), the pronoun goes between the verb and the particle: 'turned it down'. 'turned down it' is wrong.",
+    "alternate": "Compare: 'turned down the music' or 'turned the music down' – both fine; but only 'turned it down'.",
+    "hint": "Where does a pronoun go in a phrasal verb?"
+   },
+   "hi": {
+    "stem": "Choose the correct sentence.",
+    "options": [
+     "The music was loud, so I turned down it.",
+     "The music was loud, so I down turned it.",
+     "The music was loud, so I turned it down.",
+     "The music was loud, so I turned it to down."
+    ],
+    "why": "Object सर्वनाम (it) हो तो वह क्रिया और particle के बीच आता है: 'turned it down'। 'turned down it' गलत है।",
+    "alternate": "तुलना: 'turned down the music' या 'turned the music down' – दोनों सही; पर सर्वनाम के साथ सिर्फ़ 'turned it down'।",
+    "hint": "Phrasal verb में सर्वनाम कहाँ आता है?"
+   }
+  },
+  {
+   "id": "english-26-7",
+   "level": 3,
+   "answer": 0,
+   "en": {
+    "stem": "The boy takes after his grandfather. What does 'takes after' mean?",
+    "options": [
+     "resembles",
+     "follows",
+     "looks for",
+     "takes care of"
+    ],
+    "why": "'take after' = resemble an older family member in looks or nature. It does not mean 'follow' even though 'after' suggests it.",
+    "alternate": "Word-by-word 'take + after' misleads – use the fixed meaning.",
+    "hint": "It is used only for family likeness."
+   },
+   "hi": {
+    "stem": "The boy takes after his grandfather. What does 'takes after' mean?",
+    "options": [
+     "resembles",
+     "follows",
+     "looks for",
+     "takes care of"
+    ],
+    "why": "'take after' = रूप या स्वभाव में परिवार के किसी बड़े जैसा होना। 'after' देखकर 'follow' लगता है, पर अर्थ वह नहीं।",
+    "alternate": "शब्द-दर-शब्द 'take + after' भ्रम देता है – तय अर्थ ही लें।",
+    "hint": "यह सिर्फ़ परिवार से मिलते-जुलते होने के लिए आता है।"
+   }
+  }
+ ],
+ "source": {
+  "label": "ZeuStudy verified bank 1",
+  "rights": "own"
+ },
+ "concept": {
+  "en": {
+   "why": "Phrasal verbs are everywhere in spoken and written English, in news, offices and daily talk. SSC asks their meanings directly, uses them in fill-in-the-blanks (look after / look for / look into) and in synonym and sentence-improvement questions. Learning the common ones with their one-word meanings and practising the context method gives you quick, sure marks.",
+   "examples": [
+    {
+     "text": "The match was called off due to rain.",
+     "note": "call off = cancel. Clue: 'due to rain'."
+    },
+    {
+     "text": "She looks after her old parents.",
+     "note": "look after = take care of."
+    },
+    {
+     "text": "He gave up smoking last year.",
+     "note": "give up = quit, stop doing a habit."
+    },
+    {
+     "text": "The company turned down my application.",
+     "note": "turn down = reject."
+    },
+    {
+     "text": "The police are looking into the case.",
+     "note": "look into = investigate."
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "look after / look for / look into / look up",
+     "note": "Same verb, different particle, different meaning: take care of / search / investigate / find (a word) in a dictionary."
+    },
+    {
+     "text": "The plane took off. / Take off your shoes.",
+     "note": "One phrasal verb can have two meanings: leave the ground / remove. Only the context tells you which."
+    },
+    {
+     "text": "Put off the meeting. / Put the meeting off. / Put it off. (not: Put off it.)",
+     "note": "With many phrasal verbs a noun can go before or after the particle, but a pronoun (it, them, him) must go in the middle."
+    }
+   ]
+  },
+  "hi": {
+   "why": "बोलचाल और लिखित अंग्रेज़ी में, समाचार, दफ़्तर और रोज़ की बातचीत में phrasal verbs हर जगह हैं। SSC इनके अर्थ सीधे पूछता है, रिक्त स्थान (look after / look for / look into) में और synonym व sentence improvement प्रश्नों में इनका उपयोग करता है। आम phrasal verbs उनके एक-शब्द अर्थ के साथ याद करें और संदर्भ वाला तरीका अभ्यास करें, तो जल्दी और पक्के अंक मिलते हैं।",
+   "examples": [
+    {
+     "text": "The match was called off due to rain.",
+     "note": "call off = रद्द करना। संकेत: 'due to rain'।"
+    },
+    {
+     "text": "She looks after her old parents.",
+     "note": "look after = देखभाल करना।"
+    },
+    {
+     "text": "He gave up smoking last year.",
+     "note": "give up = छोड़ देना, कोई आदत बंद करना।"
+    },
+    {
+     "text": "The company turned down my application.",
+     "note": "turn down = ठुकराना, अस्वीकार करना।"
+    },
+    {
+     "text": "The police are looking into the case.",
+     "note": "look into = जाँच करना।"
+    }
+   ],
+   "exceptions": [
+    {
+     "text": "look after / look for / look into / look up",
+     "note": "क्रिया वही, particle अलग, अर्थ अलग: देखभाल करना / ढूँढना / जाँच करना / शब्दकोश में देखना।"
+    },
+    {
+     "text": "The plane took off. / Take off your shoes.",
+     "note": "एक phrasal verb के दो अर्थ हो सकते हैं: ज़मीन छोड़कर उड़ना / उतारना। कौन-सा अर्थ है, यह सिर्फ़ संदर्भ बताता है।"
+    },
+    {
+     "text": "Put off the meeting. / Put the meeting off. / Put it off. (not: Put off it.)",
+     "note": "कई phrasal verbs में संज्ञा particle से पहले या बाद आ सकती है, पर सर्वनाम (it, them, him) बीच में ही आता है।"
+    }
+   ]
+  },
+  "picture": {
+   "type": "flow",
+   "en": {
+    "caption": "Find the meaning from the context",
+    "steps": [
+     "Read the full sentence: 'They put off the hearing until next week.'",
+     "Spot the verb + particle: put off.",
+     "Do not translate word by word.",
+     "Use the clue: 'until next week' – moved to a later time.",
+     "Try one word: 'They postponed the hearing until next week.'",
+     "Same sense? Yes → put off = postpone."
+    ]
+   },
+   "hi": {
+    "caption": "संदर्भ से अर्थ निकालें",
+    "steps": [
+     "पूरा वाक्य पढ़ें: 'They put off the hearing until next week.'",
+     "क्रिया + particle पहचानें: put off।",
+     "शब्द-दर-शब्द अनुवाद न करें।",
+     "संकेत लें: 'until next week' – बाद के समय पर खिसकाया।",
+     "एक शब्द रखकर देखें: 'They postponed the hearing until next week.'",
+     "अर्थ वही? हाँ → put off = postpone।"
+    ]
+   }
+  }
+ },
+ "worked": [
+  {
+   "en": {
+    "problem": "What does 'run out of' mean? 'We have run out of sugar.'",
+    "steps": [
+     "It is not about running.",
+     "Clue: sugar is something we use up.",
+     "Try: 'We have no sugar left.' – it fits."
+    ],
+    "answer": "run out of = have none left."
+   },
+   "hi": {
+    "problem": "'run out of' का क्या अर्थ है? 'We have run out of sugar.'",
+    "steps": [
+     "यह दौड़ने के बारे में नहीं है।",
+     "संकेत: चीनी इस्तेमाल होकर खत्म होती है।",
+     "रखकर देखें: 'We have no sugar left.' – ठीक बैठता है।"
+    ],
+    "answer": "run out of = खत्म हो जाना।"
+   }
+  },
+  {
+   "en": {
+    "problem": "Please look ___ my dog while I am away. (after / for)",
+    "steps": [
+     "Clue: 'while I am away' – someone must care for the dog.",
+     "look after = take care of; look for = search."
+    ],
+    "answer": "after – 'Please look after my dog while I am away.'"
+   },
+   "hi": {
+    "problem": "Please look ___ my dog while I am away. (after / for)",
+    "steps": [
+     "संकेत: 'while I am away' – किसी को कुत्ते की देखभाल करनी है।",
+     "look after = देखभाल करना; look for = ढूँढना।"
+    ],
+    "answer": "after – 'Please look after my dog while I am away.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Choose: The child takes ___ his father; he has the same eyes and smile. (after / off)",
+    "steps": [
+     "Clue: 'the same eyes and smile' – they look alike.",
+     "take after = resemble an older family member."
+    ],
+    "answer": "after – 'The child takes after his father.'"
+   },
+   "hi": {
+    "problem": "चुनिए: The child takes ___ his father; he has the same eyes and smile. (after / off)",
+    "steps": [
+     "संकेत: 'the same eyes and smile' – दोनों एक जैसे दिखते हैं।",
+     "take after = परिवार के किसी बड़े जैसा होना।"
+    ],
+    "answer": "after – 'The child takes after his father.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Replace 'cancelled' with a phrasal verb: The plan was cancelled.",
+    "steps": [
+     "Which phrasal verb means cancel?",
+     "call off = cancel. Keep the same tense and voice: was called off."
+    ],
+    "answer": "'The plan was called off.'"
+   },
+   "hi": {
+    "problem": "'cancelled' की जगह phrasal verb रखिए: The plan was cancelled.",
+    "steps": [
+     "कौन-सा phrasal verb 'cancel' का अर्थ देता है?",
+     "call off = cancel। वही काल और voice रखें: was called off।"
+    ],
+    "answer": "'The plan was called off.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Spot the error: The meeting? They have put off it.",
+    "steps": [
+     "The object is the pronoun 'it'.",
+     "A pronoun must sit between the verb and the particle."
+    ],
+    "answer": "'They have put it off.'"
+   },
+   "hi": {
+    "problem": "गलती खोजें: The meeting? They have put off it.",
+    "steps": [
+     "Object सर्वनाम 'it' है।",
+     "सर्वनाम क्रिया और particle के बीच आना चाहिए।"
+    ],
+    "answer": "'They have put it off.'"
+   }
+  },
+  {
+   "en": {
+    "problem": "Which meaning of 'take off'? (a) The plane took off at 6 am. (b) Take off your shoes here.",
+    "steps": [
+     "(a) A plane – it leaves the ground.",
+     "(b) Shoes – you remove them."
+    ],
+    "answer": "(a) take off = leave the ground; (b) take off = remove."
+   },
+   "hi": {
+    "problem": "'take off' का कौन-सा अर्थ? (a) The plane took off at 6 am. (b) Take off your shoes here.",
+    "steps": [
+     "(a) हवाई जहाज़ – ज़मीन छोड़कर उड़ता है।",
+     "(b) जूते – आप उन्हें उतारते हैं।"
+    ],
+    "answer": "(a) take off = उड़ान भरना; (b) take off = उतारना।"
+   }
+  }
+ ]
+}
